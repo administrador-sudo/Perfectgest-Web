@@ -103,6 +103,18 @@ routes:
     source: /nexus-b2b-faq
     destination: /nexus-b2b-faq.html
   - type: rewrite
+    source: /carnivoro-ia-politica-privacidade
+    destination: /carnivoro-ia-politica-privacidade.html
+  - type: rewrite
+    source: /carnivoro-ia-termos
+    destination: /carnivoro-ia-termos.html
+  - type: rewrite
+    source: /carnivoro-ia-exclusao-dados
+    destination: /carnivoro-ia-exclusao-dados.html
+  - type: rewrite
+    source: /carnivoro-ia-faq
+    destination: /carnivoro-ia-faq.html
+  - type: rewrite
     source: /politica-privacidade-perfectgest-i
     destination: /politica-privacidade-perfectgest-i.html
   - type: rewrite

@@ -118174,7 +118174,7 @@ if(p!=null)B.c.N(q,A.b([B.aD,A.j(p,m,m,m,m,B.aZ.cb(B.hg),B.ad,m,m)],s))
 q.push(B.db)
 q.push(n.aps())
 if(J.kU(n.ch))q.push(B.db)
-q.push(new A.hp(A.bq(A.b([A.c1(A.j("Agendar",m,m,m,m,B.ka,m,m,m),1),A.j("V 1.0.35",m,m,m,m,B.aZ.m1(12),m,m,m),A.b2R(B.Zn,A.j("Voltar ao in\xedcio",m,m,m,m,B.aZ.we(B.G,13,B.Q),m,m,m),n.gaEk(),m)],s),B.z,m,B.j,B.l,0),n.f))
+q.push(new A.hp(A.bq(A.b([A.c1(A.j("Agendar",m,m,m,m,B.ka,m,m,m),1),A.j("V 1.0.36",m,m,m,m,B.aZ.m1(12),m,m,m),A.b2R(B.Zn,A.j("Voltar ao in\xedcio",m,m,m,m,B.aZ.we(B.G,13,B.Q),m,m,m),n.gaEk(),m)],s),B.z,m,B.j,B.l,0),n.f))
 q.push(B.K)
 if(n.fy)q.push(n.aoU())
 else q.push(n.aoT())
@@ -118244,7 +118244,7 @@ s=q.k3?p:q.gaG6()
 r=A.dg(B.G,p,p,p,p,B.dK,p)
 return A.F7(p,A.af(A.b([m,B.r,l,B.K,k,B.ah,j,B.bA,i,B.bA,o,B.r,A.d_(q.k3?B.asf:A.j("Enviar avalia\xe7\xe3o",p,p,p,p,B.am.jJ(B.C),p,p,p),s,r)],n),B.P,B.j,B.l),q.e)},
 apc(){var s=null
-return A.af(A.b([A.o_("imagens/brasao_perfectgestdev.png",B.L,s,s,new A.aFu(),B.bH,s,40,s),B.r,A.j("PerfectGest Dev",s,s,s,s,B.aZ.AM(12,B.Q),B.ad,s,s),B.bA,A.j("V 1.0.35",s,s,s,s,B.aZ.m1(11),B.ad,s,s)],t.p),B.z,B.j,B.l)},
+return A.af(A.b([A.o_("imagens/brasao_perfectgestdev.png",B.L,s,s,new A.aFu(),B.bH,s,40,s),B.r,A.j("PerfectGest Dev",s,s,s,s,B.aZ.AM(12,B.Q),B.ad,s,s),B.bA,A.j("V 1.0.36",s,s,s,s,B.aZ.m1(11),B.ad,s,s)],t.p),B.z,B.j,B.l)},
 aoU(){var s,r,q=this,p=null,o=q.id,n=A.be(14),m=A.dz(B.G.af(0.55),1),l=A.j("Agendamento confirmado",p,p,p,p,B.am.AM(18,B.C),B.ad,p,p),k=o==null,j=t.p
 l=A.b([B.Zj,B.K,l,B.r,A.j(k?"O agendamento foi gravado na nuvem e aparece na agenda do profissional.":o.f+" com "+o.d+" \u2014 "+o.gagC()+".",p,p,p,p,B.aZ,B.ad,p,p)],j)
 if(!k){k=o.Q===B.Pg?"Pagamento: dinheiro na hora":"Pagamento: PIX (comprovante enviado)"

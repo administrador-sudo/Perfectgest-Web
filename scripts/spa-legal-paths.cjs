@@ -16,6 +16,7 @@ const {
   contabilIStaticSlugs,
   agendaBarberStaticSlugs,
   nexusB2bStaticSlugs,
+  carnivoroIaStaticSlugs,
   legacyAppRedirects,
 } = require('./legal-routes.cjs');
 
@@ -31,6 +32,7 @@ const indexHtml = fs.readFileSync(indexPath);
 const { writeAll: writeClinicaIiiStaticHtml } = require('./clinica-iii-static-html.cjs');
 const { sync: syncPerfectGestILegalFromMd } = require('./perfectgest-i-sync-legal-from-md.cjs');
 const { sync: syncContabilILegalFromMd } = require('./contabil-i-sync-legal-from-md.cjs');
+const { sync: syncCarnivoroIaLegalFromMd } = require('./carnivoro-ia-sync-legal-from-md.cjs');
 
 /** Recarrega legal-data.cjs após sync MD (evita cache do require). */
 function writeStaticHtmlAfterSync(staticHtmlCjs, buildWeb) {
@@ -261,6 +263,10 @@ for (const segment of nexusB2bStaticSlugs) {
   removeBare(segment);
 }
 
+for (const segment of carnivoroIaStaticSlugs) {
+  removeBare(segment);
+}
+
 writeClinicaIiiStaticHtml(buildWeb);
 syncPerfectGestILegalFromMd();
 syncContabilILegalFromMd();
@@ -268,6 +274,8 @@ writeStaticHtmlAfterSync('perfectgest-i-static-html.cjs', buildWeb);
 writeStaticHtmlAfterSync('contabil-i-static-html.cjs', buildWeb);
 writeStaticHtmlAfterSync('barber-static-html.cjs', buildWeb);
 writeStaticHtmlAfterSync('nexus-b2b-static-html.cjs', buildWeb);
+syncCarnivoroIaLegalFromMd();
+writeStaticHtmlAfterSync('carnivoro-ia-static-html.cjs', buildWeb);
 
 for (const [segment, targetUrl] of Object.entries(legacyAppRedirects)) {
   removeBare(segment);
@@ -278,5 +286,5 @@ require('./sync-legal-html-to-build.cjs');
 require('./generate-render-legal-routes.cjs');
 
 console.log(
-  `spa-legal-paths: ${siteSpaPages.length} SPA .html; ${clinicaIiiStaticSlugs.length} Clinica III estatico; ${perfectGestIStaticSlugs.length} PerfectGest I estatico; ${contabilIStaticSlugs.length} Contabil I estatico; ${agendaBarberStaticSlugs.length} Agenda Barber estatico; ${nexusB2bStaticSlugs.length} NEXUS-B2B estatico; ${Object.keys(legacyAppRedirects).length} redirects Google Sites.`,
+  `spa-legal-paths: ${siteSpaPages.length} SPA .html; ${clinicaIiiStaticSlugs.length} Clinica III estatico; ${perfectGestIStaticSlugs.length} PerfectGest I estatico; ${contabilIStaticSlugs.length} Contabil I estatico; ${agendaBarberStaticSlugs.length} Agenda Barber estatico; ${nexusB2bStaticSlugs.length} NEXUS-B2B estatico; ${carnivoroIaStaticSlugs.length} Carnivoro IA estatico; ${Object.keys(legacyAppRedirects).length} redirects Google Sites.`,
 );

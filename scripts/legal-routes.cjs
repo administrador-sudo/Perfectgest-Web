@@ -51,6 +51,13 @@ const nexusB2bStaticSlugs = [
   'nexus-b2b-faq',
 ];
 
+const carnivoroIaStaticSlugs = [
+  'carnivoro-ia-politica-privacidade',
+  'carnivoro-ia-termos',
+  'carnivoro-ia-exclusao-dados',
+  'carnivoro-ia-faq',
+];
+
 const legacyAppRedirects = {
   'politica-privacidade-perfectgest-i':
     'https://sites.google.com/view/perfectgest-i-faq-suporte/politica-em-pt',
@@ -66,6 +73,7 @@ function allLegalSlugs() {
     ...contabilIStaticSlugs,
     ...agendaBarberStaticSlugs,
     ...nexusB2bStaticSlugs,
+    ...carnivoroIaStaticSlugs,
     ...Object.keys(legacyAppRedirects),
   ];
 }
@@ -77,6 +85,7 @@ module.exports = {
   contabilIStaticSlugs,
   agendaBarberStaticSlugs,
   nexusB2bStaticSlugs,
+  carnivoroIaStaticSlugs,
   legacyAppRedirects,
   allLegalSlugs,
 };
