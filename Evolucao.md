@@ -1,5 +1,84 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-02] Publicação sem a pasta docs do Carnívoro
+
+- O envio parava porque `CARNIVORO-IA-APP\docs` não está nesta máquina. As páginas legais do Carnívoro já geradas são mantidas e a publicação segue.
+
+## [2026-12-02] Correção da publicação de /contabilidade
+
+- O cartão de plano lia o tema sem receber o contexto do Flutter. A compilação web parava nesse ponto. O método agora recebe o contexto do `build`.
+
+## [2026-12-02] Visual da home em /contabilidade
+
+- A página de honorários passou a usar o verde da home e segue o modo claro ou escuro do aparelho. O chip no topo mostra qual modo foi identificado.
+- O cadastro continua no caminho de antes: PerfectGest no Firebase e Escritorio001 no CRCadm. Os campos e os preços não mudaram.
+
+## [2026-12-02] Amostra visual de /contabilidade
+
+- A página temporária de honorários usa o visual da home e os textos do funil que está no ar. O cadastro da amostra não é enviado.
+
+## [2026-12-02] Home aprovada no código
+
+- A home estática passou a usar o visual aprovado, com modo claro automático e o brasão de fundo branco nesse modo.
+- O brasão pequeno do topo troca junto com o modo, no mesmo tamanho de antes.
+- O formulário de contato grava o lead e avisa o escritório pela API já existente. O funil de honorários não mudou.
+
+## [2026-12-02] Letras da amostra em 18%
+
+- A redução das letras da página temporária passou de 33% para 18% em relação ao tamanho original.
+
+## [2026-12-02] Letras menores na amostra
+
+- As letras da página temporária foram reduzidas em 33%.
+
+## [2026-12-02] Brasão maior no lema
+
+- O brasão da seção de Ética, Precisão e Excelência ficou maior.
+
+## [2026-12-02] Cartão 3D do lema
+
+- A seção de Ética, Precisão e Excelência virou um cartão preto com relevo, no tom do fundo do brasão.
+
+## [2026-12-02] Posição do brasão no lema
+
+- A frase “O lema do atendimento” ficou alinhada à esquerda, e o brasão passou para baixo dela.
+
+## [2026-12-02] Brasão no lema da amostra
+
+- O brasão ficou em tamanho médio à esquerda do texto de Ética, Precisão e Excelência.
+
+## [2026-12-02] Rodapé da amostra
+
+- Saiu o link “Abrir site em flutter” da amostra temporária.
+
+## [2026-12-02] Cartão de aplicativo personalizado
+
+- As ferramentas da empresa e as pessoais ganharam um cartão de aplicativo sob medida, com o brasão da PerfectGest Dev e o contato.
+
+## [2026-12-02] Texto do MEI Fidelizado
+
+- O cartão MEI Fidelizado passou a incluir a autocontabilidade no aplicativo, com livro caixa e contas a pagar e a receber.
+
+## [2026-12-02] Cartão de extras da amostra
+
+- O cartão Extras explica que os serviços entram conforme a necessidade da empresa. A nota extra passou a ser a emissão de NFS-e fora do plano, a R$ 4,99 cada.
+
+## [2026-12-02] Título e cartões MEI da amostra
+
+- O título dos preços passou a ser “Nossos planos de atendimento”. O MEI Básico ganhou renovação todo mês. O Fidelizado mostra 12 × R$ 38,33, com renovação a cada 12 meses.
+
+## [2026-12-02] Ordem do lema e dos honorários
+
+- Na amostra temporária, o lema de atendimento passou a vir antes dos honorários do escritório.
+
+## [2026-12-02] Textos da amostra visual
+
+- A amostra temporária tirou a frase do comércio, passou o app para Orçamentos e Gestão de Serviço, reescreveu os três passos do escritório e ligou os honorários à página de contratação. O site no ar não mudou.
+
+## [2026-12-02] Amostra visual da PS com textos do PDF
+
+- A página temporária `docs/amostra-visual-ps.html` usa o visual escuro e o verde da amostra da PS Junior, com os textos e os dados do PDF da home. O site no ar não mudou.
+
 ## [2026-12-01] Pausa para retomar
 
 - As amostras ficam em `docs/`. A home a revisar é `docs/amostra-home-escritorio-nova.pdf`. Os honorários, com o texto da página no ar e só a cor nova, estão em `docs/amostra-contabilidade-cores.pdf`. O site no ar não foi publicado com essa alteração.

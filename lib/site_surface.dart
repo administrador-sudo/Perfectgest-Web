@@ -3,13 +3,35 @@ import 'package:flutter/material.dart';
 import 'brand_palette.dart';
 import 'metallic_style.dart';
 
+/// Visual da home (verde) só na página de honorários. O resto do site não entra aqui.
+class FunilVisualScope extends InheritedWidget {
+  const FunilVisualScope({required this.escuro, required super.child, super.key});
+
+  final bool escuro;
+
+  static FunilVisualScope? maybeOf(BuildContext context) {
+    return context.dependOnInheritedWidgetOfExactType<FunilVisualScope>();
+  }
+
+  @override
+  bool updateShouldNotify(FunilVisualScope oldWidget) => escuro != oldWidget.escuro;
+}
+
 /// Cinza escovado do escudo / placa metálica do logo.
 Color sitePageBackgroundColor(BuildContext context) {
+  final funil = FunilVisualScope.maybeOf(context);
+  if (funil != null) {
+    return funil.escuro ? const Color(0xFF0C1210) : const Color(0xFFF4F7F5);
+  }
   final isDark = Theme.of(context).brightness == Brightness.dark;
   return isDark ? BrandPalette.shieldGray : BrandPalette.shieldGrayLight;
 }
 
 Color siteRaisedPanelColor(BuildContext context) {
+  final funil = FunilVisualScope.maybeOf(context);
+  if (funil != null) {
+    return funil.escuro ? const Color(0xFF171E1B) : Colors.white;
+  }
   final isDark = Theme.of(context).brightness == Brightness.dark;
   return isDark ? BrandPalette.shieldGrayPanel : BrandPalette.shieldGrayPanelLight;
 }
@@ -20,6 +42,9 @@ class SiteShieldBackground extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (FunilVisualScope.maybeOf(context) != null) {
+      return ColoredBox(color: sitePageBackgroundColor(context));
+    }
     final isDark = Theme.of(context).brightness == Brightness.dark;
     return DecoratedBox(
       decoration: BoxDecoration(
@@ -91,6 +116,7 @@ BoxDecoration siteRaisedPanelDecoration(
   Color? borderColor,
 }) {
   final cs = Theme.of(context).colorScheme;
+  final funil = FunilVisualScope.maybeOf(context);
   return BoxDecoration(
     color: siteRaisedPanelColor(context),
     borderRadius: BorderRadius.circular(radius),
@@ -98,7 +124,15 @@ BoxDecoration siteRaisedPanelDecoration(
       color: borderColor ?? cs.outline.withValues(alpha: 0.35),
       width: 1,
     ),
-    boxShadow: siteRaisedGoldShadows(lift: lift, goldIntensity: goldIntensity),
+    boxShadow: funil == null
+        ? siteRaisedGoldShadows(lift: lift, goldIntensity: goldIntensity)
+        : [
+            BoxShadow(
+              color: Colors.black.withValues(alpha: funil.escuro ? 0.45 : 0.08),
+              blurRadius: 18,
+              offset: const Offset(0, 8),
+            ),
+          ],
   );
 }
 

@@ -217,6 +217,16 @@ function buildData() {
 }
 
 function sync() {
+  const missing = Object.values(FILES).filter((name) => !fs.existsSync(path.join(MD_DIR, name)));
+  if (missing.length) {
+    if (!fs.existsSync(OUT_CJS)) {
+      throw new Error(`Ficheiro em falta: ${path.join(MD_DIR, missing[0])}`);
+    }
+    console.log(
+      `carnivoro-ia-sync-legal-from-md: fonte ausente (${missing.join(', ')}). Mantida a copia ja gerada.`,
+    );
+    return require(OUT_CJS);
+  }
   const data = buildData();
   const banner =
     '/**\n' +

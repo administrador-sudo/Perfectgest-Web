@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amostra — Honorários no visual da home</title>
+  <style>
+    :root {
+      --bg: #0C1210; --card: #171E1B; --line: #2A3330; --ink: #F4F7F5; --muted: #C5D0CB;
+      --green: #3DDC97; --nav: rgba(12,18,16,.92); --field: #101614; --num-bg: #123528;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Segoe UI", Inter, system-ui, sans-serif; font-size: 13.1px; line-height: 1.5; color-scheme: dark; }
+    a { color: inherit; }
+    img { max-width: 100%; height: auto; }
+    .draft { background: #14211B; color: var(--green); text-align: center; font-size: 10.7px; padding: 8px 16px; }
+    .nav { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 18px; padding: 12px 28px; background: var(--nav); border-bottom: 1px solid var(--line); backdrop-filter: blur(8px); }
+    .brand { display: flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 800; }
+    .brand img { height: 36px; width: auto; background: transparent; border-radius: 8px; }
+    .nav-links { display: flex; gap: 16px; margin-left: 12px; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 11.5px; }
+    .nav-actions { margin-left: auto; display: flex; gap: 8px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; padding: 10px 16px; font-weight: 700; font-family: inherit; font-size: inherit; text-decoration: none; border: 1px solid transparent; cursor: pointer; background: transparent; color: var(--ink); }
+    .btn-green { background: var(--green); color: #062117; }
+    .btn-line { border-color: #3C4A44; }
+    .wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+    .promo { margin: 18px auto 0; background: var(--card); border: 1px solid var(--green); border-radius: 18px; padding: 14px 16px; color: var(--ink); }
+    .promo strong { color: var(--green); }
+    section { padding: 28px 0; }
+    h1 { font-size: 36.1px; line-height: 1.08; margin: 14px 0; letter-spacing: -.4px; }
+    h2 { font-size: 26.2px; margin: 0 0 8px; }
+    h3 { margin: 0 0 6px; }
+    .lead, .muted, .card p, .plan p, .shot figcaption { color: var(--muted); }
+    .kicker { color: var(--green); font-size: 9.8px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .card, .plan, .shot { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px; }
+    .hero { display: grid; grid-template-columns: 1.05fr .95fr; gap: 28px; align-items: center; }
+    .hero .shot img, .shot img { width: min(100%, 320px); display: block; margin: 8px auto 0; border-radius: 22px; background: #0A0F0D; box-shadow: 0 0 40px rgba(61,220,151,.22); }
+    .checks { padding: 0; margin: 12px 0 0; list-style: none; }
+    .checks li { margin: 6px 0; }
+    .checks li::before { content: "·  "; color: var(--green); font-weight: 800; }
+    .checks small, .note { display: block; color: var(--muted); font-size: 11px; }
+    .steps, .plans, .faq { display: grid; gap: 14px; margin-top: 14px; }
+    .steps { grid-template-columns: repeat(3, 1fr); }
+    .plans { grid-template-columns: 1fr; }
+    .plan { display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; align-items: start; }
+    .plan .price { text-align: right; }
+    .plan .price s { color: var(--muted); font-size: 11px; }
+    .plan strong.now { display: block; font-size: 23px; color: var(--ink); }
+    .plan.star { border-color: var(--green); box-shadow: 0 0 0 1px var(--green), 0 0 28px rgba(61,220,151,.18); }
+    .plan .go { grid-column: 1 / -1; justify-self: end; }
+    .selo { display: inline-block; margin-top: 6px; background: #123528; color: var(--green); border-radius: 999px; padding: 2px 8px; font-size: 10.7px; font-weight: 800; }
+    .lema { display: flex; gap: 22px; align-items: flex-start; }
+    .lema picture { flex: none; width: 220px; }
+    .lema img { width: 100%; display: block; }
+    .form { max-width: 640px; background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px; }
+    label { display: block; font-size: 10.7px; margin-top: 10px; }
+    input, select { width: 100%; margin-top: 4px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--field); color: var(--ink); font: inherit; }
+    .checks input, .consent input { width: auto; margin-right: 8px; }
+    .consent { display: flex; gap: 8px; align-items: flex-start; }
+    .resumo { margin-top: 14px; padding: 12px; border-radius: 12px; border: 1px solid var(--line); }
+    .form-msg { min-height: 1.2em; color: var(--green); }
+    .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+    footer { border-top: 1px solid var(--line); padding: 22px 0 36px; color: var(--muted); }
+    footer a { color: var(--green); }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #F4F7F5; --card: #fff; --line: #D5DED9; --ink: #121816; --muted: #3E4A45; --nav: rgba(244,247,245,.92); --field: #F7FAF8; --num-bg: #E7F6EE; }
+      body { color-scheme: light; }
+      .hero .shot img, .shot img { background: #EEF3F0; box-shadow: 0 12px 28px rgba(18,24,22,.12); }
+    }
+    @media (max-width: 900px) {
+      .hero, .steps, .shots { grid-template-columns: 1fr; }
+      h1 { font-size: 27.9px; }
+      .nav-links { display: none; }
+      .lema { flex-direction: column; }
+      .lema picture { width: 180px; }
+      .plan { grid-template-columns: 1fr; }
+      .plan .price { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+  <div class="draft">AMOSTRA PARA APROVAÇÃO. O site no ar não foi alterado.</div>
+  <header class="nav">
+    <a class="brand" href="#topo">
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="../web/brasao-lema-claro.jpg">
+        <img src="../web/brasao-lema.jpg" alt="Brasão PerfectGest">
+      </picture>
+      PerfectGest
+    </a>
+    <nav class="nav-links" aria-label="Seções">
+      <a href="#planos">Planos</a>
+      <a href="#cadastro">Cadastro</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-line" href="#planos">Ver planos</a>
+      <a class="btn btn-green" href="#cadastro">Assinar plano com o contador</a>
+    </div>
+  </header>
+
+  <main class="wrap" id="topo">
+    <p class="promo"><strong>33%</strong> Atenção: 33% de desconto nos planos! e 44% no Certificado A1 PF e PJ. É por tempo limitado. Venha para o Time e aproveite honorários e serviços com desconto, por 1 ano! ==&gt; Participe do programa de indicação evocê pode garantir o ano seguinte sem aumento. Vem fazer parte do Time! <span class="selo">33% já no preço</span></p>
+
+    <section class="hero">
+      <div>
+        <p class="kicker">Honorários do escritório</p>
+        <h1>Aplicativo de contabilidade com IA + Contador ativo + Suporte,</h1>
+        <p>Emissão de NFS-e e NF-e com controle total de NFs emitidas e tomadas pelo CNPJ na sua mão em tempo real.</p>
+        <p class="lead">Todos os serviços de contabilidade como: Contas a receber, contas a pagar, Pró-labore, Retirada de lucros, Folha de pagamento e Imposto de renda.</p>
+        <p class="lead">O serviço da PerfectGest Contabilidade é composto pelo app ContabilGest, baixado na Google Play (mensalidade de R$ 19,99), e pelo plano do escritório Honorários do contador (MEI ou ME), medido pelo volume de notas fiscais emitidas. Notas emitidas além do limite do plano são cobradas à parte.</p>
+        <p>
+          <a class="btn btn-green" href="#cadastro">Assinar plano com o contador</a>
+          <a class="btn btn-line" href="#app">Conhecer o app</a>
+        </p>
+      </div>
+      <figure class="shot">
+        <img src="../IMAGENS_APP/IMAGENS%20NOVA%20PAGE/esc001_15.png" alt="Tela inicial: conhecer o app sem pagar">
+        <figcaption>Tela inicial: conhecer o app sem pagar</figcaption>
+      </figure>
+    </section>
+
+    <section class="card lema">
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="../web/brasao-lema-claro.jpg">
+        <img src="../web/brasao-lema.jpg" alt="Brasão Ética, Precisão e Excelência">
+      </picture>
+      <div>
+        <h2>Escritório com sistema de gerenciamento digital em Caxias do Sul/RS</h2>
+        <p>PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA atende Microempreendedor Individual (MEI) e Microempresa (ME). Sistema de gerenciamento digital por IA, com um contador habilitado assinando os livros oficiais (PAdES). Sem 13o do contabilista. Não é aplicativo do governo: portais oficiais continuam sendo a fonte das obrigações.</p>
+        <figure class="shot">
+          <img src="../IMAGENS_APP/IMAGENS%20NOVA%20PAGE/esc001_01.png" alt="Planos Contábeis com contador ativo">
+          <figcaption>Planos Contábeis com contador ativo</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>O que o app faz</h2>
+      <ul class="checks">
+        <li>Emissão de NFS-e e NF-e na palma da mão, em tempo real</li>
+        <li>Controle das notas emitidas e tomadas pelo CNPJ</li>
+        <li>Contas a receber e contas a pagar</li>
+        <li>Pró-labore e retirada de lucros</li>
+        <li>Folha de pagamento e Imposto de renda</li>
+        <li>Livro Caixa e fecho do mês no celular</li>
+        <li>Assistente IA para tirar dúvidas do dia a dia</li>
+        <li>Contador habilitado assinando os livros nos planos com acompanhamento</li>
+        <li>Rotinas do dia a dia no aparelho, com LGPD</li>
+      </ul>
+      <figure class="shot">
+        <img src="../IMAGENS_APP/IMAGENS%20NOVA%20PAGE/esc001_06.png" alt="Menu: IA, conferencia, folha, IR e LGPD">
+        <figcaption>Menu: IA, conferencia, folha, IR e LGPD</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Como funciona</h2>
+      <div class="steps">
+        <article class="card"><h3>A. Escolha o plano nesta página</h3><p>A tabela é de honorários do escritório (boleto/CNPJ).</p></article>
+        <article class="card"><h3>B. Envie o pedido por e-mail</h3><p>O escritório confirma o plano. Alterações de faixa, extras, upgrade ou downgrade: suporte@perfectgestdev.com.</p></article>
+        <article class="card"><h3>C. Envie o cadastro</h3><p>O escritório recebe o pedido de honorários e confirma o plano. Depois do cadastro, você baixa o aplicativo para acompanhar a contabilidade em tempo real.</p></article>
+      </div>
+      <figure class="shot">
+        <img src="../IMAGENS_APP/IMAGENS%20NOVA%20PAGE/esc001_12.png" alt="Básico Microempreendedor Individual (MEI): só o app (autocontabilidade)">
+        <figcaption>Básico Microempreendedor Individual (MEI): só o app (autocontabilidade)</figcaption>
+      </figure>
+    </section>
+
+    <section id="planos">
+      <p class="kicker">Honorários do escritório</p>
+      <h2>Planos</h2>
+      <p class="lead">Honorários do escritório nesta tabela: boleto/CNPJ, combinados na contratação.</p>
+      <h3>Microempreendedor Individual (MEI) — sem acompanhamento do contador</h3>
+      <div class="plans">
+        <article class="plan" data-plan="mei">
+          <div>
+            <h3>Básico Microempreendedor Individual (MEI)</h3>
+            <ul class="checks">
+              <li>Para Microempreendedor Individual (MEI)</li>
+              <li>Honorários em 12 parcelas de R$ 40,00</li>
+              <li>Autocontabilidade no aplicativo</li>
+              <li>Livro Caixa</li>
+              <li>Contas a receber e a pagar</li>
+              <li>Obrigações do mês</li>
+              <li>Assistente de inteligência artificial</li>
+              <li>Emissão de notas fiscais eletrônicas<small>( Para emissão de Notas fiscais é necessário ter o certificado A1)</small></li>
+              <li>Até 5 notas fiscais (NFs) por mês</li>
+              <li>Assinatura de carteira do trabalhador<small>(Solicitar no suporte, serviço de Folha extra adicional para MEI)</small></li>
+              <li>Imposto de Renda (IR PF)<small>( Contratar / Incluir o serviço de "Imposto de Renda" junto com o plano.)</small></li>
+              <li>Serviços extras de contador contatar Suporte</li>
+            </ul>
+          </div>
+          <div class="price"><s>R$ 59,70</s><strong class="now">R$ 40,00/mês</strong><span>de R$ 59,70 por R$ 40,00</span><span class="selo">33% OFF</span></div>
+          <button class="btn btn-line go" type="button" data-choose="mei">Escolher este, ir para o cadastro</button>
+        </article>
+        <article class="plan" data-plan="fidelizado">
+          <div>
+            <h3>Básico Fidelizado (MEI)</h3>
+            <ul class="checks">
+              <li>Para Microempreendedor Individual (MEI)</li>
+              <li>Autocontabilidade no aplicativo</li>
+              <li>Livro Caixa</li>
+              <li>Contas a receber e a pagar</li>
+              <li>Obrigações do mês</li>
+              <li>Assistente de inteligência artificial</li>
+              <li>Emissão de notas fiscais eletrônicas<small>( Para emissão de Notas fiscais é necessário ter o certificado A1)</small></li>
+              <li>Até 5 notas fiscais (NFs) por mês</li>
+              <li>Assinatura de carteira do trabalhador<small>(Solicitar no suporte, serviço de Folha extra adicional para MEI)</small></li>
+              <li>Imposto de Renda (IR PF)<small>( Contratar / Incluir o serviço de "Imposto de Renda" junto com o plano.)</small></li>
+              <li>Serviços extras de contador contatar Suporte</li>
+            </ul>
+          </div>
+          <div class="price"><strong class="now">R$ 38,33/mês</strong><span>Renovação a cada 12 meses</span><span>(de R$ 59,70 por R$ 38,33 pela contratação do plano anual “Fidelidade”)</span><span class="selo">35,8% OFF à vista anual</span></div>
+          <button class="btn btn-line go" type="button" data-choose="fidelizado">Escolher este, ir para o cadastro</button>
+        </article>
+      </div>
+      <h3>Microempresa (ME) — com acompanhamento do contador</h3>
+      <div class="plans">
+        <article class="plan star" data-plan="essencial">
+          <div>
+            <p class="kicker">Mais escolhido por Microempresa (ME)</p>
+            <h3>Planos Contábeis Essencial (10 NFs livres para emitir)</h3>
+            <ul class="checks">
+              <li>Para Microempresa (ME)</li>
+              <li>Livro Caixa</li>
+              <li>Contas a receber e a pagar</li>
+              <li>Pró-labore</li>
+              <li>Retirada de lucros</li>
+              <li>Obrigações do mês</li>
+              <li>Assistente de inteligência artificial</li>
+              <li>Emissão de notas fiscais eletrônicas<small>( Para emissão de Notas fiscais é necessário ter o certificado A1)</small></li>
+              <li>Contador habilitado confere o mês e assina os livros</li>
+              <li>Até 10 notas fiscais por mês</li>
+              <li>0 empregados com carteira assinada neste plano<small>( Contratar / Incluir o serviço de "Contador Faz a Folha" junto com o plano.)</small></li>
+              <li>Imposto de Renda (IR PF)<small>( Contratar / Incluir o serviço de "Imposto de Renda" junto com o plano.)</small></li>
+              <li>Suporte do escritório</li>
+            </ul>
+          </div>
+          <div class="price"><s>R$ 268,66</s><strong class="now">R$ 180,00/mês</strong><span>de R$ 268,66 por R$ 180,00</span><span class="selo">33% OFF</span></div>
+          <button class="btn btn-green go" type="button" data-choose="essencial">Escolher este, ir para o cadastro</button>
+        </article>
+        <article class="plan" data-plan="standard">
+          <div>
+            <h3>Planos Contábeis Standard (20 NFs livres para emitir)</h3>
+            <ul class="checks">
+              <li>Para Microempresa (ME) em crescimento</li>
+              <li>Livro Caixa</li>
+              <li>Contas a receber e a pagar</li>
+              <li>Pró-labore</li>
+              <li>Retirada de lucros</li>
+              <li>Obrigações do mês</li>
+              <li>Assistente de inteligência artificial</li>
+              <li>Emissão de notas fiscais eletrônicas<small>( Para emissão de Notas fiscais é necessário ter o certificado A1)</small></li>
+              <li>Contador habilitado confere o mês e assina os livros</li>
+              <li>Até 20 notas fiscais por mês</li>
+              <li>Até 2 empregados com carteira assinada<small>( Contratar / Incluir o serviço de "Contador Faz a Folha" junto com o plano.)</small></li>
+              <li>Imposto de Renda (IR PF)<small>( Contratar / Incluir o serviço de "Imposto de Renda" junto com o plano.)</small></li>
+              <li>Suporte do escritório</li>
+            </ul>
+          </div>
+          <div class="price"><s>R$ 417,91</s><strong class="now">R$ 280,00/mês</strong><span>de R$ 417,91 por R$ 280,00</span><span class="selo">33% OFF</span></div>
+          <button class="btn btn-line go" type="button" data-choose="standard">Escolher este, ir para o cadastro</button>
+        </article>
+        <article class="plan" data-plan="avancado">
+          <div>
+            <h3>Planos Contábeis Avançado (30 NFs livres para emitir)</h3>
+            <ul class="checks">
+              <li>Para Microempresa (ME) com mais movimento</li>
+              <li>Livro Caixa</li>
+              <li>Contas a receber e a pagar</li>
+              <li>Pró-labore</li>
+              <li>Retirada de lucros</li>
+              <li>Obrigações do mês</li>
+              <li>Assistente de inteligência artificial</li>
+              <li>Emissão de notas fiscais eletrônicas<small>( Para emissão de Notas fiscais é necessário ter o certificado A1)</small></li>
+              <li>Contador habilitado confere o mês e assina os livros</li>
+              <li>Até 30 notas fiscais por mês</li>
+              <li>Até 4 empregados com carteira assinada<small>( Contratar / Incluir o serviço de "Contador Faz a Folha" junto com o plano.)</small></li>
+              <li>Imposto de Renda (IR PF)<small>( Contratar / Incluir o serviço de "Imposto de Renda" junto com o plano.)</small></li>
+              <li>Solicitações pelo Suporte</li>
+            </ul>
+          </div>
+          <div class="price"><s>R$ 567,16</s><strong class="now">R$ 380,00/mês</strong><span>de R$ 567,16 por R$ 380,00</span><span class="selo">33% OFF</span></div>
+          <button class="btn btn-line go" type="button" data-choose="avancado">Escolher este, ir para o cadastro</button>
+        </article>
+      </div>
+      <p class="lead">Planos Contabil+, Básico MEI (12 × R$ 40,00) e Básico Fidelizado (MEI) à vista R$ 456,99: honorários nesta página ou suporte@perfectgestdev.com.</p>
+      <article class="card">
+        <h3>Extras (boleto CNPJ)</h3>
+        <p>NF extra R$ 4,99 · Para volume grande de notas fiscais no mesmo CNPJ, o escritório pode estudar um pacote com valor fechado. · CLT extra R$ 39,99/mês · Folha R$ 99,99/mês · IR R$ 49,99/ano · A1 R$ 119,99/ano · Abertura de ME, SLU, LTDA, EI no Simples Nacional R$ 490,00 · MEI para ME R$ 350,00 · Viabilidade (Avaliação de Abertura / alteração) R$ 100,00.</p>
+        <p>Taxas de órgãos na abertura e na transformação MEI para ME são à parte.</p>
+      </article>
+      <article class="card" id="a1">
+        <p class="kicker">A1 QualityCert</p>
+        <h3>Certificado digital A1 QualityCert</h3>
+        <p><s>R$ 215,00</s> <strong>R$ 119,99/ano</strong> <span class="selo">de R$ 215,00 por R$ 119,99 | desconto de 44%</span></p>
+        <p>Emita ou renove o seu Certificado Digital a qualquer hora e lugar. Na QualityCert, o processo é rápido, simples e seguro, ideal para quem valoriza a praticidade sem abrir mão da proteção.</p>
+        <p>A PerfectGest comercializa o certificado digital A1 QualityCert. Clientes do escritório de contabilidade têm preço competitivo; também vendemos a terceiros — empresas, profissionais e quem ainda não é cliente.</p>
+        <button class="btn btn-line" type="button" id="a1-only">Adquirir só o certificado A1</button>
+      </article>
+    </section>
+
+    <section id="cadastro">
+      <h2>Escolher meu plano</h2>
+      <p class="lead">Conte um pouco da empresa. O escritório confirma o plano e explica a forma de pagamento na contratação.</p>
+      <p>Estamos prontos para receber você. Confirmamos o plano e os próximos passos assim que o pedido chegar.</p>
+      <p>Forma de pagamento PIX.</p>
+      <form class="form" id="ficha">
+        <label>Nome<input name="nome" autocomplete="name"></label>
+        <label>E-mail<input name="email" type="email" autocomplete="email"></label>
+        <label>WhatsApp<input name="whatsapp" inputmode="tel" autocomplete="tel"></label>
+        <label>Razao social<input name="razao"></label>
+        <label>CNPJ<input name="cnpj" inputmode="numeric"></label>
+        <label>Enquadramento
+          <select name="enquadramento">
+            <option value="">Selecione</option>
+            <option value="mei">Plano MEI</option>
+            <option value="me">Plano ME</option>
+            <option value="abertura">Abertura de ME, SLU, LTDA, EI no Simples Nacional (R$ 490,00)</option>
+            <option value="transformacao_mei_me">Transformação de MEI para ME (R$ 350,00)</option>
+            <option value="viabilidade">Viabilidade (Avaliação de Abertura / alteração) (R$ 100,00)</option>
+          </select>
+        </label>
+        <label>Faixa
+          <select name="faixa">
+            <option value="">Selecione</option>
+            <option value="mei">Básico Microempreendedor Individual (MEI)</option>
+            <option value="fidelizado">Básico Fidelizado (MEI)</option>
+            <option value="essencial">Planos Contábeis Essencial (10 NFs livres para emitir)</option>
+            <option value="standard">Planos Contábeis Standard (20 NFs livres para emitir)</option>
+            <option value="avancado">Planos Contábeis Avançado (30 NFs livres para emitir)</option>
+          </select>
+        </label>
+        <label class="consent"><input name="folha" type="checkbox"> Contador faz a folha (R$ 99,99/mês)</label>
+        <label class="consent"><input name="ir" type="checkbox"> Imposto de renda (R$ 49,99/ano)</label>
+        <label class="consent"><input name="a1" type="checkbox"> Certificado A1 QualityCert (R$ 119,99/ano)</label>
+        <label class="consent"><input name="consent" type="checkbox"> Li e aceito a politica de privacidade e autorizo o contato sobre honorarios e o app PerfectGest ContabilGest.</label>
+        <div class="resumo" id="resumo">
+          <p class="kicker">Resumo da proposta</p>
+          <p id="resumo-texto">Escolha um plano para ver os honorários.</p>
+        </div>
+        <p class="muted">Ao enviar esta ficha, você estará aceitando a cobrança. O plano de honorários tem renovação automática. Para cancelar, avise com 30 dias de antecedência para interromper a cobrança. Sem esse aviso, cobra-se o proporcional até o dia em que cessarem os serviços. O escritório responde em 1 dia útil.</p>
+        <p class="form-msg" id="ficha-msg" role="status"></p>
+        <button class="btn btn-green" type="submit">Enviar a solicitação</button>
+      </form>
+    </section>
+
+    <section id="app">
+      <h2>Demo do app</h2>
+      <div class="shots">
+        <figure class="shot"><img src="../IMAGENS_APP/IMAGENS%20NOVA%20PAGE/esc001_03.png" alt="Celular: modo demonstracao, emitir NFS-e"><figcaption>Celular: modo demonstracao, emitir NFS-e</figcaption></figure>
+        <figure class="shot"><img src="../IMAGENS_APP/IMAGENS%20NOVA%20PAGE/esc001_09.png" alt="Tablet: emitir NFS-e e painel financeiro"><figcaption>Tablet: emitir NFS-e e painel financeiro</figcaption></figure>
+        <figure class="shot"><img src="../IMAGENS_APP/IMAGENS%20NOVA%20PAGE/esc001_02.png" alt="Inicio: checklist do mes e saldo"><figcaption>Inicio: checklist do mes e saldo</figcaption></figure>
+        <figure class="shot"><img src="../IMAGENS_APP/IMAGENS%20NOVA%20PAGE/esc001_04.png" alt="Fecho do mes: graficos e Livro Caixa"><figcaption>Fecho do mes: graficos e Livro Caixa</figcaption></figure>
+        <figure class="shot"><img src="../IMAGENS_APP/IMAGENS%20NOVA%20PAGE/esc001_05.png" alt="Obrigacoes e prazos do mes"><figcaption>Obrigacoes e prazos do mes</figcaption></figure>
+        <figure class="shot"><img src="../IMAGENS_APP/IMAGENS%20NOVA%20PAGE/esc001_08.png" alt="Resumo de notas fiscais"><figcaption>Resumo de notas fiscais</figcaption></figure>
+        <figure class="shot"><img src="../IMAGENS_APP/IMAGENS%20NOVA%20PAGE/esc001_17.png" alt=""></figure>
+        <figure class="shot"><img src="../IMAGENS_APP/IMAGENS%20NOVA%20PAGE/esc001_07.png" alt=""></figure>
+        <figure class="shot"><img src="../IMAGENS_APP/IMAGENS%20NOVA%20PAGE/esc001_10.png" alt=""></figure>
+        <figure class="shot"><img src="../IMAGENS_APP/IMAGENS%20NOVA%20PAGE/esc001_11.png" alt=""></figure>
+        <figure class="shot"><img src="../IMAGENS_APP/IMAGENS%20NOVA%20PAGE/esc001_14.png" alt=""></figure>
+        <figure class="shot"><img src="../IMAGENS_APP/IMAGENS%20NOVA%20PAGE/esc001_16.jpeg" alt=""></figure>
+      </div>
+      <p><a class="btn btn-line" href="https://play.google.com/store/apps/details?id=br.perfectgestcontabil.dev&amp;pcampaignid=web_share">Conhecer o app</a></p>
+    </section>
+
+    <section id="duvidas">
+      <h2>Perguntas frequentes</h2>
+      <div class="faq">
+        <article class="card"><h3>Como funciona o contrato de honorários?</h3><p>O pedido é o contrato de honorários do escritório (boleto/CNPJ). Depois do cadastro, você baixa o aplicativo na Google Play para acompanhar a contabilidade em tempo real.</p></article>
+        <article class="card"><h3>O que o app traz de exclusivo?</h3><p>NFS-e e NF-e com controle em tempo real, contas a receber e a pagar, pró-labore, lucros, folha, IR, Livro Caixa, assistente IA e suporte. O app transmite os dados ao escritório (CRC) quando habilitado. Nos planos com acompanhamento, um contador habilitado assina os livros.</p></article>
+        <article class="card"><h3>Básico ou planos contábeis com contador ativo?</h3><p>Básico Microempreendedor Individual (MEI): 12 parcelas de R$ 40,00. Básico Fidelizado (MEI): parcela de R$ 38,33/mês, renovada a cada 12 meses; à vista anual R$ 456,99 (de R$ 711,82, desconto de R$ 254,83). Autocontabilidade no app. Planos com contador ativo: sistema com IA e contador habilitado assinando os livros. Essencial é o mais escolhido por ME. Mudança de plano: suporte@perfectgestdev.com.</p></article>
+        <article class="card"><h3>Quem cuida da contabilidade?</h3><p>Há um Programador/Contador certificado que trabalhao com um sistema fechado de IA ativa que auxilia na solução dos problemas e cuida das obrigalções. Você acompanha no aplicativo em tempo real, os dados da sua contabilidade são processados no seu tele-movel. No dia 01 você envia para conferência os livros, esses livros são checados eletronicamente por meio de inteligencia artifivial em um circuito fechado, em seguida é devolvido os livros assinados para você arquivar.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Politica do app, termos, exclusao de dados, FAQ do app e privacidade do site.</p>
+      <p><a href="https://perfectgestdev.com/contabil-i-politica-privacidade">Politica de privacidade</a> · <a href="https://perfectgestdev.com/contabil-i-termos">Termos de uso</a> · <a href="https://perfectgestdev.com/contabil-i-exclusao-dados">Exclusao de dados</a> · <a href="https://perfectgestdev.com/contabil-i-faq">FAQ</a></p>
+      <p>CRC-RS RS-011403/O · RT Marcos Santos · Caxias do Sul/RS · CNPJ 66.889.409/0001-19</p>
+      <p>contabilidade@perfectgestdev.com</p>
+      <p>© Todos os direitos reservados a PerfectGest Dev - 2026</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var nomes = {
+        mei: 'Básico Microempreendedor Individual (MEI)',
+        fidelizado: 'Básico Fidelizado (MEI)',
+        essencial: 'Planos Contábeis Essencial (10 NFs livres para emitir)',
+        standard: 'Planos Contábeis Standard (20 NFs livres para emitir)',
+        avancado: 'Planos Contábeis Avançado (30 NFs livres para emitir)'
+      };
+      var precos = {
+        mei: 'R$ 40,00/mês',
+        fidelizado: 'R$ 38,33/mês',
+        essencial: 'R$ 180,00/mês',
+        standard: 'R$ 280,00/mês',
+        avancado: 'R$ 380,00/mês'
+      };
+      var enq = { mei: 'mei', fidelizado: 'mei', essencial: 'me', standard: 'me', avancado: 'me' };
+      var form = document.getElementById('ficha');
+      var msg = document.getElementById('ficha-msg');
+      var resumo = document.getElementById('resumo-texto');
+      function marcar(id) {
+        var cards = document.querySelectorAll('[data-plan]');
+        for (var i = 0; i < cards.length; i++) {
+          cards[i].classList.toggle('star', cards[i].getAttribute('data-plan') === id);
+        }
+      }
+      function atualizar() {
+        var id = form.faixa.value;
+        if (!id || !nomes[id]) {
+          resumo.textContent = 'Escolha um plano para ver os honorários.';
+          return;
+        }
+        var partes = [nomes[id] + ': ' + precos[id]];
+        if (id === 'fidelizado') partes.push('Honorários à vista anual: R$ 456,99.');
+        if (form.folha.checked) partes.push('Contador faz a folha: R$ 99,99/mês');
+        if (form.ir.checked) partes.push('Imposto de renda: R$ 49,99/ano');
+        if (form.a1.checked) partes.push('Certificado A1 QualityCert: R$ 119,99/ano');
+        resumo.textContent = partes.join(' · ');
+      }
+      var botoes = document.querySelectorAll('[data-choose]');
+      for (var i = 0; i < botoes.length; i++) {
+        botoes[i].addEventListener('click', function () {
+          var id = this.getAttribute('data-choose');
+          form.faixa.value = id;
+          form.enquadramento.value = enq[id];
+          marcar(id);
+          atualizar();
+          document.getElementById('cadastro').scrollIntoView();
+        });
+      }
+      form.faixa.addEventListener('change', function () {
+        if (enq[form.faixa.value]) form.enquadramento.value = enq[form.faixa.value];
+        marcar(form.faixa.value);
+        atualizar();
+      });
+      form.folha.addEventListener('change', atualizar);
+      form.ir.addEventListener('change', atualizar);
+      form.a1.addEventListener('change', atualizar);
+      form.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        msg.textContent = 'Esta amostra não envia o cadastro. O site no ar não foi alterado.';
+      });
+      document.getElementById('a1-only').addEventListener('click', function () {
+        form.a1.checked = true;
+        atualizar();
+        msg.textContent = 'Esta amostra não envia o cadastro do certificado. O site no ar não foi alterado.';
+        document.getElementById('cadastro').scrollIntoView();
+      });
+      marcar('essencial');
+    })();
+  </script>
+</body>
+</html>

@@ -24,7 +24,7 @@ import 'site_web_image.dart';
 import 'site_public_urls.dart';
 import 'site_surface.dart';
 
-const Color kFunilGreen = BrandPalette.goldWarm;
+const Color kFunilGreen = Color(0xFF3DDC97);
 const Color kFunilA1Purple = Color(0xFF7A2E9A);
 const Color kFunilBg = Color(0xFFF4F7F5);
 const Color kFunilInk = Color(0xFF14211C);
@@ -901,8 +901,38 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
     }
   }
 
+  ThemeData _temaDoAparelho(bool escuro) {
+    final brightness = escuro ? Brightness.dark : Brightness.light;
+    final scheme = ColorScheme.fromSeed(
+      seedColor: kFunilGreen,
+      brightness: brightness,
+    ).copyWith(
+      primary: kFunilGreen,
+      onPrimary: const Color(0xFF062117),
+      surface: escuro ? const Color(0xFF171E1B) : Colors.white,
+      onSurface: escuro ? const Color(0xFFF4F7F5) : const Color(0xFF121816),
+    );
+    return ThemeData(
+      useMaterial3: true,
+      brightness: brightness,
+      colorScheme: scheme,
+      scaffoldBackgroundColor: escuro ? const Color(0xFF0C1210) : kFunilBg,
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
+    final escuro = MediaQuery.platformBrightnessOf(context) == Brightness.dark;
+    return FunilVisualScope(
+      escuro: escuro,
+      child: Theme(
+        data: _temaDoAparelho(escuro),
+        child: Builder(builder: _buildFunil),
+      ),
+    );
+  }
+
+  Widget _buildFunil(BuildContext context) {
     final st = SiteContabilidadeFunilTexts.of(context);
     final lang = Localizations.localeOf(context).languageCode;
     String cap(String id) => widget.perfil.captionOf(lang, id, st.shotCaption(id));
@@ -1466,6 +1496,16 @@ class _FunilHeader extends StatelessWidget {
                 )
               : Row(
                   children: [
+                    siteWebOrAssetImage(
+                      assetPath: 'imagens/brasao_lema.jpg',
+                      webPath: (FunilVisualScope.maybeOf(context)?.escuro ?? false)
+                          ? 'brasao-lema.jpg'
+                          : 'brasao-lema-claro.jpg',
+                      height: 36,
+                      fit: BoxFit.contain,
+                    ),
+                    const SizedBox(width: 10),
+                    const _ModoAparelhoChip(),
                     const Spacer(),
                     _LangChip(code: 'pt', label: st.langPt),
                     _LangChip(code: 'en', label: st.langEn),
@@ -1473,6 +1513,23 @@ class _FunilHeader extends StatelessWidget {
                   ],
                 ),
         ),
+      ),
+    );
+  }
+}
+
+class _ModoAparelhoChip extends StatelessWidget {
+  const _ModoAparelhoChip();
+
+  @override
+  Widget build(BuildContext context) {
+    final escuro = FunilVisualScope.maybeOf(context)?.escuro ?? false;
+    return Text(
+      escuro ? 'Modo escuro' : 'Modo claro',
+      style: TextStyle(
+        color: Theme.of(context).colorScheme.primary,
+        fontWeight: FontWeight.w800,
+        fontSize: 12,
       ),
     );
   }
@@ -1712,11 +1769,11 @@ class _PlansTable extends StatelessWidget {
           const SizedBox(height: 12),
           Text(st.plansGroupMei, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
           const SizedBox(height: 8),
-          for (final t in kFunilTiers.where((t) => _tierIsMei(t.id))) _planCard(t),
+          for (final t in kFunilTiers.where((t) => _tierIsMei(t.id))) _planCard(context, t),
           const SizedBox(height: 8),
           Text(st.plansGroupMe, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
           const SizedBox(height: 8),
-          for (final t in kFunilTiers.where((t) => !_tierIsMei(t.id))) _planCard(t),
+          for (final t in kFunilTiers.where((t) => !_tierIsMei(t.id))) _planCard(context, t),
           A1QualityCertCard(
             prefillOf: a1PrefillOf,
             onPixA1Pago: onPixA1Pago,
@@ -1731,15 +1788,17 @@ class _PlansTable extends StatelessWidget {
     );
   }
 
-  Widget _planCard(({String id, double monthly, bool highlight}) t) {
+  Widget _planCard(BuildContext context, ({String id, double monthly, bool highlight}) t) {
+    final cs = Theme.of(context).colorScheme;
+    final destaque = Theme.of(context).brightness == Brightness.dark ? const Color(0xFF143028) : const Color(0xFFE7F6EE);
     return Padding(
       padding: const EdgeInsets.only(bottom: 10),
       child: DecoratedBox(
         decoration: BoxDecoration(
-          color: t.highlight ? const Color(0xFFE8F3EE) : const Color(0xFFF8FAF9),
+          color: t.highlight ? destaque : cs.surface,
           borderRadius: BorderRadius.circular(10),
           border: Border.all(
-            color: t.highlight ? kFunilGreen : const Color(0xFFD7E3DC),
+            color: t.highlight ? kFunilGreen : cs.outline.withValues(alpha: 0.45),
             width: t.highlight ? 1.6 : 1,
           ),
         ),
@@ -2043,14 +2102,14 @@ class _FunilShot extends StatelessWidget {
               fontWeight: FontWeight.w800,
               fontSize: hasLead ? 16 : 13.5,
               height: 1.25,
-              color: kFunilInk,
+              color: Theme.of(context).colorScheme.onSurface,
             ),
           ),
           if (hasLead) ...[
             const SizedBox(height: 4),
             Text(
               lead!,
-              style: const TextStyle(fontSize: 14, height: 1.35, color: kFunilInk),
+              style: TextStyle(fontSize: 14, height: 1.35, color: Theme.of(context).colorScheme.onSurface),
             ),
           ],
           const SizedBox(height: 10),
@@ -2322,7 +2381,7 @@ class A1QualityCertCard extends StatelessWidget {
       padding: const EdgeInsets.only(bottom: 10),
       child: DecoratedBox(
         decoration: BoxDecoration(
-          color: const Color(0xFFF8FAF9),
+          color: Theme.of(context).colorScheme.surface,
           borderRadius: BorderRadius.circular(10),
           border: Border.all(color: kFunilA1Purple, width: 1.6),
         ),
