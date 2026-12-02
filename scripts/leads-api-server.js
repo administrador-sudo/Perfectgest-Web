@@ -970,10 +970,23 @@ app.get('/api/mail-check', leadsLimiter, async (_req, res) => {
   res.status(200).json(report);
 });
 
-app.get('/health', (_req, res) => {
+app.get('/health', async (_req, res) => {
   if (pgPool) {
-    res.json({ ok: true, storage: 'postgres' });
-    return;
+    try {
+      await pgPool.query('SELECT 1');
+      res.json({ ok: true, storage: 'postgres' });
+      return;
+    } catch (err) {
+      const code = String((err && err.code) || '');
+      console.error('[leads-api] /health postgres', code || err);
+      res.status(503).json({
+        ok: false,
+        storage: 'postgres_unreachable',
+        error: code || 'db_unreachable',
+        hint: 'Confirme DATABASE_URL / Postgres no Render. Ver docs/RENDER_LEADS_POSTGRES.md',
+      });
+      return;
+    }
   }
   if (isProduction) {
     res.status(503).json({
@@ -989,11 +1002,6 @@ app.get('/health', (_req, res) => {
 
 app.post('/api/leads', leadsLimiter, async (req, res) => {
   try {
-    if (!pgPool && isProduction) {
-      res.status(503).json({ error: 'database_required' });
-      return;
-    }
-
     const body = req.body || {};
     const honeypot = String(body.website || '').trim();
     if (honeypot) {
@@ -1020,7 +1028,21 @@ app.post('/api/leads', leadsLimiter, async (req, res) => {
       return;
     }
 
-    const storage = await persistLead({ nome, email, comentario, locale });
+    let storage = 'none';
+    let persistError;
+    try {
+      storage = await persistLead({ nome, email, comentario, locale });
+    } catch (persistErr) {
+      persistError = String(
+        (persistErr && persistErr.code) ||
+          (persistErr && persistErr.message) ||
+          persistErr,
+      )
+        .replace(/postgres(ql)?:\/\/[^\s]+/gi, '[redacted]')
+        .slice(0, 120);
+      console.error('[leads-api] persistLead', persistError);
+    }
+
     let officeSent = false;
     let mailError;
     try {
@@ -1035,6 +1057,18 @@ app.post('/api/leads', leadsLimiter, async (req, res) => {
       mailError = String(mailErr && mailErr.message ? mailErr.message : mailErr).slice(0, 180);
       console.error('[leads-api] e-mail escritorio', mailErr);
     }
+
+    if (storage === 'none' && !officeSent) {
+      res.status(503).json({
+        ok: false,
+        error: 'persist_and_mail_failed',
+        persistError,
+        mailError,
+        hint: 'WhatsApp na home continua a funcionar; corrija Postgres/SMTP no Render.',
+      });
+      return;
+    }
+
     let copySent = false;
     if (body.copiaUsuario === true && officeSent) {
       try {
@@ -1043,7 +1077,14 @@ app.post('/api/leads', leadsLimiter, async (req, res) => {
         console.error('[leads-api] copia e-mail', mailErr);
       }
     }
-    res.status(201).json({ ok: true, storage, copySent, officeSent, mailError });
+    res.status(201).json({
+      ok: true,
+      storage,
+      copySent,
+      officeSent,
+      mailError,
+      persistError: persistError || undefined,
+    });
   } catch (err) {
     console.error('[leads-api] POST /api/leads', err);
     res.status(500).json({ error: 'server_error' });

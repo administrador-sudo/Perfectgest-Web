@@ -2,6 +2,25 @@
 
 Este arquivo registra a evolucao tecnica do site para manter contexto entre IAs, evitar regressoes e garantir melhoria continua.
 
+## [2026-12-02 16:25] Formulario home: 500 no POST leads + WhatsApp
+
+### Contexto
+
+- Diagnostico: `POST /api/leads` → 500; `/health` mentia postgres ok; front nao abria WhatsApp no erro.
+- Causa tipica: persistencia Postgres (DATABASE_URL / Free expirada). Mail check OK.
+
+### Arquivos alterados
+
+- scripts/leads-api-server.js
+- web/index.html
+- Evolucao.md
+- docs/Atualiza.md
+
+### Pendente / Proximo passo
+
+- Publish static (publish-web) + Manual Deploy `perfectgest-leads-api-6v1e` (nao Blueprint).
+- Se `persistError` continuar: Dashboard → Postgres `perfectgest-leads-db` → Internal URL → `DATABASE_URL` da API.
+
 ## [2026-11-11 00:08] Render leads-api: ENOTFOUND Postgres
 
 ### Contexto

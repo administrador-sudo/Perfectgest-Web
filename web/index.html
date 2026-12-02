@@ -445,14 +445,13 @@
         }).then(function (result) {
           var data = result.data || {};
           var ok = result.status >= 200 && result.status < 300 && data.ok === true && !data.skipped;
-          if (!ok) {
-            msgEl.textContent = 'Não foi possível enviar. Tente de novo ou fale no WhatsApp.';
-            return;
+          if (ok && data.officeSent) {
+            msgEl.textContent = 'Contato enviado ao escritório. Abrindo o WhatsApp.';
+          } else if (ok) {
+            msgEl.textContent = 'Contato registrado. Abrindo o WhatsApp.';
+          } else {
+            msgEl.textContent = 'Pedido aberto no WhatsApp; o envio ao servidor falhou. Pode falar por lá.';
           }
-          var aviso = data.officeSent
-            ? 'Contato enviado ao escritório. Abrindo o WhatsApp.'
-            : 'Contato registrado. O e-mail do escritório não confirmou; abrindo o WhatsApp.';
-          msgEl.textContent = aviso;
           var texto = 'Olá! Sou ' + nome + ', de ' + cidade + '. WhatsApp ' + whats + '. Pedido: ' + pedido + '. Vim pela home da PerfectGest.';
           var url = 'https://wa.me/5551989045442?text=' + encodeURIComponent(texto);
           var opened = window.open(url, '_blank', 'noopener');
@@ -465,7 +464,18 @@
             msgEl.appendChild(link);
           }
         }).catch(function () {
-          msgEl.textContent = 'Não foi possível enviar. Verifique a conexão e tente de novo.';
+          msgEl.textContent = 'Pedido aberto no WhatsApp; o envio ao servidor falhou. Pode falar por lá.';
+          var texto = 'Olá! Sou ' + nome + ', de ' + cidade + '. WhatsApp ' + whats + '. Pedido: ' + pedido + '. Vim pela home da PerfectGest.';
+          var url = 'https://wa.me/5551989045442?text=' + encodeURIComponent(texto);
+          var opened = window.open(url, '_blank', 'noopener');
+          if (!opened) {
+            var link = document.createElement('a');
+            link.href = url;
+            link.target = '_blank';
+            link.rel = 'noopener';
+            link.textContent = ' Abrir WhatsApp';
+            msgEl.appendChild(link);
+          }
         }).then(function () {
           for (var i = 0; i < buttons.length; i++) buttons[i].disabled = false;
         });
