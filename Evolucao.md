@@ -1,5 +1,54 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-01] Pausa para retomar
+
+- As amostras ficam em `docs/`. A home a revisar é `docs/amostra-home-escritorio-nova.pdf`. Os honorários, com o texto da página no ar e só a cor nova, estão em `docs/amostra-contabilidade-cores.pdf`. O site no ar não foi publicado com essa alteração.
+
+## [2026-12-01] Amostra de honorários só com cor nova
+
+- A amostra de honorários voltou ao texto da página que está no ar. Mudou apenas a cor, no padrão da amostra da home.
+
+## [2026-12-01] Amostra de honorários completa
+
+- O PDF de honorários passou a repetir a página no ar: imagens do aplicativo, detalhe de cada plano e o formulário de compra. O visual segue a amostra da home. O envio e o CRCadm não mudaram.
+
+## [2026-12-01] Amostras da home e dos honorários
+
+- O primeiro bloco da home ficou branco, com letras pretas e botões em relevo. Os outros blocos ficaram num cinza mais claro. A página de honorários ganhou um PDF próprio, sem mudar o envio nem o CRCadm.
+
+## [2026-12-01] Amostra: preços sem limite de notas e blocos em relevo
+
+- Os cards de preço deixam o limite de notas para a página de honorários e explicam que o plano varia pelo volume de operações. Os blocos ganham afastamento e relevo.
+
+## [2026-12-01] Amostra visual da home
+
+- O PDF de revisão ganhou cinza Nardo, botões verde-oliva, preços de `/contabilidade`, dados do CRCRS e o popup de proposta ou visita. A home no ar não mudou.
+
+## [2026-12-01] Amostra: app pessoal e links da Play
+
+- A amostra inclui a seção de ferramentas pessoais com o Scanner de Rótulo Carnívoro IA e o link da Play em cada aplicativo.
+
+## [2026-12-01] Amostra da home do escritório
+
+- PDF de revisão em `docs/amostra-home-escritorio.pdf`. A home no ar não foi alterada.
+
+## [2026-11-28] Políticas do Scanner de Rótulo Carnívoro IA
+
+- Quatro páginas estáticas em PT-BR: privacidade, termos, exclusão de dados e FAQ, a partir dos markdowns do app.
+- O comando `scripts/publicar_politicas_carnivoro_ia.ps1` relê esses textos e publica no site.
+
+## [2026-11-24] Ícone público do Agenda Barbeiro
+
+- O escudo prateado com o poste é o ícone do atalho, do cartão sem logo e do topo da página quando a loja não tem logo. O logo de cada barbearia não muda.
+
+## [2026-11-24] Escolher qual horário desmarcar
+
+- Se o telefone tem mais de um horário futuro, a página lista todos. Menos de 3 horas fica cinza e sem toque. Um só, com 3 horas ou mais, segue preenchendo o formulário.
+
+## [2026-11-24] Agendamento acima do reagendamento
+
+- Na página de agendar, o título Agendamento fica em cima e Reagendamento desce para baixo dos botões, os dois em 20 px. Com comprovante já anexado, Fazer o pagamento fica inativo e Agendar continua liberado.
+
 ## [2026-11-24] Brasão corrigido em /contabilidade
 
 - O logo do topo e o brasão do hero da página `/contabilidade` usam a faixa “ÉTICA - PRECISÃO - EXCELÊNCIA”.

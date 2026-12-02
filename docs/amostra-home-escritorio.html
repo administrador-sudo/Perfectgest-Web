@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Amostra — Home PerfectGest Escritório</title>
+  <style>
+    :root {
+      --ink: #1A1A1A;
+      --paper: #F6F3EC;
+      --muted: #D9D4C8;
+      --bg: #D8D4CC;
+      --nardo: #8E918C;
+      --sand: #F4EFE4;
+      --olive: #6B7A3A;
+      --olive-ink: #F6F3EC;
+      --gest: #4AA969;
+      --navy: #0F172A;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 20% 0%, #E7E2D8 0%, var(--bg) 42%, #C9C4BA 100%);
+      color: var(--ink);
+      font-family: "Segoe UI", Inter, system-ui, sans-serif;
+      font-size: 11.2px;
+      line-height: 1.45;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .page { max-width: 760px; margin: 0 auto; padding: 12px 12px 20px; }
+    .draft {
+      background: #1A1408; color: var(--paper);
+      text-align: center; font-size: 8.4px; letter-spacing: 0.04em; padding: 6px 10px;
+    }
+    nav { display: flex; align-items: center; gap: 10px; padding: 10px 0 6px; }
+    .brand { display: flex; align-items: center; gap: 8px; background: #fff; border: 1px solid #EFEAE2; border-radius: 16px; padding: 6px 10px 6px 6px; }
+    .brand img { width: 46px; height: auto; }
+    .lockup { font-weight: 700; font-size: 14px; letter-spacing: -0.3px; line-height: 1; }
+    .lockup .p { color: var(--navy); }
+    .lockup .g { color: var(--gest); }
+    .motto { display: block; margin-top: 3px; font-size: 7px; letter-spacing: 0.08em; color: #5C5344; font-weight: 700; }
+    .nav-links { margin-left: auto; display: flex; flex-wrap: wrap; gap: 8px; font-size: 9px; }
+    .block {
+      background: linear-gradient(165deg, #B4B7B1 0%, var(--nardo) 46%, #7A7D78 100%);
+      color: var(--paper);
+      border-radius: 22px;
+      padding: 20px 16px;
+      margin-top: 26px;
+      border: 1px solid rgba(255,255,255,.45);
+      box-shadow:
+        0 1px 0 rgba(255,255,255,.55) inset,
+        0 -12px 18px rgba(0,0,0,.22) inset,
+        0 14px 0 #1E201E,
+        0 26px 28px rgba(0,0,0,.45);
+    }
+    .block p, .block li { color: var(--paper); }
+    .block.first {
+      background: linear-gradient(180deg, #FFFFFF 0%, #F7F4EE 100%);
+      color: #1A1A1A;
+      border: 1px solid #fff;
+      box-shadow:
+        0 1px 0 #fff inset,
+        0 14px 0 #B7B1A6,
+        0 26px 28px rgba(0,0,0,.35);
+    }
+    .block.first p, .block.first li, .block.first h1 { color: #1A1A1A; }
+    .block.first .lead { color: #3A3A3A; }
+    .block.first .badge { background: #F3EDE2; color: #1A1A1A; }
+    .block.first .btn-line { color: #1A1A1A; border-color: #6B7A3A; background: #fff; }
+    .block.first .seals li { color: #1A1A1A; border-color: #C9C3B6; background: #fff; }
+    .block.first .move-tag { color: #3E4A22; }
+    .hero-crest { display: block; width: 150px; margin: 0 auto 8px; }
+    .badge {
+      display: inline-block; background: rgba(246,243,236,.16);
+      border-radius: 999px; padding: 4px 8px; font-size: 9px; font-weight: 700;
+    }
+    h1 { font-size: 22.4px; line-height: 1.15; margin: 8px 0 6px; }
+    h2 { font-size: 15.4px; margin: 0 0 6px; }
+    h3 { font-size: 11.9px; margin: 0; }
+    .lead { font-size: 11.2px; color: var(--muted); }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .btn {
+      display: inline-block; border-radius: 999px; padding: 7px 11px;
+      font-weight: 700; text-decoration: none; font-size: 9.8px;
+    }
+    .btn-olive {
+      background: linear-gradient(180deg, #8A9A52 0%, var(--olive) 55%, #4E5C28 100%);
+      color: var(--olive-ink);
+      border: 1px solid #3E4920;
+      box-shadow: 0 1px 0 rgba(255,255,255,.45) inset, 0 6px 0 #2C3816, 0 12px 14px rgba(0,0,0,.4);
+      transform: translateY(-2px);
+    }
+    .btn-line { background: transparent; color: var(--paper); border: 1px solid #C5C1B4; }
+    .on-light .btn-line, .popup .btn-line { color: #3E4A22; border-color: var(--olive); }
+    .seals { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 10px 0 0; }
+    .seals li { border: 1px solid rgba(246,243,236,.35); border-radius: 999px; padding: 4px 7px; font-size: 8.4px; }
+    .app-head { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+    .app-head img { width: 44px; height: 44px; border-radius: 12px; object-fit: cover; background: #fff; }
+    .kicker { color: #E4D7A8; font-size: 8.4px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin: 0 0 4px; }
+    ul.benefits { margin: 6px 0 0; padding-left: 14px; }
+    ul.benefits li { margin: 3px 0; }
+    .move-tag { display: inline-block; margin-left: 6px; font-size: 8px; letter-spacing: 0.04em; color: #E4D7A8; font-weight: 700; }
+    .steps { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin-top: 12px; }
+    .step {
+      background: linear-gradient(180deg, #FFFDF8 0%, var(--sand) 100%);
+      color: var(--ink); border-radius: 16px; padding: 12px;
+      border: 1px solid #FFF;
+      box-shadow: 0 1px 0 #fff inset, 0 8px 0 #C9C0AE, 0 14px 16px rgba(0,0,0,.2);
+    }
+    .step p, .step h3 { color: var(--ink); }
+    .step.ahead {
+      transform: translateY(-8px);
+      background: linear-gradient(180deg, #7D8648 0%, #5E6A32 100%);
+      box-shadow: 0 1px 0 rgba(255,255,255,.35) inset, 0 8px 0 #3E4920, 0 16px 18px rgba(0,0,0,.28);
+    }
+    .step.ahead p, .step.ahead h3 { color: var(--paper); }
+    .num {
+      width: 18px; height: 18px; border-radius: 50%; background: #F8F1DE; color: #1A1408;
+      display: flex; align-items: center; justify-content: center; font-size: 9px; font-weight: 700; margin-bottom: 6px;
+    }
+    .prices { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .price-card {
+      background: linear-gradient(180deg, #FFFDF8 0%, var(--sand) 100%);
+      color: var(--ink);
+      border-radius: 14px; padding: 10px;
+      border: 1px solid #fff;
+      box-shadow: 0 1px 0 #fff inset, 0 7px 0 #C9C0AE, 0 12px 14px rgba(0,0,0,.18);
+    }
+    .price-card p, .price-card h3, .price-card strong { color: var(--ink); }
+    .price-card .kicker { color: #6B7A3A; }
+    .price-card .extras { color: #3A3A3A; }
+    .price-card strong { display: block; font-size: 13px; margin: 2px 0; }
+    .extras { font-size: 10px; color: var(--muted); }
+    .office { font-size: 10.5px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .light {
+      background: linear-gradient(180deg, #FFFFFF 0%, #F7F1E6 100%);
+      color: var(--ink); border-radius: 22px; padding: 18px; margin-top: 26px;
+      border: 1px solid #fff;
+      box-shadow: 0 1px 0 #fff inset, 0 12px 0 #C9C0AE, 0 20px 24px rgba(40,40,38,.2);
+    }
+    .light p, .light li, .light h2, .light h3 { color: var(--ink); }
+    .mini {
+      background: #fff;
+      border-radius: 14px; padding: 10px; margin-top: 12px;
+      border: 1px solid #F3EDE2;
+      box-shadow: 0 1px 0 #fff inset, 0 6px 0 #DDD4C4, 0 10px 12px rgba(0,0,0,.12);
+    }
+    .price-label { color: #5C5344; font-weight: 700; font-size: 9px; margin: 0 0 4px; }
+    footer.site { margin-top: 16px; text-align: center; font-size: 10px; color: #3A3A3A; }
+    footer.site a { color: #3E4A22; }
+    footer.site .lockup { font-size: 12px; }
+    .popup-stage {
+      margin-top: 16px; border-radius: 20px; padding: 28px 16px;
+      background: rgba(26,26,26,.55);
+    }
+    .popup {
+      max-width: 340px; margin: 0 auto; background: #fff; color: var(--ink);
+      border-radius: 18px; padding: 16px; box-shadow: 0 16px 30px rgba(0,0,0,.28);
+    }
+    .popup h2, .popup p, .popup label { color: var(--ink); }
+    .field { display: block; width: 100%; margin: 4px 0 8px; padding: 6px 8px; border: 1px solid #D9D4C8; border-radius: 8px; font-size: 10px; }
+    @keyframes glow {
+      0%, 100% { box-shadow: 0 0 0 3px rgba(107,122,58,.25), 0 6px 12px rgba(0,0,0,.18); transform: translateY(0); }
+      50% { box-shadow: 0 0 0 6px rgba(107,122,58,.45), 0 10px 18px rgba(0,0,0,.28); transform: translateY(-3px); }
+    }
+    @keyframes fadein { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    .glow { animation: glow 2.8s ease-in-out infinite; }
+    .fade { animation: fadein .6s ease both; }
+    .d1 { animation: rise .5s ease .1s both; }
+    .d2 { animation: rise .5s ease .35s both; }
+    .d3 { animation: rise .5s ease .6s both; }
+    @media (prefers-reduced-motion: reduce) {
+      .glow, .fade, .d1, .d2, .d3 { animation: none; }
+    }
+    @media print {
+      .glow, .fade, .d1, .d2, .d3 { animation: none !important; }
+      .btn-olive { transform: translateY(-2px); }
+      .step.ahead { transform: translateY(-8px); }
+    }
+    @page { size: A4; margin: 10mm; }
+  </style>
+</head>
+<body>
+  <div class="draft">AMOSTRA PARA ANÁLISE — o site no ar não foi alterado. A palavra “movimento” marca o que anima no HTML.</div>
+  <div class="page">
+    <nav>
+      <div class="brand">
+        <img src="../web/brasao-escritorio.jpg" alt="Brasão do escritório PerfectGest">
+        <div>
+          <div class="lockup"><span class="p">Perfect</span><span class="g">Gest</span></div>
+          <span class="motto">ÉTICA · PRECISÃO · EXCELÊNCIA</span>
+        </div>
+      </div>
+      <div class="nav-links">
+        <span>ContábilGest</span><span>MEI</span><span>ME</span><span>Preços</span><span>Atendimento</span><span>Ferramentas</span><span>Pessoal</span>
+      </div>
+    </nav>
+
+    <section class="block first">
+      <img class="hero-crest" src="../web/brasao-escritorio.jpg" alt="Brasão do escritório PerfectGest">
+      <p class="badge">Atendimento presencial em Caxias do Sul/RS e região</p>
+      <h1>O escritório de contabilidade do empresário, com o ContábilGest na palma da mão.</h1>
+      <p class="lead">A PerfectGest é o escritório de contabilidade especializado em prestadores de serviço. Quando a empresa atua no comércio, sentamos juntos, avaliamos a operação e elaboramos uma proposta adequada.</p>
+      <p>O ContábilGest é a ferramenta que liga você à nossa equipe e organiza a gestão financeira da empresa.</p>
+      <div class="actions">
+        <a class="btn btn-olive glow" href="#popup">Agendar conversa presencial ou WhatsApp <span class="move-tag">movimento</span></a>
+        <a class="btn btn-line" href="https://perfectgestdev.com/contabilidade">Ver honorários</a>
+      </div>
+      <ul class="seals">
+        <li>Ética, Precisão e Excelência</li>
+        <li>Prestadores de serviço</li>
+        <li>MEI</li>
+        <li>ME no Simples</li>
+        <li>Caxias do Sul/RS</li>
+      </ul>
+    </section>
+
+    <section class="block fade">
+      <div class="app-head">
+        <img src="../web/contabilgest-icone.png" alt="Ícone do ContábilGest">
+        <div>
+          <p class="kicker">A ferramenta do escritório <span class="move-tag">movimento</span></p>
+          <h2>ContábilGest</h2>
+        </div>
+      </div>
+      <p>O ContábilGest é a ferramenta necessária para a gestão financeira do empresário junto à PerfectGest. Por ele, a empresa emite notas, acompanha o caixa e mantém o livro caixa preparado para o escritório.</p>
+      <ul class="benefits">
+        <li>Emissão de nota fiscal de serviço (NFS-e) e de venda (NF-e) na hora.</li>
+        <li>Controle das notas emitidas e das notas tomadas pelo CNPJ.</li>
+        <li>Contas a pagar e contas a receber.</li>
+        <li>Livro caixa e fechamento do mês no celular.</li>
+      </ul>
+      <div class="actions">
+        <a class="btn btn-line" href="https://play.google.com/store/apps/details?id=br.perfectgestcontabil.dev&amp;pcampaignid=web_share">Ver na Google Play</a>
+      </div>
+    </section>
+
+    <section class="block">
+      <p class="kicker">Primeira faixa</p>
+      <h2>MEI — o financeiro no ContábilGest, com suporte da PerfectGest</h2>
+      <p>O microempreendedor individual conduz a rotina pelo aplicativo e conta com o suporte do escritório. O ContábilGest elabora o livro caixa e deixa o financeiro do MEI alinhado.</p>
+      <ul class="benefits">
+        <li>Emissão de nota fiscal de serviço e de nota fiscal de venda na hora.</li>
+        <li>Controle das notas emitidas.</li>
+        <li>Contas a pagar e contas a receber.</li>
+        <li>Livro caixa organizado no aplicativo.</li>
+        <li>Acompanhamento do faturamento do MEI.</li>
+        <li>Suporte da PerfectGest durante a rotina.</li>
+      </ul>
+    </section>
+
+    <section class="block">
+      <p class="kicker">Microempresa no Simples</p>
+      <h2>ME — o ContábilGest e o contador no mesmo atendimento</h2>
+      <p>O empresário usa o aplicativo e fala direto com o contador. Os fechamentos e os livros fiscais assinados exigidos por lei ficam a cargo do escritório, com o livro caixa ligado a essa escrituração.</p>
+      <ul class="benefits">
+        <li>Emissão de notas fiscais.</li>
+        <li>Controle de caixa, contas a pagar e contas a receber.</li>
+        <li>Livro caixa ligado aos livros fiscais.</li>
+        <li>Folha de pagamento.</li>
+        <li>Pró-labore.</li>
+        <li>Imposto de renda.</li>
+        <li>Fechamentos e livros fiscais assinados pelo contador habilitado.</li>
+        <li>Atendimento direto do contador.</li>
+      </ul>
+    </section>
+
+    <section class="block">
+      <h2>Como funciona a nossa empresa <span class="move-tag">movimento</span></h2>
+      <div class="steps">
+        <article class="step ahead d1">
+          <div class="num">1</div>
+          <h3>ContábilGest</h3>
+          <p>O aplicativo faz a gestão do livro caixa e controla contas a pagar e a receber, com registro profissional no livro caixa.</p>
+        </article>
+        <article class="step d2">
+          <div class="num">2</div>
+          <h3>Controle seu crescimento</h3>
+          <p>Acompanhe o faturamento no ContábilGest e veja o momento de conversar sobre a passagem de MEI para ME.</p>
+        </article>
+        <article class="step d3">
+          <div class="num">3</div>
+          <h3>Visita presencial</h3>
+          <p>Agende uma visita em Caxias do Sul. O contador conduz os fechamentos e os livros fiscais assinados quando a lei exige.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="precos">
+      <p class="kicker">Honorários do escritório</p>
+      <h2>Preços publicados em /contabilidade</h2>
+      <p>Os planos dependem do volume de operações. Esse volume pode ser a quantidade de notas, os funcionários na folha e os registros de operações. O detalhe de cada faixa está na página de honorários.</p>
+      <div class="prices">
+        <article class="price-card">
+          <p class="kicker">MEI</p>
+          <h3>Básico</h3>
+          <strong>12 × R$ 40,00</strong>
+          <p>Autocontabilidade no aplicativo, com livro caixa e contas a pagar e a receber.</p>
+        </article>
+        <article class="price-card">
+          <p class="kicker">MEI</p>
+          <h3>Fidelizado</h3>
+          <strong>R$ 456,99 à vista</strong>
+          <p>Ou R$ 38,33/mês, renovado a cada 12 meses.</p>
+        </article>
+        <article class="price-card">
+          <p class="kicker">ME</p>
+          <h3>Essencial</h3>
+          <strong>R$ 180,00/mês</strong>
+          <p>Acompanhamento do contador, com livros assinados.</p>
+        </article>
+        <article class="price-card">
+          <p class="kicker">ME</p>
+          <h3>Standard</h3>
+          <strong>R$ 280,00/mês</strong>
+          <p>Para a empresa em crescimento, com o contador no fechamento.</p>
+        </article>
+        <article class="price-card">
+          <p class="kicker">ME</p>
+          <h3>Avançado</h3>
+          <strong>R$ 380,00/mês</strong>
+          <p>Para a empresa com mais movimento, com o contador no fechamento.</p>
+        </article>
+        <article class="price-card">
+          <p class="kicker">Extras</p>
+          <h3>Quando precisar</h3>
+          <p class="extras">Folha R$ 99,99/mês. IR R$ 49,99/ano. Certificado A1 R$ 119,99/ano. Nota extra R$ 4,99.</p>
+        </article>
+      </div>
+      <div class="actions">
+        <a class="btn btn-olive" href="https://perfectgestdev.com/contabilidade">Ver honorários</a>
+      </div>
+    </section>
+
+    <section class="block">
+      <p class="kicker">O lema do atendimento</p>
+      <h2>Ética, Precisão e Excelência</h2>
+      <p>Tratamos cada cliente com seriedade, respeito e honestidade. O trabalho do escritório segue a lei e as normas do Conselho Regional de Contabilidade do Rio Grande do Sul.</p>
+      <p class="office"><strong>PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA</strong><br>CNPJ: 66.889.409/0001-19<br>CRCRS sob nº RS- 011403/0</p>
+    </section>
+
+    <section class="block">
+      <h2>Atendimento presencial em Caxias do Sul/RS</h2>
+      <p>Rua Pietro Fiorelli, 61<br>Bairro Rio Branco<br>Caxias do Sul - RS - Brasil</p>
+      <p>O horário de atendimento é agendado com o contador Marcos pelo telefone 54 99973-0205.</p>
+      <a class="btn btn-olive" href="#popup">Agendar visita</a>
+    </section>
+
+    <section class="light on-light">
+      <p class="kicker" style="color:#5C5344">PerfectGest Dev</p>
+      <h2>Ferramentas para o dia a dia da empresa</h2>
+      <p>A PerfectGest Dev projeta e desenvolve software sob medida para a operação do empresário. Os aplicativos abaixo são exemplos do que podemos construir: cada um resolve uma rotina do negócio e pode ser encomendado de acordo com a forma de trabalhar da empresa.</p>
+      <article class="mini">
+        <div class="app-head">
+          <img src="../web/orcamentos-icone.jpg" alt="Ícone de Orçamentos e Gestão">
+          <div>
+            <p class="price-label">Temporariamente grátis</p>
+            <h3>Orçamentos e Gestão</h3>
+          </div>
+        </div>
+        <p>Orçamentos em PDF com a logo da empresa, envio ao cliente pelo WhatsApp e leitura do faturamento do ano.</p>
+        <a class="btn btn-line" href="https://play.google.com/store/apps/details?id=br.com.perfectpro.one&amp;pcampaignid=web_share">Ver na Google Play</a>
+      </article>
+      <div class="grid">
+        <article class="mini">
+          <div class="app-head">
+            <img src="../web/barbeiro-icone.jpg" alt="Ícone da Agenda Barbeiro">
+            <div>
+              <p class="price-label">Assinatura</p>
+              <h3>Agenda Barbeiro</h3>
+            </div>
+          </div>
+          <p>Agenda de horários, redução de faltas e faturamento de cada profissional no celular.</p>
+          <a class="btn btn-line" href="https://play.google.com/store/apps/details?id=com.perfectgestdev.barber_hairdresser&amp;pcampaignid=web_share">Ver na Google Play</a>
+        </article>
+        <article class="mini">
+          <div class="app-head">
+            <img src="../web/rodada-icone.jpg" alt="Ícone do B2B Rodada Negócio">
+            <div>
+              <p class="price-label">Gratuito</p>
+              <h3>B2B Rodada Negócio</h3>
+            </div>
+          </div>
+          <p>Organização de rodadas de negócios, conexão entre empresas e registro das oportunidades comerciais.</p>
+          <a class="btn btn-line" href="https://play.google.com/store/apps/details?id=com.perfectgestdev.rodada_negocio&amp;pcampaignid=web_share">Ver na Google Play</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="light on-light">
+      <p class="kicker" style="color:#5C5344">PerfectGest Dev</p>
+      <h2>Ferramentas para o dia a dia pessoal</h2>
+      <p>A PerfectGest Dev também desenvolve aplicativos para a rotina pessoal. O exemplo abaixo está pronto para uso e mostra o tipo de solução que podemos construir sob medida.</p>
+      <article class="mini">
+        <div class="app-head">
+          <img src="carnivoro-icone.png" alt="Ícone do Scanner de Rótulo Carnívoro IA">
+          <div><h3>Scanner de Rótulo Carnívoro IA</h3></div>
+        </div>
+        <p>O scanner de rótulo indica o que é saudável, reúne mais de 90 receitas de pratos com carnes e gera a lista de compra de carnes e ingredientes.</p>
+        <a class="btn btn-line" href="https://play.google.com/store/apps/details?id=com.perfectgest_carnivoro&amp;pcampaignid=web_share">Ver na Google Play</a>
+      </article>
+    </section>
+
+    <footer class="site">
+      <p><span class="lockup"><span class="p">Perfect</span><span class="g">Gest</span></span> Contabilidade e Soluções Digitais — Caxias do Sul/RS.</p>
+      <p>Portfólio na Google Play: <a href="https://play.google.com/store/apps/dev?id=6182001988666426178">ver aplicativos</a></p>
+      <p><a href="https://perfectgestdev.com/?flutter=1">Abrir site em flutter</a></p>
+      <p>© Todos os direitos reservados a PerfectGest Dev - 2026</p>
+    </footer>
+
+    <section class="popup-stage" id="popup">
+      <div class="popup">
+        <p class="kicker" style="color:#5C5344">movimento</p>
+        <h2>Estamos quase lá</h2>
+        <p>Deixe seu contato. Em seguida falamos pelo WhatsApp para uma proposta ou uma visita em Caxias do Sul e na Serra Gaúcha.</p>
+        <label>Nome<input class="field" value="Seu nome" readonly></label>
+        <label>WhatsApp<input class="field" value="54 99973-0205" readonly></label>
+        <label>Cidade<input class="field" value="Caxias do Sul ou Serra Gaúcha" readonly></label>
+        <div class="actions">
+          <a class="btn btn-olive" href="https://wa.me/5551989045442">Quero uma proposta</a>
+          <a class="btn btn-line" href="https://wa.me/5551989045442">Agendar visita</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
