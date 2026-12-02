@@ -1,5 +1,10 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-02] Telas novas no herói da home
+
+- As três telas do herói foram trocadas pelas imagens novas, na ordem Lançar, Início e Obrigações.
+- Elas ficam em leque, com uma sobreposição leve só na base, e sem o retângulo de fundo atrás da imagem.
+
 ## [2026-12-02] Layout da home no claro e no escuro
 
 - /contabilidade deixou o cartão antigo da parceria. Claro e escuro usam o herói da home: título legível, botão verde e a tela do celular ao lado no desktop.
