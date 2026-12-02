@@ -1,5 +1,24 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-02] Moldura em todas as telas de /contabilidade
+
+- Cada tela do funil foi encaixada na moldura aprovada. O selo do certificado A1 permanece como está. O cadastro não mudou.
+
+## [2026-12-02] Amostra da moldura na primeira tela
+
+- A primeira tela de /contabilidade foi encaixada na moldura só como amostra, em docs/amostra-moldura-primeira.png. A página não foi alterada.
+
+## [2026-12-02] WhatsApp do formulario/home → 54 99973-0205
+
+- Links `wa.me` da home passam de 5551989045442 para 5554999730205 (+55 54 99973-0205).
+
+## [2026-12-02] Formulario contato: API resiliente + WhatsApp sempre
+
+- POST `/api/leads` nao aborta se o Postgres falhar: tenta e-mail ao escritorio e devolve 201 com `persistError` quando o mail for.
+- `/health` faz `SELECT 1` (deixa de mentir `storage:postgres` so porque ha pool).
+- Home `#contato`: apos validacao local, sempre abre WhatsApp mesmo se a API falhar.
+- Operador: Manual Deploy `perfectgest-leads-api-6v1e` + publish-web; se persist continuar a falhar, corrigir `DATABASE_URL` (ver `docs/RENDER_LEADS_POSTGRES.md`).
+
 ## [2026-12-02] Degradê sob as telas da home
 
 - Um brilho verde em degradê ficou atrás da base das três telas. No escuro ele é mais visível. No claro, o mesmo degradê fica mais suave.
