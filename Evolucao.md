@@ -1,5 +1,13 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-02] Telas do funil no tamanho do celular
+
+- As capturas de /contabilidade deixaram de ser faixas largas. Cada imagem fica centralizada, com no máximo 320 px, na proporção da tela do celular.
+
+## [2026-12-02] /contabilidade deixa o escuro antigo
+
+- No escuro, a página de honorários abria o tema dourado antigo, com título ilegível e o brasão de fundo branco. Agora segue a home: texto claro, botão verde e o brasão do modo do aparelho.
+
 ## [2026-12-02] Publicação sem a pasta docs do Carnívoro
 
 - O envio parava porque `CARNIVORO-IA-APP\docs` não está nesta máquina. As páginas legais do Carnívoro já geradas são mantidas e a publicação segue.

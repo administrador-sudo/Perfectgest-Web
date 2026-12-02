@@ -1,23 +1,23 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var B,D,A={RG:function RG(d){this.a=d},
-b9G(d){switch(B.jw(d).gd1()){case"en":return C.SY
+$__dart_deferred_initializers__.current=function(a,b,c,$){var B,D,A={RH:function RH(d){this.a=d},
+b9J(d){switch(B.jw(d).gd1()){case"en":return C.SY
 case"es":return C.SZ
 case"pt":default:return C.T_}},
-aA2:function aA2(){},
+aA3:function aA3(){},
+aVC:function aVC(){},
 aVA:function aVA(){},
-aVy:function aVy(){},
-aVz:function aVz(){}},C
+aVB:function aVB(){}},C
 B=c[0]
 D=c[2]
 A=a.updateHolder(c[9],A)
 C=c[14]
-A.RG.prototype={
-A(d){var x,w=null,v=B.B(d),u=A.b9G(d)
+A.RH.prototype={
+A(d){var x,w=null,v=B.D(d),u=A.b9J(d)
 v=v.ax.k3
-x=B.bo().$3$color$fontSize$height(v.ad(0.72),11.5,1.4)
-return B.af(B.b([B.j("PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA",w,w,w,w,B.bo().$4$color$fontSize$fontWeight$height(v.ad(0.85),12,D.C,1.3),w,w,w),D.bB,B.j(u.gUD()+" 66.889.409/0001-19",w,w,w,w,x,w,w,w),D.k1,B.j(u.gUG()+" +55 51 989045442",w,w,w,w,x,w,w,w),D.k1,B.j("Caxias do Sul \u2014 RS \u2014 Brasil",w,w,w,w,x,w,w,w)],y.a),D.F,D.j,D.l)}}
-A.aA2.prototype={}
-A.aVA.prototype={
+x=B.bo().$3$color$fontSize$height(v.ae(0.72),11.5,1.4)
+return B.af(B.b([B.j("PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA",w,w,w,w,B.bo().$4$color$fontSize$fontWeight$height(v.ae(0.85),12,D.C,1.3),w,w,w),D.bB,B.j(u.gUD()+" 66.889.409/0001-19",w,w,w,w,x,w,w,w),D.k1,B.j(u.gUG()+" +55 51 989045442",w,w,w,w,x,w,w,w),D.k1,B.j("Caxias do Sul \u2014 RS \u2014 Brasil",w,w,w,w,x,w,w,w)],y.a),D.G,D.j,D.l)}}
+A.aA3.prototype={}
+A.aVC.prototype={
 gft(){return"Etica e compliance Perfect Gest Dev"},
 gj6(){return"\xc9tica e Compliance"},
 gj7(){return"Perfect Gest Dev"},
@@ -33,7 +33,7 @@ gqZ(){return"4. Como solicitar (passo a passo)"},
 gqY(){return"1) Informe onde adquiriu o produto, data e comprovante.\n2) Descreva o motivo (arrependimento, cobran\xe7a indevida, defeito t\xe9cnico, etc.).\n3) Envie para o nosso e-mail de suporte.\nResponderemos com orienta\xe7\xf5es claras e, quando aplic\xe1vel, com o procedimento adequado ao seu caso."},
 gUD(){return"CNPJ:"},
 gUG(){return"Contato com Empresa:"}}
-A.aVy.prototype={
+A.aVA.prototype={
 gft(){return"Ethics and compliance Perfect Gest Dev"},
 gj6(){return"Ethics & Compliance"},
 gj7(){return"Perfect Gest Dev"},
@@ -49,7 +49,7 @@ gqZ(){return"4. How to request (step by step)"},
 gqY(){return"1) State where you purchased the product, date, and proof.\n2) Describe the reason (withdrawal, incorrect charge, technical defect, etc.).\n3) Send it to our support email.\nWe will reply with clear guidance and, when applicable, the right procedure for your case."},
 gUD(){return"CNPJ:"},
 gUG(){return"Company contact:"}}
-A.aVz.prototype={
+A.aVB.prototype={
 gft(){return"Etica y cumplimiento Perfect Gest Dev"},
 gj6(){return"\xc9tica y cumplimiento"},
 gj7(){return"Perfect Gest Dev"},
@@ -66,13 +66,13 @@ gqY(){return"1) Indique d\xf3nde adquiri\xf3 el producto, fecha y comprobante.\n
 gUD(){return"CNPJ:"},
 gUG(){return"Contacto con la empresa:"}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(A.RG,B.X)
-x(A.aA2,B.P)
-w(A.aA2,[A.aVA,A.aVy,A.aVz])})()
-B.wH(b.typeUniverse,JSON.parse('{"RG":{"X":[],"c":[]}}'))
-var y={a:B.ab("A<c>")};(function constants(){C.SY=new A.aVy()
-C.SZ=new A.aVz()
-C.T_=new A.aVA()
-C.uZ=new A.RG(null)
-C.NF=new B.ck(null,60,null,null)})()};
-(a=>{a["/wVc/PvjYjnH2i4SPyjFNmMvDPM="]=a.current})($__dart_deferred_initializers__);
+x(A.RH,B.X)
+x(A.aA3,B.P)
+w(A.aA3,[A.aVC,A.aVA,A.aVB])})()
+B.wI(b.typeUniverse,JSON.parse('{"RH":{"X":[],"c":[]}}'))
+var y={a:B.ab("A<c>")};(function constants(){C.SY=new A.aVA()
+C.SZ=new A.aVB()
+C.T_=new A.aVC()
+C.uZ=new A.RH(null)
+C.NE=new B.cl(null,60,null,null)})()};
+(a=>{a["oz93HOTMBkEpt6xSvugB6kF80lA="]=a.current})($__dart_deferred_initializers__);

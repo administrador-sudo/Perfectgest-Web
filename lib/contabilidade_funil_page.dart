@@ -19,7 +19,6 @@ import 'lead_capture_service.dart';
 import 'locale_controller.dart';
 import 'metallic_site_shell.dart';
 import 'seo_meta_stub.dart' if (dart.library.html) 'seo_meta_web.dart' as seo_meta;
-import 'site_hero_wordmark.dart';
 import 'site_web_image.dart';
 import 'site_public_urls.dart';
 import 'site_surface.dart';
@@ -988,7 +987,6 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                             img: widget.perfil.imagens,
                             cap: cap,
                             lead: lead,
-                            onLogo: _goHome,
                             onKnowApp: _abrirConhecerApp,
                             onAssinarPlano: () => _scrollTo(_formAnchorKey),
                             onSeePlans: () => _scrollTo(_planosKey),
@@ -999,6 +997,10 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
+                                if (!_parceriaLocal) ...[
+                                  Center(child: _brasaoDoModo(context, height: narrow ? 180 : 220)),
+                                  const SizedBox(height: 12),
+                                ],
                                 Text(st.proofBody),
                                 const SizedBox(height: 12),
                                 _FunilShot(asset: widget.perfil.imagens.accountant, caption: cap('accountant'), lead: lead('accountant')),
@@ -1565,6 +1567,36 @@ class _LangChip extends StatelessWidget {
   }
 }
 
+Widget _brasaoDoModo(BuildContext context, {required double height}) {
+  final escuro = FunilVisualScope.maybeOf(context)?.escuro ?? false;
+  return siteWebOrAssetImage(
+    assetPath: 'imagens/brasao_lema.jpg',
+    webPath: escuro ? 'brasao-lema.jpg' : 'brasao-lema-claro.jpg',
+    height: height,
+    fit: BoxFit.contain,
+  );
+}
+
+Widget _botaoHome(
+  BuildContext context, {
+  required String label,
+  required VoidCallback onPressed,
+  bool verde = false,
+}) {
+  final cs = Theme.of(context).colorScheme;
+  return FilledButton(
+    style: FilledButton.styleFrom(
+      backgroundColor: verde ? cs.primary : Colors.transparent,
+      foregroundColor: verde ? cs.onPrimary : cs.onSurface,
+      side: verde ? BorderSide.none : BorderSide(color: cs.outline),
+      shape: const StadiumBorder(),
+      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+    ),
+    onPressed: onPressed,
+    child: Text(label),
+  );
+}
+
 class _HeroBlock extends StatelessWidget {
   const _HeroBlock({
     required this.st,
@@ -1572,7 +1604,6 @@ class _HeroBlock extends StatelessWidget {
     required this.img,
     required this.cap,
     required this.lead,
-    required this.onLogo,
     required this.onKnowApp,
     required this.onAssinarPlano,
     required this.onSeePlans,
@@ -1583,7 +1614,6 @@ class _HeroBlock extends StatelessWidget {
   final FunilImgMap img;
   final String Function(String id) cap;
   final String? Function(String id) lead;
-  final VoidCallback onLogo;
   final VoidCallback onKnowApp;
   final VoidCallback onAssinarPlano;
   final VoidCallback onSeePlans;
@@ -1604,10 +1634,8 @@ class _HeroBlock extends StatelessWidget {
                 height: 168,
                 fit: BoxFit.contain,
               ),
-            )
-          else
-            SiteHeroWordmark(onTap: onLogo),
-          const SizedBox(height: 18),
+            ),
+          if (parceria) const SizedBox(height: 18),
           if (parceria) ...[
             Align(
               alignment: Alignment.centerLeft,
@@ -1675,19 +1703,25 @@ class _HeroBlock extends StatelessWidget {
           Wrap(
             spacing: 10,
             runSpacing: 10,
-            children: [
-              sitePrimaryActionButton(context: context, label: st.ctaKnowApp, onPressed: onKnowApp),
-              siteMetallicOutlinedButton(
-                context: context,
-                label: st.ctaAssinarPlano,
-                onPressed: onAssinarPlano,
-                icon: Icons.assignment_ind_outlined,
-              ),
-              siteMetallicOutlinedButton(context: context, label: st.ctaSeePlans, onPressed: onSeePlans, icon: Icons.list_alt_rounded),
-            ],
+            children: parceria
+                ? [
+                    sitePrimaryActionButton(context: context, label: st.ctaKnowApp, onPressed: onKnowApp),
+                    siteMetallicOutlinedButton(
+                      context: context,
+                      label: st.ctaAssinarPlano,
+                      onPressed: onAssinarPlano,
+                      icon: Icons.assignment_ind_outlined,
+                    ),
+                    siteMetallicOutlinedButton(context: context, label: st.ctaSeePlans, onPressed: onSeePlans, icon: Icons.list_alt_rounded),
+                  ]
+                : [
+                    _botaoHome(context, label: st.ctaAssinarPlano, onPressed: onAssinarPlano, verde: true),
+                    _botaoHome(context, label: st.ctaKnowApp, onPressed: onKnowApp),
+                    _botaoHome(context, label: st.ctaSeePlans, onPressed: onSeePlans),
+                  ],
           ),
           const SizedBox(height: 16),
-          _FunilShot(asset: img.welcome, caption: cap('welcome'), lead: lead('welcome'), height: 640),
+          _FunilShot(asset: img.welcome, caption: cap('welcome'), lead: lead('welcome')),
         ],
       ),
     );
@@ -2080,77 +2114,81 @@ class _ParceriaCard extends StatelessWidget {
 }
 
 class _FunilShot extends StatelessWidget {
-  const _FunilShot({required this.asset, this.caption, this.lead, this.height = 560});
+  const _FunilShot({required this.asset, this.caption, this.lead});
 
   final String asset;
   final String? caption;
   final String? lead;
-  final double height;
 
   @override
   Widget build(BuildContext context) {
     final st = SiteContabilidadeFunilTexts.of(context);
     final title = (caption != null && caption!.isNotEmpty) ? caption! : st.demoTitle;
     final hasLead = lead != null && lead!.isNotEmpty;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        if (caption != null && caption!.isNotEmpty) ...[
-          Text(
-            caption!,
-            style: TextStyle(
-              fontWeight: FontWeight.w800,
-              fontSize: hasLead ? 16 : 13.5,
-              height: 1.25,
-              color: Theme.of(context).colorScheme.onSurface,
-            ),
-          ),
-          if (hasLead) ...[
-            const SizedBox(height: 4),
-            Text(
-              lead!,
-              style: TextStyle(fontSize: 14, height: 1.35, color: Theme.of(context).colorScheme.onSurface),
-            ),
-          ],
-          const SizedBox(height: 10),
-        ],
-        Material(
-          color: Colors.transparent,
-          child: InkWell(
-            onTap: () => _showFunilShotPreview(
-              context,
-              asset: asset,
-              title: title,
-              zoomHint: st.zoomHint,
-            ),
-            borderRadius: BorderRadius.circular(10),
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(10),
-              child: ColoredBox(
-                color: const Color(0xFFEEF3F0),
-                child: SizedBox(
-                  height: height,
-                  width: double.infinity,
-                  child: Stack(
-                    fit: StackFit.expand,
-                    children: [
-                      buildScreenshotAssetImage(
-                        assetPath: asset,
-                        fit: BoxFit.contain,
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final available = constraints.maxWidth.isFinite ? constraints.maxWidth : MediaQuery.sizeOf(context).width;
+        final phoneW = available < 320 ? available : 320.0;
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            if (caption != null && caption!.isNotEmpty) ...[
+              Text(
+                caption!,
+                style: TextStyle(
+                  fontWeight: FontWeight.w800,
+                  fontSize: hasLead ? 16 : 13.5,
+                  height: 1.25,
+                  color: Theme.of(context).colorScheme.onSurface,
+                ),
+              ),
+              if (hasLead) ...[
+                const SizedBox(height: 4),
+                Text(
+                  lead!,
+                  style: TextStyle(fontSize: 14, height: 1.35, color: Theme.of(context).colorScheme.onSurface),
+                ),
+              ],
+              const SizedBox(height: 10),
+            ],
+            Align(
+              alignment: Alignment.center,
+              child: SizedBox(
+                width: phoneW,
+                child: Material(
+                  color: Colors.transparent,
+                  child: InkWell(
+                    onTap: () => _showFunilShotPreview(
+                      context,
+                      asset: asset,
+                      title: title,
+                      zoomHint: st.zoomHint,
+                    ),
+                    borderRadius: BorderRadius.circular(22),
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(22),
+                      child: Stack(
+                        children: [
+                          buildScreenshotAssetImage(
+                            assetPath: asset,
+                            fit: BoxFit.fitWidth,
+                            width: phoneW,
+                          ),
+                          const Positioned(
+                            right: 8,
+                            top: 8,
+                            child: Icon(Icons.zoom_out_map_rounded, size: 22, color: kFunilGreen),
+                          ),
+                        ],
                       ),
-                      const Positioned(
-                        right: 8,
-                        top: 8,
-                        child: Icon(Icons.zoom_out_map_rounded, size: 22, color: kFunilGreen),
-                      ),
-                    ],
+                    ),
                   ),
                 ),
               ),
             ),
-          ),
-        ),
-      ],
+          ],
+        );
+      },
     );
   }
 }
@@ -2258,7 +2296,7 @@ class _DemoBlock extends StatelessWidget {
         children: [
           _FunilShot(asset: img.phoneNfe, caption: cap('phoneNfe'), lead: lead('phoneNfe')),
           const SizedBox(height: 16),
-          _FunilShot(asset: img.tabletNfe, caption: cap('tabletNfe'), lead: lead('tabletNfe'), height: 560),
+          _FunilShot(asset: img.tabletNfe, caption: cap('tabletNfe'), lead: lead('tabletNfe')),
           const SizedBox(height: 16),
           _FunilShot(asset: img.home, caption: cap('home'), lead: lead('home')),
           const SizedBox(height: 16),

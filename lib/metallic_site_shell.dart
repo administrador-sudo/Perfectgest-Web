@@ -5,9 +5,12 @@ import 'metallic_style.dart';
 import 'site_brand_logo.dart';
 import 'site_surface.dart';
 
-/// Tema metálico activo apenas no modo escuro.
-bool useMetallicPresentation(BuildContext context) =>
-    Theme.of(context).brightness == Brightness.dark;
+/// Tema metálico antigo, só no escuro do restante do site.
+/// Em /contabilidade o visual segue a home, claro ou escuro.
+bool useMetallicPresentation(BuildContext context) {
+  if (FunilVisualScope.maybeOf(context) != null) return false;
+  return Theme.of(context).brightness == Brightness.dark;
+}
 
 /// Fundo cinza escudo + conteúdo.
 class SiteBackgroundShell extends StatelessWidget {
