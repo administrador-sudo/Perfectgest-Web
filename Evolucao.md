@@ -1,5 +1,9 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-02] Degradê sob as telas da home
+
+- Um brilho verde em degradê ficou atrás da base das três telas. No escuro ele é mais visível. No claro, o mesmo degradê fica mais suave.
+
 ## [2026-12-02] Bases das telas mais próximas
 
 - A folga transparente em volta de cada aparelho foi cortada. As bases ficam mais juntas e a tela do centro fica por cima das laterais.
