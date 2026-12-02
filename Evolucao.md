@@ -1,5 +1,13 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-02] Bases das telas mais próximas
+
+- A folga transparente em volta de cada aparelho foi cortada. As bases ficam mais juntas e a tela do centro fica por cima das laterais.
+
+## [2026-12-02] Telas do herói com fundo transparente
+
+- As três telas do herói foram trocadas de novo. Agora são PNG com fundo transparente, na mesma ordem e no mesmo leque.
+
 ## [2026-12-02] Telas novas no herói da home
 
 - As três telas do herói foram trocadas pelas imagens novas, na ordem Lançar, Início e Obrigações.
