@@ -534,7 +534,8 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
     );
   }
 
-  bool get _parceriaLocal => widget.perfil.id == 'perfectgest';
+  /// A página pública usa o layout da home. O cartão antigo da parceria fica desligado.
+  bool get _parceriaLocal => false;
 
   void _goHome() {
     if (Navigator.of(context).canPop()) {
@@ -977,7 +978,7 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                   ),
                   child: Center(
                     child: ConstrainedBox(
-                      constraints: BoxConstraints(maxWidth: _parceriaLocal ? 1080 : 720),
+                      constraints: BoxConstraints(maxWidth: _parceriaLocal ? 1080 : 1040),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
@@ -1618,107 +1619,131 @@ class _HeroBlock extends StatelessWidget {
   final VoidCallback onAssinarPlano;
   final VoidCallback onSeePlans;
 
+  Widget _textoHome(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          st.brandLabel,
+          style: TextStyle(color: cs.primary, fontSize: 13, fontWeight: FontWeight.w800),
+        ),
+        const SizedBox(height: 8),
+        Text(
+          st.heroHeadline,
+          style: TextStyle(color: cs.onSurface, fontSize: 26, fontWeight: FontWeight.w800, height: 1.15),
+        ),
+        const SizedBox(height: 8),
+        Text(
+          st.heroHeadlineEmit,
+          style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, height: 1.35, color: cs.onSurface.withValues(alpha: 0.82)),
+        ),
+        const SizedBox(height: 12),
+        Text(st.heroLead, style: siteBodyTextStyle(context, fontSize: 13, height: 1.4)),
+        const SizedBox(height: 8),
+        Text(
+          st.heroLeadOffice,
+          style: siteBodyTextStyle(context, fontSize: 13, height: 1.4).copyWith(fontWeight: FontWeight.w800),
+        ),
+        const SizedBox(height: 16),
+        Wrap(
+          spacing: 10,
+          runSpacing: 10,
+          children: [
+            _botaoHome(context, label: st.ctaAssinarPlano, onPressed: onAssinarPlano, verde: true),
+            _botaoHome(context, label: st.ctaKnowApp, onPressed: onKnowApp),
+            _botaoHome(context, label: st.ctaSeePlans, onPressed: onSeePlans),
+          ],
+        ),
+      ],
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
-    final cs = Theme.of(context).colorScheme;
+    if (!parceria) {
+      final shot = _FunilShot(asset: img.welcome, caption: cap('welcome'), lead: lead('welcome'));
+      return SiteRaisedBlock(
+        goldIntensity: 0,
+        child: LayoutBuilder(
+          builder: (context, constraints) {
+            final largo = constraints.maxWidth >= 760;
+            if (!largo) {
+              return Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  _textoHome(context),
+                  const SizedBox(height: 16),
+                  shot,
+                ],
+              );
+            }
+            return Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Expanded(child: _textoHome(context)),
+                const SizedBox(width: 28),
+                SizedBox(width: 320, child: shot),
+              ],
+            );
+          },
+        ),
+      );
+    }
     return SiteRaisedBlock(
       goldIntensity: 0.95,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          if (parceria)
-            Center(
-              child: siteWebOrAssetImage(
-                assetPath: 'imagens/brasao_escritorio.jpg',
-                webPath: 'brasao-escritorio.jpg',
-                height: 168,
-                fit: BoxFit.contain,
-              ),
+          Center(
+            child: siteWebOrAssetImage(
+              assetPath: 'imagens/brasao_escritorio.jpg',
+              webPath: 'brasao-escritorio.jpg',
+              height: 168,
+              fit: BoxFit.contain,
             ),
-          if (parceria) const SizedBox(height: 18),
-          if (parceria) ...[
-            Align(
-              alignment: Alignment.centerLeft,
-              child: DecoratedBox(
-                decoration: BoxDecoration(
-                  color: const Color(0xFFF8F1DE),
-                  borderRadius: BorderRadius.circular(999),
-                ),
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
-                  child: Text(
-                    '📍 ${st.parceriaBadge}',
-                    style: const TextStyle(color: kParceriaInk, fontWeight: FontWeight.w700, fontSize: 13),
-                  ),
+          ),
+          const SizedBox(height: 18),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: DecoratedBox(
+              decoration: BoxDecoration(
+                color: const Color(0xFFF8F1DE),
+                borderRadius: BorderRadius.circular(999),
+              ),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+                child: Text(
+                  '📍 ${st.parceriaBadge}',
+                  style: const TextStyle(color: kParceriaInk, fontWeight: FontWeight.w700, fontSize: 13),
                 ),
               ),
             ),
-            const SizedBox(height: 14),
-            Text(
-              st.parceriaHeadline,
-              style: const TextStyle(color: kParceriaNavy, fontSize: 28, fontWeight: FontWeight.w800, height: 1.2),
-            ),
-            const SizedBox(height: 12),
-            Text(
-              st.parceriaLead,
-              style: const TextStyle(color: kParceriaNavy, fontSize: 15, height: 1.45),
-            ),
-          ] else ...[
-          siteMetallicGoldText(
-            context,
-            st.brandLabel,
-            fontSize: 15,
-            fontWeight: FontWeight.w800,
           ),
-          const SizedBox(height: 8),
-          siteMetallicGoldText(
-            context,
-            st.heroHeadline,
-            fontSize: 26,
-            fontWeight: FontWeight.w800,
-            height: 1.2,
-          ),
-          const SizedBox(height: 8),
+          const SizedBox(height: 14),
           Text(
-            st.heroHeadlineEmit,
-            style: TextStyle(
-              fontSize: 13,
-              fontWeight: FontWeight.w600,
-              height: 1.35,
-              color: cs.onSurface.withValues(alpha: 0.82),
-            ),
+            st.parceriaHeadline,
+            style: const TextStyle(color: kParceriaNavy, fontSize: 28, fontWeight: FontWeight.w800, height: 1.2),
           ),
           const SizedBox(height: 12),
           Text(
-            st.heroLead,
-            style: siteBodyTextStyle(context, fontSize: 13, height: 1.4),
+            st.parceriaLead,
+            style: const TextStyle(color: kParceriaNavy, fontSize: 15, height: 1.45),
           ),
-          const SizedBox(height: 8),
-          Text(
-            st.heroLeadOffice,
-            style: siteBodyTextStyle(context, fontSize: 13, height: 1.4).copyWith(fontWeight: FontWeight.w800),
-          ),
-          ],
           const SizedBox(height: 16),
           Wrap(
             spacing: 10,
             runSpacing: 10,
-            children: parceria
-                ? [
-                    sitePrimaryActionButton(context: context, label: st.ctaKnowApp, onPressed: onKnowApp),
-                    siteMetallicOutlinedButton(
-                      context: context,
-                      label: st.ctaAssinarPlano,
-                      onPressed: onAssinarPlano,
-                      icon: Icons.assignment_ind_outlined,
-                    ),
-                    siteMetallicOutlinedButton(context: context, label: st.ctaSeePlans, onPressed: onSeePlans, icon: Icons.list_alt_rounded),
-                  ]
-                : [
-                    _botaoHome(context, label: st.ctaAssinarPlano, onPressed: onAssinarPlano, verde: true),
-                    _botaoHome(context, label: st.ctaKnowApp, onPressed: onKnowApp),
-                    _botaoHome(context, label: st.ctaSeePlans, onPressed: onSeePlans),
-                  ],
+            children: [
+              sitePrimaryActionButton(context: context, label: st.ctaKnowApp, onPressed: onKnowApp),
+              siteMetallicOutlinedButton(
+                context: context,
+                label: st.ctaAssinarPlano,
+                onPressed: onAssinarPlano,
+                icon: Icons.assignment_ind_outlined,
+              ),
+              siteMetallicOutlinedButton(context: context, label: st.ctaSeePlans, onPressed: onSeePlans, icon: Icons.list_alt_rounded),
+            ],
           ),
           const SizedBox(height: 16),
           _FunilShot(asset: img.welcome, caption: cap('welcome'), lead: lead('welcome')),

@@ -1,78 +1,78 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var B,D,A={RH:function RH(d){this.a=d},
-b9J(d){switch(B.jw(d).gd1()){case"en":return C.SY
-case"es":return C.SZ
-case"pt":default:return C.T_}},
-aA3:function aA3(){},
-aVC:function aVC(){},
-aVA:function aVA(){},
-aVB:function aVB(){}},C
+$__dart_deferred_initializers__.current=function(a,b,c,$){var B,D,A={RG:function RG(d){this.a=d},
+b9E(d){switch(B.jv(d).gd1()){case"en":return C.SS
+case"es":return C.ST
+case"pt":default:return C.SU}},
+aA1:function aA1(){},
+aVz:function aVz(){},
+aVx:function aVx(){},
+aVy:function aVy(){}},C
 B=c[0]
 D=c[2]
 A=a.updateHolder(c[9],A)
 C=c[14]
-A.RH.prototype={
-A(d){var x,w=null,v=B.D(d),u=A.b9J(d)
+A.RG.prototype={
+B(d){var x,w=null,v=B.D(d),u=A.b9E(d)
 v=v.ax.k3
-x=B.bo().$3$color$fontSize$height(v.ae(0.72),11.5,1.4)
-return B.af(B.b([B.j("PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA",w,w,w,w,B.bo().$4$color$fontSize$fontWeight$height(v.ae(0.85),12,D.C,1.3),w,w,w),D.bB,B.j(u.gUD()+" 66.889.409/0001-19",w,w,w,w,x,w,w,w),D.k1,B.j(u.gUG()+" +55 51 989045442",w,w,w,w,x,w,w,w),D.k1,B.j("Caxias do Sul \u2014 RS \u2014 Brasil",w,w,w,w,x,w,w,w)],y.a),D.G,D.j,D.l)}}
-A.aA3.prototype={}
-A.aVC.prototype={
+x=B.bo().$3$color$fontSize$height(v.af(0.72),11.5,1.4)
+return B.af(B.b([B.j("PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA",w,w,w,w,B.bo().$4$color$fontSize$fontWeight$height(v.af(0.85),12,D.C,1.3),w,w,w),D.bz,B.j(u.gUD()+" 66.889.409/0001-19",w,w,w,w,x,w,w,w),D.k_,B.j(u.gUG()+" +55 51 989045442",w,w,w,w,x,w,w,w),D.k_,B.j("Caxias do Sul \u2014 RS \u2014 Brasil",w,w,w,w,x,w,w,w)],y.a),D.G,D.j,D.l)}}
+A.aA1.prototype={}
+A.aVz.prototype={
 gft(){return"Etica e compliance Perfect Gest Dev"},
 gj6(){return"\xc9tica e Compliance"},
 gj7(){return"Perfect Gest Dev"},
 gm3(){return"\xc9tica, conformidade e devolu\xe7\xf5es (site vitrine)"},
 tQ(d){return"\xdaltima atualiza\xe7\xe3o: documento institucional. Para solicitar reembolso, cancelamento ou esclarecimentos sobre o produto Or\xe7amentos e Gest\xe3o, contacte: "+d+"."},
-gqT(){return"1. Escopo (site vitrine)"},
-gqS(){return"Este site \xe9 a vitrine institucional de Perfect Gest Dev (PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA), em https://perfectgestdev.com. As vendas e pagamentos do produto Or\xe7amentos e Gest\xe3o n\xe3o s\xe3o processados neste site \u2014 ocorrem no canal de distribui\xe7\xe3o oficial do produto ou por acordo comercial directo connosco. Publicamos esta pol\xedtica em favor da transpar\xeancia com o nosso p\xfablico e utilizadores."},
-gqV(){return"2. Direito de arrependimento (Brasil)"},
-gqU(){return"Quando aplic\xe1vel a compras \xe0 dist\xe2ncia (CDC, art. 49), o consumidor pode exercer o direito de arrependimento em at\xe9 7 dias corridos. Se a compra n\xe3o ocorreu neste site, o pedido deve ser feito no canal onde adquiriu o produto e/ou pelo nosso contacto de suporte \u2014 estamos do lado do utilizador para orientar o processo."},
-gqX(){return"3. Produtos digitais, assinaturas e cancelamento"},
-gqW(){return"Para produtos digitais e assinaturas, reembolso e cancelamento dependem do canal de aquisi\xe7\xe3o; cada canal tem fluxos e prazos pr\xf3prios. Independentemente do canal, pode contactar-nos: analisamos pedidos de forma imparcial e orientamos a melhor resolu\xe7\xe3o, incluindo falhas t\xe9cnicas comprovadas."},
-gqZ(){return"4. Como solicitar (passo a passo)"},
-gqY(){return"1) Informe onde adquiriu o produto, data e comprovante.\n2) Descreva o motivo (arrependimento, cobran\xe7a indevida, defeito t\xe9cnico, etc.).\n3) Envie para o nosso e-mail de suporte.\nResponderemos com orienta\xe7\xf5es claras e, quando aplic\xe1vel, com o procedimento adequado ao seu caso."},
+gqS(){return"1. Escopo (site vitrine)"},
+gqR(){return"Este site \xe9 a vitrine institucional de Perfect Gest Dev (PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA), em https://perfectgestdev.com. As vendas e pagamentos do produto Or\xe7amentos e Gest\xe3o n\xe3o s\xe3o processados neste site \u2014 ocorrem no canal de distribui\xe7\xe3o oficial do produto ou por acordo comercial directo connosco. Publicamos esta pol\xedtica em favor da transpar\xeancia com o nosso p\xfablico e utilizadores."},
+gqU(){return"2. Direito de arrependimento (Brasil)"},
+gqT(){return"Quando aplic\xe1vel a compras \xe0 dist\xe2ncia (CDC, art. 49), o consumidor pode exercer o direito de arrependimento em at\xe9 7 dias corridos. Se a compra n\xe3o ocorreu neste site, o pedido deve ser feito no canal onde adquiriu o produto e/ou pelo nosso contacto de suporte \u2014 estamos do lado do utilizador para orientar o processo."},
+gqW(){return"3. Produtos digitais, assinaturas e cancelamento"},
+gqV(){return"Para produtos digitais e assinaturas, reembolso e cancelamento dependem do canal de aquisi\xe7\xe3o; cada canal tem fluxos e prazos pr\xf3prios. Independentemente do canal, pode contactar-nos: analisamos pedidos de forma imparcial e orientamos a melhor resolu\xe7\xe3o, incluindo falhas t\xe9cnicas comprovadas."},
+gqY(){return"4. Como solicitar (passo a passo)"},
+gqX(){return"1) Informe onde adquiriu o produto, data e comprovante.\n2) Descreva o motivo (arrependimento, cobran\xe7a indevida, defeito t\xe9cnico, etc.).\n3) Envie para o nosso e-mail de suporte.\nResponderemos com orienta\xe7\xf5es claras e, quando aplic\xe1vel, com o procedimento adequado ao seu caso."},
 gUD(){return"CNPJ:"},
 gUG(){return"Contato com Empresa:"}}
-A.aVA.prototype={
+A.aVx.prototype={
 gft(){return"Ethics and compliance Perfect Gest Dev"},
 gj6(){return"Ethics & Compliance"},
 gj7(){return"Perfect Gest Dev"},
 gm3(){return"Ethics, compliance and returns (showcase website)"},
 tQ(d){return"Last updated: institutional document. To request a refund, cancellation, or clarification about Or\xe7amentos e Gest\xe3o, contact: "+d+"."},
-gqT(){return"1. Scope (showcase website)"},
-gqS(){return"This website is the institutional showcase of Perfect Gest Dev (PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA) at https://perfectgestdev.com. Sales and payments for Or\xe7amentos e Gest\xe3o are not processed on this site \u2014 they happen through the product's official distribution channel or a direct commercial agreement with us. We publish this policy for transparency with our audience and users."},
-gqV(){return"2. Consumer withdrawal (Brazil)"},
-gqU(){return"When applicable to remote purchases under Brazilian consumer law, a customer may exercise the withdrawal right within 7 calendar days. If the purchase did not happen on this website, the request must be made through the channel where you bought the product and/or via our support contact \u2014 we are on the user's side to guide the process."},
-gqX(){return"3. Digital products, subscriptions, and cancellation"},
-gqW(){return"For digital products and subscriptions, refunds and cancellation depend on the purchase channel; each channel has its own flows and timelines. Regardless of channel, you may contact us: we review requests impartially and guide the best resolution, including confirmed technical issues."},
-gqZ(){return"4. How to request (step by step)"},
-gqY(){return"1) State where you purchased the product, date, and proof.\n2) Describe the reason (withdrawal, incorrect charge, technical defect, etc.).\n3) Send it to our support email.\nWe will reply with clear guidance and, when applicable, the right procedure for your case."},
+gqS(){return"1. Scope (showcase website)"},
+gqR(){return"This website is the institutional showcase of Perfect Gest Dev (PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA) at https://perfectgestdev.com. Sales and payments for Or\xe7amentos e Gest\xe3o are not processed on this site \u2014 they happen through the product's official distribution channel or a direct commercial agreement with us. We publish this policy for transparency with our audience and users."},
+gqU(){return"2. Consumer withdrawal (Brazil)"},
+gqT(){return"When applicable to remote purchases under Brazilian consumer law, a customer may exercise the withdrawal right within 7 calendar days. If the purchase did not happen on this website, the request must be made through the channel where you bought the product and/or via our support contact \u2014 we are on the user's side to guide the process."},
+gqW(){return"3. Digital products, subscriptions, and cancellation"},
+gqV(){return"For digital products and subscriptions, refunds and cancellation depend on the purchase channel; each channel has its own flows and timelines. Regardless of channel, you may contact us: we review requests impartially and guide the best resolution, including confirmed technical issues."},
+gqY(){return"4. How to request (step by step)"},
+gqX(){return"1) State where you purchased the product, date, and proof.\n2) Describe the reason (withdrawal, incorrect charge, technical defect, etc.).\n3) Send it to our support email.\nWe will reply with clear guidance and, when applicable, the right procedure for your case."},
 gUD(){return"CNPJ:"},
 gUG(){return"Company contact:"}}
-A.aVB.prototype={
+A.aVy.prototype={
 gft(){return"Etica y cumplimiento Perfect Gest Dev"},
 gj6(){return"\xc9tica y cumplimiento"},
 gj7(){return"Perfect Gest Dev"},
 gm3(){return"\xc9tica, cumplimiento y devoluciones (sitio vitrina)"},
 tQ(d){return"\xdaltima actualizaci\xf3n: documento institucional. Para solicitar reembolso, cancelaci\xf3n o aclaraciones sobre Or\xe7amentos e Gest\xe3o, contacte: "+d+"."},
-gqT(){return"1. Alcance (sitio vitrina)"},
-gqS(){return"Este sitio es la vitrina institucional de Perfect Gest Dev (PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA), en https://perfectgestdev.com. Las ventas y pagos del producto Or\xe7amentos e Gest\xe3o no se procesan en este sitio \u2014 ocurren en el canal de distribuci\xf3n oficial del producto o por acuerdo comercial directo con nosotros. Publicamos esta pol\xedtica en favor de la transparencia con nuestro p\xfablico y usuarios."},
-gqV(){return"2. Derecho de desistimiento (Brasil)"},
-gqU(){return"Cuando aplique a compras a distancia seg\xfan la ley brasile\xf1a, el consumidor puede ejercer el derecho de desistimiento dentro de 7 d\xedas calendario. Si la compra no ocurri\xf3 en este sitio, la solicitud debe hacerse en el canal donde adquiri\xf3 el producto y/o por nuestro contacto de soporte \u2014 estamos del lado del usuario para orientar el proceso."},
-gqX(){return"3. Productos digitales, suscripciones y cancelaci\xf3n"},
-gqW(){return"Para productos digitales y suscripciones, reembolso y cancelaci\xf3n dependen del canal de adquisici\xf3n; cada canal tiene flujos y plazos propios. Independientemente del canal, puede contactarnos: revisamos solicitudes de forma imparcial y orientamos la mejor resoluci\xf3n, incluidas fallas t\xe9cnicas comprobadas."},
-gqZ(){return"4. C\xf3mo solicitar (paso a paso)"},
-gqY(){return"1) Indique d\xf3nde adquiri\xf3 el producto, fecha y comprobante.\n2) Describa el motivo (desistimiento, cobro indebido, defecto t\xe9cnico, etc.).\n3) Env\xedelo a nuestro correo de soporte.\nResponderemos con orientaciones claras y, cuando aplique, con el procedimiento adecuado a su caso."},
+gqS(){return"1. Alcance (sitio vitrina)"},
+gqR(){return"Este sitio es la vitrina institucional de Perfect Gest Dev (PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA), en https://perfectgestdev.com. Las ventas y pagos del producto Or\xe7amentos e Gest\xe3o no se procesan en este sitio \u2014 ocurren en el canal de distribuci\xf3n oficial del producto o por acuerdo comercial directo con nosotros. Publicamos esta pol\xedtica en favor de la transparencia con nuestro p\xfablico y usuarios."},
+gqU(){return"2. Derecho de desistimiento (Brasil)"},
+gqT(){return"Cuando aplique a compras a distancia seg\xfan la ley brasile\xf1a, el consumidor puede ejercer el derecho de desistimiento dentro de 7 d\xedas calendario. Si la compra no ocurri\xf3 en este sitio, la solicitud debe hacerse en el canal donde adquiri\xf3 el producto y/o por nuestro contacto de soporte \u2014 estamos del lado del usuario para orientar el proceso."},
+gqW(){return"3. Productos digitales, suscripciones y cancelaci\xf3n"},
+gqV(){return"Para productos digitales y suscripciones, reembolso y cancelaci\xf3n dependen del canal de adquisici\xf3n; cada canal tiene flujos y plazos propios. Independientemente del canal, puede contactarnos: revisamos solicitudes de forma imparcial y orientamos la mejor resoluci\xf3n, incluidas fallas t\xe9cnicas comprobadas."},
+gqY(){return"4. C\xf3mo solicitar (paso a paso)"},
+gqX(){return"1) Indique d\xf3nde adquiri\xf3 el producto, fecha y comprobante.\n2) Describa el motivo (desistimiento, cobro indebido, defecto t\xe9cnico, etc.).\n3) Env\xedelo a nuestro correo de soporte.\nResponderemos con orientaciones claras y, cuando aplique, con el procedimiento adecuado a su caso."},
 gUD(){return"CNPJ:"},
 gUG(){return"Contacto con la empresa:"}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(A.RH,B.X)
-x(A.aA3,B.P)
-w(A.aA3,[A.aVC,A.aVA,A.aVB])})()
-B.wI(b.typeUniverse,JSON.parse('{"RH":{"X":[],"c":[]}}'))
-var y={a:B.ab("A<c>")};(function constants(){C.SY=new A.aVA()
-C.SZ=new A.aVB()
-C.T_=new A.aVC()
-C.uZ=new A.RH(null)
-C.NE=new B.cl(null,60,null,null)})()};
-(a=>{a["oz93HOTMBkEpt6xSvugB6kF80lA="]=a.current})($__dart_deferred_initializers__);
+x(A.RG,B.X)
+x(A.aA1,B.P)
+w(A.aA1,[A.aVz,A.aVx,A.aVy])})()
+B.wH(b.typeUniverse,JSON.parse('{"RG":{"X":[],"c":[]}}'))
+var y={a:B.ab("A<c>")};(function constants(){C.SS=new A.aVx()
+C.ST=new A.aVy()
+C.SU=new A.aVz()
+C.uX=new A.RG(null)
+C.NA=new B.ck(null,60,null,null)})()};
+(a=>{a["1qa+w9Tz7h9JQyLpjxtkevry8WM="]=a.current})($__dart_deferred_initializers__);

@@ -1,5 +1,10 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-02] Layout da home no claro e no escuro
+
+- /contabilidade deixou o cartão antigo da parceria. Claro e escuro usam o herói da home: título legível, botão verde e a tela do celular ao lado no desktop.
+- O cadastro segue o caminho de antes. PerfectGest no Firebase e Escritorio001 no CRCadm.
+
 ## [2026-12-02] Telas do funil no tamanho do celular
 
 - As capturas de /contabilidade deixaram de ser faixas largas. Cada imagem fica centralizada, com no máximo 320 px, na proporção da tela do celular.
