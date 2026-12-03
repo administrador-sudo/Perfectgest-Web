@@ -1,5 +1,11 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-03] Brasão maior e frases verdes
+
+- O brasão grande da home e de /contabilidade passou a usar a largura da seção no celular e 420 px no computador. O brasão do menu continua em 36 px.
+- No modo claro, as frases e os botões de contorno de /contabilidade ficaram verde-escuros. Os botões de ação continuam verdes.
+- As frases do serviço e do consentimento em /contabilidade escrevem Perfect na cor do texto e Gest em verde.
+
 ## [2026-12-03] Brasão, marca e letras
 
 - O brasão da seção do escritório em /contabilidade passou a ter 320 px de largura, ou a largura da tela quando ela é menor. O brasão do topo continua em 36 px.

@@ -918,11 +918,21 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
       surface: escuro ? const Color(0xFF171E1B) : Colors.white,
       onSurface: escuro ? const Color(0xFFF4F7F5) : const Color(0xFF121816),
     );
+    final textoVerde = escuro ? kFunilGreen : kFunilGreenEscuro;
     return ThemeData(
       useMaterial3: true,
       brightness: brightness,
       colorScheme: scheme,
       scaffoldBackgroundColor: escuro ? const Color(0xFF0C1210) : kFunilBg,
+      textButtonTheme: TextButtonThemeData(
+        style: TextButton.styleFrom(foregroundColor: textoVerde),
+      ),
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          foregroundColor: textoVerde,
+          side: BorderSide(color: textoVerde),
+        ),
+      ),
     );
   }
 
@@ -1008,8 +1018,9 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                                   Center(
                                     child: LayoutBuilder(
                                       builder: (context, constraints) {
-                                        final largura = constraints.maxWidth > 320
-                                            ? 320.0
+                                        final teto = narrow ? constraints.maxWidth : 420.0;
+                                        final largura = constraints.maxWidth > teto
+                                            ? teto
                                             : constraints.maxWidth;
                                         return _brasaoDoModo(context, width: largura);
                                       },
@@ -1336,7 +1347,10 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                             ),
                           ),
                         ),
-                        Text(st.consentSuffix, style: const TextStyle(fontSize: 13)),
+                        _MarcaPerfectGest(
+                          text: st.consentSuffix,
+                          style: const TextStyle(fontSize: 13),
+                        ),
                       ],
                     ),
                   ),
@@ -1674,8 +1688,8 @@ class _HeroBlock extends StatelessWidget {
         const SizedBox(height: 12),
         Text(st.heroLead, style: siteBodyTextStyle(context, fontSize: 13, height: 1.4)),
         const SizedBox(height: 8),
-        Text(
-          st.heroLeadOffice,
+        _MarcaPerfectGest(
+          text: st.heroLeadOffice,
           style: siteBodyTextStyle(context, fontSize: 13, height: 1.4).copyWith(fontWeight: FontWeight.w800),
         ),
         const SizedBox(height: 16),

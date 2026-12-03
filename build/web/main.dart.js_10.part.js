@@ -62,7 +62,7 @@ gT8(){return"Concepto aplicado:"},
 guH(){return A.afz}}
 B.rf.prototype={
 a2(){var w=null,v=x.z
-return new B.acr(C.vr(0,w,w),new C.aQ(w,v),new C.aQ(w,v),new C.aQ(w,v),new C.aQ(w,v))}}
+return new B.acr(C.vs(0,w,w),new C.aQ(w,v),new C.aQ(w,v),new C.aQ(w,v),new C.aQ(w,v))}}
 B.acr.prototype={
 aj(){this.aD()
 C.j9()
@@ -76,11 +76,11 @@ C.cH("og:locale","pt_BR")
 b.G.document.title=y.c
 $.Z.ok$.push(new B.aW8(this))},
 l(){this.d.l()
-C.rX()
+C.rY()
 this.aw()},
 aEi(){var w=this,v=C.O(["clean-arch",w.e,"seguranca",w.f,"escala",w.r,"full-stack",w.w],x.w,x.d).h(0,w.a.d),u=v==null?null:$.Z.ao$.x.h(0,v)
 if(u==null)return
-C.Io(u,0.24,D.jE,D.e7,D.vi)},
+C.Ip(u,0.24,D.jE,D.e7,D.vi)},
 B(d){var w,v,u,t,s,r,q,p,o,n,m,l=this,k=null,j=C.D(d).ax,i=C.aL(d,D.ai,x.x).w.a.a<400,h=i?16:24,g=C.bQ(d,D.b9,x.F)
 g.toString
 w=B.boz(d)
@@ -95,7 +95,7 @@ p=C.j(g.gJY(),k,k,k,k,C.bo().$2$color$fontWeight(q,D.C),k,k,k)
 o=x.u
 n=C.b([],o)
 l.a.toString
-s=C.QE(n,s,k,r,D.v,p)
+s=C.QF(n,s,k,r,D.v,p)
 r=w.gVZ()
 r=C.b([C.j(r,k,k,k,k,C.bo().$4$color$fontSize$fontWeight$height(q,i?22:26,D.V,1.2),k,k,k),D.ae,C.j(w.gVT(),k,k,k,k,C.bo().$3$color$fontSize$height(q.af(0.82),14,1.5),k,k,k),D.r,C.j(w.gVU(),k,k,k,k,C.bo().$3$color$fontSize$height(q.af(0.8),13.6,1.5),k,k,k),D.bS,C.j(w.gXn(),k,k,k,k,C.bo().$3$color$fontSize$fontWeight(q,18,D.V),k,k,k),D.ae],o)
 for(m=0;w.guH(),m<15;++m){i=C.b([],o)
@@ -189,4 +189,4 @@ A.ati=new B.cl("Analytics and consent (GA4)","Measurement with Google Analytics 
 A.at8=new B.cl("Clean architecture and maintenance","We prioritize organized code, reusable components and separation of concerns to support continuous product evolution, fewer bugs and lower maintenance cost.","Practical example: a new subscription feature is added by reusing components and reducing QA effort.")
 A.asU=new B.cl("HTTP integrations and external services","We integrate external APIs and data services for real business flows, including back-end endpoints and observability services, ensuring operational reliability and metric-driven evolution.","Practical example: we monitor API latency and errors in production to act before customers are impacted.")
 A.afD=w([A.asY,A.asJ,A.at4,A.at2,A.asL,A.asW,A.at7,A.at_,A.asS,A.ate,A.atf,A.at5,A.ati,A.at8,A.asU],x.c)})()};
-(a=>{a["9+0fy1pYnb+VGm1eaY68akDk7nU="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["DEGLZFa7R018bqgYa3YuEe3l2l0="]=a.current})($__dart_deferred_initializers__);

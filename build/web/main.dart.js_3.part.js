@@ -1,5 +1,5 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var B,D,A={RH:function RH(d){this.a=d},
+$__dart_deferred_initializers__.current=function(a,b,c,$){var B,D,A={RI:function RI(d){this.a=d},
 b9J(d){switch(B.jw(d).gd1()){case"en":return C.SS
 case"es":return C.ST
 case"pt":default:return C.SU}},
@@ -11,7 +11,7 @@ B=c[0]
 D=c[2]
 A=a.updateHolder(c[9],A)
 C=c[14]
-A.RH.prototype={
+A.RI.prototype={
 B(d){var x,w=null,v=B.D(d),u=A.b9J(d)
 v=v.ax.k3
 x=B.bo().$3$color$fontSize$height(v.af(0.72),11.5,1.4)
@@ -66,13 +66,13 @@ gqX(){return"1) Indique d\xf3nde adquiri\xf3 el producto, fecha y comprobante.\n
 gUD(){return"CNPJ:"},
 gUG(){return"Contacto con la empresa:"}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(A.RH,B.X)
+x(A.RI,B.X)
 x(A.aA2,B.P)
 w(A.aA2,[A.aVD,A.aVB,A.aVC])})()
-B.wH(b.typeUniverse,JSON.parse('{"RH":{"X":[],"c":[]}}'))
+B.wH(b.typeUniverse,JSON.parse('{"RI":{"X":[],"c":[]}}'))
 var y={a:B.ab("A<c>")};(function constants(){C.SS=new A.aVB()
 C.ST=new A.aVC()
 C.SU=new A.aVD()
-C.uY=new A.RH(null)
+C.uY=new A.RI(null)
 C.NB=new B.ck(null,60,null,null)})()};
-(a=>{a["fJcMAWH8p2x8QZ18a76brF5RPXg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["zU8Qj7qHTXjW7IFXzOJEBkfyT4o="]=a.current})($__dart_deferred_initializers__);
