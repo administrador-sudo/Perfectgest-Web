@@ -1,26 +1,26 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,E,F,B={
-bos(d){switch(A.jv(d).gd1()){case"en":return D.SM
+box(d){switch(A.jw(d).gd1()){case"en":return D.SM
 case"es":return D.SN
 case"pt":default:return D.SO}},
-aA_:function aA_(){},
-aVt:function aVt(){},
-aVr:function aVr(){},
-aVs:function aVs(){},
-bnc(d){return new B.qK(d,null)},
-qK:function qK(d,e){this.c=d
+aA0:function aA0(){},
+aVx:function aVx(){},
+aVv:function aVv(){},
+aVw:function aVw(){},
+bnh(d){return new B.qL(d,null)},
+qL:function qL(d,e){this.c=d
 this.a=e},
-a9C:function a9C(){this.c=this.a=null},
-aSx:function aSx(d){this.a=d},
-aSy:function aSy(d,e,f,g,h){var _=this
+a9D:function a9D(){this.c=this.a=null},
+aSB:function aSB(d){this.a=d},
+aSC:function aSC(d,e,f,g,h){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g
 _.e=h},
-aSv:function aSv(d,e){this.a=d
+aSz:function aSz(d,e){this.a=d
 this.b=e},
-aSw:function aSw(d,e){this.a=d
+aSA:function aSA(d,e){this.a=d
 this.b=e},
 nd:function nd(d,e,f){this.c=d
 this.d=e
@@ -32,8 +32,8 @@ F=c[11]
 B=a.updateHolder(c[4],B)
 D=c[16]
 G=c[12]
-B.aA_.prototype={}
-B.aVt.prototype={
+B.aA0.prototype={}
+B.aVx.prototype={
 gft(){return"Politica de privacidade, dados, cookies e termos Perfect Gest Dev"},
 gj6(){return"Privacidade e termos"},
 gj7(){return"Perfect Gest Dev"},
@@ -58,7 +58,7 @@ gTq(){return"Se aceitar, gravamos a sua escolha no navegador e, na pr\xf3xima ca
 gLN(){return"Prefer\xeancia gravada. Recarregue a p\xe1gina uma vez para aplicar a medi\xe7\xe3o."},
 gS7(){return"Aceitar medi\xe7\xe3o"},
 gS6(){return"Aceitar cookies de medi\xe7\xe3o"}}
-B.aVr.prototype={
+B.aVv.prototype={
 gft(){return"Perfect Gest Dev privacy policy, data, cookies and terms"},
 gj6(){return"Privacy and terms"},
 gj7(){return"Perfect Gest Dev"},
@@ -83,7 +83,7 @@ gTq(){return"If you accept, we store your choice in the browser and, on the next
 gLN(){return"Preference saved. Reload the page once to apply measurement."},
 gS7(){return"Accept measurement"},
 gS6(){return"Accept measurement cookies"}}
-B.aVs.prototype={
+B.aVw.prototype={
 gft(){return"Politica de privacidad, datos, cookies y terminos Perfect Gest Dev"},
 gj6(){return"Privacidad y terminos"},
 gj7(){return"Perfect Gest Dev"},
@@ -108,20 +108,20 @@ gTq(){return"Si acepta, guardamos su eleccion en el navegador y, en la proxima c
 gLN(){return"Preferencia guardada. Recargue la pagina una vez para aplicar la medicion."},
 gS7(){return"Aceptar medicion"},
 gS6(){return"Aceptar cookies de medicion"}}
-B.qK.prototype={
-a2(){return new B.a9C()}}
-B.a9C.prototype={
+B.qL.prototype={
+a2(){return new B.a9D()}}
+B.a9D.prototype={
 aj(){this.aD()
-E.bcT()},
-l(){A.rW()
+E.bcY()},
+l(){A.rX()
 this.aw()},
-B(d){var x,w,v,u,t=null,s=A.D(d),r=A.aL(d,C.ai,y.h).w.a.a,q=r<400?16:24,p=A.bQ(d,C.b7,y.p)
+B(d){var x,w,v,u,t=null,s=A.D(d),r=A.aL(d,C.ai,y.h).w.a.a,q=r<400?16:24,p=A.bQ(d,C.b9,y.p)
 p.toString
-x=B.bos(d)
+x=B.box(d)
 w=x.gft()
 v=A.it(d)
 u=x.gj6()
-return A.av(t,t,t,A.fN(F.b0j(d,new B.aSx(d),this.a.c,u),v,new A.kw(A.ia(new B.aSy(q,x,s.ax,r,p)),t),t,t,t,t),!1,t,t,!1,t,!1,t,t,t,t,t,t,t,t,w,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,C.q,t)}}
+return A.av(t,t,t,A.fN(F.b0n(d,new B.aSB(d),this.a.c,u),v,new A.kw(A.hK(new B.aSC(q,x,s.ax,r,p)),t),t,t,t,t),!1,t,t,!1,t,!1,t,t,t,t,t,t,t,t,w,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,C.q,t)}}
 B.nd.prototype={
 B(d){var x,w,v,u,t=null,s=A.D(d).ax,r=A.aL(d,C.ai,y.h).w.a.a,q=r<400?12:16,p=this.c,o=s.RG
 o=(o==null?s.k2:o).af(0.5)
@@ -133,12 +133,12 @@ v=r<360
 u=v?15:16
 u=A.j(p,t,t,t,t,A.bo().$3$color$fontSize$fontWeight(s.b,u,C.C),t,t,t)
 v=v?13:14
-return new A.a1(G.vp,A.av(t,t,t,A.cA(new A.a1(new A.W(q,16,q,18),A.af(A.b([u,C.ae,A.j(this.d,t,t,t,t,A.bo().$3$color$fontSize$height(s.k3.af(0.88),v,1.55),t,t,t)],y.e),C.G,C.j,C.l),t),new A.bc(o,t,w,x,t,t,C.H),C.ag),!0,t,t,!1,t,!1,t,t,t,t,t,t,t,t,p,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,C.q,t),t)}}
+return new A.a1(G.vp,A.av(t,t,t,A.cB(new A.a1(new A.W(q,16,q,18),A.af(A.b([u,C.ae,A.j(this.d,t,t,t,t,A.bo().$3$color$fontSize$height(s.k3.af(0.88),v,1.55),t,t,t)],y.e),C.G,C.j,C.l),t),new A.bc(o,t,w,x,t,t,C.H),C.ag),!0,t,t,!1,t,!1,t,t,t,t,t,t,t,t,p,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,C.q,t),t)}}
 var z=a.updateTypes([])
-B.aSx.prototype={
+B.aSB.prototype={
 $0(){return A.b9(this.a,!1).dF()},
 $S:0}
-B.aSy.prototype={
+B.aSC.prototype={
 $2(b3,b4){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9=this,b0=null,b1="suporte@perfectgestdev.com",b2=b4.b
 b2=b2<1/0&&isFinite(b2)?b2:A.aL(b3,C.ai,y.h).w.a.a
 x=C.e.dr(b2<720?b2:720,200,720)
@@ -180,32 +180,32 @@ a5=A.j(v.gTr(),b0,b0,b0,b0,A.bo().$3$color$fontSize$fontWeight(n,14,C.C),b0,b0,b
 a6=A.j(v.gTq(),b0,b0,b0,b0,A.bo().$3$color$fontSize$height(n.af(0.8),12.5,1.45),b0,b0,b0)
 a7=a9.e
 a8=y.e
-return A.eu(A.cx(new A.cj(new A.a0(0,x,0,1/0),A.af(A.b([s,C.a9,o,C.ae,r,C.eW,new B.nd(m,l,b0),new B.nd(k,j,b0),new B.nd(i,h,b0),new B.nd(g,f,b0),new B.nd(e,d,b0),new B.nd(a0,a1,b0),new B.nd(a2,a3,b0),C.c_,A.cA(new A.a1(new A.W(p,p,p,p),A.af(A.b([a5,C.r,a6,C.L,A.e3(C.b_,A.b([A.am4(D.Zk,A.j(q<360?v.gS7():v.gS6(),b0,b0,b0,b0,b0,C.af,b0,b0),new B.aSv(b3,v),b0),A.z6(A.j(a7.gAI(),b0,b0,b0,b0,b0,b0,b0,b0),new B.aSw(b3,a7),b0)],a8),C.bn,8,8)],a8),C.R,C.j,C.l),b0),new A.bc(t,b0,u,a4,b0,b0,C.H),C.ag),C.jZ,A.j(a7.vT(A.aS(new A.bf(Date.now(),0,!1))),b0,b0,b0,b0,A.bo().$2$color$fontSize(n.af(0.65),12),C.af,b0,b0)],a8),C.G,C.j,C.l),b0),b0,b0),b0,new A.W(w,16,w,28),C.a7)},
-$S:138}
-B.aSv.prototype={
+return A.ev(A.cx(new A.cj(new A.a0(0,x,0,1/0),A.af(A.b([s,C.a9,o,C.ae,r,C.eW,new B.nd(m,l,b0),new B.nd(k,j,b0),new B.nd(i,h,b0),new B.nd(g,f,b0),new B.nd(e,d,b0),new B.nd(a0,a1,b0),new B.nd(a2,a3,b0),C.c_,A.cB(new A.a1(new A.W(p,p,p,p),A.af(A.b([a5,C.r,a6,C.L,A.e4(C.b_,A.b([A.am5(D.Zk,A.j(q<360?v.gS7():v.gS6(),b0,b0,b0,b0,b0,C.af,b0,b0),new B.aSz(b3,v),b0),A.z6(A.j(a7.gAI(),b0,b0,b0,b0,b0,b0,b0,b0),new B.aSA(b3,a7),b0)],a8),C.bn,8,8)],a8),C.R,C.j,C.l),b0),new A.bc(t,b0,u,a4,b0,b0,C.H),C.ag),C.jZ,A.j(a7.vT(A.aS(new A.bf(Date.now(),0,!1))),b0,b0,b0,b0,A.bo().$2$color$fontSize(n.af(0.65),12),C.af,b0,b0)],a8),C.G,C.j,C.l),b0),b0,b0),b0,new A.W(w,16,w,28),C.a7)},
+$S:124}
+B.aSz.prototype={
 $0(){var x,w=null
-A.bdr()
+A.bdw()
 x=this.a
 if(x.e==null)return
 x.ac(y.f).f.i0(A.oN(w,w,w,w,C.k0,C.t,w,A.j(this.b.gLN(),w,w,w,w,w,w,w,w),w,C.c5,w,w,w,w,w,w,w,w,w,w))},
 $S:0}
-B.aSw.prototype={
+B.aSA.prototype={
 $0(){var x,w=null
-A.bdc()
+A.bdh()
 x=this.a
 if(x.e==null)return
 x.ac(y.f).f.i0(A.oN(w,w,w,w,C.k0,C.t,w,A.j(this.b.gAI(),w,w,w,w,w,w,w,w),w,C.c5,w,w,w,w,w,w,w,w,w,w))},
 $S:0};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(B.aA_,A.P)
-w(B.aA_,[B.aVt,B.aVr,B.aVs])
-x(B.qK,A.R)
-x(B.a9C,A.V)
-w(A.l5,[B.aSx,B.aSv,B.aSw])
-x(B.aSy,A.tC)
+x(B.aA0,A.P)
+w(B.aA0,[B.aVx,B.aVv,B.aVw])
+x(B.qL,A.R)
+x(B.a9D,A.V)
+w(A.l5,[B.aSB,B.aSz,B.aSA])
+x(B.aSC,A.tD)
 x(B.nd,A.X)})()
-A.wH(b.typeUniverse,JSON.parse('{"qK":{"R":[],"c":[]},"a9C":{"V":["qK"]},"nd":{"X":[],"c":[]}}'))
-var y={p:A.ab("hD"),e:A.ab("A<c>"),h:A.ab("hq"),f:A.ab("BV")};(function constants(){D.SM=new B.aVr()
-D.SN=new B.aVs()
-D.SO=new B.aVt()
+A.wH(b.typeUniverse,JSON.parse('{"qL":{"R":[],"c":[]},"a9D":{"V":["qL"]},"nd":{"X":[],"c":[]}}'))
+var y={p:A.ab("hD"),e:A.ab("A<c>"),h:A.ab("hq"),f:A.ab("BV")};(function constants(){D.SM=new B.aVv()
+D.SN=new B.aVw()
+D.SO=new B.aVx()
 D.Zk=new A.c8(C.pU,20,null,null,null)})()};
-(a=>{a["ij6p1LR5kst7fAfV3A/wBMSW60Y="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["uE9ZQfG2R9Pq2HHMDD0S2PVSGZQ="]=a.current})($__dart_deferred_initializers__);

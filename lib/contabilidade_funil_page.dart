@@ -1005,7 +1005,16 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
                                 if (!_parceriaLocal) ...[
-                                  Center(child: _brasaoDoModo(context, height: narrow ? 180 : 220)),
+                                  Center(
+                                    child: LayoutBuilder(
+                                      builder: (context, constraints) {
+                                        final largura = constraints.maxWidth > 320
+                                            ? 320.0
+                                            : constraints.maxWidth;
+                                        return _brasaoDoModo(context, width: largura);
+                                      },
+                                    ),
+                                  ),
                                   const SizedBox(height: 12),
                                 ],
                                 Text(st.proofBody),
@@ -1565,12 +1574,12 @@ class _LangChip extends StatelessWidget {
   }
 }
 
-Widget _brasaoDoModo(BuildContext context, {required double height}) {
+Widget _brasaoDoModo(BuildContext context, {required double width}) {
   final escuro = FunilVisualScope.maybeOf(context)?.escuro ?? false;
   return siteWebOrAssetImage(
     assetPath: 'imagens/brasao_lema.jpg',
     webPath: escuro ? 'brasao-lema.jpg' : 'brasao-lema-claro.jpg',
-    height: height,
+    width: width,
     fit: BoxFit.contain,
   );
 }
@@ -1593,6 +1602,33 @@ Widget _botaoHome(
     onPressed: onPressed,
     child: Text(label),
   );
+}
+
+class _MarcaPerfectGest extends StatelessWidget {
+  const _MarcaPerfectGest({required this.text, required this.style});
+
+  final String text;
+  final TextStyle style;
+
+  @override
+  Widget build(BuildContext context) {
+    const marca = 'PerfectGest';
+    final indice = text.indexOf(marca);
+    if (indice < 0) return Text(text, style: style);
+    final depois = text.substring(indice + marca.length);
+    if (depois.startsWith(' Dev')) return Text(text, style: style);
+    return Text.rich(
+      TextSpan(
+        style: style,
+        children: [
+          TextSpan(text: text.substring(0, indice)),
+          const TextSpan(text: 'Perfect'),
+          TextSpan(text: 'Gest', style: TextStyle(color: funilTextoVerde(context))),
+          TextSpan(text: depois),
+        ],
+      ),
+    );
+  }
 }
 
 class _HeroBlock extends StatelessWidget {
@@ -1621,9 +1657,9 @@ class _HeroBlock extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(
-          st.brandLabel,
-          style: TextStyle(color: funilTextoVerde(context), fontSize: 13, fontWeight: FontWeight.w800),
+        _MarcaPerfectGest(
+          text: st.brandLabel,
+          style: TextStyle(color: cs.onSurface, fontSize: 13, fontWeight: FontWeight.w800),
         ),
         const SizedBox(height: 8),
         Text(

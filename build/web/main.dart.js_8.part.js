@@ -1,18 +1,18 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var C,D,E,F,G,B={
-biV(d){return new B.pP(d,null)},
+bj_(d){return new B.pP(d,null)},
 pP:function pP(d,e){this.c=d
 this.a=e},
 a52:function a52(){this.c=this.a=null},
-aIY:function aIY(d,e,f,g){var _=this
+aIZ:function aIZ(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g},
 a6C:function a6C(d,e){this.c=d
 this.a=e},
-aM4:function aM4(d){this.a=d},
-bor(d){switch(C.jv(d).gd1()){case"en":return A.SG
+aM6:function aM6(d){this.a=d},
+bow(d){switch(C.jw(d).gd1()){case"en":return A.SG
 case"es":return A.SH
 case"pt":default:return A.SI}},
 mW:function mW(d,e){this.a=d
@@ -20,10 +20,10 @@ this.b=e},
 cd:function cd(d,e,f){this.a=d
 this.b=e
 this.c=f},
-azR:function azR(){},
-aVb:function aVb(){},
-aV9:function aV9(){},
-aVa:function aVa(){}},A
+azS:function azS(){},
+aVf:function aVf(){},
+aVd:function aVd(){},
+aVe:function aVe(){}},A
 C=c[0]
 D=c[2]
 E=c[14]
@@ -35,7 +35,7 @@ B.pP.prototype={
 a2(){return new B.a52()}}
 B.a52.prototype={
 aj(){this.aD()
-C.j8()
+C.j9()
 C.dG("description","Perguntas e respostas PerfectGest ContabilGest: MEI, Livro Caixa, NFS-e, planos, assinatura Google Play e fontes oficiais.")
 C.dG("keywords","PerfectGest ContabilGest, FAQ, MEI, Livro Caixa, NFS-e, Google Play, assinatura, Perfect Gest Dev")
 C.dG("robots","index, follow")
@@ -44,10 +44,10 @@ C.cH("og:description","FAQ do PerfectGest ContabilGest: o que e o app, internet,
 C.cH("og:type","article")
 C.cH("og:locale","pt_BR")
 b.G.document.title="Perguntas e respostas | ContabilGest"},
-l(){C.rW()
+l(){C.rX()
 this.aw()},
-B(d){var x=null,w=C.D(d),v=C.aL(d,D.ai,y.h).w.a.a,u=v<400?16:24,t=B.bor(d),s=t.gft(),r=C.it(d),q=t.gj6()
-return C.av(x,x,x,C.fN(F.b0j(d,x,this.a.c,q),r,new C.kw(C.ia(new B.aIY(u,t,w.ax,v)),x),x,x,x,x),!1,x,x,!1,x,!1,x,x,x,x,x,x,x,x,s,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,D.q,x)}}
+B(d){var x=null,w=C.D(d),v=C.aL(d,D.ai,y.h).w.a.a,u=v<400?16:24,t=B.bow(d),s=t.gft(),r=C.it(d),q=t.gj6()
+return C.av(x,x,x,C.fN(F.b0n(d,x,this.a.c,q),r,new C.kw(C.hK(new B.aIZ(u,t,w.ax,v)),x),x,x,x,x),!1,x,x,!1,x,!1,x,x,x,x,x,x,x,x,s,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,D.q,x)}}
 B.a6C.prototype={
 B(d){var x,w,v,u,t,s,r,q,p,o,n=null,m=C.D(d).ax,l=C.aL(d,D.ai,y.h).w.a.a,k=l<400?12:16,j=this.c,i=j.a,h=m.RG
 h=(h==null?m.k2:h).af(0.5)
@@ -67,30 +67,30 @@ u=j.length
 if(u!==0){r=C.b([D.ae],r)
 for(q=0;q<u;++q){p=j[q]
 o=C.ij(D.bB,n,n,n,n,n,n,n,n,n,n,D.a_,D.ac,n,n,n,n,D.eP,n,n)
-r.push(new C.a1(D.cp,new C.cq(D.bB,n,n,C.c9(C.j(p.a,n,n,n,n,C.bo().$5$color$decoration$fontSize$fontWeight$height(t,D.cW,v?13:14,D.P,1.45),n,n,n),new B.aM4(p),o),n),n))}D.c.O(s,r)}return new C.a1(G.vp,C.av(n,n,n,C.cA(new C.a1(new C.W(k,16,k,18),C.af(s,D.G,D.j,D.l),n),new C.bc(h,n,w,x,n,n,D.H),D.ag),!0,n,n,!1,n,!1,n,n,n,n,n,n,n,n,i,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,D.q,n),n)}}
+r.push(new C.a1(D.cp,new C.cq(D.bB,n,n,C.c9(C.j(p.a,n,n,n,n,C.bo().$5$color$decoration$fontSize$fontWeight$height(t,D.cW,v?13:14,D.P,1.45),n,n,n),new B.aM6(p),o),n),n))}D.c.O(s,r)}return new C.a1(G.vp,C.av(n,n,n,C.cB(new C.a1(new C.W(k,16,k,18),C.af(s,D.G,D.j,D.l),n),new C.bc(h,n,w,x,n,n,D.H),D.ag),!0,n,n,!1,n,!1,n,n,n,n,n,n,n,n,i,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,D.q,n),n)}}
 B.mW.prototype={}
 B.cd.prototype={}
-B.azR.prototype={}
-B.aVb.prototype={
+B.azS.prototype={}
+B.aVf.prototype={
 gft(){return"Perguntas e respostas PerfectGest ContabilGest"},
 gj6(){return"Perguntas e respostas"},
 gj7(){return"PerfectGest ContabilGest"},
 gm3(){return"Perguntas e respostas sobre o Aplicativo"},
 gWi(){return A.agf}}
-B.aV9.prototype={
+B.aVd.prototype={
 gft(){return"Questions and answers PerfectGest ContabilGest"},
 gj6(){return"Questions and answers"},
 gj7(){return"PerfectGest ContabilGest"},
 gm3(){return"Questions and answers about the App"},
 gWi(){return A.aeS}}
-B.aVa.prototype={
+B.aVe.prototype={
 gft(){return"Preguntas y respuestas PerfectGest ContabilGest"},
 gj6(){return"Preguntas y respuestas"},
 gj7(){return"PerfectGest ContabilGest"},
 gm3(){return"Preguntas y respuestas sobre la Aplicaci\xf3n"},
 gWi(){return A.a8Y}}
 var z=a.updateTypes([])
-B.aIY.prototype={
+B.aIZ.prototype={
 $2(d,e){var x,w,v,u,t,s,r,q,p,o=this,n=null,m=e.b
 m=m<1/0&&isFinite(m)?m:C.aL(d,D.ai,y.h).w.a.a
 x=D.e.dr(m<720?m:720,200,720)
@@ -106,27 +106,27 @@ for(v=v.gWi(),q=0;q<16;++q)r.push(new B.a6C(v[q],n))
 r.push(D.bs)
 r.push(E.uY)
 r.push(D.dc)
-p=C.bQ(d,D.b7,y.p)
+p=C.bQ(d,D.b9,y.p)
 p.toString
 r.push(C.j(p.vT(C.aS(new C.bf(Date.now(),0,!1))),n,n,n,n,C.bo().$3$color$fontSize$fontWeight(u.af(0.7),12,D.P),n,n,n))
 r.push(E.NB)
-return C.eu(C.cx(new C.cj(new C.a0(0,x,0,1/0),C.af(r,D.G,D.j,D.l),n),n,n),n,new C.W(w,16,w,28),D.a7)},
-$S:138}
-B.aM4.prototype={
-$0(){return C.hZ(C.bH(this.a.b,0,null),D.cq,"_blank")},
+return C.ev(C.cx(new C.cj(new C.a0(0,x,0,1/0),C.af(r,D.G,D.j,D.l),n),n,n),n,new C.W(w,16,w,28),D.a7)},
+$S:124}
+B.aM6.prototype={
+$0(){return C.i_(C.bH(this.a.b,0,null),D.cq,"_blank")},
 $S:0};(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(B.pP,C.R)
 x(B.a52,C.V)
-x(B.aIY,C.tC)
+x(B.aIZ,C.tD)
 x(B.a6C,C.X)
-x(B.aM4,C.l5)
-w(C.P,[B.mW,B.cd,B.azR])
-w(B.azR,[B.aVb,B.aV9,B.aVa])})()
+x(B.aM6,C.l5)
+w(C.P,[B.mW,B.cd,B.azS])
+w(B.azS,[B.aVf,B.aVd,B.aVe])})()
 C.wH(b.typeUniverse,JSON.parse('{"pP":{"R":[],"c":[]},"a52":{"V":["pP"]},"a6C":{"X":[],"c":[]}}'))
 var y={p:C.ab("hD"),a:C.ab("A<cd>"),g:C.ab("A<mW>"),e:C.ab("A<c>"),h:C.ab("hq")};(function constants(){var x=a.makeConstList
-A.SG=new B.aV9()
-A.SH=new B.aVa()
-A.SI=new B.aVb()
+A.SG=new B.aVd()
+A.SH=new B.aVe()
+A.SI=new B.aVf()
 A.ah=x([],y.g)
 A.ar5=new B.cd("\xbfQu\xe9 es la app?","PerfectGest ContabilGest es la herramienta de conexi\xf3n con el usuario: usted sigue en tiempo real la contabilidad de la empresa (Libro de caja, NFS-e, NF-e y obligaciones) y, cuando el despacho habilita las funciones, los datos llegan al CRC. El uso diario en el aparato es offline por defecto. En Google Play: R$ 19,99/mes o pago \xfanico de R$ 239,88. El env\xedo al despacho y las funciones online existen despu\xe9s de la habilitaci\xf3n.",A.ah)
 A.arh=new B.cd("\xbfContabilGest es una app oficial del gobierno?","No. Es un producto privado de Perfect Gest Dev (CNPJ 66.889.409/0001-19). No estamos afiliados ni respaldados por la Receita Federal, eSocial, FGTS Digital o prefecturas. La fuente oficial de obligaciones y gu\xedas es siempre el portal del gobierno.",A.ah)
@@ -187,4 +187,4 @@ A.arq=new B.cd("Como altero meu plano (faixa, downgrade ou extras como folha e I
 A.aqY=new B.cd("O app avisa antes da renova\xe7\xe3o?","Quando a Play informar a data do ciclo da assinatura do aplicativo, o app pode avisar at\xe9 30 dias antes. Sem data da Play, n\xe3o h\xe1 prazo inventado \u2014 consulte Play \u2192 Assinaturas. Honor\xe1rios e plano cont\xe1bil: com o escrit\xf3rio.",A.ah)
 A.aqO=new B.cd("A assinatura da Play j\xe1 libera tudo?","N\xe3o. A Play libera o acesso ao aplicativo. Para sincroniza\xe7\xe3o, envio de dados ao escrit\xf3rio e fun\xe7\xf5es online, contacte o escrit\xf3rio depois de assinar. Sem habilita\xe7\xe3o, voc\xea entra no app, mas sem envio ao CRC e sem contato com o escrit\xf3rio.",A.ah)
 A.agf=x([A.ar3,A.arb,A.aqQ,A.ari,A.aqN,A.aqS,A.ar4,A.ar8,A.arj,A.aro,A.ar2,A.aqZ,A.ar1,A.arq,A.aqY,A.aqO],y.a)})()};
-(a=>{a["xxQX8aMPEHhMaNGtTUxEmyrqtrU="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["zIZs2S1LtxkMfiT6sBR1+3Wv7tw="]=a.current})($__dart_deferred_initializers__);

@@ -110,6 +110,15 @@ class _PerfectProSiteAppState extends State<PerfectProSiteApp> {
           theme: buildPerfectProLightTheme(),
           darkTheme: buildPerfectProDarkTheme(),
           themeMode: _themeMode,
+          builder: (context, child) {
+            final media = MediaQuery.of(context);
+            return MediaQuery(
+              data: media.copyWith(
+                textScaler: TextScaler.linear(media.textScaler.scale(1) * 1.15),
+              ),
+              child: child ?? const SizedBox.shrink(),
+            );
+          },
           locale: manualLocale,
           supportedLocales: kSupportedLocales,
           localizationsDelegates: const <LocalizationsDelegate<Object>>[

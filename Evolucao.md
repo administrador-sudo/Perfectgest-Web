@@ -1,5 +1,11 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-03] Brasão, marca e letras
+
+- O brasão da seção do escritório em /contabilidade passou a ter 320 px de largura, ou a largura da tela quando ela é menor. O brasão do topo continua em 36 px.
+- O nome PerfectGest na home e na marca de /contabilidade ficou com Perfect na cor do texto e Gest em verde. No modo claro, o Gest usa verde escuro. PerfectGest Dev, ContábilGest, o título da aba e o WhatsApp não mudaram.
+- As letras da home subiram 15%. No restante do site, a escala de texto do aplicativo também subiu 15%. Os preços e o cadastro não mudaram.
+
 ## [2026-12-03] Correção do verde no link de consentimento
 
 - O link da política de privacidade no cadastro usava uma cor variável dentro de um estilo constante. A compilação web parava nesse ponto.

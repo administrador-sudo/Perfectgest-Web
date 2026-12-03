@@ -1,30 +1,30 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var C,D,B={
-bou(d){switch(C.jv(d).gd1()){case"en":return A.SV
+boz(d){switch(C.jw(d).gd1()){case"en":return A.SV
 case"es":return A.SW
 case"pt":default:return A.SX}},
 cl:function cl(d,e,f){this.a=d
 this.b=e
 this.c=f},
-aA2:function aA2(){},
-aVC:function aVC(){},
-aVA:function aVA(){},
-aVB:function aVB(){},
-boZ(d,e){return new B.re(e,d,null)},
-re:function re(d,e,f){this.c=d
+aA3:function aA3(){},
+aVG:function aVG(){},
+aVE:function aVE(){},
+aVF:function aVF(){},
+bp3(d,e){return new B.rf(e,d,null)},
+rf:function rf(d,e,f){this.c=d
 this.d=e
 this.a=f},
-acq:function acq(d,e,f,g,h){var _=this
+acr:function acr(d,e,f,g,h){var _=this
 _.d=d
 _.e=e
 _.f=f
 _.r=g
 _.w=h
 _.c=_.a=null},
-aW4:function aW4(d){this.a=d},
-aW3:function aW3(d){this.a=d},
-aW2:function aW2(){},
-acp:function acp(d,e,f,g,h){var _=this
+aW8:function aW8(d){this.a=d},
+aW7:function aW7(d){this.a=d},
+aW6:function aW6(){},
+acq:function acq(d,e,f,g,h){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -35,8 +35,8 @@ D=c[2]
 B=a.updateHolder(c[7],B)
 A=c[18]
 B.cl.prototype={}
-B.aA2.prototype={}
-B.aVC.prototype={
+B.aA3.prototype={}
+B.aVG.prototype={
 gft(){return"Tecnologias Flutter e stack principal da Perfect Gest Dev"},
 gVZ(){return"Stack Flutter e tecnologias da Perfect Gest Dev"},
 gVT(){return"Nossa estrat\xe9gia t\xe9cnica conecta arquitetura, dados, experi\xeancia de utiliza\xe7\xe3o e opera\xe7\xe3o cont\xednua. Cada componente abaixo foi pensado para funcionar em conjunto, reduzindo riscos e acelerando entregas com qualidade previs\xedvel."},
@@ -44,7 +44,7 @@ gVU(){return"Fluxo integrado: base t\xe9cnica s\xf3lida -> dados confi\xe1veis -
 gXn(){return"Diferenciais do Portf\xf3lio"},
 gT8(){return"Conceito aplicado:"},
 guH(){return A.aeW}}
-B.aVA.prototype={
+B.aVE.prototype={
 gft(){return"Flutter technologies and Perfect Gest Dev core stack"},
 gVZ(){return"Flutter stack and Perfect Gest Dev technologies"},
 gVT(){return"Our technical strategy connects architecture, data, user experience and continuous operations. Each component below is designed to work together, reducing risk and accelerating predictable-quality delivery."},
@@ -52,7 +52,7 @@ gVU(){return"Integrated flow: solid technical foundation -> reliable data -> con
 gXn(){return"Portfolio differentiators"},
 gT8(){return"Applied concept:"},
 guH(){return A.afD}}
-B.aVB.prototype={
+B.aVF.prototype={
 gft(){return"Tecnologias Flutter y stack principal de Perfect Gest Dev"},
 gVZ(){return"Stack Flutter y tecnologias de Perfect Gest Dev"},
 gVT(){return"Nuestra estrategia tecnica conecta arquitectura, datos, experiencia de uso y operacion continua. Cada componente debajo esta pensado para funcionar junto, reducir riesgos y acelerar entregas con calidad previsible."},
@@ -60,12 +60,12 @@ gVU(){return"Flujo integrado: base tecnica solida -> datos fiables -> experienci
 gXn(){return"Diferenciales del portafolio"},
 gT8(){return"Concepto aplicado:"},
 guH(){return A.afz}}
-B.re.prototype={
+B.rf.prototype={
 a2(){var w=null,v=x.z
-return new B.acq(C.vr(0,w,w),new C.aQ(w,v),new C.aQ(w,v),new C.aQ(w,v),new C.aQ(w,v))}}
-B.acq.prototype={
+return new B.acr(C.vr(0,w,w),new C.aQ(w,v),new C.aQ(w,v),new C.aQ(w,v),new C.aQ(w,v))}}
+B.acr.prototype={
 aj(){this.aD()
-C.j8()
+C.j9()
 C.dG("description","Parceiros tecnol\xf3gicos e stack Flutter da Perfect Gest Dev: Clean Architecture, seguran\xe7a, escala, integra\xe7\xf5es e opera\xe7\xe3o cont\xednua.")
 C.dG("keywords","Perfect Gest Dev, tecnologias, Flutter, Dart, Java, Gradle, SDK, integra\xe7\xf5es, arquitetura limpa, seguran\xe7a, escala")
 C.dG("robots","index, follow")
@@ -74,22 +74,22 @@ C.cH("og:description","Vis\xe3o t\xe9cnica do stack Perfect Gest Dev para mobile
 C.cH("og:type","article")
 C.cH("og:locale","pt_BR")
 b.G.document.title=y.c
-$.Z.ok$.push(new B.aW4(this))},
+$.Z.ok$.push(new B.aW8(this))},
 l(){this.d.l()
-C.rW()
+C.rX()
 this.aw()},
-aEh(){var w=this,v=C.O(["clean-arch",w.e,"seguranca",w.f,"escala",w.r,"full-stack",w.w],x.w,x.d).h(0,w.a.d),u=v==null?null:$.Z.ao$.x.h(0,v)
+aEi(){var w=this,v=C.O(["clean-arch",w.e,"seguranca",w.f,"escala",w.r,"full-stack",w.w],x.w,x.d).h(0,w.a.d),u=v==null?null:$.Z.ao$.x.h(0,v)
 if(u==null)return
 C.Io(u,0.24,D.jE,D.e7,D.vi)},
-B(d){var w,v,u,t,s,r,q,p,o,n,m,l=this,k=null,j=C.D(d).ax,i=C.aL(d,D.ai,x.x).w.a.a<400,h=i?16:24,g=C.bQ(d,D.b7,x.F)
+B(d){var w,v,u,t,s,r,q,p,o,n,m,l=this,k=null,j=C.D(d).ax,i=C.aL(d,D.ai,x.x).w.a.a<400,h=i?16:24,g=C.bQ(d,D.b9,x.F)
 g.toString
-w=B.bou(d)
+w=B.boz(d)
 C.D(d)
 v=[l.e,l.f,l.r,l.w]
 u=w.gft()
 t=C.it(d)
 s=C.it(d).af(0.96)
-r=C.dP(!1,k,k,k,C.ci(D.hx,j.b,k,k),k,k,new B.aW3(d),k,k,k,g.gJm())
+r=C.dP(!1,k,k,k,C.ci(D.hx,j.b,k,k),k,k,new B.aW7(d),k,k,k,g.gJm())
 q=j.k3
 p=C.j(g.gJY(),k,k,k,k,C.bo().$2$color$fontWeight(q,D.C),k,k,k)
 o=x.u
@@ -102,9 +102,9 @@ for(m=0;w.guH(),m<15;++m){i=C.b([],o)
 if(m===4)i.push(D.r)
 q=m<4?v[m]:k
 p=w.gT8()
-i.push(new B.acp(w.guH()[m].a,w.guH()[m].b,w.guH()[m].c,p,q))
-D.c.O(r,i)}return C.av(k,k,k,C.fN(s,t,new C.kw(C.eu(C.cx(new C.cj(A.Qw,C.af(r,D.G,D.j,D.l),k),k,k),l.d,new C.W(h,16,h,28),D.a7),k),k,k,k,k),!1,k,k,!1,k,!1,k,k,k,k,k,k,k,k,u,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,D.q,k)}}
-B.acp.prototype={
+i.push(new B.acq(w.guH()[m].a,w.guH()[m].b,w.guH()[m].c,p,q))
+D.c.O(r,i)}return C.av(k,k,k,C.fN(s,t,new C.kw(C.ev(C.cx(new C.cj(A.Qw,C.af(r,D.G,D.j,D.l),k),k,k),l.d,new C.W(h,16,h,28),D.a7),k),k,k,k,k),!1,k,k,!1,k,!1,k,k,k,k,k,k,k,k,u,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,D.q,k)}}
+B.acq.prototype={
 B(d){var w,v,u,t,s,r=this,q=null,p=C.D(d).ax,o=p.RG
 o=(o==null?p.k2:o).af(0.55)
 w=C.bi(14)
@@ -115,31 +115,31 @@ u=p.b
 t=x.u
 s=C.b([C.j(r.c,q,q,q,q,C.bo().$3$color$fontSize$fontWeight(u,15.5,D.C),q,q,q),D.a9,D.k_,C.j(r.f,q,q,q,q,C.bo().$4$color$fontSize$fontWeight$height(u.af(0.9),12.8,D.C,1.4),q,q,q),C.j(r.d,q,q,q,q,C.bo().$3$color$fontSize$height(p.k3.af(0.84),12.8,1.45),q,q,q)],t)
 D.c.O(s,C.b([D.r,C.j(r.e,q,q,q,q,C.bo().$4$color$fontSize$fontWeight$height(u.af(0.92),12.8,D.P,1.45),q,q,q)],t))
-return new C.a1(D.p6,C.cA(new C.a1(A.WK,C.af(s,D.G,D.j,D.l),q),new C.bc(o,q,v,w,q,q,D.H),D.ag),q)}}
+return new C.a1(D.p6,C.cB(new C.a1(A.WK,C.af(s,D.G,D.j,D.l),q),new C.bc(o,q,v,w,q,q,D.H),D.ag),q)}}
 var z=a.updateTypes([])
-B.aW4.prototype={
-$1(d){return this.a.aEh()},
+B.aW8.prototype={
+$1(d){return this.a.aEi()},
 $S:2}
-B.aW3.prototype={
-$0(){return C.b9(this.a,!1).aR6(new B.aW2())},
+B.aW7.prototype={
+$0(){return C.b9(this.a,!1).aR6(new B.aW6())},
 $S:0}
-B.aW2.prototype={
+B.aW6.prototype={
 $1(d){return d.gxa()},
 $S:772};(function inheritance(){var w=a.inheritMany,v=a.inherit
-w(C.P,[B.cl,B.aA2])
-w(B.aA2,[B.aVC,B.aVA,B.aVB])
-v(B.re,C.R)
-v(B.acq,C.V)
-w(C.l4,[B.aW4,B.aW2])
-v(B.aW3,C.l5)
-v(B.acp,C.X)})()
-C.wH(b.typeUniverse,JSON.parse('{"re":{"R":[],"c":[]},"acq":{"V":["re"]},"acp":{"X":[],"c":[]}}'))
+w(C.P,[B.cl,B.aA3])
+w(B.aA3,[B.aVG,B.aVE,B.aVF])
+v(B.rf,C.R)
+v(B.acr,C.V)
+w(C.l4,[B.aW8,B.aW6])
+v(B.aW7,C.l5)
+v(B.acq,C.X)})()
+C.wH(b.typeUniverse,JSON.parse('{"rf":{"R":[],"c":[]},"acr":{"V":["rf"]},"acq":{"X":[],"c":[]}}'))
 var y={c:"Parceiros tecnol\xf3gicos | Perfect Gest Dev"}
-var x={F:C.ab("hD"),d:C.ab("jo<V<R>>"),c:C.ab("A<cl>"),u:C.ab("A<c>"),z:C.ab("aQ<V<R>>"),x:C.ab("hq"),w:C.ab("m")};(function constants(){var w=a.makeConstList
+var x={F:C.ab("hD"),d:C.ab("jp<V<R>>"),c:C.ab("A<cl>"),u:C.ab("A<c>"),z:C.ab("aQ<V<R>>"),x:C.ab("hq"),w:C.ab("m")};(function constants(){var w=a.makeConstList
 A.Qw=new C.a0(0,760,0,1/0)
-A.SV=new B.aVA()
-A.SW=new B.aVB()
-A.SX=new B.aVC()
+A.SV=new B.aVE()
+A.SW=new B.aVF()
+A.SX=new B.aVG()
 A.WK=new C.W(14,14,14,15)
 A.at9=new B.cl("Clean Arch","Aplicamos arquitetura limpa com separa\xe7\xe3o clara de responsabilidades, camadas desacopladas e componentes reutiliz\xe1veis. Isso acelera evolu\xe7\xe3o de produto, melhora testes e reduz custo de manuten\xe7\xe3o.","Exemplo pr\xe1tico: ao alterar uma regra de or\xe7amento, ajustamos somente a camada de dom\xednio sem quebrar interface ou integra\xe7\xf5es externas.")
 A.atn=new B.cl("Seguran\xe7a","Adotamos boas pr\xe1ticas de seguran\xe7a em autentica\xe7\xe3o, gest\xe3o de sess\xe3o, pol\xedticas de conte\xfado web e prote\xe7\xe3o de dados. O objetivo \xe9 reduzir risco operacional e elevar confian\xe7a em produ\xe7\xe3o.","Exemplo pr\xe1tico: protegemos rotas sens\xedveis com valida\xe7\xe3o de sess\xe3o e aplicamos CSP no web para bloquear scripts n\xe3o autorizados.")
@@ -189,4 +189,4 @@ A.ati=new B.cl("Analytics and consent (GA4)","Measurement with Google Analytics 
 A.at8=new B.cl("Clean architecture and maintenance","We prioritize organized code, reusable components and separation of concerns to support continuous product evolution, fewer bugs and lower maintenance cost.","Practical example: a new subscription feature is added by reusing components and reducing QA effort.")
 A.asU=new B.cl("HTTP integrations and external services","We integrate external APIs and data services for real business flows, including back-end endpoints and observability services, ensuring operational reliability and metric-driven evolution.","Practical example: we monitor API latency and errors in production to act before customers are impacted.")
 A.afD=w([A.asY,A.asJ,A.at4,A.at2,A.asL,A.asW,A.at7,A.at_,A.asS,A.ate,A.atf,A.at5,A.ati,A.at8,A.asU],x.c)})()};
-(a=>{a["/oDDSfVFSZMtL17ia8XceBvMaYE="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["9+0fy1pYnb+VGm1eaY68akDk7nU="]=a.current})($__dart_deferred_initializers__);
