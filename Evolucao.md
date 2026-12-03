@@ -1,5 +1,9 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-03] Banner da virada de 2027
+
+- A home e /contabilidade ganharam uma faixa abaixo do menu: os preços com desconto valem até 31 de dezembro de 2026 e voltam ao preço de tabela em 1º de janeiro de 2027. Os valores cobrados não mudaram.
+
 ## [2026-12-03] Brasão maior e frases verdes
 
 - O brasão grande da home e de /contabilidade passou a usar a largura da seção no celular e 420 px no computador. O brasão do menu continua em 36 px.

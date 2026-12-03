@@ -984,6 +984,7 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                 parceria: _parceriaLocal,
                 onBack: seo_meta.leaveToSiteHome,
               ),
+              const _BannerVirada(),
               Expanded(
                 child: SingleChildScrollView(
                   padding: EdgeInsets.fromLTRB(
@@ -1472,6 +1473,56 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
         labelText: label,
         border: const OutlineInputBorder(),
         isDense: true,
+      ),
+    );
+  }
+}
+
+class _BannerVirada extends StatelessWidget {
+  const _BannerVirada();
+
+  @override
+  Widget build(BuildContext context) {
+    final escuro = FunilVisualScope.maybeOf(context)?.escuro ?? false;
+    return ColoredBox(
+      color: escuro ? const Color(0xFF123528) : const Color(0xFFE7F6EE),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 14),
+        child: Column(
+          children: [
+            Text(
+              'Até 31 de dezembro de 2026',
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                color: escuro ? kFunilGreen : kFunilGreenEscuro,
+                fontWeight: FontWeight.w800,
+                fontSize: 12,
+                letterSpacing: 0.4,
+              ),
+            ),
+            const SizedBox(height: 4),
+            Text(
+              'Preços com desconto só até a virada de 2027',
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                color: escuro ? const Color(0xFFF4F7F5) : const Color(0xFF121816),
+                fontWeight: FontWeight.w800,
+                fontSize: 18,
+                height: 1.2,
+              ),
+            ),
+            const SizedBox(height: 4),
+            Text(
+              'Os valores promocionais valem até essa data. Em 1º de janeiro de 2027, os planos voltam ao preço de tabela.',
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                color: escuro ? const Color(0xFFC5D0CB) : const Color(0xFF3E4A45),
+                fontSize: 14,
+                height: 1.35,
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }

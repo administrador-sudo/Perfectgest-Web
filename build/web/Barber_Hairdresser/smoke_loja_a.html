@@ -90,6 +90,10 @@
     #pp-static-landing a { color: inherit; }
     #pp-static-landing img { max-width: 100%; height: auto; }
     #pp-static-landing .nav { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 18px; padding: 12px 28px; background: var(--nav); border-bottom: 1px solid var(--line); backdrop-filter: blur(8px); }
+    #pp-static-landing .virada { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 18px; padding: 14px 20px; text-align: center; background: #123528; border-bottom: 1px solid #245C45; }
+    #pp-static-landing .virada .selo { color: #3DDC97; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; font-size: 12px; }
+    #pp-static-landing .virada strong { display: block; color: #F4F7F5; font-size: 18px; line-height: 1.2; }
+    #pp-static-landing .virada p { margin: 4px 0 0; color: #C5D0CB; font-size: 14px; }
     #pp-static-landing .brand { display: flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 800; }
     #pp-static-landing .marca span { color: var(--green); }
     #pp-static-landing .brand img { height: 36px; width: auto; background: transparent; border-radius: 8px; }
@@ -155,6 +159,10 @@
         --num-bg: #E7F6EE;
       }
       #pp-static-landing .lema-card { background: #fff; border-color: #D5DED9; box-shadow: 0 1px 0 rgba(255,255,255,.9) inset, 0 10px 0 #E4EBE7, 0 22px 28px rgba(18,24,22,.12); }
+      #pp-static-landing .virada { background: #E7F6EE; border-bottom-color: #B7E0CC; }
+      #pp-static-landing .virada .selo { color: #146C43; }
+      #pp-static-landing .virada strong { color: #121816; }
+      #pp-static-landing .virada p { color: #3E4A45; }
       #pp-static-landing .pill,
       #pp-static-landing .kicker,
       #pp-static-landing .num,
@@ -228,6 +236,13 @@
         <a class="btn btn-green" href="#contato">Agendar conversa</a>
       </div>
     </header>
+    <aside class="virada" role="note">
+      <span class="selo">Até 31 de dezembro de 2026</span>
+      <div>
+        <strong>Preços com desconto só até a virada de 2027</strong>
+        <p>Os valores promocionais valem até essa data. Em 1º de janeiro de 2027, os planos voltam ao preço de tabela.</p>
+      </div>
+    </aside>
 
     <main class="wrap" id="topo">
       <section class="hero">
