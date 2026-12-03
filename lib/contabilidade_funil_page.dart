@@ -24,6 +24,12 @@ import 'site_public_urls.dart';
 import 'site_surface.dart';
 
 const Color kFunilGreen = Color(0xFF3DDC97);
+const Color kFunilGreenEscuro = Color(0xFF146C43);
+
+Color funilTextoVerde(BuildContext context) {
+  final escuro = FunilVisualScope.maybeOf(context)?.escuro ?? false;
+  return escuro ? kFunilGreen : kFunilGreenEscuro;
+}
 const Color kFunilA1Purple = Color(0xFF7A2E9A);
 const Color kFunilBg = Color(0xFFF4F7F5);
 const Color kFunilInk = Color(0xFF14211C);
@@ -1020,7 +1026,7 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                                     child: Row(
                                       crossAxisAlignment: CrossAxisAlignment.start,
                                       children: [
-                                        const Text('·  ', style: TextStyle(color: kFunilGreen, fontWeight: FontWeight.w800)),
+                                        Text('·  ', style: TextStyle(color: funilTextoVerde(context), fontWeight: FontWeight.w800)),
                                         Expanded(child: Text(f)),
                                       ],
                                     ),
@@ -1313,9 +1319,9 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                           onTap: () => Navigator.of(context).pushNamed(kSitePrivacyPolicyPath),
                           child: Text(
                             st.consentLinkLabel,
-                            style: const TextStyle(
+                            style: TextStyle(
                               fontSize: 13,
-                              color: kFunilGreen,
+                              color: funilTextoVerde(context),
                               decoration: TextDecoration.underline,
                               fontWeight: FontWeight.w600,
                             ),
@@ -1508,7 +1514,15 @@ class _FunilHeader extends StatelessWidget {
                       fit: BoxFit.contain,
                     ),
                     const SizedBox(width: 10),
-                    const _ModoAparelhoChip(),
+                    TextButton.icon(
+                      onPressed: onBack,
+                      icon: const Icon(Icons.arrow_back, size: 18),
+                      label: const Text('Voltar para a página principal'),
+                      style: TextButton.styleFrom(
+                        foregroundColor: funilTextoVerde(context),
+                        padding: const EdgeInsets.symmetric(horizontal: 8),
+                      ),
+                    ),
                     const Spacer(),
                     _LangChip(code: 'pt', label: st.langPt),
                     _LangChip(code: 'en', label: st.langEn),
@@ -1516,23 +1530,6 @@ class _FunilHeader extends StatelessWidget {
                   ],
                 ),
         ),
-      ),
-    );
-  }
-}
-
-class _ModoAparelhoChip extends StatelessWidget {
-  const _ModoAparelhoChip();
-
-  @override
-  Widget build(BuildContext context) {
-    final escuro = FunilVisualScope.maybeOf(context)?.escuro ?? false;
-    return Text(
-      escuro ? 'Modo escuro' : 'Modo claro',
-      style: TextStyle(
-        color: Theme.of(context).colorScheme.primary,
-        fontWeight: FontWeight.w800,
-        fontSize: 12,
       ),
     );
   }
@@ -1555,7 +1552,7 @@ class _LangChip extends StatelessWidget {
           child: TextButton(
             onPressed: () => appLocaleController.setLocale(Locale(code)),
             style: TextButton.styleFrom(
-              foregroundColor: active ? Theme.of(context).colorScheme.onPrimary : Theme.of(context).colorScheme.primary,
+              foregroundColor: active ? Theme.of(context).colorScheme.onPrimary : funilTextoVerde(context),
               backgroundColor: active ? Theme.of(context).colorScheme.primary : Colors.transparent,
               minimumSize: const Size(40, 36),
               padding: const EdgeInsets.symmetric(horizontal: 10),
@@ -1626,7 +1623,7 @@ class _HeroBlock extends StatelessWidget {
       children: [
         Text(
           st.brandLabel,
-          style: TextStyle(color: cs.primary, fontSize: 13, fontWeight: FontWeight.w800),
+          style: TextStyle(color: funilTextoVerde(context), fontSize: 13, fontWeight: FontWeight.w800),
         ),
         const SizedBox(height: 8),
         Text(
@@ -1787,7 +1784,7 @@ class _Step extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(title, style: const TextStyle(fontWeight: FontWeight.w800, color: kFunilGreen)),
+          Text(title, style: TextStyle(fontWeight: FontWeight.w800, color: funilTextoVerde(context))),
           const SizedBox(height: 4),
           Text(body),
         ],
@@ -1930,7 +1927,7 @@ class _PlansTable extends StatelessWidget {
               if (t.highlight)
                 Padding(
                   padding: const EdgeInsets.only(top: 4),
-                  child: Text(st.highlightBadge, style: const TextStyle(color: kFunilGreen, fontWeight: FontWeight.w700, fontSize: 12)),
+                  child: Text(st.highlightBadge, style: TextStyle(color: funilTextoVerde(context), fontWeight: FontWeight.w700, fontSize: 12)),
                 ),
               const SizedBox(height: 8),
               for (final item in st.planItems(t.id))
@@ -1939,7 +1936,7 @@ class _PlansTable extends StatelessWidget {
                   child: Row(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      const Text('·  ', style: TextStyle(color: kFunilGreen, fontWeight: FontWeight.w800, fontSize: 13, height: 1.35)),
+                      Text('·  ', style: TextStyle(color: funilTextoVerde(context), fontWeight: FontWeight.w800, fontSize: 13, height: 1.35)),
                       Expanded(child: _planItemLines(item)),
                     ],
                   ),

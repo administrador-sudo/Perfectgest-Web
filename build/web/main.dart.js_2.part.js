@@ -4,12 +4,12 @@ bcT(){A.j8()
 A.dG("description","Politica de privacidade, dados pessoais, cookies e termos de uso do site Perfect Gest Dev \u2014 software house Flutter e Java.")
 A.dG("keywords","Perfect Gest Dev, politica de privacidade, cookies, termos de uso, RGPD, dados pessoais, etica e compliance")
 A.dG("robots","index, follow")
-A.cG("og:title","\xc9tica e compliance | Perfect Gest Dev")
-A.cG("og:description","Como tratamos dados, cookies de medi\xe7\xe3o, direitos do titular e termos de uso do site institucional Perfect Gest Dev.")
-A.cG("og:type","article")
-A.cG("og:locale","pt_BR")
+A.cH("og:title","\xc9tica e compliance | Perfect Gest Dev")
+A.cH("og:description","Como tratamos dados, cookies de medi\xe7\xe3o, direitos do titular e termos de uso do site institucional Perfect Gest Dev.")
+A.cH("og:type","article")
+A.cH("og:locale","pt_BR")
 b.G.document.title="Privacidade e termos | Perfect Gest Dev"}}
 A=c[0]
 B=a.updateHolder(c[10],B)
 var z=a.updateTypes([])};
-(a=>{a["FfBZ7a/W5FjWMyXGQnFqaw7QYQY="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["WJwICJi8mL4oJZp3V7limNXAFP4="]=a.current})($__dart_deferred_initializers__);

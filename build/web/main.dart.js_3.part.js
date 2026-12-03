@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var B,D,A={RG:function RG(d){this.a=d},
-b9E(d){switch(B.jv(d).gd1()){case"en":return C.SS
+$__dart_deferred_initializers__.current=function(a,b,c,$){var B,D,A={RH:function RH(d){this.a=d},
+b9F(d){switch(B.jv(d).gd1()){case"en":return C.SS
 case"es":return C.ST
 case"pt":default:return C.SU}},
 aA1:function aA1(){},
@@ -11,8 +11,8 @@ B=c[0]
 D=c[2]
 A=a.updateHolder(c[9],A)
 C=c[14]
-A.RG.prototype={
-B(d){var x,w=null,v=B.D(d),u=A.b9E(d)
+A.RH.prototype={
+B(d){var x,w=null,v=B.D(d),u=A.b9F(d)
 v=v.ax.k3
 x=B.bo().$3$color$fontSize$height(v.af(0.72),11.5,1.4)
 return B.af(B.b([B.j("PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA",w,w,w,w,B.bo().$4$color$fontSize$fontWeight$height(v.af(0.85),12,D.C,1.3),w,w,w),D.bz,B.j(u.gUD()+" 66.889.409/0001-19",w,w,w,w,x,w,w,w),D.k_,B.j(u.gUG()+" +55 51 989045442",w,w,w,w,x,w,w,w),D.k_,B.j("Caxias do Sul \u2014 RS \u2014 Brasil",w,w,w,w,x,w,w,w)],y.a),D.G,D.j,D.l)}}
@@ -66,13 +66,13 @@ gqX(){return"1) Indique d\xf3nde adquiri\xf3 el producto, fecha y comprobante.\n
 gUD(){return"CNPJ:"},
 gUG(){return"Contacto con la empresa:"}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(A.RG,B.X)
+x(A.RH,B.X)
 x(A.aA1,B.P)
 w(A.aA1,[A.aVz,A.aVx,A.aVy])})()
-B.wH(b.typeUniverse,JSON.parse('{"RG":{"X":[],"c":[]}}'))
+B.wH(b.typeUniverse,JSON.parse('{"RH":{"X":[],"c":[]}}'))
 var y={a:B.ab("A<c>")};(function constants(){C.SS=new A.aVx()
 C.ST=new A.aVy()
 C.SU=new A.aVz()
-C.uX=new A.RG(null)
-C.NA=new B.ck(null,60,null,null)})()};
-(a=>{a["1qa+w9Tz7h9JQyLpjxtkevry8WM="]=a.current})($__dart_deferred_initializers__);
+C.uY=new A.RH(null)
+C.NB=new B.ck(null,60,null,null)})()};
+(a=>{a["zkz21Rv7YPrRQGc2/x245cJLfww="]=a.current})($__dart_deferred_initializers__);

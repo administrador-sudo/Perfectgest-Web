@@ -1,5 +1,14 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-03] Correção do verde no link de consentimento
+
+- O link da política de privacidade no cadastro usava uma cor variável dentro de um estilo constante. A compilação web parava nesse ponto.
+
+## [2026-12-03] Verde escuro no claro e volta à home
+
+- No modo claro, os textos verde-claros da home e de /contabilidade passaram para verde escuro. Os botões continuam verdes.
+- No topo de /contabilidade, o aviso de modo virou o link "Voltar para a página principal".
+
 ## [2026-12-03] Explicação da medição por NF
 
 - A explicação de que as notas fiscais medem o volume do escritório entrou abaixo da frase dos honorários em /contabilidade e abaixo dos cartões de planos na home.
