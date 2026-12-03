@@ -1,5 +1,9 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-03] Explicação da medição por NF
+
+- A explicação de que as notas fiscais medem o volume do escritório entrou abaixo da frase dos honorários em /contabilidade e abaixo dos cartões de planos na home.
+
 ## [2026-12-02] Moldura em todas as telas de /contabilidade
 
 - Cada tela do funil foi encaixada na moldura aprovada. O selo do certificado A1 permanece como está. O cadastro não mudou.

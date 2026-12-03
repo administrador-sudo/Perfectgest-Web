@@ -1825,6 +1825,8 @@ class _PlansTable extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(st.plansLead),
+          const SizedBox(height: 8),
+          Text(st.plansMeasure),
           const SizedBox(height: 12),
           Text(st.plansGroupMei, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
           const SizedBox(height: 8),

@@ -51,6 +51,7 @@ abstract class SiteContabilidadeFunilTexts {
   String get stepCBody;
   String get plansTitle;
   String get plansLead;
+  String get plansMeasure;
   String get plansGroupMei;
   String get plansGroupMe;
   String get playNote;
@@ -318,6 +319,10 @@ class _SiteContabilidadeFunilTextsPt extends SiteContabilidadeFunilTexts {
       'Honorários do escritório nesta tabela: boleto/CNPJ, combinados na contratação.';
 
   @override
+  String get plansMeasure =>
+      'As NFs emitidas são a medição do volume de trabalho do escritório. Os planos são definidos por esse marcador, para que, quando você tem pouco volume de serviço, pague menos. À medida que vai evoluindo, vai se enquadrando no que precisa. Podemos ajustar um plano personalizado para a sua empresa conforme vai escalando.';
+
+  @override
   String get plansGroupMei => 'Microempreendedor Individual (MEI) — sem acompanhamento do contador';
 
   @override
@@ -356,7 +361,7 @@ class _SiteContabilidadeFunilTextsPt extends SiteContabilidadeFunilTexts {
       'Parcela de R\$ 38,33/mês, renovada a cada 12 meses';
 
   @override
-  String get seloFidelizadoAvista => '35,8% OFF à vista anual';
+  String get seloFidelizadoAvista => '35,8% OFF anual';
 
   @override
   String get planMeiRenovacao => 'Renovação a cada 12 meses';
@@ -1159,6 +1164,10 @@ class _SiteContabilidadeFunilTextsEn extends SiteContabilidadeFunilTexts {
   @override
   String get plansLead =>
       'Office fees in this table: boleto/CNPJ, agreed when you hire.';
+
+  @override
+  String get plansMeasure =>
+      'Issued invoices measure the office workload. Plans follow that marker, so you pay less when the volume of work is small. As the company grows, it moves into the plan it needs. We can adjust a custom plan for your company as it scales.';
 
   @override
   String get plansGroupMei => 'Individual Microentrepreneur (MEI) — no accountant follow-up';
@@ -2001,6 +2010,10 @@ class _SiteContabilidadeFunilTextsEs extends SiteContabilidadeFunilTexts {
   @override
   String get plansLead =>
       'Honorarios del despacho en esta tabla: boleto/CNPJ, combinados al contratar.';
+
+  @override
+  String get plansMeasure =>
+      'Las facturas emitidas miden el volumen de trabajo del despacho. Los planes se definen por ese marcador, para que pagues menos cuando el volumen de servicio es bajo. A medida que la empresa evoluciona, se encuadra en lo que necesita. Podemos ajustar un plan personalizado para tu empresa conforme escala.';
 
   @override
   String get plansGroupMei => 'Microemprendedor Individual (MEI) — sin seguimiento del contador';

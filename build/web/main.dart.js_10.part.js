@@ -41,7 +41,7 @@ gft(){return"Tecnologias Flutter e stack principal da Perfect Gest Dev"},
 gVZ(){return"Stack Flutter e tecnologias da Perfect Gest Dev"},
 gVT(){return"Nossa estrat\xe9gia t\xe9cnica conecta arquitetura, dados, experi\xeancia de utiliza\xe7\xe3o e opera\xe7\xe3o cont\xednua. Cada componente abaixo foi pensado para funcionar em conjunto, reduzindo riscos e acelerando entregas com qualidade previs\xedvel."},
 gVU(){return"Fluxo integrado: base t\xe9cnica s\xf3lida -> dados confi\xe1veis -> experi\xeancia consistente -> opera\xe7\xe3o mensur\xe1vel. Assim, cada decis\xe3o refor\xe7a a pr\xf3xima etapa e mant\xe9m coer\xeancia entre discurso comercial e execu\xe7\xe3o de produto."},
-gXm(){return"Diferenciais do Portf\xf3lio"},
+gXn(){return"Diferenciais do Portf\xf3lio"},
 gT8(){return"Conceito aplicado:"},
 guH(){return A.aeV}}
 B.aVA.prototype={
@@ -49,7 +49,7 @@ gft(){return"Flutter technologies and Perfect Gest Dev core stack"},
 gVZ(){return"Flutter stack and Perfect Gest Dev technologies"},
 gVT(){return"Our technical strategy connects architecture, data, user experience and continuous operations. Each component below is designed to work together, reducing risk and accelerating predictable-quality delivery."},
 gVU(){return"Integrated flow: solid technical foundation -> reliable data -> consistent experience -> measurable operations. Each decision reinforces the next and keeps commercial narrative aligned with product execution."},
-gXm(){return"Portfolio differentiators"},
+gXn(){return"Portfolio differentiators"},
 gT8(){return"Applied concept:"},
 guH(){return A.afC}}
 B.aVB.prototype={
@@ -57,7 +57,7 @@ gft(){return"Tecnologias Flutter y stack principal de Perfect Gest Dev"},
 gVZ(){return"Stack Flutter y tecnologias de Perfect Gest Dev"},
 gVT(){return"Nuestra estrategia tecnica conecta arquitectura, datos, experiencia de uso y operacion continua. Cada componente debajo esta pensado para funcionar junto, reducir riesgos y acelerar entregas con calidad previsible."},
 gVU(){return"Flujo integrado: base tecnica solida -> datos fiables -> experiencia consistente -> operacion medible. Asi, cada decision refuerza la siguiente y mantiene coherencia entre discurso comercial y ejecucion de producto."},
-gXm(){return"Diferenciales del portafolio"},
+gXn(){return"Diferenciales del portafolio"},
 gT8(){return"Concepto aplicado:"},
 guH(){return A.afy}}
 B.re.prototype={
@@ -78,7 +78,7 @@ $.Z.ok$.push(new B.aW4(this))},
 l(){this.d.l()
 C.rW()
 this.aw()},
-aEg(){var w=this,v=C.O(["clean-arch",w.e,"seguranca",w.f,"escala",w.r,"full-stack",w.w],x.w,x.d).h(0,w.a.d),u=v==null?null:$.Z.ao$.x.h(0,v)
+aEh(){var w=this,v=C.O(["clean-arch",w.e,"seguranca",w.f,"escala",w.r,"full-stack",w.w],x.w,x.d).h(0,w.a.d),u=v==null?null:$.Z.ao$.x.h(0,v)
 if(u==null)return
 C.Io(u,0.24,D.jE,D.e7,D.vh)},
 B(d){var w,v,u,t,s,r,q,p,o,n,m,l=this,k=null,j=C.D(d).ax,i=C.aL(d,D.ai,x.x).w.a.a<400,h=i?16:24,g=C.bQ(d,D.b7,x.F)
@@ -97,7 +97,7 @@ n=C.b([],o)
 l.a.toString
 s=C.QD(n,s,k,r,D.v,p)
 r=w.gVZ()
-r=C.b([C.j(r,k,k,k,k,C.bo().$4$color$fontSize$fontWeight$height(q,i?22:26,D.V,1.2),k,k,k),D.ae,C.j(w.gVT(),k,k,k,k,C.bo().$3$color$fontSize$height(q.af(0.82),14,1.5),k,k,k),D.r,C.j(w.gVU(),k,k,k,k,C.bo().$3$color$fontSize$height(q.af(0.8),13.6,1.5),k,k,k),D.bS,C.j(w.gXm(),k,k,k,k,C.bo().$3$color$fontSize$fontWeight(q,18,D.V),k,k,k),D.ae],o)
+r=C.b([C.j(r,k,k,k,k,C.bo().$4$color$fontSize$fontWeight$height(q,i?22:26,D.V,1.2),k,k,k),D.ae,C.j(w.gVT(),k,k,k,k,C.bo().$3$color$fontSize$height(q.af(0.82),14,1.5),k,k,k),D.r,C.j(w.gVU(),k,k,k,k,C.bo().$3$color$fontSize$height(q.af(0.8),13.6,1.5),k,k,k),D.bS,C.j(w.gXn(),k,k,k,k,C.bo().$3$color$fontSize$fontWeight(q,18,D.V),k,k,k),D.ae],o)
 for(m=0;w.guH(),m<15;++m){i=C.b([],o)
 if(m===4)i.push(D.r)
 q=m<4?v[m]:k
@@ -118,10 +118,10 @@ D.c.O(s,C.b([D.r,C.j(r.e,q,q,q,q,C.bo().$4$color$fontSize$fontWeight$height(u.af
 return new C.a1(D.p5,C.cA(new C.a1(A.WK,C.af(s,D.G,D.j,D.l),q),new C.bc(o,q,v,w,q,q,D.H),D.ag),q)}}
 var z=a.updateTypes([])
 B.aW4.prototype={
-$1(d){return this.a.aEg()},
+$1(d){return this.a.aEh()},
 $S:2}
 B.aW3.prototype={
-$0(){return C.b9(this.a,!1).aR5(new B.aW2())},
+$0(){return C.b9(this.a,!1).aR6(new B.aW2())},
 $S:0}
 B.aW2.prototype={
 $1(d){return d.gxa()},
@@ -189,4 +189,4 @@ A.ath=new B.cl("Analytics and consent (GA4)","Measurement with Google Analytics 
 A.at7=new B.cl("Clean architecture and maintenance","We prioritize organized code, reusable components and separation of concerns to support continuous product evolution, fewer bugs and lower maintenance cost.","Practical example: a new subscription feature is added by reusing components and reducing QA effort.")
 A.asT=new B.cl("HTTP integrations and external services","We integrate external APIs and data services for real business flows, including back-end endpoints and observability services, ensuring operational reliability and metric-driven evolution.","Practical example: we monitor API latency and errors in production to act before customers are impacted.")
 A.afC=w([A.asX,A.asI,A.at3,A.at1,A.asK,A.asV,A.at6,A.asZ,A.asR,A.atd,A.ate,A.at4,A.ath,A.at7,A.asT],x.c)})()};
-(a=>{a["GtKVG0/0/CFSB4DzrE/FqyidAzQ="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["JRsH1ACVh97qvx2JuYT30qXK4uk="]=a.current})($__dart_deferred_initializers__);

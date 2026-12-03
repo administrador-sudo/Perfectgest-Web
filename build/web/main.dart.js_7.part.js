@@ -43,7 +43,7 @@ gft(){return"Pre-cadastro Perfect Gest Dev"},
 gj6(){return"Pre-cadastro"},
 gVh(){return"Deixe seu contato"},
 gW4(){return"Informe nome e e-mail para receber novidades sobre Or\xe7amentos e Gest\xe3o e solu\xe7\xf5es Perfect Gest Dev."},
-gXw(){return"Parte deste pr\xe9-cadastro destina-se a convites para o nosso programa de pr\xe9-lan\xe7amento: acesso integral \xe0s vers\xf5es em desenvolvimento dos aplicativos, com oportunidade de testar funcionalidades em antecipa\xe7\xe3o e contribuir com feedback que orienta a evolu\xe7\xe3o do produto antes do lan\xe7amento p\xfablico."},
+gXx(){return"Parte deste pr\xe9-cadastro destina-se a convites para o nosso programa de pr\xe9-lan\xe7amento: acesso integral \xe0s vers\xf5es em desenvolvimento dos aplicativos, com oportunidade de testar funcionalidades em antecipa\xe7\xe3o e contribuir com feedback que orienta a evolu\xe7\xe3o do produto antes do lan\xe7amento p\xfablico."},
 gUA(){return"Nome"},
 gUz(){return"Seu nome completo"},
 gUy(){return"E-mail"},
@@ -82,7 +82,7 @@ gft(){return"Pre-registration Perfect Gest Dev"},
 gj6(){return"Pre-registration"},
 gVh(){return"Leave your contact details"},
 gW4(){return"Enter your name and email to receive updates about Or\xe7amentos e Gest\xe3o and Perfect Gest Dev solutions."},
-gXw(){return"Pre-registration also enables us to invite selected participants to our pre-launch program: full access to in-development app builds, early feature testing, and feedback that helps shape the product before public release."},
+gXx(){return"Pre-registration also enables us to invite selected participants to our pre-launch program: full access to in-development app builds, early feature testing, and feedback that helps shape the product before public release."},
 gUA(){return"Name"},
 gUz(){return"Your full name"},
 gUy(){return"Email"},
@@ -121,7 +121,7 @@ gft(){return"Pre-registro Perfect Gest Dev"},
 gj6(){return"Pre-registro"},
 gVh(){return"Deje su contacto"},
 gW4(){return"Indique nombre y correo para recibir novedades sobre Or\xe7amentos e Gest\xe3o y soluciones Perfect Gest Dev."},
-gXw(){return"Parte de este pre-registro sirve para invitar a participantes seleccionados al programa de prelanzamiento: acceso completo a las versiones en desarrollo de las aplicaciones, prueba anticipada de funcionalidades y retroalimentaci\xf3n que orienta la evoluci\xf3n del producto antes del lanzamiento p\xfablico."},
+gXx(){return"Parte de este pre-registro sirve para invitar a participantes seleccionados al programa de prelanzamiento: acceso completo a las versiones en desarrollo de las aplicaciones, prueba anticipada de funcionalidades y retroalimentaci\xf3n que orienta la evoluci\xf3n del producto antes del lanzamiento p\xfablico."},
 gUA(){return"Nombre"},
 gUz(){return"Su nombre completo"},
 gUy(){return"Correo electr\xf3nico"},
@@ -182,8 +182,8 @@ w.m$=v
 w.K$=0
 A.rW()
 x.aw()},
-Ge(d){return this.aFZ(d)},
-aFZ(d){var x=0,w=A.x(y.f),v,u=this,t,s,r,q
+Ge(d){return this.aG_(d)},
+aG_(d){var x=0,w=A.x(y.f),v,u=this,t,s,r,q
 var $async$Ge=A.t(function(e,f){if(e===1)return A.u(f,w)
 for(;;)switch(x){case 0:if(u.y){x=1
 break}u.D(new B.aST(u))
@@ -207,23 +207,23 @@ case 1:return A.v(v,w)}})
 return A.w($async$Ge,w)},
 B(d){var x=this,w=null,v=A.D(d).ax,u=A.aL(d,C.ai,y.h).w.a.a<400?16:24,t=B.bot(d),s=t.gft(),r=A.is(d),q=t.gj6()
 q=E.b0j(d,w,x.a.c,q)
-return A.av(w,w,w,A.fN(q,r,new A.kw(A.eu(A.cx(new A.cj(D.Ql,x.z?x.app(d,t,v):x.ap5(d,t,v),w),w,w),w,new A.W(u,16,u,28),C.a7),w),w,w,w,w),!1,w,w,!1,w,!1,w,w,w,w,w,w,w,w,s,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,C.q,w)},
-app(d,e,f){var x=null
+return A.av(w,w,w,A.fN(q,r,new A.kw(A.eu(A.cx(new A.cj(D.Ql,x.z?x.apq(d,t,v):x.ap6(d,t,v),w),w,w),w,new A.W(u,16,u,28),C.a7),w),w,w,w,w),!1,w,w,!1,w,!1,w,w,w,w,w,w,w,w,s,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,C.q,w)},
+apq(d,e,f){var x=null
 return new A.oF(A.af(A.b([A.ci(C.ww,f.b,x,48),C.aE,A.t9(d,e.gre(),x,20),C.L,A.j(e.grd(),x,x,x,x,A.k_(d,15,1.5),x,x,x),C.jZ,A.d5(A.j(e.gSs(),x,x,x,x,x,x,x,x),new B.aSS(d),x)],y.e),C.R,C.j,C.l),18,C.j0,x)},
-ap5(d,e,f){var x,w,v,u,t,s,r,q,p=this,o=null,n=e.gVh()
+ap6(d,e,f){var x,w,v,u,t,s,r,q,p=this,o=null,n=e.gVh()
 n=A.t9(d,n,o,A.aL(d,C.ai,y.h).w.a.a<400?18:22)
 x=A.j(e.gW4(),o,o,o,o,A.k_(d,15,1.5),o,o,o)
-w=A.j(e.gXw(),o,o,o,o,A.k_(d,13.5,1.5).aKB(f.k3.af(0.82),1.5),o,o,o)
+w=A.j(e.gXx(),o,o,o,o,A.k_(d,13.5,1.5).aKC(f.k3.af(0.82),1.5),o,o,o)
 v=e.gUA()
-v=p.a2L(p.e,e.gUz(),C.rJ,v,new B.aSN(e))
+v=p.a2M(p.e,e.gUz(),C.rJ,v,new B.aSN(e))
 u=e.gUy()
-u=p.a2L(p.f,e.gUx(),C.fP,u,new B.aSO(e))
+u=p.a2M(p.f,e.gUx(),C.fP,u,new B.aSO(e))
 t=e.gUw()
-t=p.asK(p.r,e.gUv(),C.k4,t,4,!1)
+t=p.asL(p.r,e.gUv(),C.k4,t,4,!1)
 s=A.qy(A.bx(A.dw(o,C.ao,!1,o,!0,C.t,o,A.dI(),p.w,o,o,o,o,o,2,D.a_a,C.O,!0,o,!0,o,!1,o,C.ay,o,o,o,o,o,o,o,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.aD,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.a4,o,C.aF,o,o,o,o),0,o),0)
 r=p.x
 q=y.e
-r=A.b([v,C.bs,u,C.bs,t,s,C.aE,A.bw(A.b([A.ahT(o,!1,o,o,o,!1,o,o,p.y?o:new B.aSP(p),o,o,o,o,o,!1,r),A.c3(new A.a1(C.p7,A.e3(C.b_,A.b([A.j(e.gpW(),o,o,o,o,A.k_(d,13,1.5),o,o,o),A.es(!1,o,!0,A.j(e.gpV(),o,o,o,o,A.k_(d,13,1.5).aKQ(f.b,C.cW,C.P),o,o,o),o,!0,o,o,o,o,o,o,o,o,o,o,new B.aSQ(d),o,o,o,o,o,o,o),A.j(e.gpX(),o,o,o,o,A.k_(d,13,1.5),o,o,o)],q),C.bn,0,0),o),1)],q),C.G,o,C.j,C.l,0)],q)
+r=A.b([v,C.bs,u,C.bs,t,s,C.aE,A.bw(A.b([A.ahT(o,!1,o,o,o,!1,o,o,p.y?o:new B.aSP(p),o,o,o,o,o,!1,r),A.c3(new A.a1(C.p7,A.e3(C.b_,A.b([A.j(e.gpW(),o,o,o,o,A.k_(d,13,1.5),o,o,o),A.es(!1,o,!0,A.j(e.gpV(),o,o,o,o,A.k_(d,13,1.5).aKR(f.b,C.cW,C.P),o,o,o),o,!0,o,o,o,o,o,o,o,o,o,o,new B.aSQ(d),o,o,o,o,o,o,o),A.j(e.gpX(),o,o,o,o,A.k_(d,13,1.5),o,o,o)],q),C.bn,0,0),o),1)],q),C.G,o,C.j,C.l,0)],q)
 v=p.Q
 if(v!=null)C.c.O(r,A.b([C.L,A.j(e.hO(v),o,o,o,o,A.bo().$3$color$fontSize$fontWeight(f.fy,13,C.P),o,o,o)],q))
 r.push(C.c_)
@@ -232,10 +232,10 @@ u=v?o:new B.aSR(p,e)
 t=v?A.bx(A.b6k(f.c,2),18,18):D.Zn
 r.push(A.am4(t,A.j(v?e.grb():e.gra(),o,o,o,o,o,o,o,o),u,o))
 return A.F5(o,A.af(A.b([n,C.r,x,C.L,w,C.c_,new A.oF(A.af(r,C.R,C.j,C.l),18,C.j0,o)],q),C.R,C.j,C.l),p.d)},
-a2M(d,e,f,g,h,i,j){var x=null,w=this.y,v=i?j:x
+a2N(d,e,f,g,h,i,j){var x=null,w=this.y,v=i?j:x
 return A.oS(!1,d,A.fp(x,C.eh,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,e,x,x,x,x,x,!0,x,x,g,!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,x,x),!w,x,x,f,x,h,x,x,x,v)},
-a2L(d,e,f,g,h){return this.a2M(d,e,f,g,1,!0,h)},
-asK(d,e,f,g,h,i){return this.a2M(d,e,f,g,h,i,null)}}
+a2M(d,e,f,g,h){return this.a2N(d,e,f,g,1,!0,h)},
+asL(d,e,f,g,h,i){return this.a2N(d,e,f,g,h,i,null)}}
 var z=a.updateTypes([])
 B.aST.prototype={
 $0(){var x=this.a
@@ -263,7 +263,7 @@ B.aSS.prototype={
 $0(){var x,w=this.a
 if(A.b9(w,!1).Ax())A.b9(w,!1).dF()
 else{x=y.a
-A.b9(w,!1).Xy("/",x,x)}},
+A.b9(w,!1).Xz("/",x,x)}},
 $S:0}
 B.aSN.prototype={
 $1(d){if(C.b.R(d==null?"":d).length<2)return this.a.hO("name_invalid")
@@ -300,4 +300,4 @@ D.SQ=new B.aVv()
 D.SR=new B.aVw()
 D.Zn=new A.cc(C.wy,18,null,null,null)
 D.a_a=new A.lg(null,null,null,"Website",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)})()};
-(a=>{a["6i7LQPQRbjDnLMWQ9L/SuJ361kY="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["dY3MYMI+MvZRp+Al64jMCN1zsFY="]=a.current})($__dart_deferred_initializers__);
