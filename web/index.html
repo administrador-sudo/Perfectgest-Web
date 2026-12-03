@@ -123,7 +123,12 @@
     #pp-static-landing .steps { grid-template-columns: repeat(3, 1fr); }
     #pp-static-landing .plans { grid-template-columns: repeat(3, 1fr); }
     #pp-static-landing .num { width: 28px; height: 28px; border-radius: 50%; background: var(--num-bg); color: var(--green); display: grid; place-items: center; font-weight: 800; margin-bottom: 8px; }
-    #pp-static-landing .plan strong { display: block; font-size: 26.5px; margin: 8px 0; color: var(--ink); }
+    #pp-static-landing .plan-topo { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+    #pp-static-landing .oferta { margin-left: auto; text-align: right; max-width: 220px; }
+    #pp-static-landing .oferta s { display: block; color: var(--muted); font-size: 13px; }
+    #pp-static-landing .plan .oferta strong { display: block; font-size: 22px; margin: 2px 0; color: var(--ink); }
+    #pp-static-landing .oferta p { margin: 0; font-size: 12px; line-height: 1.3; }
+    #pp-static-landing .off { display: inline-block; margin-top: 6px; background: #1B8A4A; color: #fff; border-radius: 999px; padding: 4px 10px; font-weight: 800; font-size: 12px; }
     #pp-static-landing .plan.star { border-color: var(--green); box-shadow: 0 0 0 1px var(--green), 0 0 28px rgba(61,220,151,.18); }
     #pp-static-landing .app-head { display: flex; gap: 10px; align-items: center; }
     #pp-static-landing .app-head img { width: 48px; height: 48px; border-radius: 12px; object-fit: cover; background: #fff; }
@@ -343,12 +348,75 @@
         <p class="lead">Os planos dependem do volume de operações. Esse volume pode ser a quantidade de notas, os funcionários na folha e os registros de operações. O detalhe de cada faixa está na página de honorários. Ao clicar, você segue para a página de contratação dos serviços do escritório.</p>
         <p><a class="btn btn-green" href="/contabilidade">Contratar os serviços do escritório</a></p>
         <div class="plans">
-          <article class="plan"><p class="kicker">MEI</p><h3>Básico</h3><strong>12 × R$ 40,00</strong><p>Renovação todo mês</p><p>Autocontabilidade no aplicativo, com livro caixa e contas a pagar e a receber.</p></article>
-          <article class="plan"><p class="kicker">MEI</p><h3>Fidelizado</h3><strong>12 × R$ 38,33</strong><p>Renovação a cada 12 meses</p><p>Autocontabilidade no aplicativo, com livro caixa e contas a pagar e a receber.</p></article>
-          <article class="plan star"><p class="kicker">ME</p><h3>Essencial</h3><strong>R$ 180,00/mês</strong><p>Acompanhamento do contador, com livros assinados.</p><a class="btn btn-green" href="/contabilidade">Ver honorários</a></article>
-          <article class="plan"><p class="kicker">ME</p><h3>Standard</h3><strong>R$ 280,00/mês</strong><p>Para a empresa em crescimento, com o contador no fechamento.</p></article>
-          <article class="plan"><p class="kicker">ME</p><h3>Avançado</h3><strong>R$ 380,00/mês</strong><p>Para a empresa com mais movimento, com o contador no fechamento.</p></article>
-          <article class="plan"><p class="kicker">Extras</p><h3>Quando precisar</h3><p>Serviços que podem ser contratados à medida que a empresa necessita.</p><p>Folha R$ 99,99/mês. IR R$ 49,99/ano. Certificado A1 R$ 119,99/ano. Emissão de NFs extra fora do plano contratado: R$ 4,99 cada NFS-e de serviço.</p></article>
+          <article class="plan">
+            <div class="plan-topo">
+              <div><p class="kicker">MEI</p><h3>Básico</h3></div>
+              <div class="oferta">
+                <s>R$ 59,70</s>
+                <strong>R$ 40,00/mês</strong>
+                <p>de R$ 59,70 por R$ 40,00</p>
+                <span class="off">33% OFF</span>
+              </div>
+            </div>
+            <p>Renovação todo mês</p>
+            <p>Autocontabilidade no aplicativo, com livro caixa e contas a pagar e a receber.</p>
+          </article>
+          <article class="plan">
+            <div class="plan-topo">
+              <div><p class="kicker">MEI</p><h3>Fidelizado</h3></div>
+              <div class="oferta">
+                <strong>R$ 38,33/mês</strong>
+                <p>Renovação a cada 12 meses</p>
+                <p>(de R$ 59,70 por R$ 38,33 pela contratação do plano anual "Fidelidade")</p>
+                <span class="off">35,8% OFF anual</span>
+              </div>
+            </div>
+            <p>Autocontabilidade no aplicativo, com livro caixa e contas a pagar e a receber.</p>
+          </article>
+          <article class="plan star">
+            <div class="plan-topo">
+              <div><p class="kicker">ME</p><h3>Essencial</h3></div>
+              <div class="oferta">
+                <s>R$ 268,66</s>
+                <strong>R$ 180,00/mês</strong>
+                <p>de R$ 268,66 por R$ 180,00</p>
+                <span class="off">33% OFF</span>
+              </div>
+            </div>
+            <p>Acompanhamento do contador, com livros assinados.</p>
+            <a class="btn btn-green" href="/contabilidade">Ver honorários</a>
+          </article>
+          <article class="plan">
+            <div class="plan-topo">
+              <div><p class="kicker">ME</p><h3>Standard</h3></div>
+              <div class="oferta">
+                <s>R$ 417,91</s>
+                <strong>R$ 280,00/mês</strong>
+                <p>de R$ 417,91 por R$ 280,00</p>
+                <span class="off">33% OFF</span>
+              </div>
+            </div>
+            <p>Para a empresa em crescimento, com o contador no fechamento.</p>
+          </article>
+          <article class="plan">
+            <div class="plan-topo">
+              <div><p class="kicker">ME</p><h3>Avançado</h3></div>
+              <div class="oferta">
+                <s>R$ 567,16</s>
+                <strong>R$ 380,00/mês</strong>
+                <p>de R$ 567,16 por R$ 380,00</p>
+                <span class="off">33% OFF</span>
+              </div>
+            </div>
+            <p>Para a empresa com mais movimento, com o contador no fechamento.</p>
+          </article>
+          <article class="plan">
+            <p class="kicker">Extras</p>
+            <h3>Quando precisar</h3>
+            <p>Serviços que podem ser contratados à medida que a empresa necessita.</p>
+            <p>Folha R$ 99,99/mês. IR R$ 49,99/ano. Emissão de NFs extra fora do plano contratado: R$ 4,99 cada NFS-e de serviço.</p>
+            <p>Certificado A1 R$ 119,99/ano <span class="off">44% OFF</span></p>
+          </article>
         </div>
         <p class="lead">As NFs emitidas são a medição do volume de trabalho do escritório. Os planos são definidos por esse marcador, para que, quando você tem pouco volume de serviço, pague menos. À medida que vai evoluindo, vai se enquadrando no que precisa. Podemos ajustar um plano personalizado para a sua empresa conforme vai escalando.</p>
       </section>

@@ -1,5 +1,9 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-03] Preço riscado e selo na home
+
+- Os cartões de planos da home passaram a mostrar o preço de tabela riscado, a linha de/por e a etiqueta de desconto. O MEI fidelizado ficou com 35,8% OFF anual, sem preço anual riscado. O A1 ficou com 44% OFF. Os valores cobrados não mudaram.
+
 ## [2026-12-03] Banner da virada de 2027
 
 - A home e /contabilidade ganharam uma faixa abaixo do menu: os preços com desconto valem até 31 de dezembro de 2026 e voltam ao preço de tabela em 1º de janeiro de 2027. Os valores cobrados não mudaram.
