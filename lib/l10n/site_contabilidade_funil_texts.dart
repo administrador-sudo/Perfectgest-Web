@@ -361,14 +361,14 @@ class _SiteContabilidadeFunilTextsPt extends SiteContabilidadeFunilTexts {
       'Parcela de R\$ 38,33/mês, renovada a cada 12 meses';
 
   @override
-  String get seloFidelizadoAvista => '35,8% OFF anual';
+  String get seloFidelizadoAvista => '30,3% OFF anual';
 
   @override
   String get planMeiRenovacao => 'Renovação a cada 12 meses';
 
   @override
   String get planMeiDePorFidelidade =>
-      '(de R\$ 59,70 por R\$ 38,33 pela contratação do plano anual "Fidelidade")';
+      '(de R\$ 54,99 por R\$ 38,33 pela contratação do plano anual "Fidelidade")';
 
   @override
   String get fraseManterValor =>
@@ -1208,14 +1208,14 @@ class _SiteContabilidadeFunilTextsEn extends SiteContabilidadeFunilTexts {
       'Installment of R\$ 38.33/month, renewed every 12 months';
 
   @override
-  String get seloFidelizadoAvista => '35.8% OFF annual cash';
+  String get seloFidelizadoAvista => '30.3% OFF annual cash';
 
   @override
   String get planMeiRenovacao => 'Renewal every 12 months';
 
   @override
   String get planMeiDePorFidelidade =>
-      '(from R\$ 59.70 to R\$ 38.33 by taking the annual "Loyalty" plan)';
+      '(from R\$ 54.99 to R\$ 38.33 by taking the annual "Loyalty" plan)';
 
   @override
   String get fraseManterValor =>
@@ -2054,14 +2054,14 @@ class _SiteContabilidadeFunilTextsEs extends SiteContabilidadeFunilTexts {
       'Cuota de R\$ 38,33/mes, renovada cada 12 meses';
 
   @override
-  String get seloFidelizadoAvista => '35,8% OFF al contado anual';
+  String get seloFidelizadoAvista => '30,3% OFF al contado anual';
 
   @override
   String get planMeiRenovacao => 'Renovación cada 12 meses';
 
   @override
   String get planMeiDePorFidelidade =>
-      '(de R\$ 59,70 por R\$ 38,33 por la contratación del plan anual "Fidelidad")';
+      '(de R\$ 54,99 por R\$ 38,33 por la contratación del plan anual "Fidelidad")';
 
   @override
   String get fraseManterValor =>

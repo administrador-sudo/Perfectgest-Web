@@ -1,5 +1,14 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-03] Home antiga em Flutter fora do ar
+
+- `/?flutter=1` deixa de abrir a home antiga. O endereço `/` continua na página estática.
+- Saiu de `main.dart` o código dessa home e das telas que só ela abria. Orçamento, Barber, `/contabilidade`, o certificado A1 e as políticas permanecem.
+
+## [2026-12-03] Tabela do MEI fidelizado
+
+- O preço de tabela do MEI fidelizado passou a R$ 54,99, riscado. Sobre o valor cobrado de R$ 38,33, o desconto exibido ficou em 30,3%. O valor cobrado não mudou.
+
 ## [2026-12-03] Preço riscado e selo na home
 
 - Os cartões de planos da home passaram a mostrar o preço de tabela riscado, a linha de/por e a etiqueta de desconto. O MEI fidelizado ficou com 35,8% OFF anual, sem preço anual riscado. O A1 ficou com 44% OFF. Os valores cobrados não mudaram.

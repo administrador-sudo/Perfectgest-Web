@@ -1974,15 +1974,14 @@ class _PlansTable extends StatelessWidget {
                   Column(
                     crossAxisAlignment: CrossAxisAlignment.end,
                     children: [
-                      if (!_tierIsFidelizado(t.id))
-                        Text(
-                          brl(_precoRiscadoFaixa(t)),
-                          style: const TextStyle(
-                            fontSize: 13,
-                            color: BrandPalette.silverDark,
-                            decoration: TextDecoration.lineThrough,
-                          ),
+                      Text(
+                        brl(_tierIsFidelizado(t.id) ? 54.99 : _precoRiscadoFaixa(t)),
+                        style: const TextStyle(
+                          fontSize: 13,
+                          color: BrandPalette.silverDark,
+                          decoration: TextDecoration.lineThrough,
                         ),
+                      ),
                       Text(
                         _precoFaixa(t, st, brl),
                         textAlign: TextAlign.end,

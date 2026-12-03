@@ -189,8 +189,7 @@
     (function () {
       var path = (window.location.pathname || '/').toLowerCase();
       if (path.length > 1 && path.endsWith('/')) path = path.slice(0, -1);
-      var flutterSite = /(?:^|[?&])flutter=1(?:&|$)/.test(window.location.search || '');
-      var isHome = (path === '' || path === '/' || path === '/index.html') && !flutterSite;
+      var isHome = path === '' || path === '/' || path === '/index.html';
       window.__ppHomeLanding = isHome;
       if (!isHome) document.documentElement.classList.add('pp-app-route');
       var standaloneLegalPaths = [
@@ -365,10 +364,11 @@
             <div class="plan-topo">
               <div><p class="kicker">MEI</p><h3>Fidelizado</h3></div>
               <div class="oferta">
+                <s>R$ 54,99</s>
                 <strong>R$ 38,33/mês</strong>
                 <p>Renovação a cada 12 meses</p>
-                <p>(de R$ 59,70 por R$ 38,33 pela contratação do plano anual "Fidelidade")</p>
-                <span class="off">35,8% OFF anual</span>
+                <p>(de R$ 54,99 por R$ 38,33 pela contratação do plano anual "Fidelidade")</p>
+                <span class="off">30,3% OFF anual</span>
               </div>
             </div>
             <p>Autocontabilidade no aplicativo, com livro caixa e contas a pagar e a receber.</p>
