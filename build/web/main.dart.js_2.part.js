@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B={
-b9E(){A.kD()
+b9F(){A.kD()
 A.eo("description","Politica de privacidade, dados pessoais, cookies e termos de uso do site Perfect Gest Dev \u2014 software house Flutter e Java.")
 A.eo("keywords","Perfect Gest Dev, politica de privacidade, cookies, termos de uso, RGPD, dados pessoais, etica e compliance")
 A.eo("robots","index, follow")
@@ -12,4 +12,4 @@ b.G.document.title="Privacidade e termos | Perfect Gest Dev"}}
 A=c[0]
 B=a.updateHolder(c[9],B)
 var z=a.updateTypes([])};
-(a=>{a["VwVR7y0flCbFHf/9eymeOiOD2tA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["p32bB1DJlY6YP79+zquZSzanyF4="]=a.current})($__dart_deferred_initializers__);

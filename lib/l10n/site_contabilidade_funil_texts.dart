@@ -337,7 +337,7 @@ class _SiteContabilidadeFunilTextsPt extends SiteContabilidadeFunilTexts {
 
   @override
   String get extrasBody =>
-      'NF extra R\$ 4,99 · Para volume grande de notas fiscais no mesmo CNPJ, o escritório pode estudar um pacote com valor fechado. · CLT extra R\$ 39,99/mês · Folha R\$ 99,99/mês · IR R\$ 49,99/ano · A1 R\$ 119,99/ano · Abertura de ME, SLU, LTDA, EI no Simples Nacional R\$ 490,00 · MEI para ME R\$ 350,00 · Viabilidade (Avaliação de Abertura / alteração) R\$ 100,00.';
+      'NF extra R\$ 4,99 · Para volume grande de notas fiscais no mesmo CNPJ, o escritório pode estudar um pacote com valor fechado. · Folha por funcionário: R\$ 60,00 no dia 10 do primeiro mês, R\$ 39,99 nos seguintes e R\$ 60,00 na rescisão · IR R\$ 49,99/ano · A1 R\$ 119,99/ano · Abertura de ME, SLU, LTDA, EI no Simples Nacional R\$ 490,00 · MEI para ME R\$ 350,00 · Viabilidade (Avaliação de Abertura / alteração) R\$ 100,00.';
 
   @override
   String get organsNote =>
@@ -662,7 +662,7 @@ class _SiteContabilidadeFunilTextsPt extends SiteContabilidadeFunilTexts {
   String get faixaLabel => 'Faixa';
 
   @override
-  String get extraFolha => 'Contador faz a folha (R\$ 99,99/mês)';
+  String get extraFolha => 'Folha por funcionário: R\$ 60,00 no 1º dia 10, R\$ 39,99 nos seguintes, R\$ 60,00 na rescisão';
 
   @override
   String get extraIr => 'Imposto de renda (R\$ 49,99/ano)';
@@ -2030,7 +2030,7 @@ class _SiteContabilidadeFunilTextsEs extends SiteContabilidadeFunilTexts {
 
   @override
   String get extrasBody =>
-      'NF extra R\$ 4,99 · Para un volumen grande de facturas en el mismo CNPJ, el despacho puede estudiar un paquete con valor cerrado. · CLT extra R\$ 39,99/mes · Nómina R\$ 99,99/mes · IR R\$ 49,99/año · A1 R\$ 119,99/año · Apertura de empresa R\$ 490,00 · MEI a ME R\$ 350,00 · Viabilidad (evaluación de apertura / alteración) R\$ 100,00.';
+      'NF extra R\$ 4,99 · Para un volumen grande de facturas en el mismo CNPJ, el despacho puede estudiar un paquete con valor cerrado. · Nómina por empleado: R\$ 60,00 el día 10 del primer mes, R\$ 39,99 los siguientes y R\$ 60,00 en la rescisión · IR R\$ 49,99/año · A1 R\$ 119,99/año · Apertura de empresa R\$ 490,00 · MEI a ME R\$ 350,00 · Viabilidad (evaluación de apertura / alteración) R\$ 100,00.';
 
   @override
   String get organsNote =>
@@ -2356,7 +2356,7 @@ class _SiteContabilidadeFunilTextsEs extends SiteContabilidadeFunilTexts {
   String get faixaLabel => 'Franja';
 
   @override
-  String get extraFolha => 'El contador hace la nómina (R\$ 99,99/mes)';
+  String get extraFolha => 'Nómina por empleado: R\$ 60,00 el día 10 inicial, R\$ 39,99 los siguientes, R\$ 60,00 en la rescisión';
 
   @override
   String get extraIr => 'Impuesto sobre la renta (R\$ 49,99/año)';

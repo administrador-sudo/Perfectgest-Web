@@ -428,7 +428,7 @@
             <p class="kicker">Extras</p>
             <h3>Quando precisar</h3>
             <p>Serviços que podem ser contratados à medida que a empresa necessita.</p>
-            <p>Folha R$ 99,99/mês. IR R$ 49,99/ano. Emissão de NFs extra fora do plano contratado: R$ 4,99 cada NFS-e de serviço.</p>
+            <p>Folha, por funcionário: R$ 60,00 no dia 10 do primeiro mês, R$ 39,99 nos seguintes e R$ 60,00 na rescisão. IR R$ 49,99/ano. Emissão de NFs extra fora do plano contratado: R$ 4,99 cada NFS-e de serviço.</p>
             <p>Certificado A1 R$ 119,99/ano <span class="off">44% OFF</span></p>
           </article>
         </div>
@@ -445,7 +445,7 @@
           <label>WhatsApp<input name="whatsapp" required inputmode="tel" autocomplete="tel" placeholder="54 99973-0205"></label>
           <label>Cidade<input name="cidade" required autocomplete="address-level2" placeholder="Caxias do Sul ou Serra Gaúcha"></label>
           <label class="consent"><input name="consent" type="checkbox" required> Autorizo o escritório a entrar em contato com estes dados.</label>
-          <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input class="hp" name="hp_empresa" tabindex="-1" autocomplete="new-password" aria-hidden="true">
           <p class="form-msg" id="contato-msg" role="status"></p>
           <div class="actions">
             <button class="btn btn-green" type="submit" name="intencao" value="proposta">Quero uma proposta</button>
@@ -534,7 +534,7 @@
         var whats = String(form.whatsapp.value || '').trim();
         var cidade = String(form.cidade.value || '').trim();
         var consent = form.consent.checked;
-        var website = String(form.website.value || '');
+        var website = String((form.hp_empresa && form.hp_empresa.value) || '');
         var pedido = (ev.submitter && ev.submitter.value === 'visita') ? 'Agendar visita' : 'Quero uma proposta';
         if (nome.length < 2) { msgEl.textContent = 'Informe o nome.'; return; }
         if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { msgEl.textContent = 'Informe um e-mail válido.'; return; }
@@ -564,37 +564,34 @@
         }).then(function (result) {
           var data = result.data || {};
           var ok = result.status >= 200 && result.status < 300 && data.ok === true && !data.skipped;
+          var frase;
           if (ok && data.officeSent) {
-            msgEl.textContent = 'Contato enviado ao escritório. Abrindo o WhatsApp.';
+            frase = 'Contato enviado ao escritório. O próximo passo é o WhatsApp.';
           } else if (ok) {
-            msgEl.textContent = 'Contato registrado. Abrindo o WhatsApp.';
+            frase = 'Contato registrado no escritório. O próximo passo é o WhatsApp.';
           } else {
-            msgEl.textContent = 'Pedido aberto no WhatsApp; o envio ao servidor falhou. Pode falar por lá.';
+            frase = 'O escritório não recebeu este formulário. O próximo passo é o WhatsApp.';
           }
           var texto = 'Olá! Sou ' + nome + ', de ' + cidade + '. WhatsApp ' + whats + '. Pedido: ' + pedido + '. Vim pela home da PerfectGest.';
           var url = 'https://wa.me/5554999730205?text=' + encodeURIComponent(texto);
-          var opened = window.open(url, '_blank', 'noopener');
-          if (!opened) {
-            var link = document.createElement('a');
-            link.href = url;
-            link.target = '_blank';
-            link.rel = 'noopener';
-            link.textContent = ' Abrir WhatsApp';
-            msgEl.appendChild(link);
-          }
+          msgEl.textContent = frase + ' ';
+          var link = document.createElement('a');
+          link.href = url;
+          link.target = '_blank';
+          link.rel = 'noopener';
+          link.textContent = 'Abrir WhatsApp';
+          msgEl.appendChild(link);
         }).catch(function () {
-          msgEl.textContent = 'Pedido aberto no WhatsApp; o envio ao servidor falhou. Pode falar por lá.';
+          var frase = 'O escritório não recebeu este formulário. O próximo passo é o WhatsApp.';
           var texto = 'Olá! Sou ' + nome + ', de ' + cidade + '. WhatsApp ' + whats + '. Pedido: ' + pedido + '. Vim pela home da PerfectGest.';
           var url = 'https://wa.me/5554999730205?text=' + encodeURIComponent(texto);
-          var opened = window.open(url, '_blank', 'noopener');
-          if (!opened) {
-            var link = document.createElement('a');
-            link.href = url;
-            link.target = '_blank';
-            link.rel = 'noopener';
-            link.textContent = ' Abrir WhatsApp';
-            msgEl.appendChild(link);
-          }
+          msgEl.textContent = frase + ' ';
+          var link = document.createElement('a');
+          link.href = url;
+          link.target = '_blank';
+          link.rel = 'noopener';
+          link.textContent = 'Abrir WhatsApp';
+          msgEl.appendChild(link);
         }).then(function () {
           for (var i = 0; i < buttons.length; i++) buttons[i].disabled = false;
         });

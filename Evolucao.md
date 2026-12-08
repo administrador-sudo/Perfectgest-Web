@@ -1,5 +1,12 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-08] Formulário da home e WhatsApp da contabilidade
+
+- A home deixa de dizer que o WhatsApp abriu quando o envio falha. O contato gravado avisa o escritório; se o servidor não gravar, a mensagem diz isso e oferece o link real para o 54 99973-0205.
+- O campo escondido do formulário deixou de se chamar website, para o navegador não disparar o honeypot.
+- /contabilidade usa o mesmo WhatsApp. Se o cadastro na nuvem falhar, o botão Falar no WhatsApp leva o resumo do pedido.
+- A folha na home e na /contabilidade deixou o add-on de R$ 99,99. Passa a R$ 60,00 no primeiro dia 10, R$ 39,99 nos seguintes e R$ 60,00 na rescisão, por funcionário, fora do boleto do plano.
+
 ## [2026-12-08] Primeiro celular da página de ferramentas
 
 - O celular da esquerda em `/ferramentas` deixou de mostrar o CRC Admin e passou a mostrar a tela de Orçamentos e Gestão.

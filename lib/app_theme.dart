@@ -4,7 +4,7 @@ import 'package:google_fonts/google_fonts.dart';
 import 'brand_palette.dart';
 import 'company_legal.dart';
 
-const String kWhatsAppDigits = '5551989045442';
+const String kWhatsAppDigits = '5554999730205';
 
 /// Alias histórico — contacto único alinhado a suporte e verificação empresarial.
 const String kEmailSac = kCompanyContactEmail;

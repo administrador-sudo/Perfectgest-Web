@@ -171,7 +171,7 @@ const List<({String id, double monthly, bool highlight})> kFunilTiers =
 const double kFunilMeiAnual = 456.99;
 const double kFunilMeiFidelizadoMes = 38.33;
 const double kFunilMeiFidelizadoPct = 35.8;
-const double kFunilFolhaMensal = 99.99;
+
 const double kFunilIrAno = 49.99;
 const double kFunilA1De = 215.00;
 const double kFunilA1Ano = 119.99;
@@ -265,6 +265,7 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
   bool _pixHonorariosInformado = false;
   FunilComprovanteArquivo? _comp;
   String? _errorCode;
+  String? _waFalha;
 
   @override
   void initState() {
@@ -322,9 +323,8 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
   }
 
   double get _boletoMensal {
-    final folha = _folha ? kFunilFolhaMensal : 0.0;
-    if (_meiFidelizado) return folha;
-    return _faixaMensal + folha;
+    if (_meiFidelizado) return 0;
+    return _faixaMensal;
   }
 
   double get _extrasPrimeiroBoleto =>
@@ -338,17 +338,12 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
   }
 
   String _itens12(SiteContabilidadeFunilTexts st) {
-    if (_meiFidelizado) {
-      return _folha ? st.itemFolha : '';
-    }
-    final parts = <String>[st.itemHonorarios];
-    if (_folha) parts.add(st.itemFolha);
-    return parts.join(' + ');
+    if (_meiFidelizado) return '';
+    return st.itemHonorarios;
   }
 
   String _itensPrimeiro(SiteContabilidadeFunilTexts st) {
     final parts = <String>[st.itemHonorarios];
-    if (_folha) parts.add(st.itemFolha);
     if (_incluiA1NoHonorarios) parts.add(st.itemA1);
     if (_ir) parts.add(st.itemIr);
     return parts.join(' + ');
@@ -402,8 +397,7 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
         descricao: st.planName(_faixaId!),
         valor: _meiFidelizado ? kFunilMeiAnual : _faixaMensal,
       ),
-      if (_folha)
-        FunilPixLinha(descricao: st.extraFolha, valor: kFunilFolhaMensal),
+
       if (_ir) FunilPixLinha(descricao: st.extraIr, valor: kFunilIrAno),
       if (_incluiA1NoHonorarios)
         FunilPixLinha(descricao: st.extraA1, valor: kFunilA1Ano),
@@ -437,8 +431,8 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
         : (_crc == 'com' ? 'ME com contador' : 'ME sem contador');
     final line =
         '[CONTABILIDADE] ${_tipo ?? '-'}; $acomp; $faixa; honorários ${_meiFidelizado ? '${_brl(kFunilMeiFidelizadoMes)}/mês' : '${_brl(_faixaMensal)}/mês'}; '
-        'Folha ${_folha ? 'S ${_brl(kFunilFolhaMensal)}' : 'N'}; '
-        '${_meiFidelizado && !_folha ? '12x N; ' : '12x S ${_brl(_boletoMensal)}/mês (${_itens12(st)}); '}'
+        'Folha ${_folha ? 'S por funcionário: 60 no 1º dia 10, 39,99 nos seguintes, 60 na rescisão' : 'N'}; '
+        '${_meiFidelizado ? '12x N; ' : '12x S ${_brl(_boletoMensal)}/mês (${_itens12(st)}); '}'
         '1ª NF e boleto ${_brl(_primeiroBoleto)} (${_itensPrimeiro(st)}); '
         'A1 ${_a1 || _a1PagoAvulso ? 'S ${_a1PagoAvulso ? 'PIX avulso' : 'renovação 12 meses'}' : 'N'}; '
         'IR ${_ir ? 'S cobrado no mês do IR do próximo ano' : 'N'}; '
@@ -471,19 +465,18 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
         '${st.faixaLabel}: ${_faixaId == null ? '-' : st.planName(_faixaId!)}',
       if (!_servicoAvulso)
         '${st.proposalHonorariosLabel}: ${_meiFidelizado ? '${_brl(kFunilMeiFidelizadoMes)}/${st.perMonth}' : '${_brl(_faixaMensal)}/${st.perMonth}'}',
-      if (!_servicoAvulso && _folha)
-        '${st.extraFolha}: ${_brl(kFunilFolhaMensal)}/${st.perMonth}',
+      if (!_servicoAvulso && _folha) st.extraFolha,
       if (!_servicoAvulso && _ir) '${st.extraIr}: ${_brl(kFunilIrAno)}',
       if (!_servicoAvulso && _incluiA1NoHonorarios)
         '${st.extraA1}: ${_brl(kFunilA1Ano)}',
       if (!_servicoAvulso && _a1PagoAvulso)
         'A1 já no PIX do certificado (nao soma no plano)',
       if (!_servicoAvulso) st.officeTotalLabel,
-      if (!_servicoAvulso && _meiFidelizado && !_folha)
+      if (!_servicoAvulso && _meiFidelizado)
         st.proposalMeiAvista(_brl(kFunilMeiAnual)),
-      if (!_servicoAvulso && (!_meiFidelizado || _folha))
+      if (!_servicoAvulso && !_meiFidelizado)
         st.officeTotalHint(_itens12(st), _brl(mensal)),
-      if (!_servicoAvulso && (!_meiFidelizado || _folha))
+      if (!_servicoAvulso && !_meiFidelizado)
         st.proposalParcelarHint(_brl(mensal)),
       if (!_servicoAvulso)
         st.proposalFirstNfBoleto(_itensPrimeiro(st), _brl(primeiro)),
@@ -719,7 +712,10 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                                   : '${_brl(_faixaMensal)}/${st.perMonth}'),
                         ),
                         if (!_servicoAvulso && _folha)
-                          _resumoLinha(st.extraFolha, '${_brl(kFunilFolhaMensal)}/${st.perMonth}'),
+                          Padding(
+                            padding: const EdgeInsets.only(bottom: 6),
+                            child: Text(st.extraFolha, style: const TextStyle(fontSize: 13, height: 1.35)),
+                          ),
                         if (!_servicoAvulso && _ir)
                           _resumoLinha(st.extraIr, _brl(kFunilIrAno)),
                         if (!_servicoAvulso && _incluiA1NoHonorarios)
@@ -729,13 +725,13 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                         if (!_servicoAvulso) ...[
                         const SizedBox(height: 8),
                         Text(st.officeTotalLabel, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14)),
-                        if (_meiFidelizado && !_folha) ...[
+                        if (_meiFidelizado) ...[
                           Text(
                             st.proposalMeiAvista(_brl(kFunilMeiAnual)),
                             style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600, height: 1.35),
                           ),
                         ],
-                        if (!_meiFidelizado || _folha) ...[
+                        if (!_meiFidelizado) ...[
                           Text(
                             st.officeTotalHint(_itens12(st), _brl(mensal)),
                             style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600, height: 1.35),
@@ -819,10 +815,17 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
   Future<void> _submit(SiteContabilidadeFunilTexts st) async {
     if (_submitting) return;
     if (!widget.perfil.enviaCadastroNuvem) {
-      setState(() => _errorCode = 'cadastro_escritorio_pendente');
+      setState(() {
+        _errorCode = 'cadastro_escritorio_pendente';
+        _waFalha =
+            'Pedido de contabilidade. Nome ${_nomeCtrl.text.trim()}. WhatsApp ${_digits(_whatsAppCtrl.text)}.';
+      });
       return;
     }
-    setState(() => _submitting = true);
+    setState(() {
+      _submitting = true;
+      _waFalha = null;
+    });
     final comentario = _comentarioLinha();
     final ficha = _fichaProposta(st);
     final locale = Localizations.localeOf(context).toLanguageTag();
@@ -896,8 +899,10 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
           _submitting = false;
           if (result.ok) {
             _success = true;
+            _waFalha = null;
           } else {
             _errorCode = result.errorMessage ?? 'server_error';
+            _waFalha = comentario;
           }
         });
       }
@@ -1364,6 +1369,13 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                 st.errorForCode(_errorCode!),
                 style: const TextStyle(color: Color(0xFFB3261E), fontWeight: FontWeight.w600),
               ),
+              if (_waFalha != null) ...[
+                const SizedBox(height: 4),
+                TextButton(
+                  onPressed: () => _openWhatsApp(_waFalha),
+                  child: const Text('Falar no WhatsApp'),
+                ),
+              ],
             ],
             const SizedBox(height: 12),
             OutlinedButton.icon(
