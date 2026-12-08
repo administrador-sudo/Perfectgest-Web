@@ -1,5 +1,10 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-08] Página de outros aplicativos
+
+- As seções de ferramentas da empresa e da rotina pessoal saíram da home e foram para `/ferramentas`.
+- O menu da home ganhou o link Outros Aplicativos. O topo dessa página repete o menu e o leque de três celulares, com CRC Admin, a agenda da barbearia e a Rodada de Negócio B2B.
+
 ## [2026-12-03] Home antiga em Flutter fora do ar
 
 - `/?flutter=1` deixa de abrir a home antiga. O endereço `/` continua na página estática.

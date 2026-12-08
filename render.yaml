@@ -157,6 +157,9 @@ services:
       - type: rewrite
         source: /politica-exclusao-dados-perfectgest-i
         destination: /politica-exclusao-dados-perfectgest-i.html
+      - type: rewrite
+        source: /ferramentas
+        destination: /index.html
 
   - type: web
     name: perfectgest-leads-api

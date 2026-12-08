@@ -100,6 +100,8 @@
     #pp-static-landing .btn-line { background: transparent; color: var(--ink); border-color: #3C4A44; }
     #pp-static-landing .wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
     #pp-static-landing .hero { display: grid; grid-template-columns: 1.05fr .95fr; gap: 28px; align-items: center; padding: 56px 0 24px; }
+    html.pp-ferramentas #pagina-home { display: none; }
+    html:not(.pp-ferramentas) #pagina-ferramentas { display: none; }
     #pp-static-landing .pill { display: inline-block; border: 1px solid #245C45; color: var(--green); border-radius: 999px; padding: 4px 10px; font-size: 11.3px; font-weight: 700; }
     #pp-static-landing h1 { font-size: 41.5px; line-height: 1.08; margin: 14px 0; letter-spacing: -.4px; }
     #pp-static-landing h2 { font-size: 30.1px; margin: 0 0 8px; }
@@ -176,7 +178,8 @@
     @media (max-width: 900px) {
       #pp-static-landing .hero, #pp-static-landing .cards, #pp-static-landing .panels, #pp-static-landing .steps, #pp-static-landing .plans, #pp-static-landing .apps { grid-template-columns: 1fr; }
       #pp-static-landing h1 { font-size: 32.1px; }
-      #pp-static-landing .nav-links { display: none; }
+      #pp-static-landing .nav-links { display: flex; }
+      #pp-static-landing .nav-links a:not([href="/ferramentas"]) { display: none; }
       #pp-static-landing .phones img, #pp-static-landing .phones img:nth-child(2) { width: 34%; }
       #pp-static-landing .phones img:nth-child(1) { transform: rotate(-5deg); margin-right: -14%; }
       #pp-static-landing .phones img:nth-child(2) { width: 38%; margin: 0 0 8px; }
@@ -189,9 +192,14 @@
     (function () {
       var path = (window.location.pathname || '/').toLowerCase();
       if (path.length > 1 && path.endsWith('/')) path = path.slice(0, -1);
-      var isHome = path === '' || path === '/' || path === '/index.html';
-      window.__ppHomeLanding = isHome;
-      if (!isHome) document.documentElement.classList.add('pp-app-route');
+      var isFerramentas = path === '/ferramentas' || path === '/ferramentas.html';
+      var isHome = (path === '' || path === '/' || path === '/index.html') && !isFerramentas;
+      window.__ppHomeLanding = isHome || isFerramentas;
+      if (isFerramentas) {
+        document.documentElement.classList.add('pp-ferramentas');
+        document.title = 'Outros Aplicativos | PerfectGest Dev';
+      }
+      if (!window.__ppHomeLanding) document.documentElement.classList.add('pp-app-route');
       var standaloneLegalPaths = [
         '/politica-privacidade-clinica-iii',
         '/termos-clinica-iii',
@@ -224,15 +232,16 @@
 <body>
   <div id="pp-static-landing">
     <header class="nav">
-      <a class="brand" href="#topo"><picture><source media="(prefers-color-scheme: light)" srcset="brasao-lema-claro.jpg"><img src="brasao-lema.jpg" alt="Brasão PerfectGest"></picture><span class="marca">Perfect<span>Gest</span></span></a>
+      <a class="brand" href="/"><picture><source media="(prefers-color-scheme: light)" srcset="brasao-lema-claro.jpg"><img src="brasao-lema.jpg" alt="Brasão PerfectGest"></picture><span class="marca">Perfect<span>Gest</span></span></a>
       <nav class="nav-links" aria-label="Seções">
-        <a href="#recursos">Recursos</a>
-        <a href="#planos">Planos</a>
-        <a href="#contato">Contato</a>
+        <a href="/#recursos">Recursos</a>
+        <a href="/#planos">Planos</a>
+        <a href="/ferramentas">Outros Aplicativos</a>
+        <a href="/#contato">Contato</a>
       </nav>
       <div class="nav-actions">
         <a class="btn btn-line" data-wa href="https://wa.me/5554999730205">Falar no WhatsApp</a>
-        <a class="btn btn-green" href="#contato">Agendar conversa</a>
+        <a class="btn btn-green" href="/#contato">Agendar conversa</a>
       </div>
     </header>
     <aside class="virada" role="note">
@@ -243,7 +252,7 @@
       </div>
     </aside>
 
-    <main class="wrap" id="topo">
+    <main class="wrap" id="pagina-home">
       <section class="hero">
         <div>
           <span class="pill">Atendimento presencial em Caxias do Sul/RS e região</span>
@@ -421,7 +430,40 @@
         <p class="lead">As NFs emitidas são a medição do volume de trabalho do escritório. Os planos são definidos por esse marcador, para que, quando você tem pouco volume de serviço, pague menos. À medida que vai evoluindo, vai se enquadrando no que precisa. Podemos ajustar um plano personalizado para a sua empresa conforme vai escalando.</p>
       </section>
 
-      <section>
+      <section id="contato">
+        <p class="kicker">Contato</p>
+        <h2>Estamos quase lá</h2>
+        <p class="lead">Deixe seu contato. Em seguida falamos pelo WhatsApp para uma proposta ou uma visita em Caxias do Sul e na Serra Gaúcha.</p>
+        <form class="form" id="contato-form" action="/">
+          <label>Nome<input name="nome" required autocomplete="name" placeholder="Seu nome"></label>
+          <label>E-mail<input name="email" type="email" required autocomplete="email" placeholder="voce@email.com"></label>
+          <label>WhatsApp<input name="whatsapp" required inputmode="tel" autocomplete="tel" placeholder="54 99973-0205"></label>
+          <label>Cidade<input name="cidade" required autocomplete="address-level2" placeholder="Caxias do Sul ou Serra Gaúcha"></label>
+          <label class="consent"><input name="consent" type="checkbox" required> Autorizo o escritório a entrar em contato com estes dados.</label>
+          <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="form-msg" id="contato-msg" role="status"></p>
+          <div class="actions">
+            <button class="btn btn-green" type="submit" name="intencao" value="proposta">Quero uma proposta</button>
+            <button class="btn btn-line" type="submit" name="intencao" value="visita">Agendar visita</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <main class="wrap" id="pagina-ferramentas">
+      <section class="hero">
+        <div>
+          <span class="pill">PerfectGest Dev</span>
+          <h1>Ferramentas para o dia a dia.</h1>
+          <p class="lead">A <span class="marca">Perfect<span>Gest</span></span> Dev faz aplicativos sob medida para a empresa e para a rotina pessoal. Os exemplos abaixo mostram o tipo de solução que pode ser encomendada.</p>
+        </div>
+        <div class="phones">
+          <img src="hero-crc.png" alt="CRC Admin no celular">
+          <img src="hero-agenda.png" alt="Agenda da barbearia no celular">
+          <img src="hero-b2b.png" alt="Rodada de Negócio B2B no celular">
+        </div>
+      </section>
+      <section id="ferramentas-empresa">
         <p class="kicker">PerfectGest Dev</p>
         <h2>Ferramentas para o dia a dia da empresa</h2>
         <p class="lead">A PerfectGest Dev projeta e desenvolve software sob medida para a operação do empresário. Os aplicativos abaixo são exemplos do que podemos construir: cada um resolve uma rotina do negócio e pode ser encomendado de acordo com a forma de trabalhar da empresa.</p>
@@ -444,11 +486,10 @@
           <article class="mini">
             <div class="app-head"><img src="brasao-perfectgestdev.png" alt="Brasão da PerfectGest Dev"><div><h3>Aplicativo personalizado</h3></div></div>
             <p>A <span class="marca">Perfect<span>Gest</span></span> tem um setor de desenvolvimento que pode fazer o seu aplicativo personalizado. Entre em contato e solicite informações.</p>
-            <a class="btn btn-green" href="#contato">Entrar em contato</a>
+            <a class="btn btn-green" href="/#contato">Entrar em contato</a>
           </article>
         </div>
       </section>
-
       <section>
         <p class="kicker">PerfectGest Dev</p>
         <h2>Ferramentas para o dia a dia pessoal</h2>
@@ -462,28 +503,9 @@
           <article class="mini">
             <div class="app-head"><img src="brasao-perfectgestdev.png" alt="Brasão da PerfectGest Dev"><div><h3>Aplicativo personalizado</h3></div></div>
             <p>A <span class="marca">Perfect<span>Gest</span></span> tem um setor de desenvolvimento que pode fazer o seu aplicativo personalizado. Entre em contato e solicite informações.</p>
-            <a class="btn btn-green" href="#contato">Entrar em contato</a>
+            <a class="btn btn-green" href="/#contato">Entrar em contato</a>
           </article>
         </div>
-      </section>
-
-      <section id="contato">
-        <p class="kicker">Contato</p>
-        <h2>Estamos quase lá</h2>
-        <p class="lead">Deixe seu contato. Em seguida falamos pelo WhatsApp para uma proposta ou uma visita em Caxias do Sul e na Serra Gaúcha.</p>
-        <form class="form" id="contato-form" action="/">
-          <label>Nome<input name="nome" required autocomplete="name" placeholder="Seu nome"></label>
-          <label>E-mail<input name="email" type="email" required autocomplete="email" placeholder="voce@email.com"></label>
-          <label>WhatsApp<input name="whatsapp" required inputmode="tel" autocomplete="tel" placeholder="54 99973-0205"></label>
-          <label>Cidade<input name="cidade" required autocomplete="address-level2" placeholder="Caxias do Sul ou Serra Gaúcha"></label>
-          <label class="consent"><input name="consent" type="checkbox" required> Autorizo o escritório a entrar em contato com estes dados.</label>
-          <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <p class="form-msg" id="contato-msg" role="status"></p>
-          <div class="actions">
-            <button class="btn btn-green" type="submit" name="intencao" value="proposta">Quero uma proposta</button>
-            <button class="btn btn-line" type="submit" name="intencao" value="visita">Agendar visita</button>
-          </div>
-        </form>
       </section>
     </main>
 
