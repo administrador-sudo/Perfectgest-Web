@@ -1,5 +1,9 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-08] Primeiro celular da página de ferramentas
+
+- O celular da esquerda em `/ferramentas` deixou de mostrar o CRC Admin e passou a mostrar a tela de Orçamentos e Gestão.
+
 ## [2026-12-08] Página de outros aplicativos
 
 - As seções de ferramentas da empresa e da rotina pessoal saíram da home e foram para `/ferramentas`.
