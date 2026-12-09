@@ -1,3 +1,9 @@
+## [2026-12-09] Card CNPJ Técnico no site
+
+- Primeiro card em Nossos planos de atendimento e painel na parte financeira.
+- /contabilidade: card em primeiro, pedido sem mensalidade de honorário.
+- Composição: Play R$ 19,99/mês, total R$ 19,99, ou R$ 239,88 à vista.
+
 # Evolucao — Web_perfectgest
 
 ## [2026-12-09] Composição dos planos na home

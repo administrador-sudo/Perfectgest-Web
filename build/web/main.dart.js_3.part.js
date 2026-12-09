@@ -1,23 +1,23 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var B,D,A={QJ:function QJ(d){this.a=d},
-b6r(d){switch(B.kb(d).gd4()){case"en":return C.S7
-case"es":return C.S8
-case"pt":default:return C.S9}},
+b6t(d){switch(B.kb(d).gd4()){case"en":return C.S8
+case"es":return C.S9
+case"pt":default:return C.Sa}},
 ayg:function ayg(){},
-aSR:function aSR(){},
-aSP:function aSP(){},
-aSQ:function aSQ(){}},C
+aSS:function aSS(){},
+aSQ:function aSQ(){},
+aSR:function aSR(){}},C
 B=c[0]
 D=c[2]
 A=a.updateHolder(c[8],A)
 C=c[15]
 A.QJ.prototype={
-F(d){var x,w=null,v=B.N(d),u=A.b6r(d)
+F(d){var x,w=null,v=B.N(d),u=A.b6t(d)
 v=v.ax.k3
 x=B.cY().$3$color$fontSize$height(v.aY(0.72),11.5,1.4)
-return B.ay(B.b([B.k("PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA",w,w,w,w,B.cY().$4$color$fontSize$fontWeight$height(v.aY(0.85),12,D.G,1.3),w,w,w),D.bC,B.k(u.gSQ()+" 66.889.409/0001-19",w,w,w,w,x,w,w,w),D.r8,B.k(u.gSR()+" +55 51 989045442",w,w,w,w,x,w,w,w),D.r8,B.k("Caxias do Sul \u2014 RS \u2014 Brasil",w,w,w,w,x,w,w,w)],y.a),D.R,D.k,D.n)}}
+return B.ay(B.b([B.k("PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA",w,w,w,w,B.cY().$4$color$fontSize$fontWeight$height(v.aY(0.85),12,D.G,1.3),w,w,w),D.bC,B.k(u.gSR()+" 66.889.409/0001-19",w,w,w,w,x,w,w,w),D.r8,B.k(u.gSS()+" +55 51 989045442",w,w,w,w,x,w,w,w),D.r8,B.k("Caxias do Sul \u2014 RS \u2014 Brasil",w,w,w,w,x,w,w,w)],y.a),D.R,D.k,D.n)}}
 A.ayg.prototype={}
-A.aSR.prototype={
+A.aSS.prototype={
 ghi(){return"Etica e compliance Perfect Gest Dev"},
 gj3(){return"\xc9tica e Compliance"},
 gj4(){return"Perfect Gest Dev"},
@@ -31,9 +31,9 @@ gqJ(){return"3. Produtos digitais, assinaturas e cancelamento"},
 gqI(){return"Para produtos digitais e assinaturas, reembolso e cancelamento dependem do canal de aquisi\xe7\xe3o; cada canal tem fluxos e prazos pr\xf3prios. Independentemente do canal, pode contactar-nos: analisamos pedidos de forma imparcial e orientamos a melhor resolu\xe7\xe3o, incluindo falhas t\xe9cnicas comprovadas."},
 gqL(){return"4. Como solicitar (passo a passo)"},
 gqK(){return"1) Informe onde adquiriu o produto, data e comprovante.\n2) Descreva o motivo (arrependimento, cobran\xe7a indevida, defeito t\xe9cnico, etc.).\n3) Envie para o nosso e-mail de suporte.\nResponderemos com orienta\xe7\xf5es claras e, quando aplic\xe1vel, com o procedimento adequado ao seu caso."},
-gSQ(){return"CNPJ:"},
-gSR(){return"Contato com Empresa:"}}
-A.aSP.prototype={
+gSR(){return"CNPJ:"},
+gSS(){return"Contato com Empresa:"}}
+A.aSQ.prototype={
 ghi(){return"Ethics and compliance Perfect Gest Dev"},
 gj3(){return"Ethics & Compliance"},
 gj4(){return"Perfect Gest Dev"},
@@ -47,9 +47,9 @@ gqJ(){return"3. Digital products, subscriptions, and cancellation"},
 gqI(){return"For digital products and subscriptions, refunds and cancellation depend on the purchase channel; each channel has its own flows and timelines. Regardless of channel, you may contact us: we review requests impartially and guide the best resolution, including confirmed technical issues."},
 gqL(){return"4. How to request (step by step)"},
 gqK(){return"1) State where you purchased the product, date, and proof.\n2) Describe the reason (withdrawal, incorrect charge, technical defect, etc.).\n3) Send it to our support email.\nWe will reply with clear guidance and, when applicable, the right procedure for your case."},
-gSQ(){return"CNPJ:"},
-gSR(){return"Company contact:"}}
-A.aSQ.prototype={
+gSR(){return"CNPJ:"},
+gSS(){return"Company contact:"}}
+A.aSR.prototype={
 ghi(){return"Etica y cumplimiento Perfect Gest Dev"},
 gj3(){return"\xc9tica y cumplimiento"},
 gj4(){return"Perfect Gest Dev"},
@@ -63,16 +63,16 @@ gqJ(){return"3. Productos digitales, suscripciones y cancelaci\xf3n"},
 gqI(){return"Para productos digitales y suscripciones, reembolso y cancelaci\xf3n dependen del canal de adquisici\xf3n; cada canal tiene flujos y plazos propios. Independientemente del canal, puede contactarnos: revisamos solicitudes de forma imparcial y orientamos la mejor resoluci\xf3n, incluidas fallas t\xe9cnicas comprobadas."},
 gqL(){return"4. C\xf3mo solicitar (paso a paso)"},
 gqK(){return"1) Indique d\xf3nde adquiri\xf3 el producto, fecha y comprobante.\n2) Describa el motivo (desistimiento, cobro indebido, defecto t\xe9cnico, etc.).\n3) Env\xedelo a nuestro correo de soporte.\nResponderemos con orientaciones claras y, cuando aplique, con el procedimiento adecuado a su caso."},
-gSQ(){return"CNPJ:"},
-gSR(){return"Contacto con la empresa:"}}
+gSR(){return"CNPJ:"},
+gSS(){return"Contacto con la empresa:"}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(A.QJ,B.a_)
 x(A.ayg,B.P)
-w(A.ayg,[A.aSR,A.aSP,A.aSQ])})()
+w(A.ayg,[A.aSS,A.aSQ,A.aSR])})()
 B.wf(b.typeUniverse,JSON.parse('{"QJ":{"a_":[],"e":[]}}'))
-var y={a:B.ac("A<e>")};(function constants(){C.S7=new A.aSP()
-C.S8=new A.aSQ()
+var y={a:B.ac("A<e>")};(function constants(){C.S8=new A.aSQ()
 C.S9=new A.aSR()
+C.Sa=new A.aSS()
 C.uD=new A.QJ(null)
 C.MY=new B.ce(null,60,null,null)})()};
-(a=>{a["UXkJiK+j7iffRbQYmpg/obkWGIg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["czGtG1LQqK88nrKRMkWIB1MgajQ="]=a.current})($__dart_deferred_initializers__);

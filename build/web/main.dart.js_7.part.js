@@ -1,31 +1,31 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,E,F,G,B={
-ble(d){switch(A.kb(d).gd4()){case"en":return D.S1
-case"es":return D.S2
-case"pt":default:return D.S3}},
+blg(d){switch(A.kb(d).gd4()){case"en":return D.S2
+case"es":return D.S3
+case"pt":default:return D.S4}},
 aye:function aye(){},
-aSL:function aSL(){},
-aSJ:function aSJ(){},
+aSM:function aSM(){},
 aSK:function aSK(){},
-bjY(d){return new B.qq(d,null)},
-qq:function qq(d,e){this.c=d
+aSL:function aSL(){},
+bk_(d){return new B.qr(d,null)},
+qr:function qr(d,e){this.c=d
 this.a=e},
 a8h:function a8h(){this.c=this.a=null},
-aQ6:function aQ6(d){this.a=d},
-aQ7:function aQ7(d,e,f,g,h){var _=this
+aQ7:function aQ7(d){this.a=d},
+aQ8:function aQ8(d,e,f,g,h){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g
 _.e=h},
-aQ4:function aQ4(d,e){this.a=d
-this.b=e},
 aQ5:function aQ5(d,e){this.a=d
+this.b=e},
+aQ6:function aQ6(d,e){this.a=d
 this.b=e},
 mX:function mX(d,e,f){this.c=d
 this.d=e
 this.a=f},
-bsp(){var x,w=b.G
+bsr(){var x,w=b.G
 w.window.localStorage.setItem("pp_cookie_consent","granted")
 try{w.ppLoadAnalyticsIfConsented()}catch(x){}}},D,H
 A=c[0]
@@ -37,7 +37,7 @@ B=a.updateHolder(c[4],B)
 D=c[17]
 H=c[12]
 B.aye.prototype={}
-B.aSL.prototype={
+B.aSM.prototype={
 ghi(){return"Politica de privacidade, dados, cookies e termos Perfect Gest Dev"},
 gj3(){return"Privacidade e termos"},
 gj4(){return"Perfect Gest Dev"},
@@ -57,12 +57,12 @@ gKH(){return"6. Os seus direitos"},
 KG(d){return"No Brasil, aplica-se a Lei Geral de Prote\xe7\xe3o de Dados (LGPD, Lei 13.709/2018). Na Uni\xe3o Europeia, aplica-se o RGPD. Dependendo da lei aplic\xe1vel, poder\xe1 solicitar acesso, retifica\xe7\xe3o, apagamento, limita\xe7\xe3o, portabilidade ou oposi\xe7\xe3o ao tratamento dos seus dados pessoais, incluindo dados de pr\xe9-cadastro. Para exercer direitos ou quest\xf5es de privacidade, escreva para "+d+"."},
 gKJ(){return"7. Termos de uso do site"},
 gKI(){return"O conte\xfado deste site (textos, identidade visual e materiais) destina-se a informa\xe7\xe3o sobre Perfect Gest Dev e os seus produtos. A reprodu\xe7\xe3o n\xe3o autorizada para fins comerciais pode ser proibida. Os links externos s\xe3o fornecidos por conveni\xeancia; n\xe3o controlamos sites de terceiros. O uso do site \xe9 por sua conta e risco, na medida permitida pela lei."},
-gRD(){return"Gerenciar cookies de medi\xe7\xe3o"},
-gRC(){return"Se aceitar, gravamos a sua escolha no navegador e, na pr\xf3xima carga da p\xe1gina, a medi\xe7\xe3o poder\xe1 operar apenas conforme o consentimento dado. Pode recusar ou revogar apagando os dados do site nas defini\xe7\xf5es do browser ou usando o bot\xe3o \xabRecusar\xbb abaixo."},
+gRE(){return"Gerenciar cookies de medi\xe7\xe3o"},
+gRD(){return"Se aceitar, gravamos a sua escolha no navegador e, na pr\xf3xima carga da p\xe1gina, a medi\xe7\xe3o poder\xe1 operar apenas conforme o consentimento dado. Pode recusar ou revogar apagando os dados do site nas defini\xe7\xf5es do browser ou usando o bot\xe3o \xabRecusar\xbb abaixo."},
 gL1(){return"Prefer\xeancia gravada. Recarregue a p\xe1gina uma vez para aplicar a medi\xe7\xe3o."},
-gQF(){return"Aceitar medi\xe7\xe3o"},
-gQE(){return"Aceitar cookies de medi\xe7\xe3o"}}
-B.aSJ.prototype={
+gQG(){return"Aceitar medi\xe7\xe3o"},
+gQF(){return"Aceitar cookies de medi\xe7\xe3o"}}
+B.aSK.prototype={
 ghi(){return"Perfect Gest Dev privacy policy, data, cookies and terms"},
 gj3(){return"Privacy and terms"},
 gj4(){return"Perfect Gest Dev"},
@@ -82,12 +82,12 @@ gKH(){return"6. Your rights"},
 KG(d){return"In Brazil, the General Data Protection Law (LGPD, Law 13,709/2018) applies. In the European Union, the GDPR applies. Depending on applicable law, you may request access, rectification, erasure, restriction, portability or objection to processing of your personal data, including pre-registration data. To exercise rights or ask privacy questions, write to "+d+"."},
 gKJ(){return"7. Website terms of use"},
 gKI(){return"The content of this site (text, visual identity and materials) is for information about Perfect Gest Dev and its products. Unauthorized reproduction for commercial purposes may be prohibited. External links are provided for convenience; we do not control third-party sites. You use the site at your own risk, to the extent permitted by law."},
-gRD(){return"Manage measurement cookies"},
-gRC(){return"If you accept, we store your choice in the browser and, on the next page load, measurement may run only according to your consent. You can decline or revoke by clearing site data in your browser settings or using \xabDecline\xbb below."},
+gRE(){return"Manage measurement cookies"},
+gRD(){return"If you accept, we store your choice in the browser and, on the next page load, measurement may run only according to your consent. You can decline or revoke by clearing site data in your browser settings or using \xabDecline\xbb below."},
 gL1(){return"Preference saved. Reload the page once to apply measurement."},
-gQF(){return"Accept measurement"},
-gQE(){return"Accept measurement cookies"}}
-B.aSK.prototype={
+gQG(){return"Accept measurement"},
+gQF(){return"Accept measurement cookies"}}
+B.aSL.prototype={
 ghi(){return"Politica de privacidad, datos, cookies y terminos Perfect Gest Dev"},
 gj3(){return"Privacidad y terminos"},
 gj4(){return"Perfect Gest Dev"},
@@ -107,25 +107,25 @@ gKH(){return"6. Sus derechos"},
 KG(d){return"En Brasil, se aplica la Ley General de Proteccion de Datos (LGPD, Ley 13.709/2018). En la Union Europea, se aplica el RGPD. Segun la ley aplicable, puede solicitar acceso, rectificacion, supresion, limitacion, portabilidad u oposicion al tratamiento de sus datos personales, incluidos datos de pre-registro. Para ejercer derechos o consultas de privacidad, escriba a "+d+"."},
 gKJ(){return"7. Terminos de uso del sitio"},
 gKI(){return"El contenido de este sitio (textos, identidad visual y materiales) tiene fines informativos sobre Perfect Gest Dev y sus productos. La reproduccion no autorizada con fines comerciales puede estar prohibida. Los enlaces externos se ofrecen por conveniencia; no controlamos sitios de terceros. El uso del sitio es bajo su propio riesgo, en la medida permitida por la ley."},
-gRD(){return"Gestionar cookies de medicion"},
-gRC(){return"Si acepta, guardamos su eleccion en el navegador y, en la proxima carga de la pagina, la medicion puede operar solo segun el consentimiento dado. Puede rechazar o revocar borrando los datos del sitio en la configuracion del navegador o usando \xabRechazar\xbb abajo."},
+gRE(){return"Gestionar cookies de medicion"},
+gRD(){return"Si acepta, guardamos su eleccion en el navegador y, en la proxima carga de la pagina, la medicion puede operar solo segun el consentimiento dado. Puede rechazar o revocar borrando los datos del sitio en la configuracion del navegador o usando \xabRechazar\xbb abajo."},
 gL1(){return"Preferencia guardada. Recargue la pagina una vez para aplicar la medicion."},
-gQF(){return"Aceptar medicion"},
-gQE(){return"Aceptar cookies de medicion"}}
-B.qq.prototype={
+gQG(){return"Aceptar medicion"},
+gQF(){return"Aceptar cookies de medicion"}}
+B.qr.prototype={
 ab(){return new B.a8h()}}
 B.a8h.prototype={
 aq(){this.aK()
-E.b9F()},
+E.b9H()},
 l(){A.OO()
 this.aB()},
-F(d){var x,w,v,u,t=null,s=A.N(d),r=A.aS(d,C.az,y.h).w.a.a,q=r<400?16:24,p=A.cl(d,C.em,y.p)
+F(d){var x,w,v,u,t=null,s=A.N(d),r=A.aS(d,C.az,y.h).w.a.a,q=r<400?16:24,p=A.cl(d,C.en,y.p)
 p.toString
-x=B.ble(d)
+x=B.blg(d)
 w=x.ghi()
 v=A.rQ(d)
 u=x.gj3()
-return A.aX(t,t,t,A.hZ(F.aY7(d,new B.aQ6(d),this.a.c,u),v,new A.on(A.k8(new B.aQ7(q,x,s.ax,r,p)),t),t,t,t),!1,t,t,!1,t,!1,t,t,t,t,t,t,t,t,w,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,C.r,t)}}
+return A.aX(t,t,t,A.hZ(F.aY9(d,new B.aQ7(d),this.a.c,u),v,new A.on(A.k8(new B.aQ8(q,x,s.ax,r,p)),t),t,t,t),!1,t,t,!1,t,!1,t,t,t,t,t,t,t,t,w,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,C.t,t)}}
 B.mX.prototype={
 F(d){var x,w,v,u,t=null,s=A.N(d).ax,r=A.aS(d,C.az,y.h).w.a.a,q=r<400?12:16,p=this.c,o=s.RG
 o=(o==null?s.k2:o).aY(0.5)
@@ -137,12 +137,12 @@ v=r<360
 u=v?15:16
 u=A.k(p,t,t,t,t,A.cY().$3$color$fontSize$fontWeight(s.b,u,C.G),t,t,t)
 v=v?13:14
-return new A.a9(H.v3,A.aX(t,t,t,A.cS(new A.a9(new A.X(q,16,q,18),A.ay(A.b([u,C.aB,A.k(this.d,t,t,t,t,A.cY().$3$color$fontSize$height(s.k3.aY(0.88),v,1.55),t,t,t)],y.e),C.R,C.k,C.n),t),new A.bt(o,t,w,x,t,t,C.K),C.am),!0,t,t,!1,t,!1,t,t,t,t,t,t,t,t,p,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,C.r,t),t)}}
+return new A.a9(H.v3,A.aX(t,t,t,A.cS(new A.a9(new A.X(q,16,q,18),A.ay(A.b([u,C.aB,A.k(this.d,t,t,t,t,A.cY().$3$color$fontSize$height(s.k3.aY(0.88),v,1.55),t,t,t)],y.e),C.R,C.k,C.n),t),new A.bt(o,t,w,x,t,t,C.K),C.am),!0,t,t,!1,t,!1,t,t,t,t,t,t,t,t,p,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,C.t,t),t)}}
 var z=a.updateTypes([])
-B.aQ6.prototype={
+B.aQ7.prototype={
 $0(){return A.bD(this.a,!1).e4()},
 $S:0}
-B.aQ7.prototype={
+B.aQ8.prototype={
 $2(b3,b4){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9=this,b0=null,b1="suporte@perfectgestdev.com",b2=b4.b
 b2=b2<1/0&&isFinite(b2)?b2:A.aS(b3,C.az,y.h).w.a.a
 x=C.e.dV(b2<720?b2:720,200,720)
@@ -180,36 +180,36 @@ if(a5==null){u=u.n
 if(u==null)u=n}else u=a5
 u=A.ej(u.aY(0.45),1)
 p=p?14:16
-a5=A.k(v.gRD(),b0,b0,b0,b0,A.cY().$3$color$fontSize$fontWeight(n,14,C.G),b0,b0,b0)
-a6=A.k(v.gRC(),b0,b0,b0,b0,A.cY().$3$color$fontSize$height(n.aY(0.8),12.5,1.45),b0,b0,b0)
+a5=A.k(v.gRE(),b0,b0,b0,b0,A.cY().$3$color$fontSize$fontWeight(n,14,C.G),b0,b0,b0)
+a6=A.k(v.gRD(),b0,b0,b0,b0,A.cY().$3$color$fontSize$height(n.aY(0.8),12.5,1.45),b0,b0,b0)
 a7=a9.e
 a8=y.e
-return A.fF(A.cF(new A.ci(new A.a1(0,x,0,1/0),A.ay(A.b([s,C.ax,o,C.aB,r,G.mT,new B.mX(m,l,b0),new B.mX(k,j,b0),new B.mX(i,h,b0),new B.mX(g,f,b0),new B.mX(e,d,b0),new B.mX(a0,a1,b0),new B.mX(a2,a3,b0),C.cb,A.cS(new A.a9(new A.X(p,p,p,p),A.ay(A.b([a5,C.t,a6,C.N,A.fn(C.bo,A.b([A.aZv(D.Y3,A.k(q<360?v.gQF():v.gQE(),b0,b0,b0,b0,b0,C.a9,b0,b0),new B.aQ4(b3,v),b0),A.yC(A.k(a7.gGX(),b0,b0,b0,b0,b0,b0,b0,b0),new B.aQ5(b3,a7),b0)],a8),C.bU,8,8)],a8),C.a1,C.k,C.n),b0),new A.bt(t,b0,u,a4,b0,b0,C.K),C.am),C.mU,A.k(a7.zP(A.aO(new A.bb(Date.now(),0,!1))),b0,b0,b0,b0,A.cY().$2$color$fontSize(n.aY(0.65),12),C.a9,b0,b0)],a8),C.R,C.k,C.n),b0),b0,b0),new A.X(w,16,w,28))},
-$S:159}
-B.aQ4.prototype={
+return A.fF(A.cF(new A.ci(new A.a1(0,x,0,1/0),A.ay(A.b([s,C.ax,o,C.aB,r,G.mT,new B.mX(m,l,b0),new B.mX(k,j,b0),new B.mX(i,h,b0),new B.mX(g,f,b0),new B.mX(e,d,b0),new B.mX(a0,a1,b0),new B.mX(a2,a3,b0),C.cb,A.cS(new A.a9(new A.X(p,p,p,p),A.ay(A.b([a5,C.r,a6,C.N,A.fn(C.bo,A.b([A.aZx(D.Y7,A.k(q<360?v.gQG():v.gQF(),b0,b0,b0,b0,b0,C.a9,b0,b0),new B.aQ5(b3,v),b0),A.yC(A.k(a7.gGX(),b0,b0,b0,b0,b0,b0,b0,b0),new B.aQ6(b3,a7),b0)],a8),C.bU,8,8)],a8),C.a1,C.k,C.n),b0),new A.bt(t,b0,u,a4,b0,b0,C.K),C.am),C.mU,A.k(a7.zP(A.aO(new A.bc(Date.now(),0,!1))),b0,b0,b0,b0,A.cY().$2$color$fontSize(n.aY(0.65),12),C.a9,b0,b0)],a8),C.R,C.k,C.n),b0),b0,b0),new A.X(w,16,w,28))},
+$S:158}
+B.aQ5.prototype={
 $0(){var x,w=null
-B.bsp()
+B.bsr()
 x=this.a
 if(x.e==null)return
-x.af(y.f).f.im(A.qU(w,w,w,w,C.mV,C.q,w,A.k(this.b.gL1(),w,w,w,w,w,w,w,w),w,C.ch,w,w,w,w,w,w,w,w,w,w))},
+x.af(y.f).f.im(A.qV(w,w,w,w,C.mV,C.q,w,A.k(this.b.gL1(),w,w,w,w,w,w,w,w),w,C.ch,w,w,w,w,w,w,w,w,w,w))},
 $S:0}
-B.aQ5.prototype={
+B.aQ6.prototype={
 $0(){var x,w=null
 b.G.window.localStorage.setItem("pp_cookie_consent","denied")
 x=this.a
 if(x.e==null)return
-x.af(y.f).f.im(A.qU(w,w,w,w,C.mV,C.q,w,A.k(this.b.gGX(),w,w,w,w,w,w,w,w),w,C.ch,w,w,w,w,w,w,w,w,w,w))},
+x.af(y.f).f.im(A.qV(w,w,w,w,C.mV,C.q,w,A.k(this.b.gGX(),w,w,w,w,w,w,w,w),w,C.ch,w,w,w,w,w,w,w,w,w,w))},
 $S:0};(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(B.aye,A.P)
-w(B.aye,[B.aSL,B.aSJ,B.aSK])
-x(B.qq,A.U)
+w(B.aye,[B.aSM,B.aSK,B.aSL])
+x(B.qr,A.U)
 x(B.a8h,A.W)
-w(A.lR,[B.aQ6,B.aQ4,B.aQ5])
-x(B.aQ7,A.th)
+w(A.lR,[B.aQ7,B.aQ5,B.aQ6])
+x(B.aQ8,A.th)
 x(B.mX,A.a_)})()
-A.wf(b.typeUniverse,JSON.parse('{"qq":{"U":[],"e":[]},"a8h":{"W":["qq"]},"mX":{"a_":[],"e":[]}}'))
-var y={p:A.ac("hP"),e:A.ac("A<e>"),h:A.ac("hz"),f:A.ac("Bq")};(function constants(){D.S1=new B.aSJ()
-D.S2=new B.aSK()
+A.wf(b.typeUniverse,JSON.parse('{"qr":{"U":[],"e":[]},"a8h":{"W":["qr"]},"mX":{"a_":[],"e":[]}}'))
+var y={p:A.ac("hQ"),e:A.ac("A<e>"),h:A.ac("hA"),f:A.ac("Bq")};(function constants(){D.S2=new B.aSK()
 D.S3=new B.aSL()
-D.Y3=new A.cJ(C.px,20,null,null,null)})()};
-(a=>{a["XQA8/EcllJZJAuhlY6t5NH/h8pw="]=a.current})($__dart_deferred_initializers__);
+D.S4=new B.aSM()
+D.Y7=new A.cJ(C.px,20,null,null,null)})()};
+(a=>{a["G2nbb10t0M/72JczuhlgZyaERF0="]=a.current})($__dart_deferred_initializers__);

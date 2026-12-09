@@ -805,6 +805,11 @@ class _SiteContabilidadeFunilTextsPt extends SiteContabilidadeFunilTexts {
   @override
   List<FunilFaqItem> get faq => const <FunilFaqItem>[
         FunilFaqItem(
+          question: 'O que é o CNPJ Técnico?',
+          body:
+              'Assinatura do App na Google Play: R\$ 19,99/mês. Total mensal: R\$ 19,99. À vista no ano: R\$ 239,88. No aparelho: livro caixa, contas, pró-labore, lucros, IR, Carnê-Leão, relatórios e backup no Google Drive. O pedido deste card chega ao escritório para solicitar os serviços.',
+        ),
+        FunilFaqItem(
           question: 'Como funciona o contrato de honorários?',
           body:
               'O pedido é o contrato de honorários do escritório (boleto/CNPJ). Depois do cadastro, você baixa o aplicativo na Google Play para acompanhar a contabilidade em tempo real.',
@@ -912,6 +917,7 @@ class _SiteContabilidadeFunilTextsPt extends SiteContabilidadeFunilTexts {
 
   @override
   String planName(String id) => switch (id) {
+        'cnpj_tecnico' => 'CNPJ Técnico',
         'mei' => 'Básico Microempreendedor Individual (MEI)',
         'fidelizado' => 'Básico Fidelizado (MEI)',
         'essencial' => 'Planos Contábeis Essencial (10 NFs livres para emitir)',
@@ -934,6 +940,21 @@ class _SiteContabilidadeFunilTextsPt extends SiteContabilidadeFunilTexts {
 
   @override
   List<String> planItems(String id) => switch (id) {
+        'cnpj_tecnico' => const <String>[
+            'Assinatura do App (Google Play): R\$ 19,99/mês',
+            'Total mensal: R\$ 19,99',
+            'À vista no ano: R\$ 239,88',
+            'Início, lançar no livro caixa e fecho do mês',
+            'Contas a receber e a pagar',
+            'Controle da faixa',
+            'Pró-labore: fechar o mês e gravar no livro',
+            'Lucros e antecipação',
+            'IR e Carnê-Leão, com os dados e o DARF no aparelho',
+            'Relatórios em PDF e CSV',
+            'Backup no Google Drive',
+            'Exportar e importar JSON no aparelho',
+            'Configurações, privacidade e dados no aparelho',
+          ],
         'mei' => const <String>[
             'Para Microempreendedor Individual (MEI)',
             'Honorários em 12 parcelas de R\$ 40,00',
@@ -1653,6 +1674,11 @@ class _SiteContabilidadeFunilTextsEn extends SiteContabilidadeFunilTexts {
   @override
   List<FunilFaqItem> get faq => const <FunilFaqItem>[
         FunilFaqItem(
+          question: 'What is CNPJ Técnico?',
+          body:
+              'App subscription on Google Play: R\$ 19.99/month. Monthly total: R\$ 19.99. Cash for the year: R\$ 239.88. On the phone: cash book, accounts, pro-labore, profits, income tax, Carnê-Leão, reports and Google Drive backup. This card sends a request to the office.',
+        ),
+        FunilFaqItem(
           question: 'How does the fee contract work?',
           body:
               'The request is the office fee contract (boleto/CNPJ). After registration, you download the app on Google Play to follow your accounting in real time.',
@@ -1758,6 +1784,7 @@ class _SiteContabilidadeFunilTextsEn extends SiteContabilidadeFunilTexts {
 
   @override
   String planName(String id) => switch (id) {
+        'cnpj_tecnico' => 'CNPJ Técnico',
         'mei' => 'Basic Individual Microentrepreneur (MEI)',
         'fidelizado' => 'Basic Loyalty (MEI)',
         'essencial' => 'Accounting Plans Essential (10 free NFs to issue)',
@@ -1780,6 +1807,21 @@ class _SiteContabilidadeFunilTextsEn extends SiteContabilidadeFunilTexts {
 
   @override
   List<String> planItems(String id) => switch (id) {
+        'cnpj_tecnico' => const <String>[
+            'App subscription (Google Play): R\$ 19.99/month',
+            'Monthly total: R\$ 19.99',
+            'Cash for the year: R\$ 239.88',
+            'Home, cash-book entries and month close',
+            'Accounts receivable and payable',
+            'Bracket control',
+            'Pro-labore: close the month and book it',
+            'Profits and advance of profits',
+            'Income tax and Carnê-Leão, with the data and the DARF on the phone',
+            'PDF and CSV reports',
+            'Google Drive backup',
+            'Export and import JSON on the phone',
+            'Settings, privacy and data on the phone',
+          ],
         'mei' => const <String>[
             'For Individual Microentrepreneurs (MEI)',
             'Fees in 12 installments of R\$ 40.00',
@@ -2499,6 +2541,11 @@ class _SiteContabilidadeFunilTextsEs extends SiteContabilidadeFunilTexts {
   @override
   List<FunilFaqItem> get faq => const <FunilFaqItem>[
         FunilFaqItem(
+          question: 'Qué es el CNPJ Técnico?',
+          body:
+              'Suscripción de la app en Google Play: R\$ 19,99/mes. Total mensual: R\$ 19,99. Al contado en el año: R\$ 239,88. En el aparato: libro de caja, cuentas, pro-labore, lucros, IR, Carnê-Leão, informes y copia en Google Drive. Este card envía el pedido al despacho.',
+        ),
+        FunilFaqItem(
           question: 'Cómo funciona el contrato de honorarios?',
           body:
               'El pedido es el contrato de honorarios del despacho (boleto/CNPJ). Después del registro, usted descarga la aplicación en Google Play para seguir la contabilidad en tiempo real.',
@@ -2604,6 +2651,7 @@ class _SiteContabilidadeFunilTextsEs extends SiteContabilidadeFunilTexts {
 
   @override
   String planName(String id) => switch (id) {
+        'cnpj_tecnico' => 'CNPJ Técnico',
         'mei' => 'Básico Microemprendedor Individual (MEI)',
         'fidelizado' => 'Básico Fidelizado (MEI)',
         'essencial' => 'Planes Contables Esencial (10 NFs libres para emitir)',
@@ -2626,6 +2674,21 @@ class _SiteContabilidadeFunilTextsEs extends SiteContabilidadeFunilTexts {
 
   @override
   List<String> planItems(String id) => switch (id) {
+        'cnpj_tecnico' => const <String>[
+            'Suscripción de la app (Google Play): R\$ 19,99/mes',
+            'Total mensual: R\$ 19,99',
+            'Al contado en el año: R\$ 239,88',
+            'Inicio, lanzar en el libro de caja y cierre del mes',
+            'Cuentas por cobrar y por pagar',
+            'Control de la franja',
+            'Pro-labore: cerrar el mes y registrarlo en el libro',
+            'Lucros y anticipación',
+            'IR y Carnê-Leão, con los datos y el DARF en el aparato',
+            'Informes en PDF y CSV',
+            'Copia en Google Drive',
+            'Exportar e importar JSON en el aparato',
+            'Configuración, privacidad y datos en el aparato',
+          ],
         'mei' => const <String>[
             'Para Microemprendedor Individual (MEI)',
             'Honorarios en 12 cuotas de R\$ 40,00' ,

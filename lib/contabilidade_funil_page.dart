@@ -161,6 +161,7 @@ class FunilEscritorioPerfil {
 
 const List<({String id, double monthly, bool highlight})> kFunilTiers =
     <({String id, double monthly, bool highlight})>[
+  (id: 'cnpj_tecnico', monthly: 0, highlight: false),
   (id: 'mei', monthly: 40.00, highlight: false),
   (id: 'fidelizado', monthly: 40.00, highlight: false),
   (id: 'essencial', monthly: 180.00, highlight: true),
@@ -187,6 +188,7 @@ const Set<String> kEnquadramentoAvulso = {
 };
 
 bool _tierIsFidelizado(String id) => id == 'fidelizado';
+bool _tierIsCnpjTecnico(String id) => id == 'cnpj_tecnico';
 bool _tierIsMei(String id) => id == 'mei' || _tierIsFidelizado(id);
 
 double _cobradoFaixa(({String id, double monthly, bool highlight}) t) =>
@@ -213,6 +215,9 @@ String _precoFaixa(
   SiteContabilidadeFunilTexts st,
   String Function(double) brl,
 ) {
+  if (_tierIsCnpjTecnico(t.id)) {
+    return '${brl(19.99)}/${st.perMonth}';
+  }
   if (_tierIsFidelizado(t.id)) {
     return '${brl(kFunilMeiFidelizadoMes)}/${st.perMonth}';
   }
@@ -220,11 +225,16 @@ String _precoFaixa(
 }
 
 List<({String id, double monthly, bool highlight})> _tiersOf(String? tipo) {
+  if (tipo == 'CNPJ Técnico') {
+    return kFunilTiers.where((t) => _tierIsCnpjTecnico(t.id)).toList();
+  }
   if (tipo == 'MEI') {
     return kFunilTiers.where((t) => _tierIsMei(t.id)).toList();
   }
   if (tipo == 'ME') {
-    return kFunilTiers.where((t) => !_tierIsMei(t.id)).toList();
+    return kFunilTiers
+        .where((t) => !_tierIsMei(t.id) && !_tierIsCnpjTecnico(t.id))
+        .toList();
   }
   return List<({String id, double monthly, bool highlight})>.of(kFunilTiers);
 }
@@ -371,6 +381,7 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
   }
 
   Future<void> _abrirPixHonorarios(SiteContabilidadeFunilTexts st) async {
+    if (_tierIsCnpjTecnico(_faixaId ?? '')) return;
     if (_servicoAvulso) {
       final ok = await showFunilPixTicket(
         context: context,
@@ -421,6 +432,13 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
       final line =
           '[CONTABILIDADE] ${st.enquadramentoNome(_enquadramento!)}; '
           '${_brl(_precoAvulso)}; '
+          'WhatsApp ${_digits(_whatsAppCtrl.text)}; CNPJ ${_digits(_cnpjCtrl.text)}; '
+          'razão social ${_razaoCtrl.text.trim()}';
+      return line.length <= 4000 ? line : line.substring(0, 4000);
+    }
+    if (_tierIsCnpjTecnico(_faixaId ?? '')) {
+      final line =
+          '[CONTABILIDADE] CNPJ Técnico; Assinatura do App ${_brl(19.99)}/mês; à vista ${_brl(239.88)}; '
           'WhatsApp ${_digits(_whatsAppCtrl.text)}; CNPJ ${_digits(_cnpjCtrl.text)}; '
           'razão social ${_razaoCtrl.text.trim()}';
       return line.length <= 4000 ? line : line.substring(0, 4000);
@@ -664,11 +682,11 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
   Future<void> _openProposal(SiteContabilidadeFunilTexts st) async {
     if (_submitting) return;
     if (!_formPronto()) return;
-    if (!_pixHonorariosInformado) {
+    if (!_tierIsCnpjTecnico(_faixaId ?? '') && !_pixHonorariosInformado) {
       setState(() => _errorCode = 'pix_required');
       return;
     }
-    if (_comp == null) {
+    if (!_tierIsCnpjTecnico(_faixaId ?? '') && _comp == null) {
       setState(() => _errorCode = 'comprovante_required');
       return;
     }
@@ -707,9 +725,11 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                           st.proposalHonorariosLabel,
                           _servicoAvulso
                               ? _brl(_precoAvulso)
-                              : (_meiFidelizado
-                                  ? '${_brl(kFunilMeiFidelizadoMes)}/${st.perMonth}'
-                                  : '${_brl(_faixaMensal)}/${st.perMonth}'),
+                              : (_tierIsCnpjTecnico(_faixaId ?? '')
+                                  ? '${_brl(19.99)}/${st.perMonth}'
+                                  : (_meiFidelizado
+                                      ? '${_brl(kFunilMeiFidelizadoMes)}/${st.perMonth}'
+                                      : '${_brl(_faixaMensal)}/${st.perMonth}')),
                         ),
                         if (!_servicoAvulso && _folha)
                           Padding(
@@ -1096,7 +1116,10 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                               onChoose: (id) {
                                 setState(() {
                                   _faixaId = id;
-                                  if (_tierIsMei(id)) {
+                                  if (_tierIsCnpjTecnico(id)) {
+                                    _tipo = 'CNPJ Técnico';
+                                    _crc = 'sem';
+                                  } else if (_tierIsMei(id)) {
                                     _tipo = 'MEI';
                                     _crc = 'sem';
                                   } else {
@@ -1378,6 +1401,7 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
               ],
             ],
             const SizedBox(height: 12),
+            if (!_tierIsCnpjTecnico(_faixaId ?? ''))
             OutlinedButton.icon(
               onPressed: _submitting ? null : () => _abrirPixHonorarios(st),
               icon: const Icon(Icons.qr_code_2, size: 18),
@@ -1938,13 +1962,15 @@ class _PlansTable extends StatelessWidget {
           const SizedBox(height: 8),
           Text(st.plansMeasure),
           const SizedBox(height: 12),
+          for (final t in kFunilTiers.where((t) => _tierIsCnpjTecnico(t.id))) _planCard(context, t),
+          const SizedBox(height: 8),
           Text(st.plansGroupMei, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
           const SizedBox(height: 8),
           for (final t in kFunilTiers.where((t) => _tierIsMei(t.id))) _planCard(context, t),
           const SizedBox(height: 8),
           Text(st.plansGroupMe, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
           const SizedBox(height: 8),
-          for (final t in kFunilTiers.where((t) => !_tierIsMei(t.id))) _planCard(context, t),
+          for (final t in kFunilTiers.where((t) => !_tierIsMei(t.id) && !_tierIsCnpjTecnico(t.id))) _planCard(context, t),
           A1QualityCertCard(
             prefillOf: a1PrefillOf,
             onPixA1Pago: onPixA1Pago,
@@ -1986,14 +2012,15 @@ class _PlansTable extends StatelessWidget {
                   Column(
                     crossAxisAlignment: CrossAxisAlignment.end,
                     children: [
-                      Text(
-                        brl(_tierIsFidelizado(t.id) ? 59.99 : _precoRiscadoFaixa(t)),
-                        style: const TextStyle(
-                          fontSize: 13,
-                          color: BrandPalette.silverDark,
-                          decoration: TextDecoration.lineThrough,
+                      if (!_tierIsCnpjTecnico(t.id))
+                        Text(
+                          brl(_tierIsFidelizado(t.id) ? 59.99 : _precoRiscadoFaixa(t)),
+                          style: const TextStyle(
+                            fontSize: 13,
+                            color: BrandPalette.silverDark,
+                            decoration: TextDecoration.lineThrough,
+                          ),
                         ),
-                      ),
                       Text(
                         _precoFaixa(t, st, brl),
                         textAlign: TextAlign.end,
@@ -2002,7 +2029,13 @@ class _PlansTable extends StatelessWidget {
                           fontSize: _tierIsFidelizado(t.id) ? 22 : 16,
                         ),
                       ),
-                      if (_tierIsFidelizado(t.id)) ...[
+                      if (_tierIsCnpjTecnico(t.id))
+                        const Text(
+                          'À vista no ano R\$ 239,88',
+                          textAlign: TextAlign.end,
+                          style: TextStyle(fontSize: 12, height: 1.25),
+                        )
+                      else if (_tierIsFidelizado(t.id)) ...[
                         const SizedBox(height: 2),
                         Text(
                           st.planMeiRenovacao,
@@ -2026,12 +2059,14 @@ class _PlansTable extends StatelessWidget {
                           textAlign: TextAlign.end,
                           style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w600, height: 1.25),
                         ),
+                      if (!_tierIsCnpjTecnico(t.id)) ...[
                       const SizedBox(height: 6),
                       FunilSeloDescontoVerde(
                         texto: _tierIsFidelizado(t.id)
                             ? st.seloFidelizadoAvista
                             : st.seloJaComDesconto(kFunilPromoDescontoPct),
                       ),
+                      ],
                     ],
                   ),
                 ],
