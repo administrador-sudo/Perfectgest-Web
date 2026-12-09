@@ -559,34 +559,17 @@
         }).then(function (result) {
           var data = result.data || {};
           var ok = result.status >= 200 && result.status < 300 && data.ok === true && !data.skipped;
-          var frase;
-          if (ok && data.officeSent) {
-            frase = 'Contato enviado ao escritório. O próximo passo é o WhatsApp.';
-          } else if (ok) {
-            frase = 'Contato registrado no escritório. O próximo passo é o WhatsApp.';
-          } else {
-            frase = 'O escritório não recebeu este formulário. O próximo passo é o WhatsApp.';
+          if (ok) {
+            msgEl.textContent = 'Enviado para o escritório.';
+            return;
           }
-          var texto = 'Olá! Sou ' + nome + ', de ' + cidade + '. WhatsApp ' + whats + '. Pedido: ' + pedido + '. Vim pela home da PerfectGest.';
-          var url = 'https://wa.me/5554999730205?text=' + encodeURIComponent(texto);
-          msgEl.textContent = frase + ' ';
-          var link = document.createElement('a');
-          link.href = url;
-          link.target = '_blank';
-          link.rel = 'noopener';
-          link.textContent = 'Abrir WhatsApp';
-          msgEl.appendChild(link);
+          msgEl.textContent = '';
+          var texto = 'Olá! Sou ' + nome + ', de ' + cidade + '. E-mail ' + email + '. WhatsApp ' + whats + '. Pedido: ' + pedido + '. Vim pela home da PerfectGest.';
+          window.location.href = 'https://wa.me/5554999730205?text=' + encodeURIComponent(texto);
         }).catch(function () {
-          var frase = 'O escritório não recebeu este formulário. O próximo passo é o WhatsApp.';
-          var texto = 'Olá! Sou ' + nome + ', de ' + cidade + '. WhatsApp ' + whats + '. Pedido: ' + pedido + '. Vim pela home da PerfectGest.';
-          var url = 'https://wa.me/5554999730205?text=' + encodeURIComponent(texto);
-          msgEl.textContent = frase + ' ';
-          var link = document.createElement('a');
-          link.href = url;
-          link.target = '_blank';
-          link.rel = 'noopener';
-          link.textContent = 'Abrir WhatsApp';
-          msgEl.appendChild(link);
+          msgEl.textContent = '';
+          var texto = 'Olá! Sou ' + nome + ', de ' + cidade + '. E-mail ' + email + '. WhatsApp ' + whats + '. Pedido: ' + pedido + '. Vim pela home da PerfectGest.';
+          window.location.href = 'https://wa.me/5554999730205?text=' + encodeURIComponent(texto);
         }).then(function () {
           for (var i = 0; i < buttons.length; i++) buttons[i].disabled = false;
         });
