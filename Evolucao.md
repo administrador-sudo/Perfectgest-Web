@@ -1,3 +1,49 @@
+﻿## [2026-12-09] Folha por funcionário no cadastro
+
+- Os planos deixam de dizer empregados incluídos. A folha fica add-on por funcionário.
+
+## [2026-12-09] Formulário do Emissor como ME
+
+- O Emissor oferece folha, IR e A1 no formulário, como o ME.
+
+## [2026-12-09] Emissor com a lista do Avançado
+
+- A home diz contabilidade mais 150 emissões no plano. A lista do Emissor copia o Avançado, com 150 emissões por mês.
+
+## [2026-12-09] Cadastro sem a frase da 6ª nota
+
+- Português, inglês e espanhol ficam na 151ª nota.
+
+## [2026-12-09] Home sem a frase da 6ª nota
+
+- O cartão fica na 151ª nota do mês a R$ 4,99.
+
+## [2026-12-09] Cartão Emissor depois do Avançado
+
+- O cartão de planos fica depois do Avançado de R$ 380.
+
+## [2026-12-09] Faixa Emissor na AWS
+
+- O formulário aceita a faixa emissor_nf.
+
+## [2026-12-09] Faixa Emissor no Firestore
+
+- O formulário aceita a faixa emissor_nf.
+
+## [2026-12-09] Textos do Emissor de NF
+
+- Nome, itens do cartão e pergunta frequente em português, inglês e espanhol.
+
+## [2026-12-09] Emissor de NF no cadastro
+
+- Primeira faixa do formulário em /contabilidade, com boleto de honorário de R$ 480.
+- O preço de tabela mostrado é R$ 673 e o total com o app é R$ 499,99.
+
+## [2026-12-09] CNPJ Técnico no Enquadramento
+
+- Primeira opção do cadastro em /contabilidade, sem PIX e sem boleto de honorário.
+- O pedido segue para o novo cadastro do CRC.
+
 ## [2026-12-09] Card CNPJ Técnico no site
 
 - Primeiro card em Nossos planos de atendimento e painel na parte financeira.

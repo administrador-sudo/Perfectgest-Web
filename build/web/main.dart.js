@@ -389,7 +389,7 @@ break
 default:s=null}s=A.Y(s,t.N)
 return s},
 boF(){var s=A.e5().b,r=s==null?null:s.canvasKitVariant
-s=A.bso(A.bhn(B.a95,r==null?"auto":r))
+s=A.bso(A.bhn(B.a94,r==null?"auto":r))
 return new A.am(s,new A.aV7(),A.a8(s).i("am<1,m>"))},
 brA(a,b){return b+a},
 adK(){var s=0,r=A.y(t.m),q,p,o,n
@@ -458,7 +458,7 @@ return $.bs.cd().ColorFilter.MakeMatrix(A.bfu(r))
 case 2:return $.bs.cd().ColorFilter.MakeLinearToSRGBGamma()
 case 3:return $.bs.cd().ColorFilter.MakeSRGBToLinearGamma()}},
 bfu(a){var s,r=new Float32Array(20)
-for(s=0;s<20;++s)if(B.c.p(B.a2W,s))r[s]=a[s]/255
+for(s=0;s<20;++s)if(B.c.p(B.a2X,s))r[s]=a[s]/255
 else r[s]=a[s]
 return r},
 b_x(a,b,c){var s=new v.G.window.flutterCanvasKit.Font(c),r=A.lb(A.b([0],t.t))
@@ -921,7 +921,7 @@ break
 case 1:return A.w(q,r)}})
 return A.x($async$aXX,r)},
 bs4(a){var s,r,q,p,o,n,m
-A:for(s=a.length,r=0;r<6;++r){q=B.a2Z[r]
+A:for(s=a.length,r=0;r<6;++r){q=B.a3_[r]
 p=q.c
 o=p.length
 if(s<o)continue A
@@ -1740,11 +1740,11 @@ b0O(a){var s=!1
 if($.bp().gdZ()===B.bt||$.bp().gdZ()===B.d4)if(a!=null)s=a===".SF Pro Text"||a===".SF Pro Display"||a===".SF UI Text"||a===".SF UI Display"
 return s},
 b8A(){if(A.bao())return B.xG
-if($.bp().gdZ()===B.bt||$.bp().gdZ()===B.d4)return B.a4Q
+if($.bp().gdZ()===B.bt||$.bp().gdZ()===B.d4)return B.a4T
 throw A.h(A.a7("Should only be called on Mac or iOS."))},
 bqA(){if(A.bao())return B.xG
 if($.bp().gdZ()===B.bt||$.bp().gdZ()===B.d4)return A.b8A()
-return B.a4J},
+return B.a4M},
 b9Q(a,b){var s,r,q,p,o=new A.cW("")
 A.b9l(a,o)
 if(!A.b0P(a)&&!A.b0O(a)){s=b==null
@@ -12876,8 +12876,8 @@ break
 case 4:s=l.a
 s===$&&A.a()
 s=A.c6(s,200)
-r=A.c6(A.aiJ(l,B.yv,B.a4Y),24)
-q=A.c6(A.aiJ(l,B.yv,B.aad),32)
+r=A.c6(A.aiJ(l,B.yv,B.a51),24)
+q=A.c6(A.aiJ(l,B.yv,B.aab),32)
 p=A.c6(l.a,10)
 o=A.c6(l.a,12)
 l.d===$&&A.a()
@@ -12887,8 +12887,8 @@ break
 case 5:s=l.a
 s===$&&A.a()
 s=A.c6(A.FE(s+240),40)
-r=A.c6(A.aiJ(l,B.yK,B.adw),24)
-q=A.c6(A.aiJ(l,B.yK,B.ady),32)
+r=A.c6(A.aiJ(l,B.yK,B.adu),24)
+q=A.c6(A.aiJ(l,B.yK,B.adw),32)
 p=A.c6(l.a+15,8)
 o=A.c6(l.a+15,12)
 l.d===$&&A.a()
@@ -25385,7 +25385,7 @@ if(a.as!==q)return q?-1:1
 return 0},
 bhd(a,b){var s=A.a8(b).i("am<1,eL>")
 s=A.Y(new A.am(b,new A.ajF(),s),s.i("aB.E"))
-return A.bgw(!0,s,a,B.aaW,!0,B.UQ,null)},
+return A.bgw(!0,s,a,B.aaT,!0,B.UQ,null)},
 aZw(a){var s
 try{a.fh()}catch(s){a.a_V()}a.w=B.aCf
 try{a.ct(A.bsl())}catch(s){}},
@@ -26057,7 +26057,7 @@ _.as=!0
 _.at=!1
 _.$ti=d},
 y3(a,b){var s
-if(a.j(0,b))return new A.Qh(B.aaZ)
+if(a.j(0,b))return new A.Qh(B.aaW)
 s=A.b([],t.fJ)
 A.c4()
 a.qv(new A.an8(b,A.aA(t.u),s))
@@ -26567,7 +26567,7 @@ t.Dn.a(a)
 s=J.bS(a)
 r=s.h(a,0)
 r.toString
-switch(B.a3a[A.et(r)].a){case 0:s=s.ju(a,1)
+switch(B.a3b[A.et(r)].a){case 0:s=s.ju(a,1)
 r=s[0]
 r.toString
 A.et(r)
@@ -34206,7 +34206,7 @@ aUn:function aUn(){},
 aYn(a){if(a.af(t.OZ)!=null)return!1
 return A.N(a).ax.a===B.aC},
 aYg(a,b,c,d){var s,r=null
-if(A.aYn(a))switch(B.acR[B.f.ac(Math.abs(B.b.gD(c==null?b:c)),3)].a){case 0:return A.aXs(b,d,2.8)
+if(A.aYn(a))switch(B.acO[B.f.ac(Math.abs(B.b.gD(c==null?b:c)),3)].a){case 0:return A.aXs(b,d,2.8)
 case 1:return A.bay(b,!1,d,B.fj,1.1,-0.2,2.8)
 case 2:return A.bax(b,d,2.8)}s=A.N(a).ok.f
 return A.k(b,r,r,r,r,s==null?r:s.vY(A.N(a).ax.k3,d,B.a8),r,r,r)},
@@ -34419,7 +34419,7 @@ if(q.length!==2)return a
 s=A.fR(q[0],null)
 r=A.fR(q[1],null)
 if(s==null||r==null||r<1||r>12)return a
-return B.a67[r-1]+"/"+A.i(s)},
+return B.a68[r-1]+"/"+A.i(s)},
 b1i(a){var s,r,q=null,p=a.split("-")
 if(p.length!==2)return q
 s=A.fR(p[0],q)
@@ -34580,7 +34580,7 @@ n=A.ae(n,'"',"&quot;")
 r+="<tr>\n  <td>"+o+"</td>\n  <td>"+A.ae(n,"'","&#39;")+j+("R$ "+A.bd(p.c,2))+j+("R$ "+A.bd(p.d,2))+"</td>\n</tr>\n"
 o=q.b
 m=o==null?null:o.b
-if(m==null)m=B.aaY
+if(m==null)m=B.aaV
 if(m.length!==0)r+='<tr class="itens"><td></td><td colspan="3">'+new A.am(m,new A.aXQ(),A.a8(m).i("am<1,m>")).bW(0,"<br>")+"</td></tr>\n"}e=r}l=B.c.jK(b,0,new A.aXR())
 k=B.c.jK(b,0,new A.aXS())
 return'<!DOCTYPE html>\n<html lang="pt-BR">\n<head>\n<meta charset="utf-8">\n<title>Or\xe7amentos '+i+'</title>\n<style>\n  @page { size: A4; margin: 8mm; }\n  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; color: #121212; }\n  h1 { font-size: 16px; }\n  .gold { color: #9A7B2F; }\n  table { width: 100%; border-collapse: collapse; }\n  th { text-align: left; background: #121212; color: #F0F0F0; padding: 6px; font-size: 11px; }\n  td { padding: 6px; border-bottom: 0.4pt solid #ddd; }\n  td.num { text-align: right; font-weight: 600; }\n  tr.itens td { font-size: 11px; color: #444; border-bottom: 0.4pt solid #bbb; }\n  .empty { text-align: center; color: #707070; padding: 16px; }\n  .totais { margin-top: 12px; text-align: right; }\n</style>\n</head>\n<body>\n<h1>Or\xe7amentos '+i+'</h1>\n<p class="gold">'+A.kG(f)+"</p>\n<table>\n  <thead><tr><th>Data</th><th>Cliente</th><th>Valor</th><th>Comiss\xe3o</th></tr></thead>\n  <tbody>"+(e.charCodeAt(0)==0?e:e)+'</tbody>\n</table>\n<p class="totais">Total do m\xeas '+("R$ "+A.bd(l,2))+" \xb7 Comiss\xe3o "+("R$ "+A.bd(k,2))+"</p>\n</body>\n</html>\n"},
@@ -35352,7 +35352,7 @@ i=t.f
 if(!i.b(m)){q=null
 s=1
 break}l=m.h(0,"registros")
-if(!t.j.b(l)){q=B.ab_
+if(!t.j.b(l)){q=B.aaX
 s=1
 break}k=A.b([],t.tr)
 for(h=J.bq(l),g=t.N,f=t.z;h.t();){j=h.gU()
@@ -36412,7 +36412,7 @@ ama(a){var s=a/100
 return(s<=0.0031308?s*12.92:1.055*Math.pow(s,0.4166666666666667)-0.055)*255},
 aZP(a){var s=Math.pow(Math.abs(a),0.42)
 return A.ui(a)*400*s/(s+27.13)},
-aZQ(a){var s=A.b_9(a,B.adt),r=A.aZP(s[0]),q=A.aZP(s[1]),p=A.aZP(s[2])
+aZQ(a){var s=A.b_9(a,B.adr),r=A.aZP(s[0]),q=A.aZP(s[1]),p=A.aZP(s[2])
 return Math.atan2((r+q-2*p)/9,(11*r+-12*q+p)/11)},
 bi7(a,b){var s,r,q,p,o,n=B.f.ac(b,4)<=1?0:100,m=(b&1)===0?0:100
 if(b<4){s=(a-n*0.7152-m*0.0722)/0.2126
@@ -36489,7 +36489,7 @@ if(p!==0)return p
 return A.b3r(A.bi4(q,r))},
 b3s(a,b,c){return((a&255)<<16|(b&255)<<8|c&255|4278190080)>>>0},
 b3r(a){return A.b3s(A.ah_(a[0]),A.ah_(a[1]),A.ah_(a[2]))},
-Da(a){return A.b_9(A.b([A.D9(B.f.i0(a,16)&255),A.D9(B.f.i0(a,8)&255),A.D9(a&255)],t.n),B.a3f)},
+Da(a){return A.b_9(A.b([A.D9(B.f.i0(a,16)&255),A.D9(B.f.i0(a,8)&255),A.D9(a&255)],t.n),B.a3g)},
 tj(a){return 100*A.bfK((a+16)/116)},
 b3t(a){return A.ti(a/100)*116-16},
 D9(a){var s=a/255
@@ -37908,7 +37908,7 @@ CA(){var s=this.as
 s===$&&A.a()
 return s},
 CB(a,b,c,d){var s,r,q,p
-if(a<0||b<0)return B.aba
+if(a<0||b<0)return B.ab7
 s=this.a
 s===$&&A.a()
 s=s.a
@@ -37927,7 +37927,7 @@ l.push(new A.fl(n[0],n[1],n[2],n[3],B.pQ[m]))}return l},
 ee(a){var s,r,q=this.a
 q===$&&A.a()
 s=q.a.getGlyphPositionAtCoordinate(a.a,a.b)
-r=B.a8J[J.aR(s.affinity.value)]
+r=B.a8I[J.aR(s.affinity.value)]
 return new A.ap(J.aR(s.pos),r)},
 Wc(a){var s=this.a
 s===$&&A.a()
@@ -38716,7 +38716,7 @@ aBu(a,b,c){var s,r,q,p,o,n,m,l=this.ar3(c.c)
 for(s=l.length,r=A.a8(a).i("aI<1>"),q=r.i("E.E"),p=0;p<s;++p){o=A.Y(new A.aI(a,new A.aky(l[p],b),r),q)
 if(o.length!==0)return B.c.gag(this.a0a(o,b))}n=this.a0a(a,b)
 if(n.length===1)return B.c.gag(n)
-for(p=0;p<7;++p){m=A.bhw(n,new A.akz(B.a5Q[p]))
+for(p=0;p<7;++p){m=A.bhw(n,new A.akz(B.a5R[p]))
 if(m!=null)return m}return B.c.gag(n)},
 ar3(a){var s,r,q
 if(B.mm.av(a)){s=B.mm.h(0,a)
@@ -40227,7 +40227,7 @@ if(c.b){q=t.f
 b=q.a(q.a(B.dx.iF(a4)).h(0,"data"))
 a=A.aQ(b.h(0,"message"))
 if(a!=null&&a.length!==0){a0=A.b_0(b,"assertiveness")
-c.a.a7j(a,B.a4K[a0==null?0:a0])}}a1.hQ(a5,B.dx.df(!0))
+c.a.a7j(a,B.a4N[a0==null?0:a0])}}a1.hQ(a5,B.dx.df(!0))
 return
 case"flutter/navigation":q=a1.ged().b
 p=t.e8
@@ -41783,7 +41783,7 @@ j(a,b){if(b==null)return!1
 if(!(b instanceof A.tB))return!1
 return b.d===this.d&&b.b==this.b&&A.iY(b.c,this.c)},
 gD(a){var s=this,r=s.c
-return A.T(s.d,s.a,s.b,A.bR(r==null?B.aaU:r),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
+return A.T(s.d,s.a,s.b,A.bR(r==null?B.aaR:r),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
 $ik5:1}
 A.pH.prototype={
 akl(a,b,c,d){var s=this,r=A.bfO(a,s,"BackendImage",new A.ajU(),new A.ajV(),t.ay,t.u2)
@@ -43933,14 +43933,14 @@ aqQ(){var s=this,r=s.r
 if(r==null){r=s.r=new A.Pz(s.c)
 r.d=new A.akh(s)}return r},
 V6(a){var s,r=this
-if(B.c.p(B.aei,a.type)){s=r.aqQ()
+if(B.c.p(B.aeh,a.type)){s=r.aqQ()
 s.toString
 s.saIl(r.c.$0().lF(5e5))
 if(r.f!==B.vN){r.f=B.vN
 r.a2K()}}return r.d.a.afm(a)},
 a2K(){var s,r
 for(s=this.w,r=0;r<s.length;++r)s[r].$1(this.f)},
-afl(a){if(B.c.p(B.aax,a))return this.f===B.l8
+afl(a){if(B.c.p(B.aau,a))return this.f===B.l8
 return!1}}
 A.aki.prototype={
 $0(){return new A.bc(Date.now(),0,!1)},
@@ -45646,7 +45646,7 @@ o=A.et(s.h(0,"textAlignIndex"))
 n=A.et(s.h(0,"textDirectionIndex"))
 m=A.iU(s.h(0,"fontWeightIndex"))
 l=m!=null?A.ba9(m):"normal"
-p=new A.azF(new A.ajA(A.ans(s,"fontSize"),l,A.aQ(s.h(0,"fontFamily")),B.a4m[o],B.pQ[n],A.ans(s,"letterSpacing"),A.ans(s,"wordSpacing"),A.ans(s,"lineHeight")))
+p=new A.azF(new A.ajA(A.ans(s,"fontSize"),l,A.aQ(s.h(0,"fontFamily")),B.a4p[o],B.pQ[n],A.ans(s,"letterSpacing"),A.ans(s,"wordSpacing"),A.ans(s,"lineHeight")))
 break
 case"TextInput.clearClient":p=B.Rs
 break
@@ -51932,7 +51932,7 @@ if(r>255){if(s>b){q=this.a
 q.toString
 q.G(0,A.hG(a,b,s))}q=this.a
 q.toString
-q.G(0,A.hG(B.a3r,0,1))
+q.G(0,A.hG(B.a3s,0,1))
 b=s+1}}if(b<c)this.Yu(a,b,c,!1)}}
 A.a_L.prototype={
 G(a,b){this.hF(b,0,b.length,!1)},
@@ -54360,7 +54360,7 @@ h=r[4]
 g=r[5]
 f=r[6]
 e=r[7]
-for(d=l,q=0;q<64;++q,e=f,f=g,g=h,h=b,i=j,j=k,k=d,d=a){c=(e+(((h>>>6|h<<26)^(h>>>11|h<<21)^(h>>>25|h<<7))>>>0)>>>0)+(((h&g^~h&f)>>>0)+(B.a60[q]+s[q]>>>0)>>>0)>>>0
+for(d=l,q=0;q<64;++q,e=f,f=g,g=h,h=b,i=j,j=k,k=d,d=a){c=(e+(((h>>>6|h<<26)^(h>>>11|h<<21)^(h>>>25|h<<7))>>>0)>>>0)+(((h&g^~h&f)>>>0)+(B.a61[q]+s[q]>>>0)>>>0)>>>0
 b=i+c>>>0
 a=c+((((d>>>2|d<<30)^(d>>>13|d<<19)^(d>>>22|d<<10))>>>0)+((d&k^d&j^k&j)>>>0)>>>0)>>>0}r.$flags&2&&A.aE(r)
 r[0]=d+l>>>0
@@ -55577,7 +55577,7 @@ r=A.kg(B.ajp,B.j,r==null?1:r)
 r.toString
 q=p.ar(q.gq())
 if(q==null)q=1
-return A.zV(A.b64(null,B.w,new A.yk(q,B.a8f,new A.dk(B.Pg,this.e)),s,1,B.aqw),r)}}
+return A.zV(A.b64(null,B.w,new A.yk(q,B.a8g,new A.dk(B.Pg,this.e)),s,1,B.aqw),r)}}
 A.Ok.prototype={
 l(){var s=this,r=s.co$
 if(r!=null)r.P(s.gi2())
@@ -59454,7 +59454,7 @@ A.Ap.prototype={
 O(){return"_CornerId."+this.b}}
 A.oN.prototype={}
 A.ym.prototype={
-nB(){var s,r,q,p=this,o=A.bqo(B.a9T,new A.aqw(p,p.b.gbM().a5(0,p.a.gbM()))),n=p.a
+nB(){var s,r,q,p=this,o=A.bqo(B.a9R,new A.aqw(p,p.b.gbM().a5(0,p.a.gbM()))),n=p.a
 n.toString
 s=o.a
 r=p.uR(n,s)
@@ -61821,7 +61821,7 @@ A.aQV.prototype={
 $2(a,b){return this.a.B$.d5(a,this.b)},
 $S:18}
 A.a3D.prototype={
-gL3(){return B.a5N},
+gL3(){return B.a5O},
 Rh(a){var s
 switch(a.a){case 0:s=this.d.b
 break
@@ -63059,14 +63059,14 @@ A.a9t.prototype={
 pR(){return this.cy},
 w8(a){this.al()},
 mY(a){a.toString
-return B.a9o[A.et(a)]},
+return B.a9m[A.et(a)]},
 nh(){var s=this.y
 return(s==null?A.n(this).i("bh.T").a(s):s).a}}
 A.a9s.prototype={
 pR(){return this.cy},
 w8(a){this.al()},
 mY(a){a.toString
-return B.ad0[A.et(a)]},
+return B.acY[A.et(a)]},
 nh(){var s=this.y
 return(s==null?A.n(this).i("bh.T").a(s):s).a}}
 A.a4v.prototype={
@@ -66525,7 +66525,7 @@ A.aR9.prototype={
 $0(){return A.b([],t.q1)},
 $S:700}
 A.a4E.prototype={
-gL3(){return B.a6T},
+gL3(){return B.a6V},
 Rh(a){var s,r=this
 switch(a.a){case 0:s=r.d.ax
 break
@@ -67258,7 +67258,7 @@ return s.b}}
 A.lz.prototype={
 O(){return"_ListTileSlot."+this.b}}
 A.a6F.prototype={
-gL3(){return B.a9a},
+gL3(){return B.a99},
 Rh(a){var s,r=this
 switch(a.a){case 0:s=r.d
 break
@@ -67587,7 +67587,7 @@ r.f=s.d},
 $S:0}
 A.Vi.prototype={
 F(a){var s=this.c.Y(0,new A.f(0,40.95))
-return A.b64(A.j3(null,B.TW,!0),B.q,new A.yk(1,B.ac5,new A.dk(B.Pd,B.y)),s,1.25,B.aqx)}}
+return A.b64(A.j3(null,B.TW,!0),B.q,new A.yk(1,B.ac3,new A.dk(B.Pd,B.y)),s,1.25,B.aqx)}}
 A.uh.prototype={
 O(){return"MaterialType."+this.b}}
 A.ue.prototype={
@@ -67732,9 +67732,9 @@ a0o(a){if(a<10)return"0"+a
 return""+a},
 T2(a){return B.f.k(A.aO(a))},
 aa2(a){return this.a0o(A.aY(a))+"/"+this.a0o(A.bZ(a))+"/"+B.b.cs(B.f.k(A.aO(a)),4,"0")},
-aa3(a){return B.a90[A.mv(a)-1]+", "+B.e7[A.aY(a)-1]+" "+A.bZ(a)},
+aa3(a){return B.a9_[A.mv(a)-1]+", "+B.e7[A.aY(a)-1]+" "+A.bZ(a)},
 HV(a){var s=B.bf[A.aY(a)-1]
-return B.a5r[A.mv(a)-1]+", "+s+" "+A.bZ(a)+", "+A.aO(a)},
+return B.a5t[A.mv(a)-1]+", "+s+" "+A.bZ(a)+", "+A.aO(a)},
 HW(a){var s=B.f.k(A.aO(a))
 return B.bf[A.aY(a)-1]+" "+s},
 acf(a){var s,r,q,p,o,n,m=null
@@ -68141,7 +68141,7 @@ $3(a,b,c){return new A.rC(b,this.a,!1,c,null)},
 $S:234}
 A.XL.prototype={
 alE(a){var s=t.Tr
-s=A.Y(new A.am(B.a9L,new A.ask(a),s),s.i("aB.E"))
+s=A.Y(new A.am(B.a9J,new A.ask(a),s),s.i("aB.E"))
 return s},
 j(a,b){if(b==null)return!1
 if(this===b)return!0
@@ -68367,7 +68367,7 @@ A.aGz.prototype={
 $0(){},
 $S:0}
 A.Bf.prototype={
-ab(){return new A.M6(B.ab4,this.$ti.i("M6<1>"))}}
+ab(){return new A.M6(B.ab1,this.$ti.i("M6<1>"))}}
 A.M6.prototype={
 aq(){this.aK()
 this.a4R()},
@@ -74095,7 +74095,7 @@ ga3B(){var s=this.f
 return s==null?this.f=this.a.c.a8e():s},
 gU0(){var s,r,q,p=this,o=p.gkw(),n=p.r
 if(n!=null&&o.j(0,p.w))return n
-if(!isFinite(o.a)||!isFinite(o.b))s=B.aaV
+if(!isFinite(o.a)||!isFinite(o.b))s=B.aaS
 else if(o.j(0,B.j))s=p.ga3B()
 else{r=p.ga3B()
 q=A.a8(r).i("am<1,q5>")
@@ -84668,7 +84668,7 @@ break
 case 1:return A.w(q,r)}})
 return A.x($async$NQ,r)},
 aqv(a,b){var s,r,q,p
-if(a===b)return B.ab7
+if(a===b)return B.ab4
 s=A.b([],t.QP)
 if(a==null)s.push(b)
 else{r=B.c.eY(B.j3,a)
@@ -86869,7 +86869,7 @@ A.o9.prototype={}
 A.Yh.prototype={
 oo(a,b){var s,r,q,p,o,n=$.a2.ap$.d.c
 if(n==null||n.e==null)return!1
-for(s=t.F,r=0;r<2;++r){q=B.aaE[r]
+for(s=t.F,r=0;r<2;++r){q=B.aaB[r]
 p=n.e
 p.toString
 o=A.aYP(p,q,s)
@@ -86981,7 +86981,7 @@ this.i3()}}
 A.ra.prototype={
 k(a){return"Entry#"+A.bB(this)+"("+this.d.k(0)+")"}}
 A.Ck.prototype={
-ab(){return new A.JO(A.aA(t.me),B.ab2,null,null)},
+ab(){return new A.JO(A.aA(t.me),B.ab_,null,null)},
 aPF(a,b){return this.w.$2(a,b)},
 aM6(a,b){return this.x.$2(a,b)}}
 A.JO.prototype={
@@ -87220,7 +87220,7 @@ q=m.a
 p=q.e==null?A.baC():new A.aUt(m)
 q=q.ch
 q.toString
-o=A.b5s(B.w,r,s,q,p,m.gaxQ(),l,m.gayp(),B.ab6,!0,"nav",B.ayP)
+o=A.b5s(B.w,r,s,q,p,m.gaxQ(),l,m.gayp(),B.ab3,!0,"nav",B.ayP)
 k.a=o
 s=o}else m.a.toString
 if(s!=null)k.a=A.bhH(!0,s,"Navigator Scope",!0,l,l,l,l)
@@ -89207,7 +89207,7 @@ q.cw()
 q.dg$.G(0,s.gaxE())
 s.e=q}return q},
 ga29(){var s=this.f
-return s===$?this.f=new A.aJh(1,B.a4j,B.d8):s},
+return s===$?this.f=new A.aJh(1,B.a4m,B.d8):s},
 gir(){var s=this.z
 s=s==null?null:$.cX().d===s
 return s===!0},
@@ -89933,7 +89933,7 @@ q.cj.a_(r)
 q.cr.a_(r)
 i.PW()
 r=i.garp()
-l=A.b6n(h.x,g,s,n,h.cy,B.d7,j,0,0,p,r,i.gaue(),i.gaug(),m,r,i.gauk(),i.gaum(),o,h,B.ab0,h.cx,B.d7,k,h.CW,q.B1,l)
+l=A.b6n(h.x,g,s,n,h.cy,B.d7,j,0,0,p,r,i.gaue(),i.gaug(),m,r,i.gauk(),i.gaum(),o,h,B.aaY,h.cx,B.d7,k,h.CW,q.B1,l)
 i.e!==$&&A.aH()
 i.e=l
 return i},
@@ -93776,7 +93776,7 @@ j(a,b){var s=this
 if(b==null)return!1
 if(J.Z(b)!==A.G(s))return!1
 return b instanceof A.bz&&b.a===s.a&&b.b==s.b&&b.d===s.d&&A.cR(null,null)},
-gD(a){return A.T(this.a,this.b,null,this.d,A.bR(B.aaX),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
+gD(a){return A.T(this.a,this.b,null,this.d,A.bR(B.aaU),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
 k(a){return"IconData(U+"+B.b.cs(B.f.lz(this.a,16).toUpperCase(),5,"0")+")"}}
 A.tY.prototype={
 dr(a){return!this.w.j(0,a.w)},
@@ -95301,7 +95301,7 @@ a=a8?a2:a4.fx
 if(a==null)a=a3.b.f.z
 a4=a8?a2:a4.fy
 if(a4==null)a4=a3.b.f.Q
-a0=new A.FG(a5,a7,s,r,m,q,p,a6,f===!0,o,n,h,g,l,k,j,i,e,new A.xt(a2),B.ab5,d===!0,c,b,a,a4,A.bj9(a3))
+a0=new A.FG(a5,a7,s,r,m,q,p,a6,f===!0,o,n,h,g,l,k,j,i,e,new A.xt(a2),B.ab2,d===!0,c,b,a,a4,A.bj9(a3))
 if(!a0.j(0,a1.e))a1.C(new A.aMZ(a1,a0))},
 Hj(){if(this.d==null)this.vC()},
 Sc(){this.vC()},
@@ -96164,7 +96164,7 @@ F(a){var s,r,q=this,p=null,o=q.gatL(),n=A.m7(a),m=q.cq$,l=q.d
 l===$&&A.a()
 s=q.a.ay
 if(l.gV()==null){r=q.gYE()
-r=J.mf(r.slice(0),A.a8(r).c)}else r=B.ab9
+r=J.mf(r.slice(0),A.a8(r).c)}else r=B.ab6
 return A.b4z(new A.e1(new A.arD(q,a),A.q9(B.cM,new A.Pv(!1,A.aZD(A.l_(!0,p,A.Jn(m,new A.yF(r,s,l)),p,p,p,q.y,!1,p,p,p,p,p,!0),p,n),p),p,o,q.gaxj(),p,p,o),p,t.w3))}}
 A.ary.prototype={
 $1(a){var s,r=this.a
@@ -102551,7 +102551,7 @@ a.at=B.h8},
 $S:238}
 A.awa.prototype={
 $0(){var s=t.mf
-return A.b6Q(this.a,A.dH(new A.aI(B.adD,new A.aw9(),s),s.i("E.E")))},
+return A.b6Q(this.a,A.dH(new A.aI(B.adB,new A.aw9(),s),s.i("E.E")))},
 $S:239}
 A.aw9.prototype={
 $1(a){return a!==B.c1},
@@ -102994,7 +102994,7 @@ r.FU()
 return s.bE()},
 l(){var s,r,q,p,o=this
 for(s=o.b,r=s.length,q=o.gNS(),p=0;p<s.length;s.length===r||(0,A.B)(s),++p)s[p].P(q)
-o.b=B.ab1
+o.b=B.aaZ
 o.y=!1
 o.eD()},
 eT(a,b){return a.hp(b)},
@@ -114901,7 +114901,7 @@ a5=t.GU
 a7=t.hB
 s=11
 return A.o(A.rN(e,B.I.eg(A.O(["fields",A.O(["email",A.O(["stringValue",l],a4,a4),"name",A.O(["stringValue",k],a4,a4),"professionalId",A.O(["stringValue",f],a4,a4),"defaultPasswordHint",A.O(["stringValue","Barber@Mudar1"],a4,a4)],a4,a5)],a4,a7),null),a3),$async$mw)
-case 11:a2=A.bN(u.Q+m.gnM()+"?key="+a2+u.M,0,null)
+case 11:a2=A.bN(u.Q+m.gnM()+"?key="+a2+u.O,0,null)
 a3=m.gnC()
 s=12
 return A.o(A.rN(a2,B.I.eg(A.O(["fields",A.O(["staffSeatCount",A.O(["integerValue",A.i(i+1)],a4,a4),"updatedAt",A.O(["timestampValue",new A.bc(Date.now(),0,!1).iV().ng()],a4,a4)],a4,a5)],a4,a7),null),a3),$async$mw)
@@ -114957,7 +114957,7 @@ throw A.h(d)}s=9
 return A.o(m.rl(),$async$rt)
 case 9:d=m.at
 k=new A.aI(d,new A.aCS(),A.a8(d).i("aI<1>")).gL(0)
-g=A.bN(u.Q+m.gnM()+"?key="+g+u.M,0,null)
+g=A.bN(u.Q+m.gnM()+"?key="+g+u.O,0,null)
 d=m.gnC()
 s=10
 return A.o(A.rN(g,B.I.eg(A.O(["fields",A.O(["staffSeatCount",A.O(["integerValue",A.i(k)],f,f),"updatedAt",A.O(["timestampValue",new A.bc(Date.now(),0,!1).iV().ng()],f,f)],f,t.GU)],f,t.hB),null),d),$async$rt)
@@ -115968,7 +115968,7 @@ c=a4==null
 b=A.aQ(c?null:a4.h(0,"status"))
 a5=b==null?null:B.b.R(b)
 if(a5==null)a5=""
-if(c)throw A.h(A.a7(a3?u.y:u.G))
+if(c)throw A.h(A.a7(a3?u.v:u.G))
 if(a5.length===0||a5==="scheduled")throw A.h(A.a7(u.G))
 e.m(0,"cancelReason","")
 if(!o||h==="cash")e.m(0,"paymentMethod",h)
@@ -116022,7 +116022,7 @@ else o=!1
 if(o)throw A.h(A.a7(u.G))
 s=16
 break
-case 20:if(o===403||B.b.p(A.cB(A.cA(b2.e)).ci(b2.w),"PERMISSION_DENIED"))throw A.h(A.a7(u.y))
+case 20:if(o===403||B.b.p(A.cB(A.cA(b2.e)).ci(b2.w),"PERMISSION_DENIED"))throw A.h(A.a7(u.v))
 throw A.h(A.a7("Agendar falhou HTTP "+o+": "+b2.gkn()))
 case 16:++b0
 s=15
@@ -117933,7 +117933,7 @@ $S:679}
 A.ps.prototype={}
 A.ayy.prototype={
 aFR(a,b,c,d){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=A.b_I(c)
-if(e<=0||b.a.length===0)return B.ab3
+if(e<=0||b.a.length===0)return B.ab0
 s=A.b([],t.wO)
 for(r=b.gaPV(),q=r.length,p=J.dy(a),o=d!=null,n=0;n<r.length;r.length===q||(0,A.B)(r),++n){m=r[n]
 for(l=m.a,k=m.b;j=l+e,j<=k;l+=30){i=o&&l<d
@@ -118023,7 +118023,7 @@ $0(){return $.ic().p_(new A.dg(this.a.c,null,null))},
 $S:0}
 A.a2q.prototype={
 F(a){var s=null,r=new A.aBa(),q=this.c,p=t.p
-return A.ay(A.b([A.k(u.L,s,s,s,s,B.rp,s,s,s),B.ax,A.k(q.gHS(),s,s,s,s,B.eS,s,s,s),B.ax,A.k(q.gHQ(),s,s,s,s,B.eS,s,s,s),B.r,A.k("Honorarios: "+q.gIm(),s,s,s,s,B.cp,s,s,s),A.k("App: "+q.gGz(),s,s,s,s,B.cp,s,s,s),B.r,A.fo(B.bo,A.b([r.$2(q.gHT(),u.o),r.$2(q.glf(),u.cq),r.$2(q.gqb(),u.cT),r.$2(q.gHR(),u.Z),A.cn(A.k(q.gHU(),s,s,s,s,B.cp,s,s,s),new A.aBc(a),s)],p),B.bU,0,0),A.cn(A.k(q.gA3(),s,s,s,s,s,s,s,s),this.d,s)],p),B.R,B.k,B.n)}}
+return A.ay(A.b([A.k(u.L,s,s,s,s,B.rp,s,s,s),B.ax,A.k(q.gHS(),s,s,s,s,B.eS,s,s,s),B.ax,A.k(q.gHQ(),s,s,s,s,B.eS,s,s,s),B.r,A.k("Honorarios: "+q.gIm(),s,s,s,s,B.cp,s,s,s),A.k("App: "+q.gGz(),s,s,s,s,B.cp,s,s,s),B.r,A.fo(B.bo,A.b([r.$2(q.gHT(),u.o),r.$2(q.glf(),u.cq),r.$2(q.gqb(),u.cT),r.$2(q.gHR(),u.cV),A.cn(A.k(q.gHU(),s,s,s,s,B.cp,s,s,s),new A.aBc(a),s)],p),B.bU,0,0),A.cn(A.k(q.gA3(),s,s,s,s,s,s,s,s),this.d,s)],p),B.R,B.k,B.n)}}
 A.aBa.prototype={
 $2(a,b){var s=null
 return A.cn(A.k(a,s,s,s,s,B.cp,s,s,s),new A.aBb(b),s)},
@@ -118982,7 +118982,7 @@ return null}return p.length!==14?this.b.hJ(s):null},
 $S:25}
 A.aHk.prototype={
 $1(a){var s,r,q,p,o=null,n=A.b([],t.Do)
-for(s=t.wI,r=this.a,q=0;q<7;++q){p=B.a7I[q]
+for(s=t.wI,r=this.a,q=0;q<7;++q){p=B.a7K[q]
 n.push(new A.qt(p,o,!0,48,o,o,o,A.k(p==="emissor_nf"?"Emissor de NF":r.Hy(p),2,B.b1,o,o,B.Ny,o,o,o),o,s))}return n},
 $S:110}
 A.aHl.prototype={
@@ -119227,7 +119227,7 @@ $2(a,b){return new A.u1(B.q,B.Wg,A.bT(A.b9P(this.a,B.cU,null),b.d,b.b),5,1,null)
 $S:693}
 A.a4L.prototype={
 F(a){var s,r,q,p=this,o="phoneNfe",n=null,m="tabletNfe",l="invoices",k=p.c,j=k.gHi(),i=p.e,h=p.f,g=t.p,f=A.b([new A.iL("IMAGENS_APP/IMAGENS NOVA PAGE/esc001_03_moldura.png",i.$1(o),h.$1(o),n),B.aE,new A.iL("IMAGENS_APP/IMAGENS NOVA PAGE/esc001_09_moldura.png",i.$1(m),h.$1(m),n),B.aE,new A.iL("IMAGENS_APP/IMAGENS NOVA PAGE/esc001_02_moldura.png",i.$1("home"),h.$1("home"),n),B.aE,new A.iL("IMAGENS_APP/IMAGENS NOVA PAGE/esc001_04_moldura.png",i.$1("close"),h.$1("close"),n),B.aE,new A.iL("IMAGENS_APP/IMAGENS NOVA PAGE/esc001_05_moldura.png",i.$1("duties"),h.$1("duties"),n),B.aE,new A.iL("IMAGENS_APP/IMAGENS NOVA PAGE/esc001_08_moldura.png",i.$1(l),h.$1(l),n)],g)
-for(s=0;s<6;++s){r=B.a9g[s]
+for(s=0;s<6;++s){r=B.a9f[s]
 q=r.b
 B.c.N(f,A.b([B.aE,new A.iL(r.a,i.$1(q),h.$1(q),n)],g))}f.push(B.N)
 f.push(A.aYf(a,k.gH8(),p.r))
@@ -119238,7 +119238,7 @@ for(p=p.gSD(),s=0;s<6;++s){r=p[s]
 m.push(new A.jB(A.N(a).aGZ(B.v),new A.Ee(A.k(r.a,q,q,q,q,B.auF,q,q,q),A.b([new A.cu(B.bO,q,q,new A.a9(B.v1,A.k(r.b,q,q,q,q,q,q,q,q),q),q)],n),B.af,q),q))}return new A.lA(o,A.ay(m,B.A,B.k,B.n),q)}}
 A.a5P.prototype={
 F(a){var s=null,r=new A.aKL(),q=this.c,p=t.p
-return A.ay(A.b([A.k(u.L,s,s,s,s,B.rp,s,s,s),B.ax,A.k(q.gHS(),s,s,s,s,B.eS,s,s,s),B.ax,A.k(q.gHQ(),s,s,s,s,B.eS,s,s,s),B.r,A.k("Honorarios: "+q.gIm(),s,s,s,s,B.cp,s,s,s),A.k("App: "+q.gGz(),s,s,s,s,B.cp,s,s,s),B.r,A.fo(B.bo,A.b([r.$2(q.gHT(),u.o),r.$2(q.glf(),u.cq),r.$2(q.gqb(),u.cT),r.$2(q.gHR(),u.Z),A.cn(A.k(q.gHU(),s,s,s,s,B.cp,s,s,s),new A.aKN(a),s)],p),B.bU,0,0),A.cn(A.k(q.gA3(),s,s,s,s,s,s,s,s),this.d,s)],p),B.R,B.k,B.n)}}
+return A.ay(A.b([A.k(u.L,s,s,s,s,B.rp,s,s,s),B.ax,A.k(q.gHS(),s,s,s,s,B.eS,s,s,s),B.ax,A.k(q.gHQ(),s,s,s,s,B.eS,s,s,s),B.r,A.k("Honorarios: "+q.gIm(),s,s,s,s,B.cp,s,s,s),A.k("App: "+q.gGz(),s,s,s,s,B.cp,s,s,s),B.r,A.fo(B.bo,A.b([r.$2(q.gHT(),u.o),r.$2(q.glf(),u.cq),r.$2(q.gqb(),u.cT),r.$2(q.gHR(),u.cV),A.cn(A.k(q.gHU(),s,s,s,s,B.cp,s,s,s),new A.aKN(a),s)],p),B.bU,0,0),A.cn(A.k(q.gA3(),s,s,s,s,s,s,s,s),this.d,s)],p),B.R,B.k,B.n)}}
 A.aKL.prototype={
 $2(a,b){var s=null
 return A.cn(A.k(a,s,s,s,s,B.cp,s,s,s),new A.aKM(b),s)},
@@ -119519,9 +119519,9 @@ gtI(){return"PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA\nNome fantasia: Perfe
 gtr(){return"Pol\xedtica de Privacidade"},
 glf(){return"Termos de Servi\xe7o"},
 gSW(){return"Dados de sa\xfade e LGPD"},
-gtY(){return B.acT},
-gu5(){return B.a8S},
-gTv(){return B.a49}}
+gtY(){return B.acQ},
+gu5(){return B.a8R},
+gTv(){return B.a4c}}
 A.aGM.prototype={
 goC(){return"Privacy Policy \u2014 PerfectGest-Clinica III"},
 goK(){return"Terms of Service \u2014 PerfectGest-Clinica III"},
@@ -119531,9 +119531,9 @@ gtI(){return"PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA\nTrade name: Perfect 
 gtr(){return"Privacy Policy"},
 glf(){return"Terms of Service"},
 gSW(){return"Health data and LGPD"},
-gtY(){return B.abp},
-gu5(){return B.a3m},
-gTv(){return B.acO}}
+gtY(){return B.abm},
+gu5(){return B.a3n},
+gTv(){return B.acL}}
 A.aGN.prototype={
 goC(){return"Politica de privacidad \u2014 PerfectGest-Clinica III"},
 goK(){return"Terminos de servicio \u2014 PerfectGest-Clinica III"},
@@ -119543,9 +119543,9 @@ gtI(){return"PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA\nNombre comercial: Pe
 gtr(){return"Politica de privacidad"},
 glf(){return"Terminos de servicio"},
 gSW(){return"Datos de salud y LGPD"},
-gtY(){return B.a4b},
-gu5(){return B.a2G},
-gTv(){return B.a4B}}
+gtY(){return B.a4e},
+gu5(){return B.a2H},
+gTv(){return B.a4E}}
 A.asx.prototype={}
 A.aOP.prototype={
 goC(){return"Pol\xedtica de Privacidade \u2014 Or\xe7amentos e Gest\xe3o"},
@@ -119557,10 +119557,10 @@ gtr(){return"Pol\xedtica de Privacidade"},
 glf(){return"Termos e Condi\xe7\xf5es"},
 gqb(){return"Exclus\xe3o de Dados"},
 gSV(){return"Perguntas frequentes"},
-gtY(){return B.adU},
-gu5(){return B.a3t},
-gS5(){return B.ad3},
-gSE(){return B.a6X}}
+gtY(){return B.adS},
+gu5(){return B.a3u},
+gS5(){return B.ad0},
+gSE(){return B.a6Z}}
 A.aON.prototype={
 goC(){return"Privacy Policy \u2014 Or\xe7amentos e Gest\xe3o"},
 goK(){return"Terms and Conditions \u2014 Or\xe7amentos e Gest\xe3o"},
@@ -119571,10 +119571,10 @@ gtr(){return"Privacy Policy"},
 glf(){return"Terms and Conditions"},
 gqb(){return"Data Deletion"},
 gSV(){return"FAQ"},
-gtY(){return B.a4u},
-gu5(){return B.a4W},
-gS5(){return B.a5u},
-gSE(){return B.abk}}
+gtY(){return B.a4x},
+gu5(){return B.a5_},
+gS5(){return B.a5w},
+gSE(){return B.abh}}
 A.aOO.prototype={
 goC(){return"Pol\xedtica de Privacidad \u2014 Or\xe7amentos e Gest\xe3o"},
 goK(){return"T\xe9rminos y Condiciones \u2014 Or\xe7amentos e Gest\xe3o"},
@@ -119585,10 +119585,10 @@ gtr(){return"Pol\xedtica de Privacidad"},
 glf(){return"T\xe9rminos y Condiciones"},
 gqb(){return"Eliminaci\xf3n de Datos"},
 gSV(){return"Preguntas frecuentes"},
-gtY(){return B.a8j},
-gu5(){return B.a3e},
-gS5(){return B.a5f},
-gSE(){return B.adC}}
+gtY(){return B.a8k},
+gu5(){return B.a3f},
+gS5(){return B.a5h},
+gSE(){return B.adA}}
 A.a5.prototype={}
 A.eZ.prototype={}
 A.ay8.prototype={}
@@ -119610,7 +119610,7 @@ gRX(){return"Escolher este, ir para o cadastro"},
 gUV(){return"Escrit\xf3rio com sistema de gerenciamento digital em Caxias do Sul/RS"},
 gUU(){return"PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA atende Microempreendedor Individual (MEI) e Microempresa (ME). Sistema de gerenciamento digital por IA, com um contador habilitado assinando os livros oficiais (PAdES). Sem 13o do contabilista. N\xe3o \xe9 aplicativo do governo: portais oficiais continuam sendo a fonte das obriga\xe7\xf5es."},
 gSG(){return"O que o app faz"},
-gSF(){return B.a9P},
+gSF(){return B.a9N},
 gLe(){return"Como funciona"},
 gL9(){return"A. Escolha o plano nesta p\xe1gina"},
 gL8(){return"A tabela \xe9 de honor\xe1rios do escrit\xf3rio (boleto/CNPJ)."},
@@ -119795,7 +119795,7 @@ break
 default:s=""
 break}return s},
 gq1(){return"Perguntas frequentes"},
-gSD(){return B.abf},
+gSD(){return B.abc},
 gHS(){return"Politica do app, termos, exclusao de dados, FAQ do app e privacidade do site."},
 gHT(){return"Politica de privacidade"},
 glf(){return"Termos de uso"},
@@ -119886,19 +119886,19 @@ break
 default:s=a
 break}return s},
 UE(a){var s
-switch(a){case"emissor_nf":s=B.acE
+switch(a){case"emissor_nf":s=B.a6N
 break
-case"cnpj_tecnico":s=B.abv
+case"cnpj_tecnico":s=B.abs
 break
-case"mei":s=B.ae4
+case"mei":s=B.ae3
 break
-case"fidelizado":s=B.ae9
+case"fidelizado":s=B.ae8
 break
-case"essencial":s=B.aeH
+case"essencial":s=B.aeL
 break
-case"standard":s=B.acz
+case"standard":s=B.a2a
 break
-case"avancado":s=B.aae
+case"avancado":s=B.abx
 break
 default:s=B.ai
 break}return s},
@@ -119922,7 +119922,7 @@ gRX(){return"I want this plan"},
 gUV(){return"Office with a digital management system in Caxias do Sul, RS"},
 gUU(){return"PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA serves Individual Microentrepreneurs (MEI) and Microenterprises (ME). Digital management system with AI, and a licensed accountant signing the official books (PAdES). No 13th salary for the accountant. This is not a government app: official portals remain the source of tax duties."},
 gSG(){return"What the app does"},
-gSF(){return B.a2g},
+gSF(){return B.a2h},
 gLe(){return"How it works"},
 gL9(){return"A. Choose the plan on this page"},
 gL8(){return"The table is office fees (boleto/CNPJ)."},
@@ -120107,7 +120107,7 @@ break
 default:s=""
 break}return s},
 gq1(){return"Short FAQ"},
-gSD(){return B.a7C},
+gSD(){return B.a7E},
 gHS(){return"App policy, terms, data deletion, app FAQ, and site privacy."},
 gHT(){return"Privacy policy"},
 glf(){return"Terms of use"},
@@ -120198,19 +120198,19 @@ break
 default:s=a
 break}return s},
 UE(a){var s
-switch(a){case"emissor_nf":s=B.a56
+switch(a){case"emissor_nf":s=B.a4X
 break
-case"cnpj_tecnico":s=B.a39
+case"cnpj_tecnico":s=B.a3a
 break
 case"mei":s=B.a1e
 break
-case"fidelizado":s=B.adG
+case"fidelizado":s=B.adE
 break
-case"essencial":s=B.a8t
+case"essencial":s=B.adi
 break
-case"standard":s=B.a9l
+case"standard":s=B.a40
 break
-case"avancado":s=B.adh
+case"avancado":s=B.ad8
 break
 default:s=B.ai
 break}return s},
@@ -120234,7 +120234,7 @@ gRX(){return"Quiero este plan"},
 gUV(){return"Estudio con sistema de gesti\xf3n digital en Caxias do Sul/RS"},
 gUU(){return"PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA atiende Microemprendedor Individual (MEI) y Microempresa (ME). Sistema de gesti\xf3n digital con IA, con un contador habilitado que firma los libros oficiales (PAdES). Sin 13er sueldo del contador. No es una aplicaci\xf3n del gobierno: los portales oficiales siguen siendo la fuente de las obligaciones."},
 gSG(){return"Que hace la app"},
-gSF(){return B.a6b},
+gSF(){return B.a6c},
 gLe(){return"Como funciona"},
 gL9(){return"A. Elija el plan en esta p\xe1gina"},
 gL8(){return"La tabla es de honorarios del despacho (boleto/CNPJ)."},
@@ -120419,7 +120419,7 @@ break
 default:s=""
 break}return s},
 gq1(){return"Preguntas frecuentes"},
-gSD(){return B.a3Q},
+gSD(){return B.a3R},
 gHS(){return"Politica de la app, terminos, eliminacion de datos, FAQ de la app y privacidad del sitio."},
 gHT(){return"Politica de privacidad"},
 glf(){return"Terminos de uso"},
@@ -120510,19 +120510,19 @@ break
 default:s=a
 break}return s},
 UE(a){var s
-switch(a){case"emissor_nf":s=B.a8H
+switch(a){case"emissor_nf":s=B.adV
 break
-case"cnpj_tecnico":s=B.adb
+case"cnpj_tecnico":s=B.ad9
 break
-case"mei":s=B.adi
+case"mei":s=B.adf
 break
 case"fidelizado":s=B.a18
 break
-case"essencial":s=B.a8b
+case"essencial":s=B.a3W
 break
-case"standard":s=B.a5d
+case"standard":s=B.acg
 break
-case"avancado":s=B.a5F
+case"avancado":s=B.aev
 break
 default:s=B.ai
 break}return s},
@@ -122186,7 +122186,7 @@ o=A.dw(!1,B.J,!0,r,A.bT(s.ZB(!0),q,o),B.w,B.v,0,r,r,r,r,r,B.bn)
 return A.bT(new A.Fr(n,r,p,A.uB(p,0.35),o,B.j,A.bs7(),!0,!0,r,new A.aGm(s),r,r,r,r,!1,B.cM,r,r,t.za),q,r)},
 ZB(a){var s,r,q,p=this,o=null,n=!a&&p.d,m=p.a,l=m.r?44:28,k=a?o:new A.aGi(p),j=a?o:new A.aGj(p),i=a?o:new A.aGk(p),h=a?o:m.d,g=n?B.T0:B.h,f=A.bH(8),e=n||a?B.an:B.cx
 e=A.ej(e,n?2:1)
-s=a?B.adI:o
+s=a?B.adG:o
 m=m.c
 r=t.p
 m=A.b([A.ea(m.d,B.a6,o,22),B.ax,A.ch(A.k(m.b,o,o,o,o,B.awr,B.a9,o,o),1)],r)
@@ -122671,7 +122671,7 @@ if(!g)g=k&&j&&2<=i&&i<=4
 else g=f}else g=f
 if(g)s[p][h]=!0
 else s[p][h]=!1}}},
-aCd(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=B.a7e[this.b-1]
+aCd(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=B.a7g[this.b-1]
 for(s=e.length,r=this.e,q=0;q<s;++q)for(p=0;p<s;++p){o=e[q]
 n=e[p]
 if(r[o][n]!=null)continue
@@ -126817,7 +126817,7 @@ if(s==null){throw"DeferredLoading state error: code with hash '"+a+"' was not lo
 v.deferredInitialized[a]=true},
 deferredLibraryParts:{devolucao:[0,1,2,3,4,5],metallic:[0,2,6],politica:[0,1,2,7,3,8],pre_cadastro:[0,1,9],tecnologias:[],contabilgest_faq:[0,1,2,7,4,10]},
 deferredPartUris:["main.dart.js_5.part.js","main.dart.js_4.part.js","main.dart.js_6.part.js","main.dart.js_2.part.js","main.dart.js_3.part.js","main.dart.js_1.part.js","main.dart.js_11.part.js","main.dart.js_8.part.js","main.dart.js_7.part.js","main.dart.js_9.part.js","main.dart.js_10.part.js"],
-deferredPartHashes:["iUihKutOjRCM7kNc5xd2Tyr7yyY=","C3y3izhaj38r6Lv+8oLYnhaVLr4=","vhINiId6QQI5tnl7hiNnyNEKjBQ=","xteP8p3ZVh/u42mo3n06/UtZFWQ=","2G2ruHxx3QlMZe2zWWI6hwzClbw=","lT9TD1fg5gOQU69cT41E7/++vfg=","A7bX+JGTrn7DDU8DlHi052cLmgA=","oEiPi/ZOChR8tsv7gnOq7UIAG8c=","/zXBtDRky68+8kOfQhUV7SL4UOc=","HLH6YU3f4a0C8dVYwYDbBgyaJr0=","gzF3dFe9ORQ/OOrd5sjAWS9M3bE="],
+deferredPartHashes:["iUihKutOjRCM7kNc5xd2Tyr7yyY=","C3y3izhaj38r6Lv+8oLYnhaVLr4=","vhINiId6QQI5tnl7hiNnyNEKjBQ=","xteP8p3ZVh/u42mo3n06/UtZFWQ=","2G2ruHxx3QlMZe2zWWI6hwzClbw=","lT9TD1fg5gOQU69cT41E7/++vfg=","Xegf1EYtpR3/4uo4LQSpZYyOU24=","oEiPi/ZOChR8tsv7gnOq7UIAG8c=","/zXBtDRky68+8kOfQhUV7SL4UOc=","HLH6YU3f4a0C8dVYwYDbBgyaJr0=","miaOUJYPRQqPOEKm3hMxRPN5r0g="],
 typeUniverse:{eC:new Map(),tR:{},eT:{},tPV:{},sEA:[]},
 mangledGlobalNames:{r:"int",L:"double",eg:"num",m:"String",F:"bool",bE:"Null",V:"List",P:"Object",aF:"Map",b0:"JSObject"},
 mangledNames:{},
@@ -126828,7 +126828,7 @@ arrayRti:Symbol("$ti"),
 rttc:{"2;":(a,b)=>c=>c instanceof A.au&&a.b(c.a)&&b.b(c.b),"2;base64,mime":(a,b)=>c=>c instanceof A.rp&&a.b(c.a)&&b.b(c.b),"2;boundaryEnd,boundaryStart":(a,b)=>c=>c instanceof A.a8F&&a.b(c.a)&&b.b(c.b),"2;createdAt,id":(a,b)=>c=>c instanceof A.a8G&&a.b(c.a)&&b.b(c.b),"2;end,start":(a,b)=>c=>c instanceof A.a8H&&a.b(c.a)&&b.b(c.b),"2;endGlyphHeight,startGlyphHeight":(a,b)=>c=>c instanceof A.Mh&&a.b(c.a)&&b.b(c.b),"2;err,historico":(a,b)=>c=>c instanceof A.rq&&a.b(c.a)&&b.b(c.b),"2;err,id":(a,b)=>c=>c instanceof A.oW&&a.b(c.a)&&b.b(c.b),"2;err,snap":(a,b)=>c=>c instanceof A.oX&&a.b(c.a)&&b.b(c.b),"2;inside,outside":(a,b)=>c=>c instanceof A.a8I&&a.b(c.a)&&b.b(c.b),"2;key,value":(a,b)=>c=>c instanceof A.a8J&&a.b(c.a)&&b.b(c.b),"2;localPosition,paragraph":(a,b)=>c=>c instanceof A.a8K&&a.b(c.a)&&b.b(c.b),"2;maoObra,material":(a,b)=>c=>c instanceof A.a8L&&a.b(c.a)&&b.b(c.b),"2;representation,targetSize":(a,b)=>c=>c instanceof A.a8M&&a.b(c.a)&&b.b(c.b),"3;":(a,b,c)=>d=>d instanceof A.iQ&&a.b(d.a)&&b.b(d.b)&&c.b(d.c),"3;ascent,bottomHeight,subtextHeight":(a,b,c)=>d=>d instanceof A.a8N&&a.b(d.a)&&b.b(d.b)&&c.b(d.c),"3;breaks,graphemes,words":(a,b,c)=>d=>d instanceof A.a8O&&a.b(d.a)&&b.b(d.b)&&c.b(d.c),"3;completer,recorder,scene":(a,b,c)=>d=>d instanceof A.Mi&&a.b(d.a)&&b.b(d.b)&&c.b(d.c),"3;data,event,timeStamp":(a,b,c)=>d=>d instanceof A.Mj&&a.b(d.a)&&b.b(d.b)&&c.b(d.c),"3;devicePixelRatio,height,width":(a,b,c)=>d=>d instanceof A.a8P&&a.b(d.a)&&b.b(d.b)&&c.b(d.c),"3;domSize,representation,targetSize":(a,b,c)=>d=>d instanceof A.a8Q&&a.b(d.a)&&b.b(d.b)&&c.b(d.c),"3;err,papel,token":(a,b,c)=>d=>d instanceof A.oY&&a.b(d.a)&&b.b(d.b)&&c.b(d.c),"3;highlight,id,monthly":(a,b,c)=>d=>d instanceof A.mZ&&a.b(d.a)&&b.b(d.b)&&c.b(d.c),"3;large,medium,small":(a,b,c)=>d=>d instanceof A.a8R&&a.b(d.a)&&b.b(d.b)&&c.b(d.c),"3;textConstraints,tileSize,titleY":(a,b,c)=>d=>d instanceof A.a8S&&a.b(d.a)&&b.b(d.b)&&c.b(d.c),"4;domBlurListener,domFocusListener,element,semanticsNodeId":a=>b=>b instanceof A.Mk&&A.aXD(a,b.a),"4;fatiaMaoObra,fatiaMaterial,precosM2,precosVidro":a=>b=>b instanceof A.a8T&&A.aXD(a,b.a),"4;queue,started,target,timer":a=>b=>b instanceof A.Ml&&A.aXD(a,b.a),"5;err,fatiaMaoObra,fatiaMaterial,precosM2,precosVidro":a=>b=>b instanceof A.rr&&A.aXD(a,b.a)}}
 A.wf(v.typeUniverse,JSON.parse('{"fB":"q4","Y1":"q4","oF":"q4","bw9":"yu","xa":{"asA":[]},"x8":{"as1":[]},"x9":{"G9":[],"m_":[]},"uy":{"CQ":["b0"]},"uA":{"CQ":["b0"]},"ex":{"lV":[]},"j4":{"lV":[]},"uq":{"Ab":[]},"uz":{"Ab":[]},"uY":{"m_":[]},"G9":{"m_":[]},"iu":{"d0":[]},"zo":{"fC":[],"b6s":[]},"mr":{"fC":[]},"Fc":{"agd":[]},"anT":{"asB":[]},"pH":{"UA":[]},"k_":{"k5":[]},"IN":{"kr":[]},"Gp":{"kr":[]},"nw":{"akQ":[]},"PU":{"wS":[]},"Qo":{"af4":[]},"ni":{"Fc":[],"agd":[]},"Qq":{"b2T":[]},"nj":{"af5":[]},"Qt":{"CA":[]},"Qr":{"CA":[]},"Qp":{"CA":[]},"CY":{"CA":[]},"Qs":{"CA":[]},"Qu":{"b2U":[]},"D0":{"vy":["1"]},"CW":{"xm":["1","2"]},"j2":{"nY":[]},"td":{"b2V":[]},"pu":{"anT":[],"asB":[]},"tc":{"wS":[]},"CX":{"q5":[]},"Xx":{"ox":["as1","uy"],"ox.C":"as1"},"XA":{"ox":["G9","uA"],"ox.C":"G9"},"Ue":{"b4B":[]},"Uc":{"cH":[]},"EI":{"cH":[]},"rc":{"E":["1"],"E.E":"1"},"TO":{"iu":[],"d0":[]},"Er":{"iu":[],"d0":[]},"Es":{"iu":[],"d0":[]},"wK":{"aZI":[]},"UD":{"cH":[]},"Dg":{"fC":[]},"Zf":{"fC":[]},"PS":{"fC":[],"b2R":[]},"QB":{"fC":[],"b3k":[]},"QE":{"fC":[],"b3m":[]},"QD":{"fC":[],"b3l":[]},"XC":{"fC":[],"b5A":[]},"Ji":{"fC":[],"b_W":[]},"G8":{"fC":[],"b_W":[],"b5y":[]},"UF":{"fC":[],"b4F":[]},"Y7":{"fC":[]},"us":{"E":["kf"],"E.E":"kf"},"Go":{"zb":[]},"Gv":{"zb":[]},"Tp":{"lS":[]},"a3l":{"lS":[]},"aaC":{"lS":[]},"aap":{"lS":[]},"tB":{"k5":[]},"E2":{"k_":[],"k5":[]},"E1":{"k_":[],"k5":[]},"E5":{"k_":[],"k5":[]},"E3":{"k_":[],"k5":[]},"a0o":{"ma":[]},"UE":{"ma":[]},"UB":{"ma":[]},"Qg":{"ma":[]},"eP":{"dJ":[]},"cx":{"dJ":[]},"QS":{"dJ":[]},"QP":{"dJ":[]},"PH":{"dJ":[]},"PI":{"dJ":[]},"ie":{"dJ":[]},"na":{"dJ":[]},"pi":{"dJ":[]},"fd":{"dJ":[]},"wH":{"dJ":[]},"a__":{"dJ":[]},"Py":{"dJ":[]},"tg":{"dJ":[]},"c9":{"XR":[],"b3o":[]},"zg":{"iH":[]},"CT":{"iH":[]},"x_":{"iH":[]},"Tz":{"iH":[]},"tG":{"iH":[]},"UW":{"iH":[]},"qa":{"iH":[]},"Zb":{"iH":[]},"ZR":{"om":[]},"ZQ":{"om":[]},"ZP":{"om":[]},"v3":{"iH":[]},"ZY":{"b_G":[]},"mL":{"iH":[]},"BC":{"b3":["1"],"V":["1"],"b2":["1"],"E":["1"]},"a6n":{"BC":["r"],"b3":["r"],"V":["r"],"b2":["r"],"E":["r"]},"a0b":{"BC":["r"],"b3":["r"],"V":["r"],"b2":["r"],"E":["r"],"b3.E":"r","E.E":"r"},"Y2":{"cH":[]},"xH":{"q5":[]},"Tk":{"kr":[]},"mN":{"u5":[]},"ms":{"u5":[]},"xE":{"mN":[],"u5":[]},"uI":{"yJ":[]},"vr":{"yJ":[]},"Ql":{"zF":[]},"Zg":{"zF":[]},"a5i":{"nw":[],"akQ":[]},"xG":{"nw":[],"akQ":[]},"A":{"V":["1"],"b2":["1"],"d8":[],"b0":[],"E":["1"],"E.E":"1"},"F_":{"d8":[],"F":[],"dq":[]},"y9":{"d8":[],"bE":[],"dq":[]},"F2":{"d8":[],"b0":[]},"q4":{"d8":[],"b0":[]},"q1":{"d8":[]},"q2":{"d8":[]},"UQ":{"Ht":[]},"anm":{"A":["1"],"V":["1"],"b2":["1"],"d8":[],"b0":[],"E":["1"],"E.E":"1"},"q0":{"L":[],"eg":[],"d8":[],"cO":["eg"]},"y8":{"L":[],"r":[],"eg":[],"d8":[],"cO":["eg"],"dq":[]},"F1":{"L":[],"eg":[],"d8":[],"cO":["eg"],"dq":[]},"mg":{"m":[],"d8":[],"cO":["m"],"dq":[]},"lv":{"E":["2"]},"t7":{"lv":["1","2"],"E":["2"],"E.E":"2"},"KR":{"t7":["1","2"],"lv":["1","2"],"b2":["2"],"E":["2"],"E.E":"2"},"K7":{"b3":["2"],"V":["2"],"lv":["1","2"],"b2":["2"],"E":["2"]},"ev":{"K7":["1","2"],"b3":["2"],"V":["2"],"lv":["1","2"],"b2":["2"],"E":["2"],"b3.E":"2","E.E":"2"},"ng":{"bK":["2"],"lv":["1","2"],"b2":["2"],"E":["2"],"E.E":"2"},"t9":{"c_":["3","4"],"aF":["3","4"],"c_.V":"4","c_.K":"3"},"nf":{"lv":["1","2"],"b2":["2"],"E":["2"],"E.E":"2"},"l7":{"d0":[]},"hu":{"b3":["r"],"V":["r"],"b2":["r"],"E":["r"],"b3.E":"r","E.E":"r"},"b2":{"E":["1"]},"aB":{"b2":["1"],"E":["1"]},"jx":{"aB":["1"],"b2":["1"],"E":["1"],"E.E":"1","aB.E":"1"},"eA":{"E":["2"],"E.E":"2"},"j9":{"eA":["1","2"],"b2":["2"],"E":["2"],"E.E":"2"},"am":{"aB":["2"],"b2":["2"],"E":["2"],"E.E":"2","aB.E":"2"},"aI":{"E":["1"],"E.E":"1"},"fw":{"E":["2"],"E.E":"2"},"vp":{"E":["1"],"E.E":"1"},"DW":{"vp":["1"],"b2":["1"],"E":["1"],"E.E":"1"},"op":{"E":["1"],"E.E":"1"},"xD":{"op":["1"],"b2":["1"],"E":["1"],"E.E":"1"},"Ia":{"E":["1"],"E.E":"1"},"hV":{"b2":["1"],"E":["1"],"E.E":"1"},"tI":{"E":["1"],"E.E":"1"},"cC":{"E":["1"],"E.E":"1"},"A4":{"b3":["1"],"V":["1"],"b2":["1"],"E":["1"]},"cj":{"aB":["1"],"b2":["1"],"E":["1"],"E.E":"1","aB.E":"1"},"fJ":{"Ix":[]},"tl":{"oG":["1","2"],"aF":["1","2"]},"xk":{"aF":["1","2"]},"aa":{"xk":["1","2"],"aF":["1","2"]},"vZ":{"E":["1"],"E.E":"1"},"de":{"xk":["1","2"],"aF":["1","2"]},"Dd":{"km":["1"],"bK":["1"],"b2":["1"],"E":["1"]},"dr":{"km":["1"],"bK":["1"],"b2":["1"],"E":["1"],"E.E":"1"},"fz":{"km":["1"],"bK":["1"],"b2":["1"],"E":["1"],"E.E":"1"},"UO":{"l2":[]},"me":{"l2":[]},"G6":{"oD":[],"d0":[]},"UR":{"d0":[]},"a0h":{"d0":[]},"Xt":{"cH":[]},"Nl":{"cy":[]},"kV":{"l2":[]},"lR":{"l2":[]},"th":{"l2":[]},"a_S":{"l2":[]},"a_H":{"l2":[]},"wV":{"l2":[]},"Zk":{"d0":[]},"T_":{"d0":[]},"hc":{"c_":["1","2"],"aF":["1","2"],"c_.V":"2","c_.K":"1"},"bm":{"b2":["1"],"E":["1"],"E.E":"1"},"bj":{"b2":["1"],"E":["1"],"E.E":"1"},"f1":{"b2":["bv<1,2>"],"E":["bv<1,2>"],"E.E":"bv<1,2>"},"F3":{"hc":["1","2"],"c_":["1","2"],"aF":["1","2"],"c_.V":"2","c_.K":"1"},"u2":{"hc":["1","2"],"c_":["1","2"],"aF":["1","2"],"c_.V":"2","c_.K":"1"},"nO":{"Yx":[]},"AZ":{"Yy":[],"ud":[]},"a2z":{"E":["Yy"],"E.E":"Yy"},"zD":{"ud":[]},"aaG":{"E":["ud"],"E.E":"ud"},"nU":{"jk":[],"jC":[],"b3":["r"],"V":["r"],"je":["r"],"b2":["r"],"d8":[],"b0":[],"E":["r"],"dq":[],"b3.E":"r","E.E":"r"},"yu":{"d8":[],"b0":[],"lQ":[],"dq":[]},"ut":{"d8":[],"b0":[],"lQ":[],"dq":[]},"G_":{"d8":[],"b0":[]},"abS":{"lQ":[]},"FU":{"dP":[],"d8":[],"b0":[],"dq":[]},"yv":{"je":["1"],"d8":[],"b0":[]},"FZ":{"b3":["L"],"V":["L"],"je":["L"],"b2":["L"],"d8":[],"b0":[],"E":["L"]},"jk":{"b3":["r"],"V":["r"],"je":["r"],"b2":["r"],"d8":[],"b0":[],"E":["r"]},"FV":{"akD":[],"b3":["L"],"V":["L"],"je":["L"],"b2":["L"],"d8":[],"b0":[],"E":["L"],"dq":[],"b3.E":"L","E.E":"L"},"FW":{"akE":[],"b3":["L"],"V":["L"],"je":["L"],"b2":["L"],"d8":[],"b0":[],"E":["L"],"dq":[],"b3.E":"L","E.E":"L"},"Xk":{"jk":[],"anc":[],"b3":["r"],"V":["r"],"je":["r"],"b2":["r"],"d8":[],"b0":[],"E":["r"],"dq":[],"b3.E":"r","E.E":"r"},"FX":{"jk":[],"and":[],"b3":["r"],"V":["r"],"je":["r"],"b2":["r"],"d8":[],"b0":[],"E":["r"],"dq":[],"b3.E":"r","E.E":"r"},"Xl":{"jk":[],"ane":[],"b3":["r"],"V":["r"],"je":["r"],"b2":["r"],"d8":[],"b0":[],"E":["r"],"dq":[],"b3.E":"r","E.E":"r"},"G0":{"jk":[],"aAi":[],"b3":["r"],"V":["r"],"je":["r"],"b2":["r"],"d8":[],"b0":[],"E":["r"],"dq":[],"b3.E":"r","E.E":"r"},"G1":{"jk":[],"A_":[],"b3":["r"],"V":["r"],"je":["r"],"b2":["r"],"d8":[],"b0":[],"E":["r"],"dq":[],"b3.E":"r","E.E":"r"},"yw":{"jk":[],"aAj":[],"b3":["r"],"V":["r"],"je":["r"],"b2":["r"],"d8":[],"b0":[],"E":["r"],"dq":[],"b3.E":"r","E.E":"r"},"NF":{"i4":[]},"a5j":{"d0":[]},"NG":{"oD":[],"d0":[]},"an":{"aC":["1"]},"lt":{"zB":["1"]},"ND":{"a08":[]},"JR":{"QK":["1"]},"jI":{"E":["1"],"E.E":"1"},"ep":{"d0":[]},"en":{"ku":["1"],"hl":["1"],"hl.T":"1"},"vG":{"lt":["1"],"zB":["1"]},"Ns":{"r9":["1"]},"JS":{"r9":["1"]},"xr":{"cH":[]},"J8":{"cH":[]},"An":{"QK":["1"]},"bk":{"An":["1"],"QK":["1"]},"Ir":{"hl":["1"]},"r8":{"No":["1"]},"ku":{"hl":["1"],"hl.T":"1"},"vJ":{"lt":["1"],"zB":["1"]},"Np":{"hl":["1"]},"Ay":{"zB":["1"]},"KS":{"hl":["1"],"hl.T":"1"},"oQ":{"c_":["1","2"],"aF":["1","2"],"c_.V":"2","c_.K":"1"},"rh":{"oQ":["1","2"],"c_":["1","2"],"aF":["1","2"],"c_.V":"2","c_.K":"1"},"Ks":{"oQ":["1","2"],"c_":["1","2"],"aF":["1","2"],"c_.V":"2","c_.K":"1"},"vV":{"b2":["1"],"E":["1"],"E.E":"1"},"AU":{"hc":["1","2"],"c_":["1","2"],"aF":["1","2"],"c_.V":"2","c_.K":"1"},"mV":{"Bt":["1"],"km":["1"],"bK":["1"],"b2":["1"],"E":["1"],"E.E":"1"},"iP":{"Bt":["1"],"km":["1"],"biK":["1"],"bK":["1"],"b2":["1"],"E":["1"],"E.E":"1"},"u8":{"E":["1"],"E.E":"1"},"b3":{"V":["1"],"b2":["1"],"E":["1"]},"c_":{"aF":["1","2"]},"Lt":{"b2":["2"],"E":["2"],"E.E":"2"},"Ft":{"aF":["1","2"]},"oG":{"aF":["1","2"]},"KD":{"KE":["1"],"b40":["1"]},"KF":{"KE":["1"]},"DP":{"b2":["1"],"E":["1"],"E.E":"1"},"Fk":{"aB":["1"],"b2":["1"],"E":["1"],"E.E":"1","aB.E":"1"},"km":{"bK":["1"],"b2":["1"],"E":["1"]},"Bt":{"km":["1"],"bK":["1"],"b2":["1"],"E":["1"]},"Ij":{"c_":["1","2"],"ru":["1","i7<1,2>"],"aF":["1","2"],"c_.V":"2","c_.K":"1","ru.K":"1"},"p0":{"b2":["1"],"E":["1"],"E.E":"1"},"we":{"b2":["2"],"E":["2"],"E.E":"2"},"Nf":{"b2":["bv<1,2>"],"E":["bv<1,2>"],"E.E":"bv<1,2>"},"p1":{"lC":["1","2","1"],"lC.T":"1"},"Nk":{"lC":["1","i7<1,2>","2"],"lC.T":"2"},"wd":{"lC":["1","i7<1,2>","bv<1,2>"],"lC.T":"bv<1,2>"},"zA":{"km":["1"],"bK":["1"],"b2":["1"],"ru":["1","i8<1>"],"E":["1"],"E.E":"1","ru.K":"1"},"a6r":{"c_":["m","@"],"aF":["m","@"],"c_.V":"@","c_.K":"m"},"a6s":{"aB":["m"],"b2":["m"],"E":["m"],"E.E":"m","aB.E":"m"},"PJ":{"tA":[]},"F4":{"d0":[]},"US":{"d0":[]},"UX":{"tA":[]},"a0m":{"tA":[]},"bc":{"cO":["bc"]},"L":{"eg":[],"cO":["eg"]},"be":{"cO":["be"]},"r":{"eg":[],"cO":["eg"]},"V":{"b2":["1"],"E":["1"]},"eg":{"cO":["eg"]},"Yy":{"ud":[]},"bK":{"b2":["1"],"E":["1"]},"m":{"cO":["m"]},"rW":{"d0":[]},"oD":{"d0":[]},"hR":{"d0":[]},"yW":{"d0":[]},"EN":{"d0":[]},"Xq":{"d0":[]},"Jp":{"d0":[]},"a0g":{"d0":[]},"fk":{"d0":[]},"QO":{"d0":[]},"XG":{"d0":[]},"Io":{"d0":[]},"a5l":{"cH":[]},"fx":{"cH":[]},"L5":{"aB":["1"],"b2":["1"],"E":["1"],"E.E":"1","aB.E":"1"},"aaI":{"cy":[]},"NP":{"a0j":[]},"kA":{"a0j":[]},"a4t":{"a0j":[]},"Xs":{"cH":[]},"ane":{"V":["r"],"b2":["r"],"E":["r"]},"jC":{"V":["r"],"b2":["r"],"E":["r"]},"aAj":{"V":["r"],"b2":["r"],"E":["r"]},"anc":{"V":["r"],"b2":["r"],"E":["r"]},"aAi":{"V":["r"],"b2":["r"],"E":["r"]},"and":{"V":["r"],"b2":["r"],"E":["r"]},"A_":{"V":["r"],"b2":["r"],"E":["r"]},"akD":{"V":["L"],"b2":["L"],"E":["L"]},"akE":{"V":["L"],"b2":["L"],"E":["L"]},"mw":{"Bg":["mw"]},"uW":{"Bg":["uW"]},"eE":{"E":["m"],"E.E":"m"},"cr":{"aF":["2","3"]},"A5":{"rx":["1","E<1>"],"rx.E":"1"},"zn":{"rx":["1","bK<1>"],"rx.E":"1"},"c0":{"ak":[]},"wM":{"c0":["L"],"ak":[]},"tp":{"c0":["L"],"ak":[]},"a2A":{"c0":["L"],"ak":[]},"a2B":{"c0":["L"],"ak":[]},"uU":{"c0":["L"],"ak":[]},"iG":{"c0":["L"],"ak":[]},"vx":{"c0":["L"],"ak":[]},"xj":{"c0":["1"],"ak":[]},"Cp":{"c0":["1"],"ak":[]},"Lr":{"hv":[]},"Hu":{"hv":[]},"df":{"hv":[]},"Ik":{"hv":[]},"J2":{"hv":[]},"ey":{"hv":[]},"J1":{"hv":[]},"nC":{"hv":[]},"a4A":{"hv":[]},"aU":{"ax":["1"],"ax.T":"1","aU.T":"1"},"ew":{"aU":["q?"],"ax":["q?"],"ax.T":"q?","aU.T":"q?"},"aD":{"c0":["1"],"ak":[]},"dN":{"ax":["1"],"ax.T":"1"},"Hn":{"aU":["1"],"ax":["1"],"ax.T":"1","aU.T":"1"},"a_b":{"aU":["H?"],"ax":["H?"],"ax.T":"H?","aU.T":"H?"},"GR":{"aU":["z?"],"ax":["z?"],"ax.T":"z?","aU.T":"z?"},"pX":{"aU":["r"],"ax":["r"],"ax.T":"r","aU.T":"r"},"h6":{"ax":["L"],"ax.T":"L"},"Jl":{"ax":["1"],"ax.T":"1"},"Di":{"U":[],"e":[]},"Kk":{"W":["Di"]},"Dj":{"U":[],"e":[]},"a4c":{"W":["Dj"]},"a3x":{"ak":[]},"d_":{"q":[]},"a4e":{"ln":[]},"QT":{"a_":[],"e":[]},"to":{"U":[],"e":[]},"Kl":{"W":["to"]},"QU":{"dG":[]},"bg6":{"bg":[],"b4":[],"e":[]},"a4h":{"er":["ai"],"er.T":"ai"},"ST":{"ai":[]},"Dt":{"U":[],"e":[]},"Kn":{"W":["Dt"]},"SF":{"a_":[],"e":[]},"Ds":{"U":[],"e":[]},"Aq":{"U":[],"e":[]},"a4i":{"W":["Ds"]},"Ar":{"W":["Aq<1>"]},"lw":{"jX":[]},"SG":{"mp":[]},"xn":{"U":[],"e":[]},"Km":{"my":["xn"],"W":["xn"]},"a4k":{"ak":[]},"SH":{"ln":[]},"Kp":{"U":[],"e":[]},"SI":{"a_":[],"e":[]},"a4m":{"ba":[],"av":[],"e":[]},"a8Y":{"C":[],"aP":["C"],"t":[],"aq":[]},"Kq":{"W":["Kp"]},"a6z":{"ak":[]},"a9C":{"ak":[]},"a4d":{"ak":[]},"Kr":{"av":[],"e":[]},"a4l":{"br":[],"bJ":[],"K":[]},"w9":{"dB":["C","hI"],"C":[],"ag":["C","hI"],"t":[],"aq":[],"ag.1":"hI","dB.1":"hI","ag.0":"C"},"pA":{"U":[],"e":[]},"Ko":{"W":["pA"]},"a6H":{"ak":[]},"EP":{"d2":[],"bg":[],"b4":[],"e":[]},"Dv":{"a_":[],"e":[]},"re":{"eL":[]},"xI":{"re":[],"eL":[]},"Tx":{"re":[],"eL":[]},"Tv":{"re":[],"eL":[]},"pM":{"rW":[],"d0":[]},"T4":{"eL":[]},"a5z":{"eL":[]},"lZ":{"eL":[]},"DE":{"eL":[]},"T3":{"eL":[]},"DF":{"eL":[]},"Vd":{"hd":[]},"mQ":{"hd":[]},"dM":{"hd":[],"dM.T":"1"},"Fh":{"ka":[]},"b8":{"E":["1"],"E.E":"1"},"fA":{"E":["1"],"E.E":"1"},"cM":{"aC":["1"]},"Em":{"bf":[]},"f4":{"bP":[]},"o5":{"bP":[]},"qo":{"bP":[]},"qp":{"bP":[]},"o4":{"bP":[]},"o7":{"bP":[]},"hB":{"bP":[]},"o6":{"bP":[]},"o2":{"bP":[]},"a2t":{"bP":[]},"abA":{"bP":[]},"uK":{"bP":[]},"abw":{"uK":[],"bP":[]},"uP":{"bP":[]},"abH":{"uP":[],"bP":[]},"abC":{"o5":[],"bP":[]},"abz":{"qo":[],"bP":[]},"abB":{"qp":[],"bP":[]},"aby":{"o4":[],"bP":[]},"uM":{"bP":[]},"abD":{"uM":[],"bP":[]},"abL":{"o7":[],"bP":[]},"uR":{"hB":[],"bP":[]},"abJ":{"uR":[],"hB":[],"bP":[]},"uS":{"hB":[],"bP":[]},"abK":{"uS":[],"hB":[],"bP":[]},"uQ":{"hB":[],"bP":[]},"abI":{"uQ":[],"hB":[],"bP":[]},"abF":{"o6":[],"bP":[]},"uO":{"bP":[]},"abG":{"uO":[],"bP":[]},"uN":{"bP":[]},"abE":{"uN":[],"bP":[]},"abx":{"o2":[],"bP":[]},"l1":{"di":[],"dv":[],"du":[]},"Lx":{"BB":[]},"B6":{"BB":[]},"l8":{"di":[],"dv":[],"du":[]},"j7":{"di":[],"dv":[],"du":[]},"jD":{"j7":[],"di":[],"dv":[],"du":[]},"jd":{"j7":[],"di":[],"dv":[],"du":[]},"ld":{"j7":[],"di":[],"dv":[],"du":[]},"FP":{"dv":[],"du":[]},"Kz":{"ys":[]},"T0":{"dv":[],"du":[]},"kY":{"dv":[],"du":[]},"dv":{"du":[]},"di":{"dv":[],"du":[]},"yQ":{"di":[],"dv":[],"du":[]},"li":{"di":[],"dv":[],"du":[]},"iJ":{"di":[],"dv":[],"du":[]},"Q0":{"di":[],"dv":[],"du":[]},"mJ":{"di":[],"dv":[],"du":[]},"mK":{"di":[],"dv":[],"du":[]},"CD":{"di":[],"dv":[],"du":[]},"vI":{"du":[]},"a3R":{"xT":[]},"tW":{"hJ":[]},"yj":{"hJ":[]},"a2u":{"a_":[],"e":[]},"vC":{"a_":[],"e":[]},"PQ":{"a_":[],"e":[]},"PP":{"a_":[],"e":[]},"QG":{"a_":[],"e":[]},"QF":{"a_":[],"e":[]},"Th":{"a_":[],"e":[]},"Tg":{"a_":[],"e":[]},"Tn":{"a_":[],"e":[]},"Tm":{"a_":[],"e":[]},"beJ":{"d2":[],"bg":[],"b4":[],"e":[]},"Cc":{"a_":[],"e":[]},"uf":{"U":[],"e":[]},"Lu":{"W":["uf"]},"Cu":{"U":[],"e":[]},"M9":{"H":[]},"JQ":{"W":["Cu"]},"a2U":{"ba":[],"av":[],"e":[]},"a8V":{"C":[],"aP":["C"],"t":[],"aq":[]},"a2R":{"lL":[]},"wN":{"d2":[],"bg":[],"b4":[],"e":[]},"ym":{"aU":["z?"],"ax":["z?"],"ax.T":"z?","aU.T":"z?"},"FD":{"aU":["f"],"ax":["f"],"ax.T":"f","aU.T":"f"},"biV":{"d2":[],"bg":[],"b4":[],"e":[]},"CH":{"U":[],"e":[]},"w0":{"U":[],"e":[]},"K2":{"W":["CH"]},"a50":{"a_":[],"e":[]},"a3g":{"ba":[],"av":[],"e":[]},"Mm":{"C":[],"aP":["C"],"t":[],"aq":[]},"B1":{"W":["w0<1>"]},"FM":{"dh":["1"],"eF":["1"],"cm":["1"],"cm.T":"1","dh.T":"1"},"K1":{"a_":[],"e":[]},"GO":{"U":[],"e":[]},"a8z":{"W":["GO"]},"a6m":{"ba":[],"av":[],"e":[]},"Mx":{"C":[],"aP":["C"],"t":[],"aq":[]},"CN":{"U":[],"e":[]},"K3":{"W":["CN"]},"a73":{"e0":[],"c2":["e0"]},"a6l":{"ba":[],"av":[],"e":[]},"Mw":{"C":[],"aP":["C"],"t":[],"aq":[]},"bfb":{"d2":[],"bg":[],"b4":[],"e":[]},"t6":{"U":[],"e":[]},"Ku":{"U":[],"e":[]},"LC":{"U":[],"e":[]},"L1":{"bg":[],"b4":[],"e":[]},"Kw":{"U":[],"e":[]},"Kv":{"U":[],"e":[]},"JH":{"U":[],"e":[]},"K5":{"W":["t6"]},"a4w":{"W":["Ku"]},"LD":{"W":["LC"]},"a4y":{"W":["Kw"]},"a4z":{"W":["Kv"]},"O6":{"W":["JH"]},"Qi":{"a_":[],"e":[]},"bff":{"bg":[],"b4":[],"e":[]},"CU":{"U":[],"e":[]},"a3y":{"W":["CU"]},"a3w":{"ak":[]},"CV":{"a_":[],"e":[]},"bfj":{"bg":[],"b4":[],"e":[]},"GM":{"U":[],"e":[]},"Mc":{"W":["GM"]},"a6g":{"c2":["q?"]},"a3B":{"ba":[],"av":[],"e":[]},"a8W":{"C":[],"aP":["C"],"t":[],"aq":[]},"a3D":{"hk":["mS","C"],"av":[],"e":[],"hk.0":"mS","hk.1":"C"},"Mo":{"C":[],"kn":["mS","C"],"t":[],"aq":[]},"bfp":{"d2":[],"bg":[],"b4":[],"e":[]},"Qm":{"a_":[],"e":[]},"Vm":{"lU":["r"],"q":[],"lU.T":"r"},"Vk":{"lU":["r"],"q":[],"lU.T":"r"},"U7":{"Qf":["bc"]},"DB":{"U":[],"e":[]},"Kt":{"W":["DB"]},"a9t":{"bh":["lX"],"e3":["lX"],"ak":[],"bh.T":"lX"},"a9s":{"bh":["kP"],"e3":["kP"],"ak":[],"bh.T":"kP"},"a4v":{"a_":[],"e":[]},"bgf":{"d2":[],"bg":[],"b4":[],"e":[]},"a4u":{"fv":[]},"a4M":{"ln":[]},"T1":{"a_":[],"e":[]},"xs":{"a_":[],"e":[]},"xu":{"a_":[],"e":[]},"pj":{"a_":[],"e":[]},"zr":{"a_":[],"e":[]},"AJ":{"a_":[],"e":[]},"B5":{"a_":[],"e":[]},"xv":{"qx":["1"],"dh":["1"],"eF":["1"],"cm":["1"],"cm.T":"1","dh.T":"1"},"a_1":{"a_":[],"e":[]},"a4O":{"a_":[],"e":[]},"vM":{"mo":["~"],"fj":[]},"DG":{"d2":[],"bg":[],"b4":[],"e":[]},"j6":{"a_":[],"e":[]},"a0n":{"a_":[],"e":[]},"bgF":{"d2":[],"bg":[],"b4":[],"e":[]},"AC":{"U":[],"e":[]},"AB":{"U":[],"e":[]},"vP":{"U":[],"e":[]},"B0":{"ba":[],"av":[],"e":[]},"jZ":{"a_":[],"e":[]},"DR":{"bg":[],"b4":[],"e":[]},"xA":{"U":[],"e":[]},"a54":{"ak":[]},"AD":{"W":["AC<1>"]},"KJ":{"W":["AB<1>"]},"KK":{"dh":["jG<1>"],"eF":["jG<1>"],"cm":["jG<1>"],"cm.T":"jG<1>","dh.T":"jG<1>"},"KL":{"W":["vP<1>"]},"a97":{"C":[],"aP":["C"],"t":[],"aq":[]},"KI":{"a_":[],"e":[]},"AA":{"W":["xA<1>"],"dC":[]},"xB":{"k2":["1"],"U":[],"e":[],"k2.T":"1"},"vO":{"hW":["1"],"W":["k2<1>"]},"Ee":{"U":[],"e":[]},"KU":{"W":["Ee"]},"bhr":{"d2":[],"bg":[],"b4":[],"e":[]},"Eg":{"U":[],"e":[]},"a5u":{"a_":[],"e":[]},"a5s":{"c8":[]},"bhu":{"d2":[],"bg":[],"b4":[],"e":[]},"Ej":{"bg":[],"b4":[],"e":[]},"TI":{"a_":[],"e":[]},"a5f":{"e0":[],"c2":["e0"]},"a3A":{"ba":[],"av":[],"e":[]},"Mn":{"C":[],"aP":["C"],"t":[],"aq":[]},"JP":{"c0":["1"],"ak":[]},"bhx":{"d2":[],"bg":[],"b4":[],"e":[]},"tX":{"a_":[],"e":[]},"N1":{"U":[],"e":[]},"a9X":{"W":["N1"]},"a68":{"U":[],"e":[]},"a67":{"c8":[]},"a5v":{"c8":[]},"a5w":{"c8":[]},"a7q":{"c8":[]},"EJ":{"d2":[],"bg":[],"b4":[],"e":[]},"tZ":{"U":[],"e":[]},"Lh":{"W":["tZ"]},"ER":{"md":[]},"pW":{"pY":[],"md":[]},"ES":{"pY":[],"md":[]},"ET":{"pY":[],"md":[]},"pY":{"md":[]},"LX":{"bg":[],"b4":[],"e":[]},"Lg":{"U":[],"e":[]},"y4":{"a_":[],"e":[]},"Lf":{"W":["Lg"],"b0f":[]},"UM":{"a_":[],"e":[]},"k7":{"cK":[]},"lq":{"k7":[],"cK":[]},"dI":{"k7":[],"cK":[]},"EU":{"U":[],"e":[]},"Lk":{"W":["EU"]},"K0":{"U":[],"e":[]},"La":{"U":[],"e":[]},"u0":{"U":[],"e":[]},"bin":{"d2":[],"bg":[],"b4":[],"e":[]},"Li":{"ak":[]},"Lj":{"aU":["k7"],"ax":["k7"],"ax.T":"k7","aU.T":"k7"},"a6j":{"ak":[]},"a3c":{"W":["K0"]},"Lb":{"W":["La"]},"Mr":{"C":[],"kn":["fW","C"],"t":[],"aq":[]},"a4E":{"hk":["fW","C"],"av":[],"e":[],"hk.0":"fW","hk.1":"C"},"Ll":{"W":["u0"]},"ye":{"a_":[],"e":[]},"a6f":{"c2":["q?"]},"a6F":{"hk":["lz","C"],"av":[],"e":[],"hk.0":"lz","hk.1":"C"},"MB":{"C":[],"kn":["lz","C"],"t":[],"aq":[]},"u9":{"d2":[],"bg":[],"b4":[],"e":[]},"IT":{"U":[],"e":[]},"Nx":{"W":["IT"]},"Vi":{"a_":[],"e":[]},"ue":{"U":[],"e":[]},"Mv":{"C":[],"aP":["C"],"t":[],"aq":[]},"qT":{"aU":["cK?"],"ax":["cK?"],"ax.T":"cK?","aU.T":"cK?"},"Lv":{"U":[],"e":[]},"a6U":{"W":["ue"]},"a6i":{"ba":[],"av":[],"e":[]},"a6Q":{"W":["Lv"]},"N9":{"a_":[],"e":[]},"Na":{"ak":[]},"a6R":{"er":["af"],"er.T":"af"},"SV":{"af":[]},"Gc":{"U":[],"e":[]},"a7p":{"a_":[],"e":[]},"a7n":{"c8":[]},"bjC":{"d2":[],"bg":[],"b4":[],"e":[]},"mk":{"X8":["1"],"kh":["1"],"dh":["1"],"eF":["1"],"cm":["1"],"cm.T":"1","dh.T":"1"},"rB":{"U":[],"e":[]},"rC":{"U":[],"e":[]},"Ba":{"U":[],"e":[]},"acg":{"a_":[],"e":[]},"ace":{"W":["rB"]},"acf":{"W":["rC"]},"a5o":{"a_":[],"e":[]},"a2p":{"mp":[]},"LW":{"W":["Ba<1>"]},"O7":{"ak":[]},"O8":{"ak":[]},"lf":{"U":[],"e":[]},"yP":{"lf":["0&"],"U":[],"e":[]},"qt":{"lf":["1"],"U":[],"e":[]},"tb":{"qt":["1"],"lf":["1"],"U":[],"e":[]},"Bf":{"U":[],"e":[]},"qs":{"U":[],"e":[]},"a8i":{"W":["yP"]},"a6Y":{"ba":[],"av":[],"e":[]},"a98":{"C":[],"aP":["C"],"t":[],"aq":[]},"o8":{"W":["2"]},"Al":{"o8":["1","tb<1>"],"W":["tb<1>"]},"M6":{"W":["Bf<1>"]},"M5":{"dh":["1"],"eF":["1"],"cm":["1"],"cm.T":"1","dh.T":"1"},"yO":{"W":["qs<1>"]},"a5g":{"e0":[],"c2":["e0"]},"bk5":{"d2":[],"bg":[],"b4":[],"e":[]},"M7":{"U":[],"e":[]},"M8":{"U":[],"e":[]},"Yc":{"mp":[]},"a8l":{"W":["M7"],"dC":[]},"a8m":{"W":["M8"]},"Fj":{"U":[],"e":[]},"nh":{"U":[],"e":[]},"Yi":{"U":[],"e":[]},"a6C":{"ak":[]},"a6D":{"W":["Fj"]},"a3H":{"ak":[]},"a3I":{"W":["nh"]},"bkf":{"d2":[],"bg":[],"b4":[],"e":[]},"Hw":{"U":[],"e":[]},"Bq":{"bg":[],"b4":[],"e":[]},"KW":{"U":[],"e":[]},"z9":{"U":[],"e":[]},"Hy":{"W":["z9"],"dC":[]},"bnJ":{"U":[],"e":[]},"Hx":{"W":["Hw"]},"a9H":{"ak":[]},"K_":{"a1":[],"nm":[]},"a3b":{"a_":[],"e":[]},"KX":{"W":["KW"]},"a4T":{"bb":["ip"],"bb.T":"ip"},"a9I":{"bg":[],"b4":[],"e":[]},"a60":{"a_":[],"e":[]},"B_":{"U":[],"e":[]},"ZH":{"a_":[],"e":[]},"a6T":{"my":["B_"],"W":["B_"]},"bkY":{"d2":[],"bg":[],"b4":[],"e":[]},"HM":{"U":[],"e":[]},"abf":{"aT":[],"cp":["bw"],"ak":[]},"N3":{"W":["HM"]},"HN":{"U":[],"e":[]},"ZL":{"W":["HN"]},"jv":{"U":[],"e":[]},"Ne":{"W":["jv"]},"blu":{"d2":[],"bg":[],"b4":[],"e":[]},"IL":{"U":[],"e":[]},"ab1":{"a_":[],"e":[]},"ab_":{"c8":[]},"blT":{"d2":[],"bg":[],"b4":[],"e":[]},"IP":{"U":[],"e":[]},"Nv":{"W":["IP"]},"IQ":{"k2":["m"],"U":[],"e":[],"k2.T":"m"},"Bx":{"hW":["m"],"W":["k2<m>"]},"Xa":{"ln":[]},"ab6":{"ak":[]},"bm1":{"d2":[],"bg":[],"b4":[],"e":[]},"NA":{"U":[],"e":[]},"a05":{"a_":[],"e":[]},"abc":{"W":["NA"]},"abd":{"ba":[],"av":[],"e":[]},"abe":{"C":[],"aP":["C"],"t":[],"aq":[]},"ab9":{"fg":[],"av":[],"e":[]},"aba":{"br":[],"bJ":[],"K":[]},"a9o":{"C":[],"ag":["C","hI"],"t":[],"aq":[],"ag.1":"hI","ag.0":"C"},"ab8":{"a_":[],"e":[]},"abb":{"a_":[],"e":[]},"a07":{"a_":[],"e":[]},"jB":{"a_":[],"e":[]},"Le":{"d2":[],"bg":[],"b4":[],"e":[]},"vt":{"aU":["kp"],"ax":["kp"],"ax.T":"kp","aU.T":"kp"},"Cl":{"U":[],"e":[]},"a2K":{"W":["Cl"]},"Je":{"U":[],"e":[]},"Jf":{"W":["Je"]},"abo":{"a_":[],"e":[]},"bmi":{"d2":[],"bg":[],"b4":[],"e":[]},"yx":{"hy":["b_f"],"hy.T":"b_f"},"a5L":{"hb":[]},"Ac":{"iw":[]},"dW":{"ig":[]},"h2":{"ig":[]},"Lz":{"ig":[]},"aaP":{"ak":[]},"e2":{"cK":[]},"kt":{"cK":[]},"t4":{"cK":[]},"dX":{"t4":[],"cK":[]},"h3":{"t4":[],"cK":[]},"bt":{"jX":[]},"bu":{"hi":[]},"eI":{"e2":[],"cK":[]},"lU":{"q":[]},"X":{"dQ":[]},"dc":{"dQ":[]},"rl":{"dQ":[]},"b_f":{"hy":["b_f"]},"qe":{"hy":["qe"],"hy.T":"qe"},"JK":{"hb":[]},"PM":{"hy":["lM"]},"a5k":{"hb":[]},"yy":{"cH":[]},"Cy":{"hy":["lM"],"hy.T":"lM"},"Xz":{"hb":[]},"FR":{"hb":[]},"Y0":{"fe":[]},"dk":{"e2":[],"cK":[]},"mz":{"e2":[],"cK":[]},"Bn":{"fZ":["dk"],"e2":[],"cK":[],"fZ.T":"dk"},"Bo":{"fZ":["mz"],"e2":[],"cK":[],"fZ.T":"mz"},"fZ":{"e2":[],"cK":[]},"hj":{"jX":[]},"i0":{"e2":[],"cK":[]},"hM":{"e2":[],"cK":[]},"hN":{"e2":[],"cK":[]},"Af":{"iK":[]},"abW":{"iK":[]},"abT":{"jA":[]},"iO":{"jA":[]},"Am":{"jA":[]},"fL":{"fe":[],"kd":[],"aq":[]},"GW":{"C":[],"aP":["C"],"t":[],"aq":[]},"JZ":{"ak":[]},"a4F":{"o0":[]},"a9y":{"v1":[],"aP":["C"],"t":[],"aq":[]},"a1":{"nm":[]},"ne":{"nH":[]},"C":{"t":[],"aq":[]},"pr":{"jc":["C"]},"h4":{"dj":[]},"Df":{"h4":[],"eq":["1"],"dj":[]},"ke":{"h4":[],"eq":["C"],"dj":[]},"GZ":{"dB":["C","ke"],"C":[],"ag":["C","ke"],"t":[],"aq":[],"ag.1":"ke","dB.1":"ke","ag.0":"C"},"Dz":{"ak":[]},"H_":{"C":[],"aP":["C"],"t":[],"aq":[]},"qB":{"ak":[]},"v_":{"C":[],"ag":["C","ko"],"t":[],"aq":[],"ag.1":"ko","ag.0":"C"},"a9_":{"C":[],"t":[],"aq":[]},"Nw":{"qB":[],"ak":[]},"K6":{"qB":[],"ak":[]},"Ao":{"qB":[],"ak":[]},"H1":{"C":[],"t":[],"aq":[]},"is":{"h4":[],"eq":["C"],"dj":[]},"H2":{"dB":["C","is"],"C":[],"ag":["C","is"],"t":[],"aq":[],"ag.1":"is","dB.1":"is","ag.0":"C"},"H5":{"C":[],"t":[],"aq":[]},"fO":{"f0":[]},"D5":{"fO":[],"f0":[]},"D3":{"fO":[],"f0":[]},"zW":{"lc":[],"fO":[],"f0":[]},"XD":{"lc":[],"fO":[],"f0":[]},"Fe":{"fO":[],"f0":[]},"Cs":{"fO":[],"f0":[]},"Y_":{"f0":[]},"Y6":{"f0":[]},"lc":{"fO":[],"f0":[]},"D4":{"fO":[],"f0":[]},"EM":{"lc":[],"fO":[],"f0":[]},"I2":{"fO":[],"f0":[]},"Cz":{"fO":[],"f0":[]},"Eq":{"fO":[],"f0":[]},"mi":{"h4":[],"eq":["C"],"dj":[]},"H8":{"dB":["C","mi"],"C":[],"ag":["C","mi"],"t":[],"aq":[],"ag.1":"mi","dB.1":"mi","ag.0":"C"},"Xh":{"ak":[]},"t":{"aq":[]},"eq":{"dj":[]},"f6":{"eG":[]},"Ld":{"eG":[]},"o1":{"em":[]},"ko":{"eq":["C"],"dj":[]},"n0":{"fF":[],"ak":[]},"abU":{"jA":[]},"of":{"C":[],"ag":["C","ko"],"t":[],"aq":[],"ag.1":"ko","ag.0":"C"},"M0":{"di":[],"dv":[],"du":[]},"Y9":{"C":[],"t":[],"kd":[],"aq":[]},"qS":{"ak":[]},"GS":{"C":[],"aP":["C"],"t":[],"aq":[]},"og":{"C":[],"aP":["C"],"t":[],"aq":[]},"YU":{"C":[],"aP":["C"],"t":[],"aq":[]},"Hd":{"C":[],"aP":["C"],"t":[],"aq":[]},"uZ":{"C":[],"aP":["C"],"t":[],"aq":[]},"YN":{"C":[],"aP":["C"],"t":[],"aq":[]},"H7":{"C":[],"aP":["C"],"t":[],"aq":[]},"YQ":{"C":[],"aP":["C"],"t":[],"aq":[]},"YA":{"C":[],"aP":["C"],"t":[],"aq":[]},"YY":{"C":[],"aP":["C"],"t":[],"aq":[]},"YB":{"C":[],"aP":["C"],"t":[],"aq":[]},"Dw":{"ak":[]},"Bi":{"C":[],"aP":["C"],"t":[],"aq":[]},"YF":{"C":[],"aP":["C"],"t":[],"aq":[]},"YE":{"C":[],"aP":["C"],"t":[],"aq":[]},"YD":{"C":[],"aP":["C"],"t":[],"aq":[]},"MD":{"C":[],"aP":["C"],"t":[],"aq":[]},"YR":{"C":[],"aP":["C"],"t":[],"aq":[]},"YS":{"C":[],"aP":["C"],"t":[],"aq":[]},"YG":{"C":[],"aP":["C"],"t":[],"aq":[]},"Z7":{"C":[],"aP":["C"],"t":[],"aq":[]},"YJ":{"C":[],"aP":["C"],"t":[],"aq":[]},"YT":{"C":[],"aP":["C"],"t":[],"aq":[]},"H9":{"C":[],"aP":["C"],"t":[],"kd":[],"aq":[]},"YW":{"C":[],"aP":["C"],"t":[],"aq":[]},"H4":{"C":[],"aP":["C"],"t":[],"aq":[]},"Ha":{"C":[],"aP":["C"],"t":[],"aq":[]},"z2":{"C":[],"aP":["C"],"t":[],"aq":[]},"YX":{"C":[],"aP":["C"],"t":[],"aq":[]},"YC":{"C":[],"aP":["C"],"t":[],"aq":[]},"YO":{"C":[],"aP":["C"],"t":[],"aq":[]},"YH":{"C":[],"aP":["C"],"t":[],"aq":[]},"YK":{"C":[],"aP":["C"],"t":[],"aq":[]},"YM":{"C":[],"aP":["C"],"t":[],"aq":[]},"YI":{"C":[],"aP":["C"],"t":[],"aq":[]},"GX":{"C":[],"aP":["C"],"t":[],"aq":[]},"fF":{"ak":[]},"qC":{"C":[],"aP":["C"],"t":[],"aq":[]},"Hb":{"C":[],"aP":["C"],"t":[],"aq":[]},"GU":{"C":[],"aP":["C"],"t":[],"aq":[]},"Hc":{"C":[],"aP":["C"],"t":[],"aq":[]},"H0":{"C":[],"aP":["C"],"t":[],"aq":[]},"oq":{"nm":[]},"zv":{"nH":[]},"or":{"os":[],"eq":["d9"],"dj":[]},"ou":{"mG":[],"eq":["d9"],"dj":[]},"d9":{"t":[],"aq":[]},"a_m":{"jc":["d9"]},"os":{"dj":[]},"mG":{"dj":[]},"Z5":{"d9":[],"aP":["C"],"t":[],"aq":[]},"Z6":{"d9":[],"aP":["C"],"t":[],"aq":[]},"Z_":{"oh":[],"d9":[],"ag":["C","fU"],"t":[],"aq":[],"ag.1":"fU","ag.0":"C"},"Z0":{"oh":[],"d9":[],"ag":["C","fU"],"t":[],"aq":[]},"zu":{"fU":[],"os":[],"eq":["C"],"l5":[],"dj":[]},"Z1":{"oh":[],"d9":[],"ag":["C","fU"],"t":[],"aq":[],"ag.1":"fU","ag.0":"C"},"Z3":{"oh":[],"d9":[],"ag":["C","fU"],"t":[],"aq":[],"ag.1":"fU","ag.0":"C"},"l5":{"dj":[]},"fU":{"os":[],"eq":["C"],"l5":[],"dj":[]},"oh":{"d9":[],"ag":["C","fU"],"t":[],"aq":[]},"He":{"d9":[],"aP":["d9"],"t":[],"aq":[]},"Z4":{"d9":[],"aP":["d9"],"t":[],"aq":[]},"eR":{"h4":[],"eq":["C"],"dj":[]},"z3":{"dB":["C","eR"],"C":[],"ag":["C","eR"],"t":[],"aq":[],"ag.1":"eR","dB.1":"eR","ag.0":"C"},"H6":{"dB":["C","eR"],"C":[],"ag":["C","eR"],"t":[],"aq":[],"ag.1":"eR","dB.1":"eR","ag.0":"C"},"pk":{"aU":["ig?"],"ax":["ig?"],"ax.T":"ig?","aU.T":"ig?"},"v1":{"aP":["C"],"t":[],"aq":[]},"z5":{"kz":["1"],"C":[],"ag":["d9","1"],"GT":[],"t":[],"aq":[]},"Hf":{"kz":["ou"],"C":[],"ag":["d9","ou"],"GT":[],"t":[],"aq":[],"ag.1":"ou","kz.0":"ou","ag.0":"d9"},"YZ":{"kz":["or"],"C":[],"ag":["d9","or"],"GT":[],"t":[],"aq":[],"ag.1":"or","kz.0":"or","ag.0":"d9"},"hK":{"ak":[]},"mR":{"h4":[],"eq":["C"],"dj":[]},"Hh":{"dB":["C","mR"],"C":[],"ag":["C","mR"],"t":[],"aq":[],"ag.1":"mR","dB.1":"mR","ag.0":"C"},"vu":{"aC":["~"]},"J3":{"cH":[]},"oJ":{"cO":["oJ"]},"lB":{"cO":["lB"]},"p2":{"cO":["p2"]},"zm":{"cO":["zm"]},"aaa":{"eL":[]},"HZ":{"ak":[]},"uF":{"cO":["zm"]},"vD":{"aeZ":[]},"l6":{"he":[]},"u3":{"he":[]},"nP":{"he":[]},"Gr":{"cH":[]},"FL":{"cH":[]},"a4J":{"e0":[]},"aaQ":{"FN":[]},"qX":{"e0":[]},"qy":{"ob":[]},"yZ":{"ob":[]},"Hm":{"ak":[]},"x2":{"iK":[]},"yd":{"iK":[]},"qj":{"iK":[]},"tx":{"iK":[]},"a_V":{"r_":[]},"a_U":{"r_":[]},"a_W":{"r_":[]},"zL":{"r_":[]},"TE":{"mO":[]},"Fg":{"mO":[]},"a7H":{"IS":[]},"Ui":{"ha":[]},"Uj":{"ha":[]},"Um":{"ha":[]},"Uo":{"ha":[]},"Ul":{"ha":[]},"Un":{"ha":[]},"Up":{"ha":[]},"Uk":{"ha":[]},"vX":{"uJ":[]},"Y3":{"a_":[],"e":[]},"UG":{"a_":[],"e":[]},"Yv":{"ba":[],"av":[],"e":[]},"Hg":{"C":[],"aP":["C"],"t":[],"aq":[]},"rU":{"U":[],"e":[]},"JL":{"bg":[],"b4":[],"e":[]},"tH":{"U":[],"e":[]},"b_Y":{"bC":[]},"bgI":{"bC":[]},"bgH":{"bC":[]},"ph":{"bC":[]},"pt":{"bC":[]},"ip":{"bC":[]},"o9":{"bC":[]},"cv":{"bb":["1"]},"d6":{"bb":["1"],"bb.T":"1"},"JM":{"W":["rU"]},"L0":{"W":["tH"]},"a0s":{"bb":["b_Y"],"bb.T":"b_Y"},"DL":{"bb":["bC"],"bb.T":"bC"},"T9":{"bb":["ip"]},"Yh":{"cv":["o9"],"bb":["o9"],"cv.T":"o9","bb.T":"o9"},"LT":{"cv":["1"],"B9":["1"],"bb":["1"],"cv.T":"1","bb.T":"1"},"LU":{"cv":["1"],"B9":["1"],"bb":["1"],"cv.T":"1","bb.T":"1"},"Ki":{"bb":["1"],"bb.T":"1"},"Cj":{"U":[],"e":[]},"a2J":{"W":["Cj"]},"a2I":{"ba":[],"av":[],"e":[]},"Ck":{"U":[],"e":[]},"JO":{"W":["Ck"]},"Cr":{"ba":[],"av":[],"e":[]},"Jw":{"U":[],"e":[]},"NZ":{"W":["Jw"],"dC":[]},"PG":{"dC":[]},"pQ":{"U":[],"e":[]},"L4":{"W":["pQ<1>"]},"wQ":{"U":[],"e":[]},"JT":{"W":["wQ"]},"F6":{"ak":[]},"a7g":{"a_":[],"e":[]},"io":{"bg":[],"b4":[],"e":[]},"xf":{"ba":[],"av":[],"e":[]},"xe":{"ba":[],"av":[],"e":[]},"oB":{"ba":[],"av":[],"e":[]},"tk":{"ba":[],"av":[],"e":[]},"a9":{"ba":[],"av":[],"e":[]},"cu":{"ba":[],"av":[],"e":[]},"jU":{"ba":[],"av":[],"e":[]},"hU":{"ba":[],"av":[],"e":[]},"Fd":{"fh":["ke"],"b4":[],"e":[],"fh.T":"ke"},"ce":{"ba":[],"av":[],"e":[]},"jm":{"fh":["eR"],"b4":[],"e":[],"fh.T":"eR"},"pL":{"fg":[],"av":[],"e":[]},"pv":{"fg":[],"av":[],"e":[]},"bgp":{"bg":[],"b4":[],"e":[]},"el":{"ba":[],"av":[],"e":[]},"qO":{"ba":[],"av":[],"e":[]},"vl":{"U":[],"e":[]},"abN":{"iy":[],"bJ":[],"K":[]},"abO":{"bg":[],"b4":[],"e":[]},"XB":{"ba":[],"av":[],"e":[]},"ZZ":{"ba":[],"av":[],"e":[]},"PR":{"ba":[],"av":[],"e":[]},"Dy":{"ba":[],"av":[],"e":[]},"QC":{"ba":[],"av":[],"e":[]},"XY":{"ba":[],"av":[],"e":[]},"XZ":{"ba":[],"av":[],"e":[]},"QL":{"ba":[],"av":[],"e":[]},"TQ":{"ba":[],"av":[],"e":[]},"Dx":{"fg":[],"av":[],"e":[]},"ci":{"ba":[],"av":[],"e":[]},"V5":{"ba":[],"av":[],"e":[]},"yA":{"ba":[],"av":[],"e":[]},"a7k":{"br":[],"bJ":[],"K":[]},"UP":{"ba":[],"av":[],"e":[]},"ov":{"ba":[],"av":[],"e":[]},"a_p":{"ba":[],"av":[],"e":[]},"aa7":{"ba":[],"av":[],"e":[]},"V7":{"fg":[],"av":[],"e":[]},"Im":{"fg":[],"av":[],"e":[]},"Yb":{"a_":[],"e":[]},"Zj":{"fg":[],"av":[],"e":[]},"it":{"fh":["is"],"b4":[],"e":[],"fh.T":"is"},"iq":{"fh":["is"],"b4":[],"e":[],"fh.T":"is"},"a2o":{"fg":[],"av":[],"e":[]},"Ze":{"fg":[],"av":[],"e":[]},"Yq":{"av":[],"e":[]},"Vb":{"ba":[],"av":[],"e":[]},"FO":{"ba":[],"av":[],"e":[]},"jp":{"ba":[],"av":[],"e":[]},"Pv":{"ba":[],"av":[],"e":[]},"FK":{"ba":[],"av":[],"e":[]},"yo":{"ba":[],"av":[],"e":[]},"Q2":{"ba":[],"av":[],"e":[]},"m2":{"ba":[],"av":[],"e":[]},"EO":{"ba":[],"av":[],"e":[]},"hz":{"a_":[],"e":[]},"dF":{"a_":[],"e":[]},"aaB":{"W":["vl"]},"xh":{"ba":[],"av":[],"e":[]},"Mp":{"C":[],"aP":["C"],"t":[],"aq":[]},"Hq":{"e":[]},"Ho":{"bJ":[],"K":[]},"a0B":{"mA":[],"aq":[]},"lY":{"ba":[],"av":[],"e":[]},"py":{"a_":[],"e":[]},"a4C":{"ak":[]},"pB":{"d2":[],"bg":[],"b4":[],"e":[]},"a7h":{"a_":[],"e":[]},"SX":{"a_":[],"e":[]},"DJ":{"U":[],"e":[]},"KC":{"W":["DJ"]},"DK":{"a_":[],"e":[]},"pD":{"U":[],"e":[]},"xy":{"U":[],"e":[]},"mU":{"W":["xy<1>"]},"Fr":{"pD":["1"],"U":[],"e":[]},"Az":{"W":["pD<1>"]},"pE":{"U":[],"e":[]},"KM":{"W":["pE"]},"aT":{"cp":["bw"],"ak":[]},"xC":{"U":[],"e":[]},"pG":{"W":["xC"],"dC":[]},"MT":{"U":[],"e":[]},"p_":{"Ad":[],"fe":[]},"a3S":{"ba":[],"av":[],"e":[]},"a8X":{"C":[],"aP":["C"],"t":[],"aq":[]},"KN":{"fg":[],"av":[],"e":[]},"a9N":{"W":["MT"],"b6i":[]},"a3P":{"iK":[]},"oM":{"cv":["1"],"bb":["1"],"cv.T":"1","bb.T":"1"},"NN":{"cv":["1"],"bb":["1"],"cv.T":"1","bb.T":"1"},"NO":{"cv":["1"],"bb":["1"],"cv.T":"1","bb.T":"1"},"NW":{"d6":["1"],"bb":["1"],"bb.T":"1"},"a9V":{"cv":["jt"],"bb":["jt"],"cv.T":"jt","bb.T":"jt"},"a49":{"cv":["il"],"bb":["il"],"cv.T":"il","bb.T":"il"},"a7w":{"cv":["nZ"],"bb":["nZ"],"cv.T":"nZ","bb.T":"nZ"},"ac3":{"cp":["xg"],"ak":[],"dC":[]},"a5d":{"cv":["m0"],"bb":["m0"],"cv.T":"m0","bb.T":"m0"},"a5e":{"cv":["m1"],"bb":["m1"],"cv.T":"m1","bb.T":"m1"},"Ec":{"U":[],"e":[]},"Ed":{"ak":[]},"KT":{"W":["Ec"]},"dT":{"ak":[]},"nD":{"dT":[],"ak":[]},"a2V":{"dC":[]},"En":{"ak":[]},"pN":{"U":[],"e":[]},"KY":{"mc":["dT"],"bg":[],"b4":[],"e":[],"mc.T":"dT"},"a5J":{"U":[],"e":[]},"AF":{"W":["pN"]},"Eo":{"U":[],"e":[]},"a5H":{"U":[],"e":[]},"a5G":{"W":["pN"]},"E9":{"a_":[],"e":[]},"Ep":{"U":[],"e":[]},"b_y":{"bC":[]},"ml":{"bC":[]},"mu":{"bC":[]},"j5":{"bC":[]},"KZ":{"dT":[],"ak":[]},"L_":{"W":["Ep"]},"Za":{"bb":["b_y"],"bb.T":"b_y"},"Xp":{"bb":["ml"],"bb.T":"ml"},"Ye":{"bb":["mu"],"bb.T":"mu"},"DH":{"bb":["j5"],"bb.T":"j5"},"tM":{"U":[],"e":[]},"xP":{"W":["tM"]},"L3":{"bg":[],"b4":[],"e":[]},"k2":{"U":[],"e":[]},"hW":{"W":["k2<1>"]},"k3":{"hd":[]},"b_":{"k3":["1"],"hd":[]},"U":{"e":[]},"av":{"e":[]},"ba":{"av":[],"e":[]},"bJ":{"K":[]},"jw":{"bJ":[],"K":[]},"ql":{"bJ":[],"K":[]},"iy":{"bJ":[],"K":[]},"tS":{"k3":["1"],"hd":[]},"a_":{"e":[]},"b4":{"e":[]},"fh":{"b4":[],"e":[]},"bg":{"b4":[],"e":[]},"V3":{"av":[],"e":[]},"fg":{"av":[],"e":[]},"Ty":{"av":[],"e":[]},"Db":{"bJ":[],"K":[]},"a_G":{"bJ":[],"K":[]},"GC":{"bJ":[],"K":[]},"br":{"bJ":[],"K":[]},"V2":{"br":[],"bJ":[],"K":[]},"I7":{"br":[],"bJ":[],"K":[]},"jj":{"br":[],"bJ":[],"K":[]},"Z8":{"br":[],"bJ":[],"K":[]},"a7f":{"bJ":[],"K":[]},"a7i":{"e":[]},"jo":{"U":[],"e":[]},"yY":{"W":["jo"]},"cI":{"tR":["1"]},"U_":{"a_":[],"e":[]},"a5U":{"ba":[],"av":[],"e":[]},"tU":{"U":[],"e":[]},"AN":{"W":["tU"]},"EE":{"uv":[]},"cJ":{"a_":[],"e":[]},"tY":{"d2":[],"bg":[],"b4":[],"e":[]},"nK":{"U":[],"e":[]},"Lc":{"W":["nK"],"dC":[]},"t5":{"aU":["a1"],"ax":["a1"],"ax.T":"a1","aU.T":"a1"},"np":{"aU":["jX"],"ax":["jX"],"ax.T":"jX","aU.T":"jX"},"nv":{"aU":["dQ"],"ax":["dQ"],"ax.T":"dQ","aU.T":"dQ"},"t3":{"aU":["cZ?"],"ax":["cZ?"],"ax.T":"cZ?","aU.T":"cZ?"},"uk":{"aU":["bI"],"ax":["bI"],"ax.T":"bI","aU.T":"bI"},"vs":{"aU":["l"],"ax":["l"],"ax.T":"l","aU.T":"l"},"Cd":{"U":[],"e":[]},"Cg":{"U":[],"e":[]},"Ci":{"U":[],"e":[]},"Cf":{"U":[],"e":[]},"Ce":{"U":[],"e":[]},"Ch":{"U":[],"e":[]},"DV":{"aU":["X"],"ax":["X"],"ax.T":"X","aU.T":"X"},"UI":{"U":[],"e":[]},"y2":{"W":["1"]},"wL":{"W":["1"]},"a2C":{"W":["Cd"]},"a2F":{"W":["Cg"]},"a2H":{"W":["Ci"]},"a2E":{"W":["Cf"]},"a2D":{"W":["Ce"]},"a2G":{"W":["Ch"]},"wi":{"bg":[],"b4":[],"e":[]},"UL":{"a_":[],"e":[]},"Md":{"fg":[],"av":[],"e":[]},"a6e":{"br":[],"bJ":[],"K":[]},"k6":{"bg":[],"b4":[],"e":[]},"EQ":{"iy":[],"bJ":[],"K":[]},"mc":{"bg":[],"b4":[],"e":[]},"AQ":{"iy":[],"bJ":[],"K":[]},"d2":{"bg":[],"b4":[],"e":[]},"lu":{"a_":[],"e":[]},"u1":{"U":[],"e":[]},"Lm":{"W":["u1"]},"a6p":{"a_":[],"e":[]},"a09":{"cp":["bI"],"ak":[]},"jQ":{"av":[],"e":[]},"De":{"jQ":["1"],"av":[],"e":[]},"AT":{"br":[],"bJ":[],"K":[]},"V0":{"jQ":["a1"],"av":[],"e":[],"jQ.0":"a1"},"Mz":{"f2":["a1","C"],"C":[],"aP":["C"],"t":[],"aq":[],"f2.0":"a1"},"Ls":{"bg":[],"b4":[],"e":[]},"ub":{"U":[],"e":[]},"yg":{"ak":[],"dC":[]},"aca":{"er":["ah"],"er.T":"ah"},"SZ":{"ah":[]},"a6J":{"W":["ub"]},"b58":{"bg":[],"b4":[],"e":[]},"Yt":{"a_":[],"e":[]},"a7d":{"ak":[]},"a6N":{"ba":[],"av":[],"e":[]},"a96":{"C":[],"aP":["C"],"t":[],"aq":[]},"hA":{"k6":["dV"],"bg":[],"b4":[],"e":[],"k6.T":"dV"},"Ly":{"U":[],"e":[]},"a6W":{"W":["Ly"],"dC":[]},"abV":{"jA":[]},"IA":{"jA":[]},"yr":{"a_":[],"e":[]},"Ai":{"di":[],"dv":[],"du":[]},"aa8":{"ba":[],"av":[],"e":[]},"a9e":{"C":[],"aP":["C"],"t":[],"aq":[]},"PC":{"U":[],"e":[]},"a2P":{"tR":["Ai"]},"a72":{"a_":[],"e":[]},"Xn":{"a_":[],"e":[]},"mo":{"fj":[]},"tV":{"bg":[],"b4":[],"e":[]},"G4":{"U":[],"e":[]},"fp":{"ok":[]},"la":{"W":["G4"]},"B4":{"rn":[]},"B3":{"rn":[]},"LI":{"rn":[]},"LJ":{"rn":[]},"a5Z":{"E":["fp"],"ak":[],"E.E":"fp"},"a6_":{"e3":["aF<m?,V<P>>?"],"ak":[]},"e1":{"b4":[],"e":[]},"LN":{"bJ":[],"K":[]},"mW":{"h4":[],"eq":["C"],"dj":[]},"XH":{"fg":[],"av":[],"e":[]},"Bl":{"dB":["C","mW"],"C":[],"ag":["C","mW"],"t":[],"aq":[],"ag.1":"mW","dB.1":"mW","ag.0":"C"},"qh":{"ak":[]},"oT":{"U":[],"e":[]},"LS":{"W":["oT"]},"yF":{"U":[],"e":[]},"Ge":{"W":["yF"]},"wa":{"C":[],"ag":["C","eR"],"t":[],"aq":[],"ag.1":"eR","ag.0":"C"},"Gd":{"U":[],"e":[]},"w4":{"kb":["w4"],"kb.E":"w4"},"wb":{"bg":[],"b4":[],"e":[]},"oZ":{"C":[],"aP":["C"],"t":[],"aq":[],"kb":["oZ"],"kb.E":"oZ"},"MA":{"C":[],"aP":["C"],"t":[],"aq":[]},"B7":{"jQ":["+(H,bI,H)"],"av":[],"e":[],"jQ.0":"+(H,bI,H)"},"NC":{"fg":[],"av":[],"e":[]},"abi":{"br":[],"bJ":[],"K":[]},"BA":{"eR":[],"h4":[],"eq":["C"],"dj":[]},"a7s":{"W":["Gd"]},"B8":{"av":[],"e":[]},"a7r":{"br":[],"bJ":[],"K":[]},"a4H":{"ba":[],"av":[],"e":[]},"My":{"f2":["+(H,bI,H)","C"],"C":[],"aP":["C"],"t":[],"aq":[],"f2.0":"+(H,bI,H)"},"EA":{"U":[],"e":[]},"It":{"U":[],"e":[]},"L8":{"W":["EA"]},"L7":{"ak":[]},"a5W":{"ak":[]},"Nq":{"W":["It"]},"aaF":{"ak":[]},"Gg":{"i5":[]},"b5F":{"dM":["1"],"hd":[]},"yI":{"a_":[],"e":[]},"Gk":{"U":[],"e":[]},"XK":{"ak":[]},"ro":{"mC":[],"yH":[],"hK":[],"ak":[]},"a7v":{"W":["Gk"]},"kh":{"dh":["1"],"eF":["1"],"cm":["1"]},"Gh":{"kh":["1"],"dh":["1"],"eF":["1"],"cm":["1"],"cm.T":"1","dh.T":"1"},"Gu":{"U":[],"e":[]},"yL":{"av":[],"e":[]},"EH":{"a_":[],"e":[]},"M1":{"W":["Gu"]},"a7J":{"C":[],"aP":["C"],"t":[],"aq":[]},"a7I":{"ba":[],"av":[],"e":[]},"yN":{"U":[],"e":[]},"M4":{"W":["yN<1>"],"b_p":["1"]},"yR":{"bg":[],"b4":[],"e":[]},"GP":{"U":[],"e":[]},"oc":{"W":["GP"]},"a5m":{"ba":[],"av":[],"e":[]},"a91":{"C":[],"aP":["C"],"t":[],"kd":[],"aq":[]},"qF":{"U":[],"e":[]},"vz":{"bg":[],"b4":[],"e":[]},"Hp":{"U":[],"e":[]},"e3":{"ak":[]},"a9x":{"W":["qF"]},"MN":{"W":["Hp"]},"bh":{"e3":["1"],"ak":[]},"jH":{"bh":["1"],"e3":["1"],"ak":[]},"ML":{"jH":["1"],"bh":["1"],"e3":["1"],"ak":[]},"Hk":{"jH":["1"],"bh":["1"],"e3":["1"],"ak":[],"bh.T":"1","jH.T":"1"},"qE":{"jH":["F"],"bh":["F"],"e3":["F"],"ak":[],"bh.T":"F","jH.T":"F"},"Zd":{"jH":["m?"],"bh":["m?"],"e3":["m?"],"ak":[],"bh.T":"m?","jH.T":"m?"},"Zc":{"bh":["bc?"],"e3":["bc?"],"ak":[],"bh.T":"bc?"},"v2":{"e3":["1"],"ak":[]},"z7":{"e3":["1"],"ak":[]},"Hl":{"e3":["aT"],"ak":[]},"Zi":{"U":[],"e":[]},"buI":{"bx9":["aC<F>"]},"Bp":{"W":["Zi<1>"]},"a9G":{"bg":[],"b4":[],"e":[]},"a9u":{"bh":["qH?"],"e3":["qH?"],"ak":[],"bh.T":"qH?"},"LB":{"k6":["rm"],"bg":[],"b4":[],"e":[],"k6.T":"rm"},"B2":{"U":[],"e":[]},"kw":{"W":["B2<1>"]},"yG":{"cm":["1"]},"eF":{"cm":["1"]},"a4U":{"bb":["ip"],"bb.T":"ip"},"dh":{"eF":["1"],"cm":["1"]},"GA":{"dh":["1"],"eF":["1"],"cm":["1"]},"qx":{"dh":["1"],"eF":["1"],"cm":["1"],"cm.T":"1","dh.T":"1"},"Zl":{"a_":[],"e":[]},"zc":{"hy":["1"],"hy.T":"1"},"HD":{"bg":[],"b4":[],"e":[]},"v5":{"ak":[]},"Bs":{"U":[],"e":[]},"wc":{"dM":["hd"],"hd":[],"dM.T":"hd"},"N6":{"W":["Bs"]},"i_":{"jf":[],"i5":[]},"kk":{"i_":[],"jf":[],"i5":[]},"va":{"i_":[],"jf":[],"i5":[]},"mn":{"i_":[],"jf":[],"i5":[]},"lj":{"i_":[],"jf":[],"i5":[]},"a0l":{"i_":[],"jf":[],"i5":[]},"MV":{"bg":[],"b4":[],"e":[]},"oS":{"kb":["oS"],"kb.E":"oS"},"HG":{"U":[],"e":[]},"ZC":{"W":["HG"]},"mC":{"hK":[],"ak":[]},"v6":{"i5":[]},"v9":{"mC":[],"hK":[],"ak":[]},"ZD":{"a_":[],"e":[]},"SK":{"a_":[],"e":[]},"Q8":{"a_":[],"e":[]},"Fm":{"a_":[],"e":[]},"xU":{"a_":[],"e":[]},"HH":{"U":[],"e":[]},"MX":{"bg":[],"b4":[],"e":[]},"vb":{"W":["HH"]},"MZ":{"U":[],"e":[]},"a9Q":{"W":["MZ"]},"MY":{"ak":[]},"a9P":{"ba":[],"av":[],"e":[]},"MG":{"C":[],"aP":["C"],"t":[],"aq":[]},"a9v":{"bh":["L?"],"e3":["L?"],"ak":[],"bh.T":"L?"},"fS":{"bC":[]},"HC":{"cv":["fS"],"bb":["fS"],"cv.T":"fS","bb.T":"fS"},"z_":{"U":[],"e":[]},"n2":{"iJ":[],"di":[],"dv":[],"du":[]},"rz":{"jD":[],"j7":[],"di":[],"dv":[],"du":[]},"rg":{"jd":[],"j7":[],"di":[],"dv":[],"du":[]},"ze":{"ak":[]},"my":{"W":["1"]},"zh":{"U":[],"e":[]},"qK":{"W":["zh"]},"LM":{"cv":["1"],"bb":["1"]},"a9W":{"cv":["jt"],"bb":["jt"],"cv.T":"jt","bb.T":"jt"},"a4a":{"cv":["il"],"bb":["il"],"cv.T":"il","bb.T":"il"},"oP":{"cv":["1"],"bb":["1"],"cv.T":"1","bb.T":"1"},"lx":{"cv":["1"],"bb":["1"],"cv.T":"1","bb.T":"1"},"KB":{"cv":["1"],"bb":["1"],"cv.T":"1","bb.T":"1"},"vm":{"ak":[]},"yt":{"ak":[]},"a9Y":{"ak":[]},"ZK":{"bg":[],"b4":[],"e":[]},"qL":{"U":[],"e":[]},"zk":{"bg":[],"b4":[],"e":[]},"aa3":{"fF":[],"W":["qL"],"ak":[]},"ZM":{"ak":[]},"I3":{"U":[],"e":[]},"aaf":{"W":["I3"]},"aag":{"k6":["P"],"bg":[],"b4":[],"e":[],"k6.T":"P"},"aw":{"zp":[]},"vh":{"U":[],"e":[]},"I4":{"U":[],"e":[]},"zq":{"ak":[]},"Nc":{"W":["vh"]},"I5":{"ak":[]},"Nb":{"W":["I4"]},"aaj":{"bg":[],"b4":[],"e":[]},"zs":{"a_":[],"e":[]},"Bu":{"ba":[],"av":[],"e":[]},"aao":{"br":[],"bJ":[],"K":[]},"MI":{"C":[],"aP":["C"],"GT":[],"t":[],"aq":[]},"a_8":{"jf":[]},"a_9":{"ba":[],"av":[],"e":[]},"a9f":{"C":[],"aP":["C"],"t":[],"aq":[]},"a_q":{"av":[],"e":[]},"ot":{"av":[],"e":[]},"a_o":{"ot":[],"av":[],"e":[]},"a_l":{"ot":[],"av":[],"e":[]},"zw":{"br":[],"bJ":[],"K":[]},"F5":{"fh":["l5"],"b4":[],"e":[],"fh.T":"l5"},"a_j":{"a_":[],"e":[]},"aar":{"ot":[],"av":[],"e":[]},"aas":{"ba":[],"av":[],"e":[]},"a9h":{"d9":[],"aP":["d9"],"t":[],"aq":[]},"Ie":{"hk":["1","2"],"av":[],"e":[]},"If":{"br":[],"bJ":[],"K":[]},"Ig":{"ak":[]},"a_v":{"ba":[],"av":[],"e":[]},"Bm":{"C":[],"aP":["C"],"t":[],"aq":[]},"a_u":{"ak":[]},"Ky":{"ak":[]},"a_C":{"a_":[],"e":[]},"a_K":{"a_":[],"e":[]},"Iy":{"U":[],"e":[]},"aaO":{"W":["Iy"]},"Ug":{"hX":[]},"Uh":{"hX":[]},"Us":{"hX":[]},"Uu":{"hX":[]},"Ur":{"hX":[]},"Ut":{"hX":[]},"Uv":{"hX":[]},"Uq":{"hX":[]},"z4":{"C":[],"aP":["C"],"t":[],"aq":[]},"qD":{"C":[],"aP":["C"],"t":[],"aq":[]},"zN":{"ba":[],"av":[],"e":[]},"a_R":{"ba":[],"av":[],"e":[]},"a57":{"du":[]},"IJ":{"ba":[],"av":[],"e":[]},"pC":{"d2":[],"bg":[],"b4":[],"e":[]},"bgs":{"d2":[],"bg":[],"b4":[],"e":[]},"N2":{"U":[],"e":[]},"a7j":{"a_":[],"e":[]},"aJ":{"a_":[],"e":[]},"aa0":{"W":["N2"]},"a9B":{"a_":[],"e":[]},"aa_":{"ak":[]},"DM":{"bC":[]},"tt":{"bC":[]},"tv":{"bC":[]},"tu":{"bC":[]},"hw":{"bC":[]},"m3":{"hw":[],"bC":[]},"m5":{"hw":[],"bC":[]},"pK":{"hw":[],"bC":[]},"pI":{"hw":[],"bC":[]},"pJ":{"hw":[],"bC":[]},"ir":{"hw":[],"bC":[]},"nA":{"hw":[],"bC":[]},"nB":{"hw":[],"bC":[]},"nz":{"hw":[],"bC":[]},"tD":{"hw":[],"bC":[]},"m4":{"hw":[],"bC":[]},"ol":{"bC":[]},"jt":{"bC":[]},"il":{"bC":[]},"nZ":{"bC":[]},"qA":{"bC":[]},"lg":{"bC":[]},"r2":{"bC":[]},"kq":{"bC":[]},"r1":{"bC":[]},"m0":{"bC":[]},"m1":{"bC":[]},"T8":{"bC":[]},"hI":{"h4":[],"eq":["C"],"dj":[]},"rt":{"U":[],"e":[]},"N4":{"U":[],"e":[]},"IW":{"U":[],"e":[]},"N7":{"W":["rt"]},"N5":{"W":["N4"]},"Nz":{"W":["IW"]},"D7":{"cp":["xg"],"ak":[],"dC":[]},"J4":{"U":[],"e":[]},"KQ":{"bg":[],"b4":[],"e":[]},"abk":{"W":["J4"]},"a3T":{"ak":[]},"J9":{"U":[],"e":[]},"abm":{"W":["J9"]},"Jb":{"ak":[]},"Cm":{"U":[],"e":[]},"dd":{"ba":[],"av":[],"e":[]},"JN":{"W":["Cm"]},"a_h":{"U":[],"e":[]},"FF":{"U":[],"e":[]},"Zn":{"U":[],"e":[]},"Zh":{"U":[],"e":[]},"a_a":{"U":[],"e":[]},"SQ":{"U":[],"e":[]},"q8":{"U":[],"e":[]},"PB":{"U":[],"e":[]},"A0":{"U":[],"e":[]},"A1":{"W":["A0<1>"]},"Jm":{"cp":["A2"],"ak":[]},"hn":{"U":[],"e":[]},"BF":{"W":["hn<1>"]},"Jq":{"U":[],"e":[]},"wh":{"bg":[],"b4":[],"e":[]},"M_":{"bg":[],"b4":[],"e":[]},"NT":{"W":["Jq"],"dC":[]},"Yu":{"a_":[],"e":[]},"Mf":{"av":[],"e":[]},"a8A":{"br":[],"bJ":[],"K":[]},"KA":{"k3":["1"],"hd":[]},"vA":{"fg":[],"av":[],"e":[]},"abZ":{"br":[],"bJ":[],"K":[]},"a_0":{"fg":[],"av":[],"e":[]},"Ad":{"fe":[]},"ac4":{"fh":["ko"],"b4":[],"e":[],"fh.T":"ko"},"a34":{"ba":[],"av":[],"e":[]},"MF":{"C":[],"aP":["C"],"t":[],"aq":[]},"cQ":{"r5":[]},"a2Q":{"r5":[]},"a0w":{"q":[],"c2":["q"]},"BH":{"q":[],"c2":["q"]},"a0x":{"e0":[],"c2":["e0"]},"NX":{"e0":[],"c2":["e0"]},"a0v":{"aN":[],"c2":["aN?"]},"a6A":{"c2":["aN?"]},"jK":{"aN":[],"c2":["aN?"]},"a0y":{"l":[],"c2":["l"]},"ac7":{"l":[],"c2":["l"]},"Lp":{"c2":["1?"]},"bG":{"c2":["1"]},"jF":{"c2":["1"]},"bA":{"c2":["1"]},"a0z":{"cp":["bK<cQ>"],"ak":[]},"JF":{"U":[],"e":[]},"acc":{"W":["JF"]},"U2":{"ai":[]},"a5V":{"er":["ai"],"er.T":"ai"},"QV":{"ai":[]},"QW":{"ai":[]},"QX":{"ai":[]},"QY":{"ai":[]},"QZ":{"ai":[]},"R_":{"ai":[]},"R0":{"ai":[]},"R1":{"ai":[]},"R2":{"ai":[]},"R3":{"ai":[]},"R4":{"ai":[]},"R5":{"ai":[]},"R6":{"ai":[]},"R7":{"ai":[]},"Dk":{"ai":[]},"R8":{"ai":[]},"R9":{"ai":[]},"Dl":{"ai":[]},"Ra":{"ai":[]},"Rb":{"ai":[]},"Rc":{"ai":[]},"Rd":{"ai":[]},"Re":{"ai":[]},"Rf":{"ai":[]},"Rg":{"ai":[]},"Rh":{"ai":[]},"Dm":{"ai":[]},"Ri":{"ai":[]},"Rj":{"ai":[]},"Rk":{"ai":[]},"Rl":{"ai":[]},"Rm":{"ai":[]},"Rn":{"ai":[]},"Ro":{"ai":[]},"Rp":{"ai":[]},"Rq":{"ai":[]},"Rr":{"ai":[]},"Rs":{"ai":[]},"Rt":{"ai":[]},"Ru":{"ai":[]},"Rv":{"ai":[]},"Rw":{"ai":[]},"Rx":{"ai":[]},"Ry":{"ai":[]},"Rz":{"ai":[]},"RA":{"ai":[]},"RB":{"ai":[]},"RC":{"ai":[]},"RD":{"ai":[]},"RE":{"ai":[]},"RF":{"ai":[]},"RG":{"ai":[]},"Dn":{"ai":[]},"RH":{"ai":[]},"RI":{"ai":[]},"RJ":{"ai":[]},"RK":{"ai":[]},"RL":{"ai":[]},"RM":{"ai":[]},"RN":{"ai":[]},"RO":{"ai":[]},"RP":{"ai":[]},"RQ":{"ai":[]},"RR":{"ai":[]},"RS":{"ai":[]},"RT":{"ai":[]},"RU":{"ai":[]},"RV":{"ai":[]},"RW":{"ai":[]},"RX":{"ai":[]},"RY":{"ai":[]},"RZ":{"ai":[]},"S_":{"ai":[]},"S0":{"ai":[]},"S1":{"ai":[]},"S2":{"ai":[]},"S3":{"ai":[]},"S4":{"ai":[]},"S5":{"ai":[]},"S6":{"ai":[]},"S7":{"ai":[]},"S8":{"ai":[]},"S9":{"ai":[]},"Sa":{"ai":[]},"Sb":{"ai":[]},"Sc":{"ai":[]},"Sd":{"ai":[]},"Se":{"ai":[]},"Sf":{"ai":[]},"Do":{"ai":[]},"Sg":{"ai":[]},"Sh":{"ai":[]},"Si":{"ai":[]},"Sj":{"ai":[]},"Sk":{"ai":[]},"Sl":{"ai":[]},"Sm":{"ai":[]},"Dp":{"ai":[]},"Sn":{"ai":[]},"So":{"ai":[]},"Sp":{"ai":[]},"Sq":{"ai":[]},"Sr":{"ai":[]},"Ss":{"ai":[]},"St":{"ai":[]},"Su":{"ai":[]},"Sv":{"ai":[]},"Sw":{"ai":[]},"Sx":{"ai":[]},"Sy":{"ai":[]},"Sz":{"ai":[]},"SA":{"ai":[]},"Dq":{"ai":[]},"SB":{"ai":[]},"Dr":{"ai":[]},"SC":{"ai":[]},"SD":{"ai":[]},"SE":{"ai":[]},"Vn":{"af":[]},"Vo":{"af":[]},"Vp":{"af":[]},"Vq":{"af":[]},"Vr":{"af":[]},"Vs":{"af":[]},"Vt":{"af":[]},"Vu":{"af":[]},"Vv":{"af":[]},"Vw":{"af":[]},"Vx":{"af":[]},"Vy":{"af":[]},"Vz":{"af":[]},"VA":{"af":[]},"Fv":{"af":[]},"VB":{"af":[]},"VC":{"af":[]},"Fw":{"af":[]},"VD":{"af":[]},"VE":{"af":[]},"VF":{"af":[]},"VG":{"af":[]},"VH":{"af":[]},"VI":{"af":[]},"VJ":{"af":[]},"VK":{"af":[]},"Fx":{"af":[]},"VL":{"af":[]},"VM":{"af":[]},"VN":{"af":[]},"VO":{"af":[]},"VP":{"af":[]},"VQ":{"af":[]},"VR":{"af":[]},"VS":{"af":[]},"VT":{"af":[]},"VU":{"af":[]},"VV":{"af":[]},"VW":{"af":[]},"VX":{"af":[]},"VY":{"af":[]},"VZ":{"af":[]},"W_":{"af":[]},"W0":{"af":[]},"W1":{"af":[]},"W2":{"af":[]},"W3":{"af":[]},"W4":{"af":[]},"W5":{"af":[]},"W6":{"af":[]},"W7":{"af":[]},"W8":{"af":[]},"Fy":{"af":[]},"W9":{"af":[]},"Wa":{"af":[]},"Wb":{"af":[]},"Wc":{"af":[]},"Wd":{"af":[]},"We":{"af":[]},"Wf":{"af":[]},"Wg":{"af":[]},"Wh":{"af":[]},"Wi":{"af":[]},"Wj":{"af":[]},"Wk":{"af":[]},"Wl":{"af":[]},"Wm":{"af":[]},"Wn":{"af":[]},"Wo":{"af":[]},"Wp":{"af":[]},"Wq":{"af":[]},"Wr":{"af":[]},"Ws":{"af":[]},"Wt":{"af":[]},"Wu":{"af":[]},"Wv":{"af":[]},"Ww":{"af":[]},"Wx":{"af":[]},"Wy":{"af":[]},"Wz":{"af":[]},"WA":{"af":[]},"WB":{"af":[]},"WC":{"af":[]},"WD":{"af":[]},"WE":{"af":[]},"WF":{"af":[]},"WG":{"af":[]},"WH":{"af":[]},"WI":{"af":[]},"WJ":{"af":[]},"Fz":{"af":[]},"WK":{"af":[]},"WL":{"af":[]},"WM":{"af":[]},"WN":{"af":[]},"WO":{"af":[]},"WP":{"af":[]},"WQ":{"af":[]},"FA":{"af":[]},"WR":{"af":[]},"WS":{"af":[]},"WT":{"af":[]},"WU":{"af":[]},"WV":{"af":[]},"WW":{"af":[]},"WX":{"af":[]},"WY":{"af":[]},"WZ":{"af":[]},"X_":{"af":[]},"X0":{"af":[]},"X1":{"af":[]},"X2":{"af":[]},"X3":{"af":[]},"FB":{"af":[]},"X4":{"af":[]},"FC":{"af":[]},"X5":{"af":[]},"X6":{"af":[]},"X7":{"af":[]},"a0C":{"ah":[]},"a0D":{"ah":[]},"a0E":{"ah":[]},"a0F":{"ah":[]},"a0G":{"ah":[]},"a0H":{"ah":[]},"a0I":{"ah":[]},"a0J":{"ah":[]},"a0K":{"ah":[]},"a0L":{"ah":[]},"a0M":{"ah":[]},"a0N":{"ah":[]},"a0O":{"ah":[]},"a0P":{"ah":[]},"Jx":{"ah":[]},"a0Q":{"ah":[]},"a0R":{"ah":[]},"Jy":{"ah":[]},"a0S":{"ah":[]},"a0T":{"ah":[]},"a0U":{"ah":[]},"a0V":{"ah":[]},"a0W":{"ah":[]},"a0X":{"ah":[]},"a0Y":{"ah":[]},"a0Z":{"ah":[]},"Jz":{"ah":[]},"a1_":{"ah":[]},"a10":{"ah":[]},"a11":{"ah":[]},"a12":{"ah":[]},"a13":{"ah":[]},"a14":{"ah":[]},"a15":{"ah":[]},"a16":{"ah":[]},"a17":{"ah":[]},"a18":{"ah":[]},"a19":{"ah":[]},"a1a":{"ah":[]},"a1b":{"ah":[]},"a1c":{"ah":[]},"a1d":{"ah":[]},"a1e":{"ah":[]},"a1f":{"ah":[]},"a1g":{"ah":[]},"a1h":{"ah":[]},"a1i":{"ah":[]},"a1j":{"ah":[]},"a1k":{"ah":[]},"a1l":{"ah":[]},"a1m":{"ah":[]},"a1n":{"ah":[]},"a1o":{"ah":[]},"JA":{"ah":[]},"a1p":{"ah":[]},"a1q":{"ah":[]},"a1r":{"ah":[]},"a1s":{"ah":[]},"a1t":{"ah":[]},"a1u":{"ah":[]},"a1v":{"ah":[]},"a1w":{"ah":[]},"a1x":{"ah":[]},"a1y":{"ah":[]},"a1z":{"ah":[]},"a1A":{"ah":[]},"a1B":{"ah":[]},"a1C":{"ah":[]},"a1D":{"ah":[]},"a1E":{"ah":[]},"a1F":{"ah":[]},"a1G":{"ah":[]},"a1H":{"ah":[]},"a1I":{"ah":[]},"a1J":{"ah":[]},"a1K":{"ah":[]},"a1L":{"ah":[]},"a1M":{"ah":[]},"a1N":{"ah":[]},"a1O":{"ah":[]},"a1P":{"ah":[]},"a1Q":{"ah":[]},"a1R":{"ah":[]},"a1S":{"ah":[]},"a1T":{"ah":[]},"a1U":{"ah":[]},"a1V":{"ah":[]},"a1W":{"ah":[]},"a1X":{"ah":[]},"a1Y":{"ah":[]},"a1Z":{"ah":[]},"JB":{"ah":[]},"a2_":{"ah":[]},"a20":{"ah":[]},"a21":{"ah":[]},"a22":{"ah":[]},"a23":{"ah":[]},"a24":{"ah":[]},"a25":{"ah":[]},"JC":{"ah":[]},"a26":{"ah":[]},"a27":{"ah":[]},"a28":{"ah":[]},"a29":{"ah":[]},"a2a":{"ah":[]},"a2b":{"ah":[]},"a2c":{"ah":[]},"a2d":{"ah":[]},"a2e":{"ah":[]},"a2f":{"ah":[]},"a2g":{"ah":[]},"a2h":{"ah":[]},"a2i":{"ah":[]},"a2j":{"ah":[]},"JD":{"ah":[]},"a2k":{"ah":[]},"JE":{"ah":[]},"a2l":{"ah":[]},"a2m":{"ah":[]},"a2n":{"ah":[]},"U3":{"af":[]},"a6S":{"er":["af"],"er.T":"af"},"U4":{"ah":[]},"acb":{"er":["ah"],"er.T":"ah"},"Z9":{"cH":[]},"PZ":{"agC":[]},"CK":{"agC":[]},"wZ":{"hl":["V<r>"],"hl.T":"V<r>"},"kT":{"cH":[]},"a_J":{"Is":[]},"CS":{"cr":["m","m","1"],"aF":["m","1"],"cr.K":"m","cr.V":"1","cr.C":"m"},"As":{"mT":[]},"Au":{"mT":[]},"At":{"mT":[]},"Vf":{"cH":[]},"cp":{"ak":[]},"hT":{"ak":[]},"rk":{"ak":[]},"Zo":{"eX":[]},"Zp":{"eX":[]},"Zq":{"eX":[]},"Zr":{"eX":[]},"Zs":{"eX":[]},"Zt":{"eX":[]},"Zu":{"eX":[]},"Zv":{"eX":[]},"Zw":{"eX":[]},"XS":{"cH":[]},"vB":{"U":[],"e":[]},"a2s":{"W":["vB"]},"po":{"U":[],"e":[]},"JU":{"W":["po"]},"vE":{"U":[],"e":[]},"JV":{"W":["vE"]},"pp":{"U":[],"e":[]},"JW":{"W":["pp"]},"a3j":{"mO":[]},"rZ":{"U":[],"e":[]},"JX":{"W":["rZ"]},"ta":{"U":[],"e":[]},"K9":{"W":["ta"]},"JJ":{"a_":[],"e":[]},"JI":{"a_":[],"e":[]},"a2r":{"a_":[],"e":[]},"AR":{"a_":[],"e":[]},"a2q":{"a_":[],"e":[]},"vH":{"U":[],"e":[]},"NV":{"U":[],"e":[]},"xc":{"a_":[],"e":[]},"Qz":{"a_":[],"e":[]},"QA":{"a_":[],"e":[]},"Qy":{"a_":[],"e":[]},"a3L":{"W":["vH"]},"a3K":{"a_":[],"e":[]},"a3M":{"a_":[],"e":[]},"a3J":{"a_":[],"e":[]},"a3N":{"a_":[],"e":[]},"ac2":{"W":["NV"]},"px":{"U":[],"e":[]},"Kg":{"W":["px"]},"a37":{"a_":[],"e":[]},"a5Q":{"a_":[],"e":[]},"AS":{"a_":[],"e":[]},"AY":{"a_":[],"e":[]},"a5X":{"a_":[],"e":[]},"lA":{"a_":[],"e":[]},"Bv":{"a_":[],"e":[]},"a7G":{"a_":[],"e":[]},"aaK":{"a_":[],"e":[]},"iL":{"a_":[],"e":[]},"a4L":{"a_":[],"e":[]},"a5p":{"a_":[],"e":[]},"a5P":{"a_":[],"e":[]},"Pu":{"a_":[],"e":[]},"vS":{"U":[],"e":[]},"a5O":{"W":["vS"]},"xl":{"U":[],"e":[]},"vT":{"a_":[],"e":[]},"xR":{"U":[],"e":[]},"xS":{"a_":[],"e":[]},"a5R":{"W":["xR"]},"a2Y":{"er":["hQ"],"er.T":"hQ"},"a30":{"hQ":[]},"a2Z":{"hQ":[]},"a3_":{"hQ":[]},"Ve":{"cp":["dg?"],"ak":[]},"Gm":{"U":[],"e":[]},"BG":{"a_":[],"e":[]},"LY":{"W":["Gm"]},"oo":{"a_":[],"e":[]},"a70":{"a_":[],"e":[]},"yq":{"a_":[],"e":[]},"a3m":{"ak":[]},"w3":{"U":[],"e":[]},"LO":{"U":[],"e":[]},"w2":{"W":["LO"]},"LQ":{"W":["w3"]},"a7l":{"a_":[],"e":[]},"uD":{"U":[],"e":[]},"K8":{"U":[],"e":[]},"LP":{"W":["uD"]},"a3u":{"W":["K8"]},"a7m":{"a_":[],"e":[]},"uE":{"U":[],"e":[]},"LR":{"W":["uE"]},"w6":{"U":[],"e":[]},"NU":{"U":[],"e":[]},"uH":{"a_":[],"e":[]},"XW":{"a_":[],"e":[]},"XX":{"a_":[],"e":[]},"XU":{"a_":[],"e":[]},"XV":{"a_":[],"e":[]},"a7C":{"W":["w6"]},"a7B":{"a_":[],"e":[]},"a7D":{"a_":[],"e":[]},"a7A":{"a_":[],"e":[]},"a7E":{"a_":[],"e":[]},"ac1":{"W":["NU"]},"nq":{"U":[],"e":[]},"a4I":{"W":["nq"]},"a_3":{"a_":[],"e":[]},"Ex":{"bg":[],"b4":[],"e":[]},"a_7":{"a_":[],"e":[]},"a_5":{"a_":[],"e":[]},"GD":{"b3":["F"],"V":["F"],"b2":["F"],"E":["F"],"b3.E":"F","E.E":"F"},"yV":{"b6_":[]},"EW":{"cH":[]},"GE":{"U":[],"e":[]},"a8s":{"W":["GE"]},"Ma":{"a_":[],"e":[]},"GF":{"ak":[]},"TD":{"lk":[],"cO":["lk"]},"AE":{"ow":[],"cO":["a_z"]},"lk":{"cO":["lk"]},"a_y":{"lk":[],"cO":["lk"]},"a_z":{"cO":["a_z"]},"a_A":{"cO":["a_z"]},"a_B":{"cH":[]},"zy":{"fx":[],"cH":[]},"zz":{"cO":["a_z"]},"ow":{"cO":["a_z"]},"a_M":{"fx":[],"cH":[]},"biU":{"U":[],"e":[]},"bh0":{"U":[],"e":[]},"bh1":{"W":["bh0"]},"bnO":{"bg":[],"b4":[],"e":[]},"bmL":{"bg":[],"b4":[],"e":[]},"aZv":{"i5":[]},"pw":{"U":[],"e":[]},"qq":{"U":[],"e":[]},"un":{"a_":[],"e":[]},"qr":{"U":[],"e":[]},"qv":{"U":[],"e":[]},"biH":{"uJ":[]}}'))
 A.bnX(v.typeUniverse,JSON.parse('{"V_":1,"jE":1,"a_f":1,"a_g":1,"Tl":1,"TN":1,"Ei":1,"a0i":1,"A4":1,"Od":2,"Dd":1,"eN":1,"cT":1,"yv":1,"zB":1,"lt":1,"lD":1,"Ir":1,"a33":1,"vJ":1,"a2y":1,"aaD":1,"Np":1,"a4K":1,"vL":1,"Bc":1,"Ay":1,"aaE":1,"abR":2,"Ft":2,"Nh":2,"Ng":2,"Ni":1,"Nj":1,"NM":2,"Qn":1,"QH":2,"Dh":2,"a5S":3,"Nr":1,"cO":1,"rA":1,"Ea":1,"SU":1,"Cq":1,"xj":1,"Kd":1,"Ke":1,"Kf":1,"Gl":1,"O9":1,"Kj":1,"lZ":1,"DE":1,"Gn":2,"Oq":1,"X9":1,"Lw":1,"BI":1,"BJ":1,"Df":1,"Kh":1,"UZ":1,"eq":1,"fE":1,"GV":1,"Dw":1,"Bi":1,"MD":1,"z5":1,"Nu":1,"Oz":1,"OA":1,"pn":1,"Tc":1,"nu":1,"AH":1,"y2":1,"wL":1,"AP":1,"De":1,"a0a":1,"SY":1,"b5F":1,"e3":1,"jq":1,"ML":1,"v2":1,"z7":1,"BK":1,"b_p":1,"yG":1,"Vc":1,"GA":1,"w1":1,"Bh":1,"LM":1,"Ie":2,"Nd":2,"fH":1,"ee":1,"zS":1,"NH":1,"A3":1,"cp":1,"ako":1}'))
-var u={S:"\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\u03f6\x00\u0404\u03f4 \u03f4\u03f6\u01f6\u01f6\u03f6\u03fc\u01f4\u03ff\u03ff\u0584\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u05d4\u01f4\x00\u01f4\x00\u0504\u05c4\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u0400\x00\u0400\u0200\u03f7\u0200\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u0200\u0200\u0200\u03f7\x00",t:"\x01\x01)==\xb5\x8d\x15)QeyQQ\xc9===\xf1\xf0\x00\x01)==\xb5\x8d\x15)QeyQQ\xc9===\xf1\xf0\x01\x01)==\xb5\x8d\x15(QeyQQ\xc9===\xf1\xf0\x01\x01(<<\xb4\x8c\x15(PdxPP\xc8<<<\xf1\xf0\x01\x01)==\xb5\x8d\x15(PeyQQ\xc9===\xf1\xf0\x01\x01)==\xb5\x8d\x15(PdyPQ\xc9===\xf1\xf0\x01\x01)==\xb5\x8d\x15(QdxPP\xc9===\xf1\xf0\x01\x01)==\xb5\x8d\x15(QeyQQ\xc9\u011a==\xf1\xf0\xf0\xf0\xf0\xf0\xf0\xdc\xf0\xf0\xf0\xf0\xf0\xf0\xf0\xf0\xf0\xf0\xf0\xf0\xf0\xf0\x01\x01)==\u0156\x8d\x15(QeyQQ\xc9===\xf1\xf0\x01\x01)==\xb5\x8d\x15(QeyQQ\xc9\u012e\u012e\u0142\xf1\xf0\x01\x01)==\xa1\x8d\x15(QeyQQ\xc9===\xf1\xf0\x00\x00(<<\xb4\x8c\x14(PdxPP\xc8<<<\xf0\xf0\x01\x01)==\xb5\x8d\x15)QeyQQ\xc9===\xf0\xf0??)\u0118=\xb5\x8c?)QeyQQ\xc9=\u0118\u0118?\xf0??)==\xb5\x8d?)QeyQQ\xc9\u012c\u012c\u0140?\xf0??)==\xb5\x8d?)QeyQQ\xc8\u0140\u0140\u0140?\xf0\xdc\xdc\xdc\xdc\xdc\u0168\xdc\xdc\xdc\xdc\xdc\xdc\xdc\xdc\xdc\xdc\xdc\xdc\xdc\x00\xa1\xa1\xa1\xa1\xa1\u0154\xa1\xa1\xa1\xa1\xa1\xa1\xa1\xa1\xa1\xa1\xa1\xa1\xa1\x00",e:"\x10\x10\b\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x10\x10\x10\x10\x10\x02\x02\x02\x04\x04\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x01\x01\x01\x01\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x02\x0e\x02\x02\x02\x0e\x0e\x0e\x0e\x02\x02\x10\x02\x10\x04\x10\x04\x04\x02\x10\x10\x10\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x06\x02\x02\x02\x02\x06\x02\x06\x02\x02\x02\x02\x06\x06\x06\x02\x06\x02\x02\x02\x02\x02\x02\x02\x02\x04\x10\x10\x10\x10\x02\x02\x04\x04\x02\x02\x04\x04\x11\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x0e\x0e\x02\x0e\x10\x04\x04\x04\x04\x02\x10\x10\x10\x02\x10\x10\x10\x11\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x0e\x0e\x0e\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x04\x10\x10\x10\x10\x10\x10\x02\x10\x10\x04\x04\x10\x10\x02\x10\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x04\x04\x04\x04\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x10\x10\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x04\x10\x10\x10\x10\x10\x10\x10\x04\x04\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x02\x02\x10\x02\x10\x10\x10\x02\x10\x10\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x04\x04\x10\x02\x02\x02\x02\x04\x10\x10\x10\x10\x10\x10\x10\x10\x04\x04\x04\x04\x11\x04\x04\x02\x10\x10\x10\x10\x10\x10\x10\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\f\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\f\r\r\r\r\r\r\r\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\x02\x02\x02\x02\x04\x10\x10\x10\x10\x02\x04\x04\x04\x02\x04\x04\x04\x11\b\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x01\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x10\x10\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x10\x10\x10\x10\x10\x10\x10\x02\x10\x10\x02\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x02\x02\x02\x10\x10\x10\x10\x10\x10\x01\x01\x01\x01\x01\x01\x01\x01\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x06\x06\x06\x02\x02\x02\x02\x02\x10\x04\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x04\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\x02\x02\x02\x04\x04\x10\x04\x04\x10\x04\x04\x02\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x02\x02\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x02\x02\x02\x10\x04\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x02\x0e\x0e\x02\x0e\x0e\x0e\x0e\x0e\x02\x02\x10\x02\x10\x10\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x02\x0e\x0e\x02\x0e\x0e\x0e\x0e\x0e\x02\x02\x10\x02\x04\x04\x10\x10\x10\x10\x02\x02\x04\x04\x02\x02\x04\x04\x11\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x02\x02\x02\x02\x0e\x0e\x02\x0e\n\n\n\n\n\n\n\x02\x02\x02\x02\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\x10\x10\b\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x10\x10\x10\x10\x10\x10\x10\x02\x10\x10\x10\x10\x10\x10\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x04\x10\x10\x10\x10\x10\x10\x10\x04\x10\x10\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x02\x02\x02\x10\x02\x10\x10\x02\x10\x10\x10\x10\x10\x10\x10\b\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x04\x04\x02\x10\x10\x02\x04\x04\x10\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x04\x04\x04\x04\x02\x04\x04\x02\x02\x10\x10\x10\x10\b\x04\b\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x10\x10\x10\x10\x02\x02\x10\x10\x04\x04\x04\x04\x10\x02\x02\x02\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x07\x01\x01\x00\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x02\x02\x02\x02\x04\x04\x10\x10\x04\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\b\x02\x10\x10\x10\x10\x02\x10\x10\x10\x02\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x10\x04\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x10\x02\x02\x04\x10\x10\x02\x02\x02\x02\x02\x02\x10\x04\x10\x10\x04\x04\x04\x10\x04\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x01\x03\x0f\x01\x01\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x04\x04\x10\x10\x04\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x01\x01\x01\x01\x01\x01\x01\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x02\x01\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x10\x10\x10\x02\x02\x10\x10\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x0e\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x04\x10\x10\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x10\x04\x04\x10\x10\x10\x02\x10\x02\x04\x04\x04\x04\x04\x04\x04\x10\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x04\x10\x10\x10\x10\x04\x04\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x04\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x10\x04\x10\x02\b\b\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x04\x04\x10\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x10\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x04\x04\x04\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x10\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\b\b\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x04\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x10\x10\x02\x10\x04\x04\x02\x02\x02\x04\x04\x04\x02\x04\x04\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x04\x10\x10\x10\x10\x04\x04\x10\x10\x04\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x10\x04\x10\x04\x04\x04\x04\x02\x02\x04\x04\x02\x02\x04\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x02\x02\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x04\x10\x10\x10\x10\x10\x10\x02\x10\x02\x02\x10\x02\x10\x10\x10\x04\x02\x04\x04\x10\x10\x10\b\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x10\x10\x02\x02\x02\x02\x10\x10\x02\x02\x10\x10\x10\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\b\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x10\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x04\x04\x04\x04\x10\x10\x04\x04\x04\x02\x02\x02\x02\x04\x04\x10\x04\x04\x04\x04\x04\x04\x10\x10\x10\x02\x02\x02\x02\x10\x10\x10\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x10\x04\x10\x02\x04\x04\x10\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x10\x10\x10\x10\x04\x04\x10\x10\x02\x02\b\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\b\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x10\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x04\x10\x10\x10\x10\x02\x02\x04\x04\x04\x04\x10\x10\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x10\x02\x02\x10\x10\x10\x10\x04\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x04\x04\x10\x10\x10\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x04\x10\x10\x10\x10\x10\x10\x04\x10\x04\x04\x10\x04\x10\x10\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x10\x10\x10\x04\x04\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x10\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\b\b\b\b\b\b\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x01\x02\x02\x02\x10\x10\x02\x10\x10\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x06\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x04\b\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x04\x04\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\b\b\b\b\b\b\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\n\x02\x02\x02\n\n\n\n\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x06\x02\x06\x02\x02\x02\x02\x02\x02\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x10\x02\x10\x02\x02\x02\x02\x04\x04\x04\x04\x04\x04\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x04\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x04\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x04\x10\x10\x10\x10\x10\x02\x10\x10\x04\x02\x04\x04\x11\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x10\x10\x04\x04\x02\x02\x02\x02\x02\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02",U:"\x15\x01)))\xb5\x8d\x01=Qeyey\xc9)))\xf1\xf0\x15\x01)))\xb5\x8d\x00=Qeyey\xc9)))\xf1\xf0\x15\x01)((\xb5\x8d\x01=Qeyey\xc9(((\xf1\xf0\x15\x01(((\xb4\x8c\x01<Pdxdx\xc8(((\xf1\xf0\x15\x01)((\xb5\x8d\x01=Pdydx\xc9(((\xf1\xf0\x15\x01)((\xb5\x8d\x01=Qdxey\xc9(((\xf1\xf0\x15\x01)((\xb5\x8d\x01=Qexey\xc9(((\xf1\xf0\x15\x01)\x8c(\xb5\x8d\x01=Qeyey\xc9\xa0\x8c\x8c\xf1\xf0\x15\x01)((\xb5\x8c\x01=Qeyey\xc9(((\xf1\xf0\x15\x01)(((\x8d\x01=Qeyey\xc9(((\xf1\xf0\x15\x01)((\xb5\x8d\x01=Qeyey\xc9\xc8\xc8\xdc\xf1\xf0\x15\x01)((\xb5\x8d\x01=Qeyey\xc8\xdc\xdc\xdc\xf1\xf0\x14\x00(((\xb4\x8c\x00<Pdxdx\xc8(((\xf0\xf0\x15\x01)))\xb5\x8d\x01=Qeyey\xc9)))\xf0\xf0\x15\x01(\u01b8(\u01e0\x8d\x01<Pdxdx\xc8\u012c\u0140\u0154\xf0\xf0\x15\x01)((\xb5\u011a\x01=Qeyey\u012e\u0190\u0190\u01a4\xf1\xf0\x15\x01)\u01b8(\xb5\x8d\x01=Qeyey\u012e\u0168\u0140\u0154\xf1\xf0\x15\x01)\u01b8(\xb5\x8d\x01=Qeyey\u0142\u017c\u0154\u0154\xf1\xf0\x15\x01)((\xb5\u011a\x01=Qeyey\xc9\u0190\u0190\u01a4\xf1\xf0\x15\x01)((\xb5\u011a\x01=Qeyey\u0142\u01a4\u01a4\u01a4\xf1\xf0\x15\x01)((\xb5\x8d\x01=Qeyey\u012e\u0190\u0190\u01a4\xf1\xf0\x15\x01)((\xb5\x8d\x01=Qeyey\u0142\u01a4\u01a4\u01a4\xf1\xf0\x15\x01)\u01b8(\xb5\x8d\x01=Qeyey\xc9\u01cc\u01b8\u01b8\xf1\xf0\x15\x01)((\xb5\u011a\x01=Qeyey\xc9(((\xf1\xf0\x15\x01)((\u0156\x8d\x01=Qeyey\xc9(((\xf1\xf0",D:" must not be greater than the number of characters in the file, ",r:'"recorder" must not already be associated with another Canvas.',_:"$remainingCount na character ang natitira",u:"% of the way to being a CircleBorder that is ",M:"&updateMask.fieldPaths=staffSeatCount&updateMask.fieldPaths=updatedAt",y:"A loja n\xe3o pode receber este agendamento agora.",B:"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",O:"Alta de contrato laboral\n(Solicitar en el soporte, servicio de n\xf3mina extra adicional para MEI)",x:"Assinatura de carteira do trabalhador\n(Solicitar no suporte, servi\xe7o de Folha extra adicional para MEI)",v:'At\xe9 4 empregados com carteira assinada\n( Contratar / Incluir o servi\xe7o de "Contador Faz a Folha" junto com o plano.)',m:"CRC-RS RS-011403/O \xb7 RT Marcos Santos \xb7 Caxias do Sul/RS \xb7 CNPJ 66.889.409/0001-19",q:"Called rasterize() with a different number of canvases and pictures.",R:"Cannot call getNextFrame() after dispose()",P:"Cannot decode image. The image decoder has been disposed.\nImage source: ",X:"Cannot extract a file path from a URI with a fragment component",g:"Cannot extract a file path from a URI with a query component",bg:"Cannot extract a non-Windows file path from a file URI with an authority",c:"Cannot fire new event. Controller is already firing an event",d9:"Certificado digital A1 QualityCert PerfectGest",aN:"Codificando o Amanha, Hoje | Perfect Gest Dev",bb:"Contabilidade Escritorio001 | S-App+CRCADM",h:"Contador habilitado confere o m\xeas e assina os livros",C:"Contador habilitado revisa el mes y firma los libros",J:"Electronic invoices\n( To issue invoices you need an A1 certificate)",W:"Emiss\xe3o de notas fiscais eletr\xf4nicas\n( Para emiss\xe3o de Notas fiscais \xe9 necess\xe1rio ter o certificado A1)",bI:"Employee work-card registration\n(Request via support, extra payroll service additional for MEI)",c2:"Error handler must accept one Object or one Object and a StackTrace as arguments, and return a value of the returned future's type",bR:"Extra accountant services: contact Support",b4:'Hasta 4 empleados con contrato formal\n( Contratar / incluir el servicio de "Contador hace la n\xf3mina" junto con el plan.)',G:"Hor\xe1rio acabou de ser ocupado. Escolha outro.",d:"IMAGENS_APP/IMAGENS NOVA PAGE/certificado_quality.png",k:'Imposto de Renda (IR PF)\n( Contratar / Incluir o servi\xe7o de "Imposto de Renda" junto com o plano.)',b:'Impuesto de la renta (IR PF)\n( Contratar / incluir el servicio de "Impuesto de la renta" junto con el plan.)',z:'Income tax (IR PF)\n( Hire / include the "Income tax" service with the plan.)',Y:"Instala\xe7\xe3o acima de 3,5 m\xb2: consultar fabricante.",A:"Licensed accountant reviews the month and signs the books",a:"Limite de medida 900 x 2100. Acima disso: consultar fabricante.",w:"Medida mais alta que 1900 consultar o fabricante.",f:"Notas fiscales electr\xf3nicas\n( Para emitir notas fiscales es necesario tener el certificado A1)",E:"N\xe3o foi poss\xedvel ler os hor\xe1rios ocupados. A grade n\xe3o foi aberta.",L:"PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA",H:"Para Microempresa (ME) com mais movimento",N:"Para Microempresa (ME) con m\xe1s movimiento",K:"Portas de giro (Portas com medidas acima de 900 de largura e 2100 de altura consultar Fabricante)",I:"Servicios extras de contador: contactar Soporte",aM:"Servi\xe7os extras de contador contatar Suporte",V:"Stream has been disposed.\nAn ImageStream is considered disposed once at least one listener has been added and subsequently all listeners have been removed and no handles are outstanding from the keepAlive method.\nTo resolve this error, maintain at least one listener on the stream, or create an ImageStreamCompleterHandle from the keepAlive method, or create a new stream for the image.",p:"SystemChrome.setApplicationSwitcherDescription",bA:"Telefone inv\xe1lido. Use DDD + n\xfamero (ex.: 11 987654321).",s:"TextInputClient.updateEditingStateWithDeltas",l:"TextInputClient.updateEditingStateWithTag",i:"The downloaded CanvasKit version does not support WebParagraph",c5:"There was a problem trying to load FontManifest.json",F:"Ultima actualizacion: 11 de noviembre de 2026",cK:'Up to 4 employees on the payroll\n( Hire / include the "Accountant does payroll" service with the plan.)',bD:"\\.[0-9a-f]{8}((?:\\.(?:js|wasm|mjs)\\.map)|(?:\\.[^./]+))?$",bx:"by a synchronously-called image error listener",bz:"https://firestore.googleapis.com/v1/projects/perfectgest-barber/databases/(default)/documents/",Q:"https://firestore.googleapis.com/v1/projects/perfectgest-barber/databases/(default)/documents/shops/",aj:"https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key=",b_:"https://perfectgest-leads-api-6v1e.onrender.com/api/leads",n:"https://perfectgestdev.com/Barber_Hairdresser/",cT:"https://perfectgestdev.com/contabil-i-exclusao-dados",Z:"https://perfectgestdev.com/contabil-i-faq",o:"https://perfectgestdev.com/contabil-i-politica-privacidade",cq:"https://perfectgestdev.com/contabil-i-termos",T:"https://play.google.com/store/apps/details?id=br.perfectgestcontabil.dev",at:"https://us-central1-perfectgest-barber.cloudfunctions.net/rescheduleByPhone",be:"while dispatching notifications for WidgetsBindingObserver.didPushRouteInformation",j:"\u1132\u166c\u166c\u206f\u11c0\u13fb\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1bff\u1bff\u1bff\u1c36\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1aee\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1fb5\u059c\u266d\u166c\u264e\u166c\u0a70\u175c\u166c\u166c\u1310\u033a\u1ebd\u0a6b\u2302\u166c\u166c\u22fc\u166c\u1ef8\u269d\u132f\u03b8\u166c\u1be8\u166c\u0a71\u0915\u1f5a\u1f6f\u04a2\u0202\u086b\u021a\u029a\u1427\u1518\u0147\u1eab\u13b9\u089f\u08b6\u2a91\u02d8\u086b\u0882\u08d5\u0789\u176a\u251c\u1d6c\u166c\u0365\u037c\u02ba\u22af\u07bf\u07c3\u0238\u024b\u1d39\u1d4e\u054a\u22af\u07bf\u166c\u1456\u2a9f\u166c\u07ce\u2a61\u166c\u166c\u2a71\u1ae9\u166c\u0466\u2a2e\u166c\u133e\u05b5\u0932\u1766\u166c\u166c\u0304\u1e94\u1ece\u1443\u166c\u166c\u166c\u07ee\u07ee\u07ee\u0506\u0506\u051e\u0526\u0526\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u196b\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1798\u1657\u046c\u046c\u166c\u0348\u146f\u166c\u0578\u166c\u166c\u166c\u22ac\u1763\u166c\u166c\u166c\u1f3a\u166c\u166c\u166c\u166c\u166c\u166c\u0482\u166c\u1364\u0322\u166c\u0a6b\u1fc6\u166c\u1359\u1f1f\u270e\u1ee3\u200e\u148e\u166c\u1394\u166c\u2a48\u166c\u166c\u166c\u166c\u0588\u137a\u166c\u166c\u166c\u166c\u166c\u166c\u1bff\u1bff\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u13a9\u13e8\u2574\u12b0\u166c\u166c\u0a6b\u1c35\u166c\u076b\u166c\u166c\u25a6\u2a23\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u0747\u2575\u166c\u166c\u2575\u166c\u256e\u07a0\u166c\u166c\u166c\u166c\u166c\u166c\u257b\u166c\u166c\u166c\u166c\u166c\u166c\u0757\u255d\u0c6d\u0d76\u28f0\u28f0\u28f0\u29ea\u28f0\u28f0\u28f0\u2a04\u2a19\u027a\u2693\u2546\u0832\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u074d\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u084c\u166c\u081e\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u165a\u166c\u166c\u166c\u174d\u166c\u166c\u166c\u1bff\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u0261\u166c\u166c\u0465\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u2676\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u26a4\u196a\u166c\u166c\u046e\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1f13\u12dd\u166c\u166c\u14de\u12ea\u1306\u02f2\u166c\u2a62\u0563\u07f1\u200d\u1d8e\u198c\u1767\u166c\u13d0\u1d80\u1750\u166c\u140b\u176b\u2ab4\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u080e\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04f6\u08f5\u052a\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u174e\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1c36\u1c36\u166c\u166c\u166c\u166c\u166c\u206f\u166c\u166c\u166c\u166c\u196a\u166c\u166c\u12c0\u166c\u166f\u168c\u1912\u166c\u166c\u166c\u166c\u166c\u166c\u0399\u166c\u166c\u1786\u2206\u22bc\u1f8e\u1499\u245b\u1daa\u2387\u20b4\u1569\u2197\u19e6\u0b88\u26b7\u166c\u09e9\u0ab8\u1c46\x00\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u205e\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1868\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1898\u1ac1\u166c\u2754\u166c\u0114\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166cc\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1bff\u166c\u0661\u1627\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u0918\u166c\u166c\u166c\u166c\u166c\u05c6\u1ac1\u16be\u166c\u1af8\u21c3\u166c\u166c\u1a21\u1aad\u166c\u166c\u166c\u166c\u166c\u166c\u28f0\u254e\u0d89\u0f41\u28f0\u0efb\u0e39\u27e0\u0c7c\u28a9\u28f0\u166c\u28f0\u28f0\u28f0\u28f2\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1140\u103c\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c"}
+var u={S:"\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\u03f6\x00\u0404\u03f4 \u03f4\u03f6\u01f6\u01f6\u03f6\u03fc\u01f4\u03ff\u03ff\u0584\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u05d4\u01f4\x00\u01f4\x00\u0504\u05c4\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u0400\x00\u0400\u0200\u03f7\u0200\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u03ff\u0200\u0200\u0200\u03f7\x00",t:"\x01\x01)==\xb5\x8d\x15)QeyQQ\xc9===\xf1\xf0\x00\x01)==\xb5\x8d\x15)QeyQQ\xc9===\xf1\xf0\x01\x01)==\xb5\x8d\x15(QeyQQ\xc9===\xf1\xf0\x01\x01(<<\xb4\x8c\x15(PdxPP\xc8<<<\xf1\xf0\x01\x01)==\xb5\x8d\x15(PeyQQ\xc9===\xf1\xf0\x01\x01)==\xb5\x8d\x15(PdyPQ\xc9===\xf1\xf0\x01\x01)==\xb5\x8d\x15(QdxPP\xc9===\xf1\xf0\x01\x01)==\xb5\x8d\x15(QeyQQ\xc9\u011a==\xf1\xf0\xf0\xf0\xf0\xf0\xf0\xdc\xf0\xf0\xf0\xf0\xf0\xf0\xf0\xf0\xf0\xf0\xf0\xf0\xf0\xf0\x01\x01)==\u0156\x8d\x15(QeyQQ\xc9===\xf1\xf0\x01\x01)==\xb5\x8d\x15(QeyQQ\xc9\u012e\u012e\u0142\xf1\xf0\x01\x01)==\xa1\x8d\x15(QeyQQ\xc9===\xf1\xf0\x00\x00(<<\xb4\x8c\x14(PdxPP\xc8<<<\xf0\xf0\x01\x01)==\xb5\x8d\x15)QeyQQ\xc9===\xf0\xf0??)\u0118=\xb5\x8c?)QeyQQ\xc9=\u0118\u0118?\xf0??)==\xb5\x8d?)QeyQQ\xc9\u012c\u012c\u0140?\xf0??)==\xb5\x8d?)QeyQQ\xc8\u0140\u0140\u0140?\xf0\xdc\xdc\xdc\xdc\xdc\u0168\xdc\xdc\xdc\xdc\xdc\xdc\xdc\xdc\xdc\xdc\xdc\xdc\xdc\x00\xa1\xa1\xa1\xa1\xa1\u0154\xa1\xa1\xa1\xa1\xa1\xa1\xa1\xa1\xa1\xa1\xa1\xa1\xa1\x00",e:"\x10\x10\b\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x10\x10\x10\x10\x10\x02\x02\x02\x04\x04\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x01\x01\x01\x01\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x02\x0e\x02\x02\x02\x0e\x0e\x0e\x0e\x02\x02\x10\x02\x10\x04\x10\x04\x04\x02\x10\x10\x10\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x06\x02\x02\x02\x02\x06\x02\x06\x02\x02\x02\x02\x06\x06\x06\x02\x06\x02\x02\x02\x02\x02\x02\x02\x02\x04\x10\x10\x10\x10\x02\x02\x04\x04\x02\x02\x04\x04\x11\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x0e\x0e\x02\x0e\x10\x04\x04\x04\x04\x02\x10\x10\x10\x02\x10\x10\x10\x11\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x0e\x0e\x0e\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x04\x10\x10\x10\x10\x10\x10\x02\x10\x10\x04\x04\x10\x10\x02\x10\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x04\x04\x04\x04\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x10\x10\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x04\x10\x10\x10\x10\x10\x10\x10\x04\x04\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x02\x02\x10\x02\x10\x10\x10\x02\x10\x10\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x04\x04\x10\x02\x02\x02\x02\x04\x10\x10\x10\x10\x10\x10\x10\x10\x04\x04\x04\x04\x11\x04\x04\x02\x10\x10\x10\x10\x10\x10\x10\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\f\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\f\r\r\r\r\r\r\r\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\x02\x02\x02\x02\x04\x10\x10\x10\x10\x02\x04\x04\x04\x02\x04\x04\x04\x11\b\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x01\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x10\x10\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x10\x10\x10\x10\x10\x10\x10\x02\x10\x10\x02\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x02\x02\x02\x10\x10\x10\x10\x10\x10\x01\x01\x01\x01\x01\x01\x01\x01\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x06\x06\x06\x02\x02\x02\x02\x02\x10\x04\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x04\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\x02\x02\x02\x04\x04\x10\x04\x04\x10\x04\x04\x02\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x02\x02\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x02\x02\x02\x10\x04\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x02\x0e\x0e\x02\x0e\x0e\x0e\x0e\x0e\x02\x02\x10\x02\x10\x10\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x02\x0e\x0e\x02\x0e\x0e\x0e\x0e\x0e\x02\x02\x10\x02\x04\x04\x10\x10\x10\x10\x02\x02\x04\x04\x02\x02\x04\x04\x11\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x02\x02\x02\x02\x0e\x0e\x02\x0e\n\n\n\n\n\n\n\x02\x02\x02\x02\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\x10\x10\b\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x10\x10\x10\x10\x10\x10\x10\x02\x10\x10\x10\x10\x10\x10\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x04\x10\x10\x10\x10\x10\x10\x10\x04\x10\x10\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x02\x02\x02\x10\x02\x10\x10\x02\x10\x10\x10\x10\x10\x10\x10\b\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x04\x04\x02\x10\x10\x02\x04\x04\x10\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x04\x04\x04\x04\x02\x04\x04\x02\x02\x10\x10\x10\x10\b\x04\b\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x10\x10\x10\x10\x02\x02\x10\x10\x04\x04\x04\x04\x10\x02\x02\x02\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x07\x01\x01\x00\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x02\x02\x02\x02\x04\x04\x10\x10\x04\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\b\x02\x10\x10\x10\x10\x02\x10\x10\x10\x02\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x10\x04\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x10\x02\x02\x04\x10\x10\x02\x02\x02\x02\x02\x02\x10\x04\x10\x10\x04\x04\x04\x10\x04\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x01\x03\x0f\x01\x01\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x04\x04\x10\x10\x04\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x01\x01\x01\x01\x01\x01\x01\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x02\x01\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x10\x10\x10\x02\x02\x10\x10\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x0e\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x04\x10\x10\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x10\x04\x04\x10\x10\x10\x02\x10\x02\x04\x04\x04\x04\x04\x04\x04\x10\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x04\x10\x10\x10\x10\x04\x04\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x04\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x10\x04\x10\x02\b\b\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x04\x04\x10\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x10\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x04\x04\x04\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x10\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\b\b\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x04\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x10\x10\x02\x10\x04\x04\x02\x02\x02\x04\x04\x04\x02\x04\x04\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x04\x10\x10\x10\x10\x04\x04\x10\x10\x04\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x10\x04\x10\x04\x04\x04\x04\x02\x02\x04\x04\x02\x02\x04\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x02\x02\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x04\x10\x10\x10\x10\x10\x10\x02\x10\x02\x02\x10\x02\x10\x10\x10\x04\x02\x04\x04\x10\x10\x10\b\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x10\x10\x02\x02\x02\x02\x10\x10\x02\x02\x10\x10\x10\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\b\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x10\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x04\x04\x04\x04\x10\x10\x04\x04\x04\x02\x02\x02\x02\x04\x04\x10\x04\x04\x04\x04\x04\x04\x10\x10\x10\x02\x02\x02\x02\x10\x10\x10\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x0e\x10\x04\x10\x02\x04\x04\x10\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x10\x10\x10\x10\x04\x04\x10\x10\x02\x02\b\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\b\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x10\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x04\x10\x10\x10\x10\x02\x02\x04\x04\x04\x04\x10\x10\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x10\x02\x02\x10\x10\x10\x10\x04\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x04\x04\x10\x10\x10\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x04\x10\x10\x10\x10\x10\x10\x04\x10\x04\x04\x10\x04\x10\x10\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x04\x10\x10\x10\x04\x04\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x10\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x04\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\x05\b\b\b\b\b\b\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x01\x02\x02\x02\x10\x10\x02\x10\x10\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x02\x06\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x02\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x04\b\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x04\x04\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\b\b\b\b\b\b\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x10\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\n\x02\x02\x02\n\n\n\n\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x02\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x06\x02\x06\x02\x06\x02\x02\x02\x02\x02\x02\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x06\x06\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x10\x02\x10\x02\x02\x02\x02\x04\x04\x04\x04\x04\x04\x04\x04\x10\x10\x10\x10\x10\x10\x10\x10\x04\x04\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x10\x02\x04\x10\x10\x10\x10\x10\x10\x10\x10\x10\x02\x02\x02\x04\x10\x10\x10\x10\x10\x02\x10\x10\x04\x02\x04\x04\x11\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x04\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x02\x04\x10\x10\x04\x04\x02\x02\x02\x02\x02\x04\x10\x02\x02\x02\x02\x02\x02\x02\x02\x02",U:"\x15\x01)))\xb5\x8d\x01=Qeyey\xc9)))\xf1\xf0\x15\x01)))\xb5\x8d\x00=Qeyey\xc9)))\xf1\xf0\x15\x01)((\xb5\x8d\x01=Qeyey\xc9(((\xf1\xf0\x15\x01(((\xb4\x8c\x01<Pdxdx\xc8(((\xf1\xf0\x15\x01)((\xb5\x8d\x01=Pdydx\xc9(((\xf1\xf0\x15\x01)((\xb5\x8d\x01=Qdxey\xc9(((\xf1\xf0\x15\x01)((\xb5\x8d\x01=Qexey\xc9(((\xf1\xf0\x15\x01)\x8c(\xb5\x8d\x01=Qeyey\xc9\xa0\x8c\x8c\xf1\xf0\x15\x01)((\xb5\x8c\x01=Qeyey\xc9(((\xf1\xf0\x15\x01)(((\x8d\x01=Qeyey\xc9(((\xf1\xf0\x15\x01)((\xb5\x8d\x01=Qeyey\xc9\xc8\xc8\xdc\xf1\xf0\x15\x01)((\xb5\x8d\x01=Qeyey\xc8\xdc\xdc\xdc\xf1\xf0\x14\x00(((\xb4\x8c\x00<Pdxdx\xc8(((\xf0\xf0\x15\x01)))\xb5\x8d\x01=Qeyey\xc9)))\xf0\xf0\x15\x01(\u01b8(\u01e0\x8d\x01<Pdxdx\xc8\u012c\u0140\u0154\xf0\xf0\x15\x01)((\xb5\u011a\x01=Qeyey\u012e\u0190\u0190\u01a4\xf1\xf0\x15\x01)\u01b8(\xb5\x8d\x01=Qeyey\u012e\u0168\u0140\u0154\xf1\xf0\x15\x01)\u01b8(\xb5\x8d\x01=Qeyey\u0142\u017c\u0154\u0154\xf1\xf0\x15\x01)((\xb5\u011a\x01=Qeyey\xc9\u0190\u0190\u01a4\xf1\xf0\x15\x01)((\xb5\u011a\x01=Qeyey\u0142\u01a4\u01a4\u01a4\xf1\xf0\x15\x01)((\xb5\x8d\x01=Qeyey\u012e\u0190\u0190\u01a4\xf1\xf0\x15\x01)((\xb5\x8d\x01=Qeyey\u0142\u01a4\u01a4\u01a4\xf1\xf0\x15\x01)\u01b8(\xb5\x8d\x01=Qeyey\xc9\u01cc\u01b8\u01b8\xf1\xf0\x15\x01)((\xb5\u011a\x01=Qeyey\xc9(((\xf1\xf0\x15\x01)((\u0156\x8d\x01=Qeyey\xc9(((\xf1\xf0",D:" must not be greater than the number of characters in the file, ",r:'"recorder" must not already be associated with another Canvas.',_:"$remainingCount na character ang natitira",u:"% of the way to being a CircleBorder that is ",O:"&updateMask.fieldPaths=staffSeatCount&updateMask.fieldPaths=updatedAt",v:"A loja n\xe3o pode receber este agendamento agora.",B:"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",y:"Alta de contrato laboral\n(Solicitar en el soporte, servicio de n\xf3mina extra adicional para MEI)",x:"Assinatura de carteira do trabalhador\n(Solicitar no suporte, servi\xe7o de Folha extra adicional para MEI)",m:"CRC-RS RS-011403/O \xb7 RT Marcos Santos \xb7 Caxias do Sul/RS \xb7 CNPJ 66.889.409/0001-19",q:"Called rasterize() with a different number of canvases and pictures.",R:"Cannot call getNextFrame() after dispose()",P:"Cannot decode image. The image decoder has been disposed.\nImage source: ",X:"Cannot extract a file path from a URI with a fragment component",g:"Cannot extract a file path from a URI with a query component",bg:"Cannot extract a non-Windows file path from a file URI with an authority",c:"Cannot fire new event. Controller is already firing an event",d9:"Certificado digital A1 QualityCert PerfectGest",aN:"Codificando o Amanha, Hoje | Perfect Gest Dev",bb:"Contabilidade Escritorio001 | S-App+CRCADM",h:"Contador habilitado confere o m\xeas e assina os livros",C:"Contador habilitado revisa el mes y firma los libros",J:"Electronic invoices\n( To issue invoices you need an A1 certificate)",W:"Emiss\xe3o de notas fiscais eletr\xf4nicas\n( Para emiss\xe3o de Notas fiscais \xe9 necess\xe1rio ter o certificado A1)",bI:"Employee work-card registration\n(Request via support, extra payroll service additional for MEI)",c2:"Error handler must accept one Object or one Object and a StackTrace as arguments, and return a value of the returned future's type",bR:"Extra accountant services: contact Support",F:'Folha por funcion\xe1rio, add-on atribu\xeddo ao plano conforme a necessidade\n( Contratar / Incluir o servi\xe7o de "Contador Faz a Folha" junto com o plano.)',G:"Hor\xe1rio acabou de ser ocupado. Escolha outro.",d:"IMAGENS_APP/IMAGENS NOVA PAGE/certificado_quality.png",k:'Imposto de Renda (IR PF)\n( Contratar / Incluir o servi\xe7o de "Imposto de Renda" junto com o plano.)',b:'Impuesto de la renta (IR PF)\n( Contratar / incluir el servicio de "Impuesto de la renta" junto con el plan.)',z:'Income tax (IR PF)\n( Hire / include the "Income tax" service with the plan.)',Y:"Instala\xe7\xe3o acima de 3,5 m\xb2: consultar fabricante.",A:"Licensed accountant reviews the month and signs the books",a:"Limite de medida 900 x 2100. Acima disso: consultar fabricante.",w:"Medida mais alta que 1900 consultar o fabricante.",f:"Notas fiscales electr\xf3nicas\n( Para emitir notas fiscales es necesario tener el certificado A1)",E:"N\xe3o foi poss\xedvel ler os hor\xe1rios ocupados. A grade n\xe3o foi aberta.",M:'N\xf3mina por empleado, complemento atribuido al plan seg\xfan la necesidad\n( Contratar / incluir el servicio de "Contador hace la n\xf3mina" junto con el plan.)',L:"PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA",H:"Para Microempresa (ME) com mais movimento",N:"Para Microempresa (ME) con m\xe1s movimiento",Z:'Payroll per employee, add-on assigned to the plan as needed\n( Hire / include the "Accountant does payroll" service with the plan.)',K:"Portas de giro (Portas com medidas acima de 900 de largura e 2100 de altura consultar Fabricante)",I:"Servicios extras de contador: contactar Soporte",aM:"Servi\xe7os extras de contador contatar Suporte",V:"Stream has been disposed.\nAn ImageStream is considered disposed once at least one listener has been added and subsequently all listeners have been removed and no handles are outstanding from the keepAlive method.\nTo resolve this error, maintain at least one listener on the stream, or create an ImageStreamCompleterHandle from the keepAlive method, or create a new stream for the image.",p:"SystemChrome.setApplicationSwitcherDescription",bA:"Telefone inv\xe1lido. Use DDD + n\xfamero (ex.: 11 987654321).",s:"TextInputClient.updateEditingStateWithDeltas",l:"TextInputClient.updateEditingStateWithTag",i:"The downloaded CanvasKit version does not support WebParagraph",c5:"There was a problem trying to load FontManifest.json",a1:"Ultima actualizacion: 11 de noviembre de 2026",bD:"\\.[0-9a-f]{8}((?:\\.(?:js|wasm|mjs)\\.map)|(?:\\.[^./]+))?$",bx:"by a synchronously-called image error listener",bz:"https://firestore.googleapis.com/v1/projects/perfectgest-barber/databases/(default)/documents/",Q:"https://firestore.googleapis.com/v1/projects/perfectgest-barber/databases/(default)/documents/shops/",aj:"https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key=",b_:"https://perfectgest-leads-api-6v1e.onrender.com/api/leads",n:"https://perfectgestdev.com/Barber_Hairdresser/",cT:"https://perfectgestdev.com/contabil-i-exclusao-dados",cV:"https://perfectgestdev.com/contabil-i-faq",o:"https://perfectgestdev.com/contabil-i-politica-privacidade",cq:"https://perfectgestdev.com/contabil-i-termos",T:"https://play.google.com/store/apps/details?id=br.perfectgestcontabil.dev",at:"https://us-central1-perfectgest-barber.cloudfunctions.net/rescheduleByPhone",be:"while dispatching notifications for WidgetsBindingObserver.didPushRouteInformation",j:"\u1132\u166c\u166c\u206f\u11c0\u13fb\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1bff\u1bff\u1bff\u1c36\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1aee\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1fb5\u059c\u266d\u166c\u264e\u166c\u0a70\u175c\u166c\u166c\u1310\u033a\u1ebd\u0a6b\u2302\u166c\u166c\u22fc\u166c\u1ef8\u269d\u132f\u03b8\u166c\u1be8\u166c\u0a71\u0915\u1f5a\u1f6f\u04a2\u0202\u086b\u021a\u029a\u1427\u1518\u0147\u1eab\u13b9\u089f\u08b6\u2a91\u02d8\u086b\u0882\u08d5\u0789\u176a\u251c\u1d6c\u166c\u0365\u037c\u02ba\u22af\u07bf\u07c3\u0238\u024b\u1d39\u1d4e\u054a\u22af\u07bf\u166c\u1456\u2a9f\u166c\u07ce\u2a61\u166c\u166c\u2a71\u1ae9\u166c\u0466\u2a2e\u166c\u133e\u05b5\u0932\u1766\u166c\u166c\u0304\u1e94\u1ece\u1443\u166c\u166c\u166c\u07ee\u07ee\u07ee\u0506\u0506\u051e\u0526\u0526\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u196b\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1798\u1657\u046c\u046c\u166c\u0348\u146f\u166c\u0578\u166c\u166c\u166c\u22ac\u1763\u166c\u166c\u166c\u1f3a\u166c\u166c\u166c\u166c\u166c\u166c\u0482\u166c\u1364\u0322\u166c\u0a6b\u1fc6\u166c\u1359\u1f1f\u270e\u1ee3\u200e\u148e\u166c\u1394\u166c\u2a48\u166c\u166c\u166c\u166c\u0588\u137a\u166c\u166c\u166c\u166c\u166c\u166c\u1bff\u1bff\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u13a9\u13e8\u2574\u12b0\u166c\u166c\u0a6b\u1c35\u166c\u076b\u166c\u166c\u25a6\u2a23\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u0747\u2575\u166c\u166c\u2575\u166c\u256e\u07a0\u166c\u166c\u166c\u166c\u166c\u166c\u257b\u166c\u166c\u166c\u166c\u166c\u166c\u0757\u255d\u0c6d\u0d76\u28f0\u28f0\u28f0\u29ea\u28f0\u28f0\u28f0\u2a04\u2a19\u027a\u2693\u2546\u0832\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u074d\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u084c\u166c\u081e\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u165a\u166c\u166c\u166c\u174d\u166c\u166c\u166c\u1bff\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u0261\u166c\u166c\u0465\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u2676\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u26a4\u196a\u166c\u166c\u046e\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1f13\u12dd\u166c\u166c\u14de\u12ea\u1306\u02f2\u166c\u2a62\u0563\u07f1\u200d\u1d8e\u198c\u1767\u166c\u13d0\u1d80\u1750\u166c\u140b\u176b\u2ab4\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u080e\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04d2\u04d6\u04da\u04c2\u04c6\u04ca\u04ce\u04f6\u08f5\u052a\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u174e\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1c36\u1c36\u166c\u166c\u166c\u166c\u166c\u206f\u166c\u166c\u166c\u166c\u196a\u166c\u166c\u12c0\u166c\u166f\u168c\u1912\u166c\u166c\u166c\u166c\u166c\u166c\u0399\u166c\u166c\u1786\u2206\u22bc\u1f8e\u1499\u245b\u1daa\u2387\u20b4\u1569\u2197\u19e6\u0b88\u26b7\u166c\u09e9\u0ab8\u1c46\x00\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u205e\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1868\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1898\u1ac1\u166c\u2754\u166c\u0114\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166cc\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1bff\u166c\u0661\u1627\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u0918\u166c\u166c\u166c\u166c\u166c\u05c6\u1ac1\u16be\u166c\u1af8\u21c3\u166c\u166c\u1a21\u1aad\u166c\u166c\u166c\u166c\u166c\u166c\u28f0\u254e\u0d89\u0f41\u28f0\u0efb\u0e39\u27e0\u0c7c\u28a9\u28f0\u166c\u28f0\u28f0\u28f0\u28f2\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u1140\u103c\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u11c0\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c\u166c"}
 var t=(function rtii(){var s=A.ac
 return{S6:s("@<r5>"),vH:s("beJ"),od:s("bb<bC>"),gj:s("beN<P>"),pC:s("ig"),so:s("c0<f>"),C:s("c0<L>"),Bs:s("c0<q?>"),ph:s("Cr<mI>"),qH:s("wN"),s1:s("Cv"),wr:s("hQ"),vp:s("rW"),S7:s("Cx"),jo:s("aeZ"),Ak:s("pm"),Q4:s("af4"),eA:s("b2T"),PI:s("PT"),u2:s("af5"),bg:s("CA"),f7:s("b2U"),yR:s("wS"),Zf:s("ht"),L2:s("PY"),uQ:s("j0"),AW:s("CC"),Al:s("pq<P?>"),m_:s("cZ"),k:s("a1"),q:s("h4"),QS:s("wX"),Xj:s("bfb"),pI:s("lQ"),V4:s("dP"),wY:s("d6<ph>"),nz:s("d6<pt>"),Nv:s("d6<j5>"),OY:s("d6<ip>"),_M:s("d6<ml>"),Dd:s("d6<mu>"),fN:s("d6<qA>"),Tx:s("d6<lg>"),fn:s("d6<fS>"),j5:s("d6<r1>"),_n:s("d6<r2>"),ZQ:s("d6<kq>"),qK:s("agd"),Am:s("bff"),WG:s("CS<m>"),d0:s("ev<cm<@>?,cm<@>>"),ES:s("bfj"),aL:s("bfp"),Ub:s("nj"),m6:s("CZ"),Bn:s("xa"),S3:s("D_"),BQ:s("xb"),nR:s("D2"),Hz:s("hu"),hP:s("lS"),G:s("q"),IC:s("ew"),b8:s("cO<@>"),Ss:s("ex"),id:s("lV"),qO:s("tl<Ix,@>"),w:s("aa<m,m>"),dW:s("aa<m,L>"),eL:s("aa<m,r>"),VJ:s("aa<m,V<m>>"),g:s("dr<m>"),Nq:s("nm"),vn:s("Dg"),pU:s("ag<t,eq<t>>"),ho:s("ai"),H5:s("bg6"),HY:s("h6"),ip:s("Dy"),I7:s("xp"),ej:s("bgf"),fs:s("xq"),CH:s("bc"),O0:s("tr"),Hw:s("jX"),l4:s("bgp"),Uf:s("pB"),XP:s("bgs"),yS:s("pC"),Je:s("bv1"),EX:s("eL"),jh:s("DG"),I:s("io"),ra:s("DI"),xm:s("ip"),Jj:s("bgF"),YH:s("Td<b0>"),uL:s("j8"),gR:s("xy<c7>"),zk:s("xz"),U2:s("DR"),b7:s("jZ<m>"),Tu:s("be"),ML:s("eX"),A0:s("dQ"),Zi:s("m0"),Rz:s("m1"),Ee:s("b2<@>"),d:s("bJ"),GB:s("DY"),lz:s("nw"),ay:s("pH"),m1:s("k_"),sB:s("c9"),Lt:s("d0"),VI:s("cH"),IX:s("fw<lB,cV>"),bh:s("pI"),oB:s("pJ"),o6:s("bhr"),_w:s("m3"),HH:s("m4"),OO:s("ir"),cP:s("nz"),b6:s("tD"),P9:s("m5"),eI:s("pK"),Ie:s("xK"),PA:s("Ef"),Q9:s("bhu"),US:s("is"),N8:s("Ej"),s4:s("akD"),OE:s("akE"),RO:s("bhx"),Kw:s("akQ"),mx:s("dT"),l5:s("nD"),zq:s("xN"),ia:s("tJ"),VW:s("tK"),FK:s("iu"),jT:s("Et"),c4:s("m8"),gx:s("hW<@>"),bE:s("fx"),Uy:s("aZI"),_8:s("l2"),er:s("TW"),qT:s("TY"),OZ:s("Ex"),Xl:s("pQ<V<j0>>"),qs:s("pQ<~>"),pZ:s("aC<UA>"),Z9:s("aC<qR>"),Ev:s("aC<F>()"),L0:s("aC<@>"),T8:s("aC<dP?>"),uz:s("aC<~>"),Fp:s("de<zp,bC>"),pl:s("de<r,q>"),Lu:s("fz<iF>"),MA:s("fz<hH>"),SP:s("xT"),cD:s("dv"),uA:s("cI<kY>"),C1:s("cI<l1>"),Uv:s("cI<jd>"),jn:s("cI<l8>"),YC:s("cI<ld>"),lG:s("cI<li>"),hg:s("cI<mJ>"),Qm:s("cI<mK>"),UN:s("cI<iJ>"),ok:s("cI<jD>"),lh:s("cI<rg>"),Bk:s("cI<n2>"),Pw:s("cI<rz>"),xR:s("tR<dv>"),yi:s("k3<W<U>>"),TX:s("tS<la>"),bT:s("tS<W<U>>"),Ks:s("k4"),FS:s("iv"),rQ:s("U6"),GF:s("fA<k8(he)>"),PD:s("fA<~()>"),op:s("fA<~(pO)>"),bq:s("jb"),G7:s("Ub<Nu<@>>"),rA:s("tU"),mS:s("tV"),AL:s("jc<aq>"),Fn:s("nH"),zE:s("aq"),Lk:s("b4B"),g5:s("EJ"),Oh:s("tY"),lu:s("UA"),OX:s("iw"),CI:s("ma"),Di:s("hb"),tK:s("ix"),SG:s("pU"),Bc:s("pV<bJ?>"),ri:s("EP"),IS:s("iy"),og:s("d2"),WB:s("bg"),U1:s("k7"),lA:s("bin"),JZ:s("anc"),XO:s("and"),pT:s("ane"),gD:s("pX"),F:s("bC"),nQ:s("pY"),Ya:s("y6"),ud:s("d8"),JY:s("E<@>"),VG:s("E<P?>"),lY:s("A<beN<P>>"),QP:s("A<kN>"),NS:s("A<dE>"),Ai:s("A<b2V>"),Py:s("A<jS>"),iC:s("A<ht>"),Tb:s("A<PX>"),vV:s("A<jT>"),tM:s("A<t1>"),V:s("A<bu>"),gb:s("A<lQ>"),RV:s("A<agd>"),AT:s("A<xb>"),s8:s("A<b3o>"),t_:s("A<q>"),EV:s("A<lV>"),KV:s("A<fO>"),ZD:s("A<dY>"),Ug:s("A<tp>"),E:s("A<eL>"),vl:s("A<io>"),Up:s("A<Te>"),lX:s("A<bJ>"),LE:s("A<Tq>"),kl:s("A<k_>"),XS:s("A<xK>"),bp:s("A<dT>"),z8:s("A<tK>"),xU:s("A<b4m>"),uf:s("A<m8>"),no:s("A<pP>"),VL:s("A<eZ>"),aQ:s("A<m9>"),wQ:s("A<aC<tJ>>"),MZ:s("A<aC<b0>>"),Rh:s("A<aC<+(m,iu?)>>"),ty:s("A<aC<jC>>"),RD:s("A<aC<@>>"),mo:s("A<aC<~>>"),iQ:s("A<du>"),b_:s("A<k3<w2>>"),DU:s("A<jb>"),om:s("A<jc<aq>>"),kr:s("A<hX>"),XZ:s("A<ix>"),Fa:s("A<iy>"),fJ:s("A<d2>"),VB:s("A<md>"),VO:s("A<fe>"),O_:s("A<nN>"),O:s("A<b0>"),DS:s("A<fB>"),K0:s("A<he>"),CE:s("A<k8>"),k5:s("A<fC>"),k_:s("A<Fc>"),xj:s("A<anT>"),s9:s("A<Fd>"),h:s("A<a5>"),Y4:s("A<ka>"),MH:s("A<u5>"),_f:s("A<u6>"),ER:s("A<q5>"),X_:s("A<V<eQ>>"),fQ:s("A<V<eG>>"),zg:s("A<V<L>>"),Zb:s("A<V<r>>"),dc:s("A<V<F?>>"),Eo:s("A<ak>"),H8:s("A<Va>"),ss:s("A<dg>"),a9:s("A<er<@>>"),IO:s("A<er<P?>>"),en:s("A<j>"),m0:s("A<aF<m,m>>"),H7:s("A<aF<m,@>>"),TK:s("A<aF<m,aF<m,P>>>"),Xr:s("A<bI>"),jV:s("A<iD>"),YE:s("A<kf>"),tc:s("A<uv>"),Qg:s("A<c>"),jl:s("A<P>"),Rd:s("A<as1>"),sF:s("A<G9>"),k0:s("A<c7>"),Iu:s("A<jl>"),sK:s("A<yB>"),tr:s("A<Ga>"),wi:s("A<qh>"),Vu:s("A<a9>"),g8:s("A<b5F<@>>"),Ql:s("A<mo<~>>"),n9:s("A<nY>"),zY:s("A<yJ>"),OM:s("A<ql<dj>>"),v:s("A<dJ>"),RR:s("A<mr>"),tg:s("A<Gp>"),tZ:s("A<yK>"),D9:s("A<ki>"),Y2:s("A<bP>"),Do:s("A<lf<m>>"),RW:s("A<yT>"),Rf:s("A<b6_>"),i8:s("A<Yn>"),hb:s("A<+createdAt,id(bc,m)>"),L7:s("A<+representation,targetSize(I9,H)>"),Co:s("A<+(m,Jo)>"),lN:s("A<+data,event,timeStamp(V<ki>,b0,be)>"),Nt:s("A<+domSize,representation,targetSize(H,I9,H)>"),AO:s("A<z>"),Pc:s("A<uX>"),Ik:s("A<C>"),xT:s("A<qB>"),TT:s("A<t>"),Ry:s("A<d9>"),QT:s("A<eD>"),Fm:s("A<ok>"),mp:s("A<cm<@>>"),y8:s("A<zb>"),ZP:s("A<mC>"),D1:s("A<fF>"),jL:s("A<zi>"),u1:s("A<vd>"),JO:s("A<iH>"),q1:s("A<eQ>"),QF:s("A<cV>"),o4:s("A<ZW>"),Qo:s("A<vg>"),Ay:s("A<zo>"),kO:s("A<hi>"),N_:s("A<cK>"),yU:s("A<ba>"),Gl:s("A<zB<~>>"),s:s("A<m>"),oU:s("A<blG>"),PL:s("A<zF>"),bt:s("A<zG>"),Lx:s("A<fl>"),bG:s("A<IN>"),sD:s("A<r_>"),VS:s("A<mO>"),zs:s("A<a01>"),AS:s("A<lo>"),Ne:s("A<fL>"),FO:s("A<mP<mP<@>>>"),wO:s("A<vv>"),LX:s("A<Jo>"),Uu:s("A<kr>"),p:s("A<e>"),GA:s("A<dC>"),Na:s("A<r7>"),SW:s("A<a35>"),TV:s("A<oJ>"),r_:s("A<mT>"),Kj:s("A<Ax>"),BX:s("A<rd<P>>"),Tc:s("A<mU<P>>"),_Y:s("A<hL>"),mz:s("A<a6q>"),Kx:s("A<ly>"),zj:s("A<oT>"),IR:s("A<b0f>"),m3:s("A<Bb>"),jE:s("A<mY>"),qi:s("A<f5>"),z_:s("A<f6>"),uD:s("A<fp>"),M6:s("A<MP>"),s6:s("A<p_>"),lb:s("A<n0>"),g9:s("A<eG>"),YK:s("A<lB>"),fi:s("A<n1>"),Z5:s("A<bnJ>"),cR:s("A<BB>"),NM:s("A<p2>"),HZ:s("A<F>"),n:s("A<L>"),ee:s("A<@>"),t:s("A<r>"),L:s("A<j?>"),ef:s("A<P?>"),iG:s("A<C?>"),ny:s("A<cm<@>?>"),Fi:s("A<cK?>"),_m:s("A<m?>"),Z:s("A<r?>"),a0:s("A<eg>"),Zt:s("A<aC<F>()>"),iL:s("A<hl<ka>()>"),xf:s("A<mT(m,eK)>"),sA:s("A<F(he)>"),qj:s("A<~()>"),SM:s("A<~(P,cy?)>"),e:s("A<~(bb<bC>)>"),x8:s("A<~(jR)>"),LY:s("A<~(kN)>"),j1:s("A<~(be)>"),s2:s("A<~(tQ)>"),Jh:s("A<~(V<pP>)>"),hh:s("A<~(qP)>"),bz:s("y9"),m:s("b0"),lT:s("fB"),dC:s("je<@>"),Hf:s("hc<Ix,@>"),Cl:s("l5"),D2:s("hd"),XU:s("k8(he)"),SQ:s("yb"),Dj:s("u4"),jk:s("b_<bh1>"),NE:s("b_<pG>"),am:s("b_<xP>"),ku:s("b_<Ge>"),LZ:s("b_<yY>"),cF:s("b_<oc>"),AD:s("b_<qK>"),B:s("b_<W<U>>"),sY:s("b_<kw<~>>"),s3:s("b_<w2>"),af:s("b_<LS>"),E9:s("Fc"),Cc:s("anT"),Yx:s("dU"),rf:s("Fe"),hz:s("ka"),JB:s("kb<@>"),y4:s("u8<oS>"),oM:s("u8<w4>"),U9:s("mi"),NI:s("u9"),Rk:s("V<pm>"),Rg:s("V<jS>"),Ce:s("V<ht>"),t8:s("V<j0>"),ma:s("V<jT>"),DG:s("V<ps>"),cb:s("V<xK>"),Lc:s("V<b0>"),qC:s("V<ka>"),b5:s("V<aF<m,@>>"),UX:s("V<P>"),gm:s("V<mr>"),d_:s("V<bP>"),jQ:s("V<yT>"),I1:s("V<eD>"),lD:s("V<eQ>"),xc:s("V<cV>"),yp:s("V<m>"),Uo:s("V<vv>"),JF:s("V<r7>"),Z4:s("V<fp>"),rg:s("V<eG>"),Ly:s("V<L>"),j:s("V<@>"),Cm:s("V<r>"),Dn:s("V<P?>"),I_:s("ak"),da:s("dg"),bd:s("j"),za:s("Fr<c7>"),bS:s("b58"),tO:s("bv<f,ap>"),mT:s("bv<m,m>"),UH:s("bv<ap,qN>"),DC:s("bv<r,f>"),q9:s("bv<r,m>"),sw:s("bv<P,mP<@>>"),qE:s("bv<m?,V<P>>"),Dx:s("nR<@,@>"),kY:s("aF<zp,bC>"),nf:s("aF<m,P>"),GU:s("aF<m,m>"),a:s("aF<m,@>"),_P:s("aF<m,r>"),e3:s("aF<i4,@>"),f:s("aF<@,@>"),cd:s("aF<m,aF<m,P>>"),hB:s("aF<m,aF<m,m>>"),wB:s("aF<m,aF<m,aF<m,m>>>"),jM:s("aF<m,aF<m,m?>>"),xE:s("aF<m,P?>"),Kb:s("aF<m,m?>"),pE:s("aF<P?,P?>"),rr:s("aF<~(bP),bI?>"),C9:s("eA<m,ll?>"),a4:s("am<m,m>"),Gf:s("am<m,@>"),rB:s("am<p2,cV>"),qn:s("am<r,cV>"),gn:s("am<r,m>"),Tr:s("am<hH,mp?>"),iB:s("biV"),A:s("af"),i1:s("ug"),xV:s("bI"),l:s("hA"),XT:s("iD"),eO:s("FM<~>"),xS:s("jh"),Pb:s("e0"),ZA:s("FN"),_h:s("kd"),Wz:s("ke"),Lb:s("fg"),sa:s("ys"),Es:s("uq"),CW:s("kf"),hA:s("ut"),A3:s("jk"),u9:s("nU"),uK:s("la"),K3:s("e1<aZv>"),Jc:s("e1<ya>"),Tm:s("e1<jf>"),w3:s("e1<nV>"),ji:s("e1<v6>"),WA:s("e1<i_>"),kj:s("e1<kk>"),Te:s("c"),P:s("bE"),K:s("P"),xA:s("P(r)"),_a:s("P(r{params:P?})"),yw:s("b8<b0f>"),c:s("b8<~(bb<bC>)>"),jc:s("b8<~(jR)>"),Xx:s("b8<~(qP)>"),yF:s("uz"),o:s("f"),gY:s("lc"),qt:s("di"),Fj:s("G9"),zO:s("jl"),uM:s("XE"),BR:s("bjC"),Ms:s("qh"),B9:s("yH"),oz:s("Gh<~>"),Mf:s("yI"),pw:s("mo<@>"),sd:s("mo<P?>"),Q2:s("nY"),Fw:s("fh<l5>"),IL:s("fh<dj>"),ke:s("XR"),Ud:s("dJ"),v3:s("D"),IQ:s("o_"),sT:s("mr"),sv:s("o0"),mX:s("uI"),qa:s("bwe"),ge:s("uK"),Ko:s("o2"),Au:s("iF"),pY:s("o4"),qL:s("bP"),GG:s("bwk"),XA:s("o5"),n2:s("uM"),WQ:s("uN"),w5:s("o6"),DB:s("uO"),PB:s("uP"),RH:s("uQ"),Mj:s("uR"),xb:s("uS"),ks:s("hB"),oN:s("o7"),f9:s("b_p<P?>"),wI:s("qt<m>"),xF:s("bk5"),bb:s("yR"),C0:s("bkf"),yH:s("b4"),jU:s("z_"),pK:s("bwp"),Rp:s("+()"),sP:s("+createdAt,id(bc,m)"),BZ:s("+(m,iu?)"),sN:s("+base64,mime(m,m)"),Yr:s("+(vY,L)"),mi:s("+(P?,P?)"),p9:s("+err,historico(m?,V<+createdAt,id(bc,m)>)"),Mg:s("+err,snap(m?,Gb?)"),NA:s("+err,id(m?,m?)"),BU:s("+highlight,id,monthly(F,m,L)"),_O:s("+err,papel,token(m?,m?,m?)"),NH:s("+err,fatiaMaoObra,fatiaMaterial,precosM2,precosVidro(m?,L,L,aF<m,L>,aF<m,L>)"),YT:s("z"),Qz:s("Yy"),CZ:s("GS"),NW:s("GT"),x:s("C"),vz:s("uY"),DW:s("v_"),f1:s("H4"),kQ:s("z2"),I9:s("t"),Xw:s("av"),GM:s("aP<t>"),vo:s("of"),Wx:s("og"),nl:s("d9"),km:s("oh"),Cn:s("qD"),dw:s("z4"),Ju:s("v1"),E1:s("Hf"),UM:s("lg"),Wd:s("z6"),dZ:s("Hk<r>"),yb:s("e3<P?>"),z4:s("eD"),k2:s("Hn<z?>"),hF:s("cj<lV>"),MV:s("cj<oT>"),o_:s("cj<lB>"),ad:s("Hq"),oj:s("z8"),Kh:s("ok"),pO:s("cm<@>(K,P?)"),nY:s("Hv<biU,bvm>"),BL:s("Hv<jv,mH>"),Np:s("Hy"),JE:s("zc<P>"),Cy:s("HD"),gt:s("mC"),Lm:s("vb"),sm:s("ze"),NF:s("bkY"),qd:s("ZI"),NU:s("qJ"),hI:s("zf"),x9:s("fF"),mb:s("HP"),Wu:s("zk"),iN:s("om"),_S:s("dn"),VP:s("eQ"),bu:s("cV"),UF:s("vg"),g3:s("em"),HS:s("qR"),n5:s("zn<@>"),hi:s("bK<qD>"),p7:s("bK<cV>"),Ro:s("bK<@>"),uy:s("zo"),RY:s("cK"),jH:s("qS"),Vz:s("zp"),yE:s("bwz"),Mp:s("ba"),FW:s("H"),Vr:s("a_e"),Ws:s("Ia<m>"),r:s("oq"),h5:s("zu"),Xp:s("os"),Gt:s("zw"),D:s("fU"),M0:s("ot"),jB:s("mG"),fO:s("blu"),y3:s("lk"),Bb:s("ow"),R:s("eR"),Km:s("cy"),MF:s("jw"),d1:s("U"),Iz:s("a_"),ZE:s("Is"),N:s("m"),Vc:s("blG"),kL:s("cM<hQ>"),WT:s("cM<lM>"),u4:s("cM<ai>"),re:s("cM<aF<i4,@>>"),az:s("cM<af>"),ZB:s("cM<qe>"),Ow:s("cM<yx>"),E8:s("cM<ah>"),d9:s("cM<F>"),hr:s("cM<eD?>"),ZC:s("qX"),ev:s("mI"),NJ:s("mN"),if:s("blT"),QX:s("aT"),mr:s("IQ"),iy:s("IU"),ot:s("ko"),tp:s("jA"),qY:s("ln"),bZ:s("bm1"),fm:s("vr"),E6:s("fL"),em:s("l"),nH:s("jB"),we:s("kp"),ZM:s("vt"),ZF:s("mP<mP<@>>"),zo:s("mP<@>"),qe:s("a08"),U:s("hI"),U4:s("bmi"),zW:s("dq"),Ni:s("aU<f>"),Y:s("aU<L>"),u:s("i4"),ns:s("oD"),w7:s("aAi"),rd:s("A_"),Po:s("aAj"),H3:s("jC"),pm:s("A0<bw>"),wV:s("vy<@>"),kk:s("oF"),lQ:s("vz"),G5:s("oG<m,m>"),N2:s("A5<@>"),gU:s("kq"),Xu:s("a0j"),tJ:s("dM<bc>"),V1:s("dM<P>"),A9:s("dM<vk>"),f3:s("dM<r>"),Ll:s("dM<hd?>"),j3:s("hn<L>"),S4:s("hn<dg?>"),GY:s("hJ"),JH:s("A7"),Dg:s("vA"),rS:s("i5"),X3:s("oI"),v6:s("Jt"),zv:s("Jv"),mf:s("aI<iF>"),md:s("aI<+highlight,id,monthly(F,m,L)>"),Hd:s("aI<m>"),pN:s("cC<ps>"),SF:s("cC<ex>"),FI:s("cC<bP>"),t5:s("cC<eQ>"),Hx:s("cC<bK<em>>"),ZK:s("cC<ll>"),Ri:s("cC<m>"),ow:s("cC<re>"),fG:s("cC<f6>"),kE:s("cC<~(P,cy?)>"),r7:s("cC<~(UC)>"),Pi:s("ls<nD>"),Zw:s("ls<f6>"),l7:s("e"),a7:s("Ad"),Q:s("cQ"),GC:s("jF<q?>"),ZX:s("jF<e0?>"),y2:s("bA<aN>"),De:s("bA<q>"),mD:s("bA<dQ>"),li:s("bA<e2>"),W7:s("bA<H>"),uE:s("bA<l>"),XR:s("bA<L>"),rc:s("bA<q?>"),RP:s("bA<l?>"),Ag:s("r5"),QN:s("e(K,bK<cQ>,e?)"),X5:s("dC"),Uh:s("ah"),Qy:s("mR"),L1:s("JL"),JX:s("r7"),CL:s("vD"),h8:s("bk<lM>"),m4:s("bk<b0>"),Fe:s("bk<bE>"),D5:s("bk<mH>"),A1:s("bk<m>"),gI:s("bk<jC>"),yB:s("bk<dP?>"),Qr:s("bk<b0?>"),EZ:s("bk<eD?>"),T:s("bk<~>"),zb:s("r8<V<r>>"),BY:s("bmL"),ZW:s("Aj"),B6:s("K4"),me:s("ra"),Wb:s("mS"),EG:s("vI"),bY:s("Kr"),TC:s("vK"),uC:s("fW"),dA:s("oM<tt>"),Fb:s("oM<tu>"),Uz:s("oM<tv>"),Q8:s("KA<W<U>>"),UJ:s("a4S"),xp:s("KB<nA>"),rM:s("vN<b0>"),s5:s("rc<b0>"),l3:s("KQ"),Eh:s("KY"),fk:s("AG"),ni:s("L1"),Jp:s("L3"),h1:s("AI"),Lv:s("an<lM>"),qc:s("an<aZI>"),XC:s("an<b0>"),wC:s("an<bE>"),dH:s("an<mH>"),fB:s("an<m>"),aP:s("an<jC>"),LR:s("an<@>"),wJ:s("an<r>"),gg:s("an<dP?>"),hf:s("an<b0?>"),X6:s("an<eD?>"),W:s("an<~>"),cK:s("AK"),fH:s("lx<m3>"),cN:s("lx<m4>"),Fu:s("lx<ir>"),Lq:s("lx<m5>"),c7:s("oP<pI>"),Mh:s("oP<pJ>"),in:s("oP<pK>"),Qu:s("oR"),U3:s("AN"),UR:s("hL"),R9:s("rf"),Fy:s("rh<P?,P?>"),Nr:s("Le"),cA:s("lz"),Sx:s("oS"),pt:s("AW"),Gk:s("Ls"),PJ:s("AX"),Ye:s("LB"),xg:s("a75"),Tp:s("rn"),pi:s("mW"),KJ:s("oT"),eU:s("B8"),gQ:s("ro"),sZ:s("LX"),Sc:s("a7z"),Li:s("M_"),oh:s("w7"),c_:s("Md"),bR:s("Mf"),h7:s("mY"),zP:s("f5"),Qd:s("Mg"),rj:s("Mp"),l0:s("w9"),Lj:s("oZ"),zd:s("Mv"),SN:s("MA"),ju:s("f6"),Eg:s("Bl"),xL:s("Bm"),im:s("wa"),pR:s("wb"),Ez:s("fp"),J:s("Bq"),yd:s("MV"),jF:s("MX"),vC:s("eG"),kS:s("aal<P?>"),S8:s("Nn"),CG:s("jI<+(kr,F)>"),bm:s("jI<C>"),dQ:s("jI<oZ>"),HE:s("Bw"),S0:s("Bx"),f2:s("NC"),i9:s("BA"),tH:s("bnO"),Wp:s("NO<hw>"),_l:s("wh"),ps:s("wi"),py:s("NW<ol>"),GD:s("bG<aN>"),mN:s("bG<q>"),tR:s("bG<e0>"),Dm:s("bG<F>"),N5:s("bG<L>"),jY:s("bG<aN?>"),b:s("bG<q?>"),Hy:s("bG<l?>"),DH:s("ac9"),y:s("F"),px:s("F(he)"),i:s("L"),z:s("@"),C_:s("@(P)"),Hg:s("@(P,cy)"),S:s("r"),ZU:s("pk?"),Q6:s("lL?"),tX:s("b2R?"),m2:s("Cz?"),Vx:s("dX?"),sb:s("h3?"),eJ:s("t3?"),oI:s("aN?"),yV:s("t4?"),YY:s("t5?"),CD:s("dP?"),L5:s("b3k?"),JG:s("D3?"),cW:s("b3l?"),eG:s("D4?"),e4:s("b3m?"),EM:s("D5?"),VA:s("kU?"),_:s("q?"),YJ:s("ew?"),Q0:s("bc?"),xG:s("np?"),V2:s("io?"),pc:s("dQ?"),Om:s("nv?"),Dv:s("bJ?"),e8:s("xG?"),pk:s("dT?"),RC:s("Eq?"),U5:s("iu?"),w1:s("Ew?"),uZ:s("aC<bE>?"),_I:s("tV?"),GK:s("jd?"),lF:s("dG?"),C6:s("b4F?"),Pr:s("pW?"),Ef:s("k7?"),NX:s("b0?"),LO:s("hd?"),Nl:s("ez?"),Ul:s("V<Ga>?"),kc:s("V<@>?"),z7:s("V<r>?"),wh:s("V<P?>?"),y6:s("j?"),qA:s("l8?"),nA:s("aF<m,@>?"),F5:s("aF<@,@>?"),J1:s("aF<P?,P?>?"),iD:s("bI?"),ka:s("uk?"),WV:s("e0?"),X:s("P?"),Ff:s("b5y?"),dJ:s("lc?"),Zr:s("b5A?"),KX:s("e2?"),uR:s("ld?"),xO:s("ql<l5>?"),RF:s("+fatiaMaoObra,fatiaMaterial,precosM2,precosVidro(L,L,aF<m,L>,aF<m,L>)?"),Qv:s("C?"),xP:s("C?(C)"),CA:s("v_?"),p2:s("br?"),ym:s("og?"),IT:s("d9?"),oV:s("ok?"),_N:s("vb?"),LQ:s("cV?"),wW:s("bK<em>?"),Kn:s("bK<P?>?"),M9:s("b6s?"),uv:s("I2?"),Sy:s("cK?"),TZ:s("qT?"),pg:s("hj?"),tW:s("H?"),MR:s("fU?"),lE:s("jw?"),ob:s("m?"),zm:s("iJ?"),p8:s("l?"),Dh:s("vs?"),qf:s("b_W?"),zV:s("zW?"),ir:s("aU<L>?"),nc:s("jC?"),Wn:s("jD?"),BM:s("Ju?"),Xk:s("hL?"),av:s("M2?"),IA:s("fp?"),JI:s("Nu<@>?"),X7:s("F?"),PM:s("L?"),bo:s("r?"),R7:s("eg?"),Nw:s("~()?"),Ci:s("eg"),H:s("~"),M:s("~()"),CF:s("~(P,cy?)"),zw:s("~(be)"),Su:s("~(pO)"),xt:s("~(V<pP>)"),lO:s("~(P)"),hK:s("~(P,cy)"),Ld:s("~(bP)"),iS:s("~(ob)"),HT:s("~(P?)")}})();(function constants(){var s=hunkHelpers.makeConstList
 B.YR=J.d8.prototype
@@ -127095,7 +127095,7 @@ B.X3=new A.nF("IMAGENS_APP/IMAGENS NOVA PAGE/esc001_10_moldura.png","ir")
 B.X8=new A.nF("IMAGENS_APP/IMAGENS NOVA PAGE/esc001_11_moldura.png","documentos")
 B.X7=new A.nF("IMAGENS_APP/IMAGENS NOVA PAGE/esc001_14_moldura.png","backup")
 B.X4=new A.nF("IMAGENS_APP/IMAGENS NOVA PAGE/esc001_16_moldura.png","indicacao")
-B.a9g=s([B.X5,B.X6,B.X3,B.X8,B.X7,B.X4],A.ac("A<nF>"))
+B.a9f=s([B.X5,B.X6,B.X3,B.X8,B.X7,B.X4],A.ac("A<nF>"))
 B.nU=new A.alv()
 B.aDA=new A.U1()
 B.QN=new A.am_()
@@ -127296,7 +127296,7 @@ B.RA=new A.aAs()
 B.at=new A.a0m()
 B.dW=new A.aAx()
 B.i1=new A.Aa(0,0,0,0)
-B.ab5=s([],A.ac("A<aij>"))
+B.ab2=s([],A.ac("A<aij>"))
 B.aDC=new A.aAC()
 B.c_={}
 B.mk=new A.aa(B.c_,[],t.w)
@@ -127656,13 +127656,13 @@ B.UA=new A.fv(null,null,null,null,null,null,null,null,null,null,null,null,null,n
 B.lR=s([],t.jV)
 B.oB=new A.tr(B.lR,B.lR)
 B.aiF=new A.iD(540,1080)
-B.a7a=s([B.aiF],t.jV)
+B.a7c=s([B.aiF],t.jV)
 B.aiH=new A.iD(720,780)
-B.a7c=s([B.aiH],t.jV)
-B.UB=new A.tr(B.a7a,B.a7c)
+B.a7e=s([B.aiH],t.jV)
+B.UB=new A.tr(B.a7c,B.a7e)
 B.aiG=new A.iD(540,780)
-B.a7b=s([B.aiG],t.jV)
-B.UC=new A.tr(B.a7b,B.lR)
+B.a7d=s([B.aiG],t.jV)
+B.UC=new A.tr(B.a7d,B.lR)
 B.uJ=new A.ts(0,"uninitialized")
 B.UD=new A.ts(1,"initializingServices")
 B.uK=new A.ts(2,"initializedServices")
@@ -127873,8 +127873,8 @@ B.Ws=new A.E_(0,"noOpinion")
 B.Wt=new A.E_(1,"enabled")
 B.iQ=new A.E_(2,"disabled")
 B.Wu=new A.Tn(null)
-B.a87=s([-1,0,0,1,0,0,-1,0,1,0,0,0,-1,1,0,1,1,1,1,0],t.n)
-B.Wv=new A.tB(null,null,B.a87,B.tT)
+B.a89=s([-1,0,0,1,0,0,-1,0,1,0,0,0,-1,1,0,1,1,1,1,0],t.n)
+B.Wv=new A.tB(null,null,B.a89,B.tT)
 B.vk=new A.cw(0,"incrementable")
 B.oR=new A.cw(1,"scrollable")
 B.oS=new A.cw(10,"link")
@@ -128224,30 +128224,30 @@ B.wk=new A.Fi(3,"endOfText")
 B.TD=new A.q(1,0.41568627450980394,0.41568627450980394,0.41568627450980394,B.i)
 B.T1=new A.q(1,0.7529411764705882,0.7529411764705882,0.7529411764705882,B.i)
 B.Tq=new A.q(1,1,0.8784313725490196,0.5098039215686274,B.i)
-B.acc=s([B.h,B.bH,B.TD,B.h,B.T1,B.Tq],t.t_)
-B.adY=s([0,0.12,0.38,0.52,0.78,1],t.n)
-B.a0V=new A.ez(B.dc,B.ka,B.b5,B.acc,B.adY,null)
+B.aca=s([B.h,B.bH,B.TD,B.h,B.T1,B.Tq],t.t_)
+B.adX=s([0,0.12,0.38,0.52,0.78,1],t.n)
+B.a0V=new A.ez(B.dc,B.ka,B.b5,B.aca,B.adX,null)
 B.TH=new A.q(1,0.1450980392156863,0.1450980392156863,0.1450980392156863,B.i)
-B.a85=s([B.h,B.iw,B.e0,B.TH,B.bH,B.f9],t.t_)
-B.aef=s([0,0.12,0.42,0.62,0.82,1],t.n)
-B.wl=new A.ez(B.dc,B.ka,B.b5,B.a85,B.aef,null)
+B.a87=s([B.h,B.iw,B.e0,B.TH,B.bH,B.f9],t.t_)
+B.aee=s([0,0.12,0.42,0.62,0.82,1],t.n)
+B.wl=new A.ez(B.dc,B.ka,B.b5,B.a87,B.aee,null)
 B.U4=new A.q(1,0.19607843137254902,0.19607843137254902,0.19607843137254902,B.i)
-B.a3W=s([B.uA,B.oi,B.U4],t.t_)
+B.a3Y=s([B.uA,B.oi,B.U4],t.t_)
 B.Ad=s([0,0.45,1],t.n)
-B.a0W=new A.ez(B.cG,B.cT,B.b5,B.a3W,B.Ad,null)
+B.a0W=new A.ez(B.cG,B.cT,B.b5,B.a3Y,B.Ad,null)
 B.uC=new A.q(1,1,0.9764705882352941,0.7686274509803922,B.i)
 B.u8=new A.q(1,0.2901960784313726,0.2196078431372549,0.03137254901960784,B.i)
-B.a2b=s([B.uC,B.bG,B.an,B.e_,B.u8],t.t_)
-B.adm=s([0,0.25,0.55,0.8,1],t.n)
-B.a0X=new A.ez(B.cG,B.cT,B.b5,B.a2b,B.adm,null)
+B.a2c=s([B.uC,B.bG,B.an,B.e_,B.u8],t.t_)
+B.adk=s([0,0.25,0.55,0.8,1],t.n)
+B.a0X=new A.ez(B.cG,B.cT,B.b5,B.a2c,B.adk,null)
 B.aeD=s([B.oc,B.iw],t.t_)
 B.a0Y=new A.ez(B.cG,B.cT,B.b5,B.aeD,null,null)
 B.TL=new A.q(1,1,0.9529411764705882,0.8392156862745098,B.i)
 B.TS=new A.q(1,0.47843137254901963,0.3058823529411765,0.13333333333333333,B.i)
 B.ST=new A.q(1,0.23921568627450981,0.1411764705882353,0.06274509803921569,B.i)
-B.a47=s([B.TL,B.u3,B.uB,B.TS,B.ST],t.t_)
-B.a4_=s([0,0.22,0.5,0.78,1],t.n)
-B.a0Z=new A.ez(B.cG,B.cT,B.b5,B.a47,B.a4_,null)
+B.a4a=s([B.TL,B.u3,B.uB,B.TS,B.ST],t.t_)
+B.a42=s([0,0.22,0.5,0.78,1],t.n)
+B.a0Z=new A.ez(B.cG,B.cT,B.b5,B.a4a,B.a42,null)
 B.aeM=s([B.uC,B.bG,B.e_,B.u8],t.t_)
 B.a1_=new A.ez(B.dc,B.ka,B.b5,B.aeM,null,null)
 B.iZ=new A.Fl(0,"leading")
@@ -128260,7 +128260,7 @@ B.a14=new A.ua(2,"top")
 B.wn=new A.ua(3,"center")
 B.a15=new A.ua(4,"bottom")
 B.a16=s(["de gen.","de febr.","de mar\xe7","d\u2019abr.","de maig","de juny","de jul.","d\u2019ag.","de set.","d\u2019oct.","de nov.","de des."],t.s)
-B.a18=s(["Para Microemprendedor Individual (MEI)","Autocontabilidad en la aplicaci\xf3n","Libro de caja","Cuentas por cobrar y por pagar","Obligaciones del mes","Asistente de inteligencia artificial",u.f,"Hasta 5 notas fiscales (NFs) por mes",u.O,u.b,u.I],t.s)
+B.a18=s(["Para Microemprendedor Individual (MEI)","Autocontabilidad en la aplicaci\xf3n","Libro de caja","Cuentas por cobrar y por pagar","Obligaciones del mes","Asistente de inteligencia artificial",u.f,"Hasta 5 notas fiscales (NFs) por mes",u.y,u.b,u.I],t.s)
 B.wo=s(["\u0458\u0430\u043d.","\u0444\u0435\u0432.","\u043c\u0430\u0440.","\u0430\u043f\u0440.","\u043c\u0430\u0458","\u0458\u0443\u043d.","\u0458\u0443\u043b.","\u0430\u0432\u0433.","\u0441\u0435\u043f.","\u043e\u043a\u0442.","\u043d\u043e\u0435.","\u0434\u0435\u043a."],t.s)
 B.a19=s([B.pq,B.vG,B.pr],A.ac("A<xL>"))
 B.a1a=s(["{0} {1}","{0} {1}","{0} {1}","{0} {1}"],t.s)
@@ -128278,10 +128278,10 @@ B.wq=s(["\u06cc","\u062f","\u0633","\u0686","\u067e","\u062c","\u0634"],t.s)
 B.lm=s(["\u064a\u0648\u0646\u06cd","\u062f\u0648\u0646\u06cd","\u062f\u0631\u06d0\u0646\u06cd","\u0685\u0644\u0631\u0646\u06cd","\u067e\u064a\u0646\u0681\u0646\u06cd","\u062c\u0645\u0639\u0647","\u0627\u0648\u0646\u06cd"],t.s)
 B.a1m=s(["\u5348\u524d","\u5348\u5f8c"],t.s)
 B.wr=s(["N","P","U","S","\u010c","P","S"],t.s)
-B.aaa=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
-B.a89=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
+B.aa8=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
+B.a8b=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
 B.aeV=s([1.9622899599665666,-57.173814538844006,308.7233197812385],t.n)
-B.a1q=s([B.aaa,B.a89,B.aeV],t.zg)
+B.a1q=s([B.aa8,B.a8b,B.aeV],t.zg)
 B.a1r=s(["d, MMMM y, EEEE","d MMMM, y","d MMM, y","dd-MM-yy"],t.s)
 B.a1s=s(["y('e')'ko' MMMM'ren' d('a'), EEEE","y('e')'ko' MMMM'ren' d('a')","y('e')'ko' MMM d('a')","yy/M/d"],t.s)
 B.a1t=s(["\u0c15\u0c4d\u0c30\u0c40\u0c2a\u0c42","\u0c15\u0c4d\u0c30\u0c40\u0c36"],t.s)
@@ -128319,7 +128319,8 @@ B.a26=s(["1\u5b63\u5ea6","2\u5b63\u5ea6","3\u5b63\u5ea6","4\u5b63\u5ea6"],t.s)
 B.lo=s(["Jumapili","Jumatatu","Jumanne","Jumatano","Alhamisi","Ijumaa","Jumamosi"],t.s)
 B.wI=s(["d","h","m","m","e","p","sh"],t.s)
 B.wJ=s(["\u178f\u17d2\u179a\u17b8\u1798\u17b6\u179f\u1791\u17b8 1","\u178f\u17d2\u179a\u17b8\u1798\u17b6\u179f\u1791\u17b8 2","\u178f\u17d2\u179a\u17b8\u1798\u17b6\u179f\u1791\u17b8 3","\u178f\u17d2\u179a\u17b8\u1798\u17b6\u179f\u1791\u17b8 4"],t.s)
-B.a2a=s(["y\u202f'\u0436'. d MMMM, EEEE","y\u202f'\u0436'. d MMMM","y\u202f'\u0436'. dd MMM","dd.MM.yy"],t.s)
+B.a2a=s(["Para Microempresa (ME) em crescimento","Livro Caixa","Contas a receber e a pagar","Pr\xf3-labore","Retirada de lucros","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,u.h,"At\xe9 20 notas fiscais por m\xeas",u.F,u.k,"Suporte do escrit\xf3rio"],t.s)
+B.a2b=s(["y\u202f'\u0436'. d MMMM, EEEE","y\u202f'\u0436'. d MMMM","y\u202f'\u0436'. dd MMM","dd.MM.yy"],t.s)
 B.wK=s(["Jan","Feb","Mas","Eph","Mey","Jun","Jul","Aga","Sep","Okt","Nov","Dis"],t.s)
 B.wL=s(["\u12a5","\u1230","\u121b","\u1228","\u1210","\u12d3","\u1245"],t.s)
 B.wM=s(["\u0906\u0907\u0924\u092c\u093e\u0930","\u0938\u094b\u092e\u092c\u093e\u0930","\u092e\u0919\u094d\u0917\u0932\u092c\u093e\u0930","\u092c\u0941\u0927\u092c\u093e\u0930","\u092c\u093f\u0939\u093f\u092c\u093e\u0930","\u0936\u0941\u0915\u094d\u0930\u092c\u093e\u0930","\u0936\u0928\u093f\u092c\u093e\u0930"],t.s)
@@ -128327,19 +128328,19 @@ B.af2=new A.dg("pt",null,null)
 B.af0=new A.dg("en",null,null)
 B.af1=new A.dg("es",null,null)
 B.pK=s([B.af2,B.af0,B.af1],t.ss)
-B.a2c=s([3,4],t.t)
-B.a2d=s(["\u0996\u09cd\u09b0\u09bf\u09b8\u09cd\u099f\u09aa\u09c2\u09b0\u09cd\u09ac","\u0996\u09c3\u09b7\u09cd\u099f\u09be\u09ac\u09cd\u09a6"],t.s)
-B.a2e=s(["\u0b95\u0bbe.1","\u0b95\u0bbe.2","\u0b95\u0bbe.3","\u0b95\u0bbe.4"],t.s)
-B.a2g=s(["Issue NFS-e and NF-e from your phone, in real time","Full control of invoices issued and received under your CNPJ","Accounts receivable and accounts payable","Owner drawings and profit withdrawals","Payroll and income tax","Cash book and month close on your phone","AI assistant for day-to-day questions","Licensed accountant signing the books on plans with follow-up","Daily routines on the device, with LGPD"],t.s)
-B.a2h=s(["sunnuntai","maanantaina","tiistaina","keskiviikkona","torstaina","perjantaina","lauantaina"],t.s)
+B.a2d=s([3,4],t.t)
+B.a2e=s(["\u0996\u09cd\u09b0\u09bf\u09b8\u09cd\u099f\u09aa\u09c2\u09b0\u09cd\u09ac","\u0996\u09c3\u09b7\u09cd\u099f\u09be\u09ac\u09cd\u09a6"],t.s)
+B.a2f=s(["\u0b95\u0bbe.1","\u0b95\u0bbe.2","\u0b95\u0bbe.3","\u0b95\u0bbe.4"],t.s)
+B.a2h=s(["Issue NFS-e and NF-e from your phone, in real time","Full control of invoices issued and received under your CNPJ","Accounts receivable and accounts payable","Owner drawings and profit withdrawals","Payroll and income tax","Cash book and month close on your phone","AI assistant for day-to-day questions","Licensed accountant signing the books on plans with follow-up","Daily routines on the device, with LGPD"],t.s)
+B.a2i=s(["sunnuntai","maanantaina","tiistaina","keskiviikkona","torstaina","perjantaina","lauantaina"],t.s)
 B.lp=s(["\u062c\u0646\u0648\u0631\u06cc","\u0641\u0631\u0648\u0631\u06cc","\u0645\u0627\u0631\u0686","\u0627\u067e\u0631\u06cc\u0644","\u0645\u0626\u06cc","\u062c\u0648\u0646","\u062c\u0648\u0644\u0627\u0626\u06cc","\u0627\u06af\u0633\u062a","\u0633\u062a\u0645\u0628\u0631","\u0627\u06a9\u062a\u0648\u0628\u0631","\u0646\u0648\u0645\u0628\u0631","\u062f\u0633\u0645\u0628\u0631"],t.s)
 B.wN=s(["su","ma","ti","ke","to","pe","la"],t.s)
 B.wO=s(["\u039a\u03c5\u03c1\u03b9\u03b1\u03ba\u03ae","\u0394\u03b5\u03c5\u03c4\u03ad\u03c1\u03b1","\u03a4\u03c1\u03af\u03c4\u03b7","\u03a4\u03b5\u03c4\u03ac\u03c1\u03c4\u03b7","\u03a0\u03ad\u03bc\u03c0\u03c4\u03b7","\u03a0\u03b1\u03c1\u03b1\u03c3\u03ba\u03b5\u03c5\u03ae","\u03a3\u03ac\u03b2\u03b2\u03b1\u03c4\u03bf"],t.s)
-B.a2i=s(["\u043f\u0440\u0432\u043e \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0458\u0435","\u0432\u0442\u043e\u0440\u043e \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0458\u0435","\u0442\u0440\u0435\u0442\u043e \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0458\u0435","\u0447\u0435\u0442\u0432\u0440\u0442\u043e \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0458\u0435"],t.s)
+B.a2j=s(["\u043f\u0440\u0432\u043e \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0458\u0435","\u0432\u0442\u043e\u0440\u043e \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0458\u0435","\u0442\u0440\u0435\u0442\u043e \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0458\u0435","\u0447\u0435\u0442\u0432\u0440\u0442\u043e \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0458\u0435"],t.s)
 B.wP=s(["\u10d9","\u10dd","\u10e1","\u10dd","\u10ee","\u10de","\u10e8"],t.s)
-B.a2j=s(["\u0431.\u0437.\u0434.","\u0431.\u0437."],t.s)
+B.a2k=s(["\u0431.\u0437.\u0434.","\u0431.\u0437."],t.s)
 B.wQ=s(["tammi","helmi","maalis","huhti","touko","kes\xe4","hein\xe4","elo","syys","loka","marras","joulu"],t.s)
-B.a2k=s(["I. negyed\xe9v","II. negyed\xe9v","III. negyed\xe9v","IV. negyed\xe9v"],t.s)
+B.a2l=s(["I. negyed\xe9v","II. negyed\xe9v","III. negyed\xe9v","IV. negyed\xe9v"],t.s)
 B.a05=new A.a5("1. Aceptacion","Al instalar o utilizar PerfectGest-Clinica III, el usuario acepta estos Terminos.")
 B.a0I=new A.a5("2. Alcance","La app es una herramienta de apoyo a la gestion clinica y organizacional. No sustituye, bajo ninguna circunstancia, el juicio profesional, el diagnostico o el tratamiento medico.")
 B.ZL=new A.a5("3. Cuentas y responsabilidades","\u2022 El usuario es responsable de mantener las credenciales (usuario y contrasena) seguras.\n\u2022 La clinica o profesional que utiliza el software es responsable del contenido introducido y del uso adecuado del sistema.")
@@ -128350,56 +128351,56 @@ B.a_9=new A.a5("7. Limitacion de responsabilidad","Hacemos esfuerzos para manten
 B.a_S=new A.a5("8. Terminacion","Podemos suspender el acceso en caso de violacion de estos Terminos o por exigencia legal.")
 B.a_T=new A.a5("9. Cambios","Podemos actualizar estos Terminos. El uso continuado tras cambios significativos implica aceptacion de la version actualizada.")
 B.a_r=new A.a5("10. Contacto","suporte@perfectgestdev.com")
-B.a2G=s([B.a05,B.a0I,B.ZL,B.a0U,B.ZM,B.a_t,B.a_9,B.a_S,B.a_T,B.a_r],t.h)
-B.a2H=s(["1\xfa r\xe1ithe","2\xfa r\xe1ithe","3\xfa r\xe1ithe","4\xfa r\xe1ithe"],t.s)
-B.a2I=s(["a h.mm.ss zzzz","a h.mm.ss z","a h.mm.ss","a h.mm"],t.s)
+B.a2H=s([B.a05,B.a0I,B.ZL,B.a0U,B.ZM,B.a_t,B.a_9,B.a_S,B.a_T,B.a_r],t.h)
+B.a2I=s(["1\xfa r\xe1ithe","2\xfa r\xe1ithe","3\xfa r\xe1ithe","4\xfa r\xe1ithe"],t.s)
+B.a2J=s(["a h.mm.ss zzzz","a h.mm.ss z","a h.mm.ss","a h.mm"],t.s)
 B.wR=s(["xaneiro","febreiro","marzo","abril","maio","xu\xf1o","xullo","agosto","setembro","outubro","novembro","decembro"],t.s)
-B.a2K=s(["y MMMM d, EEEE","y MMMM d","y MMM d","yy/M/d"],t.s)
-B.a2N=s(["HH 'h' mm 'min' ss 's' zzzz","HH 'h' mm 'min' ss 's' z","HH 'h' mm 'min' ss 's'","HH 'h' mm"],t.s)
+B.a2L=s(["y MMMM d, EEEE","y MMMM d","y MMM d","yy/M/d"],t.s)
+B.a2O=s(["HH 'h' mm 'min' ss 's' zzzz","HH 'h' mm 'min' ss 's' z","HH 'h' mm 'min' ss 's'","HH 'h' mm"],t.s)
 B.wS=s(["janv\u0101ris","febru\u0101ris","marts","apr\u012blis","maijs","j\u016bnijs","j\u016blijs","augusts","septembris","oktobris","novembris","decembris"],t.s)
-B.a2R=s([4,4],t.t)
+B.a2S=s([4,4],t.t)
 B.wT=s([4,5],t.t)
-B.a2W=s([4,9,14,19],t.t)
+B.a2X=s([4,9,14,19],t.t)
 B.j_=s(["f.Kr.","e.Kr."],t.s)
 B.wU=s(["Januwari","Februwari","Mashi","Ephreli","Meyi","Juni","Julayi","Agasti","Septhemba","Okthoba","Novemba","Disemba"],t.s)
 B.ad=s(["{1}, {0}","{1}, {0}","{1}, {0}","{1}, {0}"],t.s)
 B.wV=s(["Dydd Sul","Dydd Llun","Dydd Mawrth","Dydd Mercher","Dydd Iau","Dydd Gwener","Dydd Sadwrn"],t.s)
 B.wW=s(["\u0ea1\u0eb1\u0e87\u0e81\u0ead\u0e99","\u0e81\u0eb8\u0ea1\u0e9e\u0eb2","\u0ea1\u0eb5\u0e99\u0eb2","\u0ec0\u0ea1\u0eaa\u0eb2","\u0e9e\u0eb6\u0e94\u0eaa\u0eb0\u0e9e\u0eb2","\u0ea1\u0eb4\u0e96\u0eb8\u0e99\u0eb2","\u0e81\u0ecd\u0ea5\u0eb0\u0e81\u0ebb\u0e94","\u0eaa\u0eb4\u0e87\u0eab\u0eb2","\u0e81\u0eb1\u0e99\u0e8d\u0eb2","\u0e95\u0eb8\u0ea5\u0eb2","\u0e9e\u0eb0\u0e88\u0eb4\u0e81","\u0e97\u0eb1\u0e99\u0ea7\u0eb2"],t.s)
-B.a2X=s(["prije Krista","poslije Krista"],t.s)
+B.a2Y=s(["prije Krista","poslije Krista"],t.s)
 B.wX=s(["Paz","Pzt","Sal","\xc7ar","Per","Cum","Cmt"],t.s)
-B.acU=s([137,80,78,71,13,10,26,10],t.Z)
+B.acR=s([137,80,78,71,13,10,26,10],t.Z)
 B.YA=new A.pT(0,"png")
 B.YI=new A.mb(B.YA,!1,0,"png")
-B.Yy=new A.nM(B.acU,B.YI,0,"png")
-B.ad8=s([71,73,70,56,55,97],t.Z)
-B.Yx=new A.nM(B.ad8,B.le,1,"gif87a")
-B.a9u=s([71,73,70,56,57,97],t.Z)
-B.Yw=new A.nM(B.a9u,B.le,2,"gif89a")
+B.Yy=new A.nM(B.acR,B.YI,0,"png")
+B.ad5=s([71,73,70,56,55,97],t.Z)
+B.Yx=new A.nM(B.ad5,B.le,1,"gif87a")
+B.a9s=s([71,73,70,56,57,97],t.Z)
+B.Yw=new A.nM(B.a9s,B.le,2,"gif89a")
 B.a1O=s([255,216,255],t.Z)
 B.YB=new A.pT(2,"jpeg")
 B.YM=new A.mb(B.YB,!1,3,"jpeg")
 B.Yz=new A.nM(B.a1O,B.YM,3,"jpeg")
-B.a4g=s([82,73,70,70,null,null,null,null,87,69,66,80],t.Z)
-B.Yv=new A.nM(B.a4g,B.w6,4,"webp")
-B.a3s=s([66,77],t.Z)
+B.a4j=s([82,73,70,70,null,null,null,null,87,69,66,80],t.Z)
+B.Yv=new A.nM(B.a4j,B.w6,4,"webp")
+B.a3t=s([66,77],t.Z)
 B.YC=new A.pT(4,"bmp")
 B.YK=new A.mb(B.YC,!1,6,"bmp")
-B.Yu=new A.nM(B.a3s,B.YK,5,"bmp")
-B.a2Z=s([B.Yy,B.Yx,B.Yw,B.Yz,B.Yv,B.Yu],A.ac("A<nM>"))
-B.a30=s(["zzzz HH:mm:ss","z HH:mm:ss","H:mm:ss","H:mm"],t.s)
+B.Yu=new A.nM(B.a3t,B.YK,5,"bmp")
+B.a3_=s([B.Yy,B.Yx,B.Yw,B.Yz,B.Yv,B.Yu],A.ac("A<nM>"))
+B.a31=s(["zzzz HH:mm:ss","z HH:mm:ss","H:mm:ss","H:mm"],t.s)
 B.wY=s(["jan","feb","mar","apr","mai","jun","jul","aug","sep","okt","nov","des"],t.s)
 B.wZ=s(["\u0ea7\u0eb1\u0e99\u0ead\u0eb2\u0e97\u0eb4\u0e94","\u0ea7\u0eb1\u0e99\u0e88\u0eb1\u0e99","\u0ea7\u0eb1\u0e99\u0ead\u0eb1\u0e87\u0e84\u0eb2\u0e99","\u0ea7\u0eb1\u0e99\u0e9e\u0eb8\u0e94","\u0ea7\u0eb1\u0e99\u0e9e\u0eb0\u0eab\u0eb1\u0e94","\u0ea7\u0eb1\u0e99\u0eaa\u0eb8\u0e81","\u0ea7\u0eb1\u0e99\u0ec0\u0eaa\u0ebb\u0eb2"],t.s)
-B.a38=s(["I. n.\xe9v","II. n.\xe9v","III. n.\xe9v","IV. n.\xe9v"],t.s)
+B.a39=s(["I. n.\xe9v","II. n.\xe9v","III. n.\xe9v","IV. n.\xe9v"],t.s)
 B.x_=s(["S","P","A","T","K","P","\u0160"],t.s)
-B.a39=s(["App subscription (Google Play): R$ 19.99/month","Monthly total: R$ 19.99","Cash for the year: R$ 239.88","Home, cash-book entries and month close","Accounts receivable and payable","Bracket control","Pro-labore: close the month and book it","Profits and advance of profits","Income tax and Carn\xea-Le\xe3o, with the data and the DARF on the phone","PDF and CSV reports","Google Drive backup","Export and import JSON on the phone","Settings, privacy and data on the phone"],t.s)
+B.a3a=s(["App subscription (Google Play): R$ 19.99/month","Monthly total: R$ 19.99","Cash for the year: R$ 239.88","Home, cash-book entries and month close","Accounts receivable and payable","Bracket control","Pro-labore: close the month and book it","Profits and advance of profits","Income tax and Carn\xea-Le\xe3o, with the data and the DARF on the phone","PDF and CSV reports","Google Drive backup","Export and import JSON on the phone","Settings, privacy and data on the phone"],t.s)
 B.x0=s(["\u062c\u0646\u0648\u0631\u064a","\u0641\u0628\u0631\u0648\u0631\u064a","\u0645\u0627\u0631\u0686","\u0627\u067e\u0631\u06cc\u0644","\u0645\u06cd","\u062c\u0648\u0646","\u062c\u0648\u0644\u0627\u06cc","\u0627\u06ab\u0633\u062a","\u0633\u06d0\u067e\u062a\u0645\u0628\u0631","\u0627\u06a9\u062a\u0648\u0628\u0631","\u0646\u0648\u0645\u0628\u0631","\u062f\u0633\u0645\u0628\u0631"],t.s)
 B.rZ=new A.MO(0,"named")
 B.OD=new A.MO(1,"anonymous")
-B.a3a=s([B.rZ,B.OD],A.ac("A<MO>"))
-B.a3b=s(["EEEE, d 'de' MMMM 'de' y","d 'de' MMMM 'de' y","d 'de' MMM 'de' y","dd/MM/y"],t.s)
-B.a3c=s(["Ion","Chwef","Maw","Ebr","Mai","Meh","Gorff","Awst","Medi","Hyd","Tach","Rhag"],t.s)
+B.a3b=s([B.rZ,B.OD],A.ac("A<MO>"))
+B.a3c=s(["EEEE, d 'de' MMMM 'de' y","d 'de' MMMM 'de' y","d 'de' MMM 'de' y","dd/MM/y"],t.s)
+B.a3d=s(["Ion","Chwef","Maw","Ebr","Mai","Meh","Gorff","Awst","Medi","Hyd","Tach","Rhag"],t.s)
 B.bf=s(["January","February","March","April","May","June","July","August","September","October","November","December"],t.s)
-B.a0p=new A.a5("Introducci\xf3n",u.F)
+B.a0p=new A.a5("Introducci\xf3n",u.a1)
 B.a0o=new A.a5("1. Objeto","Estos Terminos cubren solo la app Or\xe7amentos e Gest\xe3o: gestion operativa en el telefono (agenda comercial, presupuestos, ordenes de servicio, caja, PDF, copia local). Datos principalmente en el dispositivo. Nombre comercial: Or\xe7amentos e Gest\xe3o. Sitio: https://perfectgestdev.com.")
 B.a_b=new A.a5("2. Elegibilidad","Usuarios mayores de 18 anos.")
 B.a_n=new A.a5("3. Precio","Puede usar las operaciones de Or\xe7amentos e Gest\xe3o sin suscripcion obligatoria. Existe Plan Pro opcional via Google Play Billing; el precio es el que muestra Play. Los pagos los trata Google. Sin anuncios in-app.")
@@ -128407,20 +128408,20 @@ B.a_i=new A.a5("4. Responsabilidad","Herramienta de apoyo. No sustituye asesoram
 B.ZG=new A.a5("5. Propiedad intelectual","Licencia revocable, no exclusiva.")
 B.ZF=new A.a5("6. Ley","Leyes de Brasil; fuero Caxias do Sul/RS, sin perjuicio del consumidor.")
 B.wi=new A.a5("7. Contacto","suporte@perfectgestdev.com")
-B.a3e=s([B.a0p,B.a0o,B.a_b,B.a_n,B.a_i,B.ZG,B.ZF,B.wi],t.h)
-B.a8i=s([0.41233895,0.35762064,0.18051042],t.n)
-B.a53=s([0.2126,0.7152,0.0722],t.n)
-B.ae5=s([0.01932141,0.11916382,0.95034478],t.n)
-B.a3f=s([B.a8i,B.a53,B.ae5],t.zg)
+B.a3f=s([B.a0p,B.a0o,B.a_b,B.a_n,B.a_i,B.ZG,B.ZF,B.wi],t.h)
+B.a8j=s([0.41233895,0.35762064,0.18051042],t.n)
+B.a57=s([0.2126,0.7152,0.0722],t.n)
+B.ae4=s([0.01932141,0.11916382,0.95034478],t.n)
+B.a3g=s([B.a8j,B.a57,B.ae4],t.zg)
 B.x=s([5,6],t.t)
-B.a3i=s(["\u0441\u0456\u0447\u0435\u043d\u044c","\u043b\u044e\u0442\u0438\u0439","\u0431\u0435\u0440\u0435\u0437\u0435\u043d\u044c","\u043a\u0432\u0456\u0442\u0435\u043d\u044c","\u0442\u0440\u0430\u0432\u0435\u043d\u044c","\u0447\u0435\u0440\u0432\u0435\u043d\u044c","\u043b\u0438\u043f\u0435\u043d\u044c","\u0441\u0435\u0440\u043f\u0435\u043d\u044c","\u0432\u0435\u0440\u0435\u0441\u0435\u043d\u044c","\u0436\u043e\u0432\u0442\u0435\u043d\u044c","\u043b\u0438\u0441\u0442\u043e\u043f\u0430\u0434","\u0433\u0440\u0443\u0434\u0435\u043d\u044c"],t.s)
-B.a3j=s(["1. \xe7eyrek","2. \xe7eyrek","3. \xe7eyrek","4. \xe7eyrek"],t.s)
+B.a3j=s(["\u0441\u0456\u0447\u0435\u043d\u044c","\u043b\u044e\u0442\u0438\u0439","\u0431\u0435\u0440\u0435\u0437\u0435\u043d\u044c","\u043a\u0432\u0456\u0442\u0435\u043d\u044c","\u0442\u0440\u0430\u0432\u0435\u043d\u044c","\u0447\u0435\u0440\u0432\u0435\u043d\u044c","\u043b\u0438\u043f\u0435\u043d\u044c","\u0441\u0435\u0440\u043f\u0435\u043d\u044c","\u0432\u0435\u0440\u0435\u0441\u0435\u043d\u044c","\u0436\u043e\u0432\u0442\u0435\u043d\u044c","\u043b\u0438\u0441\u0442\u043e\u043f\u0430\u0434","\u0433\u0440\u0443\u0434\u0435\u043d\u044c"],t.s)
+B.a3k=s(["1. \xe7eyrek","2. \xe7eyrek","3. \xe7eyrek","4. \xe7eyrek"],t.s)
 B.x1=s([0,4,12,1,5,13,3,7,15],t.t)
 B.x2=s(["januar","februar","marts","april","maj","juni","juli","august","september","oktober","november","december"],t.s)
 B.x3=s(["\u043d","\u043f","\u0430","\u0441","\u0447","\u043f","\u0441"],t.s)
-B.a3k=s(["\u0908\u0938\u093e-\u092a\u0942\u0930\u094d\u0935","\u0908\u0938\u094d\u0935\u0940"],t.s)
+B.a3l=s(["\u0908\u0938\u093e-\u092a\u0942\u0930\u094d\u0935","\u0908\u0938\u094d\u0935\u0940"],t.s)
 B.x4=s(["Jan.","Feb.","Mrt.","Apr.","Mei","Jun.","Jul.","Aug.","Sep.","Okt.","Nov.","Des."],t.s)
-B.a3l=s(["\uc81c 1/4\ubd84\uae30","\uc81c 2/4\ubd84\uae30","\uc81c 3/4\ubd84\uae30","\uc81c 4/4\ubd84\uae30"],t.s)
+B.a3m=s(["\uc81c 1/4\ubd84\uae30","\uc81c 2/4\ubd84\uae30","\uc81c 3/4\ubd84\uae30","\uc81c 4/4\ubd84\uae30"],t.s)
 B.x5=s(["Su.","M\xe4.","Zi.","Mi.","Du.","Fr.","Sa."],t.s)
 B.a_f=new A.a5("1. Acceptance","By installing or using PerfectGest-Clinica III, you agree to these Terms.")
 B.a0L=new A.a5("2. Scope","The app is a tool to support clinical and organizational management. It does not replace professional judgment, diagnosis, or medical treatment under any circumstances.")
@@ -128432,10 +128433,10 @@ B.a0y=new A.a5("7. Limitation of liability","We make efforts to keep the app fun
 B.ZY=new A.a5("8. Termination","We may suspend access in case of violation of these Terms or legal requirement.")
 B.a0h=new A.a5("9. Changes","We may update these Terms. Continued use after significant changes means acceptance of the updated version.")
 B.a0N=new A.a5("10. Contact","suporte@perfectgestdev.com")
-B.a3m=s([B.a_f,B.a0L,B.a_a,B.ZU,B.a_W,B.a0r,B.a0y,B.ZY,B.a0h,B.a0N],t.h)
-B.a3n=s(["\u091c\u0928","\u092b\u0947\u0947\u092c","\u092e\u093e\u0930\u094d\u091a","\u0905\u092a\u094d\u0930","\u092e\u0947","\u091c\u0941\u0928","\u091c\u0941\u0932","\u0905\u0917","\u0938\u0947\u092a","\u0905\u0915\u094d\u091f\u094b","\u0928\u094b\u092d\u0947","\u0921\u093f\u0938\u0947"],t.s)
-B.a3q=s(["H:mm:ss, zzzz","H:mm:ss z","H:mm:ss","H:mm"],t.s)
-B.a3r=s([65533],t.t)
+B.a3n=s([B.a_f,B.a0L,B.a_a,B.ZU,B.a_W,B.a0r,B.a0y,B.ZY,B.a0h,B.a0N],t.h)
+B.a3o=s(["\u091c\u0928","\u092b\u0947\u0947\u092c","\u092e\u093e\u0930\u094d\u091a","\u0905\u092a\u094d\u0930","\u092e\u0947","\u091c\u0941\u0928","\u091c\u0941\u0932","\u0905\u0917","\u0938\u0947\u092a","\u0905\u0915\u094d\u091f\u094b","\u0928\u094b\u092d\u0947","\u0921\u093f\u0938\u0947"],t.s)
+B.a3r=s(["H:mm:ss, zzzz","H:mm:ss z","H:mm:ss","H:mm"],t.s)
+B.a3s=s([65533],t.t)
 B.x6=s(["ned","pon","uto","sre","\u010det","pet","sub"],t.s)
 B.wh=new A.a5("Introdu\xe7\xe3o","Ultima atualizacao: 11 de novembro de 2026")
 B.a0F=new A.a5("1. Objeto","Estes Termos regem apenas o aplicativo Or\xe7amentos e Gest\xe3o: gestao operacional no telemovel (agenda comercial, orcamentos, ordens de servico, caixa, PDF, backup local). Dados principalmente no dispositivo. Nome fantasia: Or\xe7amentos e Gest\xe3o. Site: https://perfectgestdev.com.")
@@ -128444,12 +128445,12 @@ B.a0f=new A.a5("3. Preco","Pode usar as operacoes do Or\xe7amentos e Gest\xe3o s
 B.a_d=new A.a5("4. Limitacao de responsabilidade","Ferramenta de apoio a gestao. Nao substitui assessoria profissional. Decisoes de negocio sao do utilizador.")
 B.a_Z=new A.a5("5. Propriedade intelectual","Licenca revogavel, nao exclusiva.")
 B.a_q=new A.a5("6. Lei e foro","Leis do Brasil; foro Caxias do Sul/RS, sem prejuizo do consumidor.")
-B.a3t=s([B.wh,B.a0F,B.a__,B.a0f,B.a_d,B.a_Z,B.a_q,B.wi],t.h)
+B.a3u=s([B.wh,B.a0F,B.a__,B.a0f,B.a_d,B.a_Z,B.a_q,B.wi],t.h)
 B.x7=s(["dom","lun","mar","mer","gio","ven","sab"],t.s)
-B.a3v=s(["\u05e8\u05d1\u05e2\u05d5\u05df 1","\u05e8\u05d1\u05e2\u05d5\u05df 2","\u05e8\u05d1\u05e2\u05d5\u05df 3","\u05e8\u05d1\u05e2\u05d5\u05df 4"],t.s)
+B.a3w=s(["\u05e8\u05d1\u05e2\u05d5\u05df 1","\u05e8\u05d1\u05e2\u05d5\u05df 2","\u05e8\u05d1\u05e2\u05d5\u05df 3","\u05e8\u05d1\u05e2\u05d5\u05df 4"],t.s)
 B.x8=s(["1.","2.","3.","4.","5.","6.","7.","8.","9.","10.","11.","12."],t.s)
 B.dj=s([6,6],t.t)
-B.a3P=s(["EEEE, d 'de' MMMM 'de' y","d 'de' MMMM 'de' y","d 'de' MMM 'de' y","dd/MM/yy"],t.s)
+B.a3Q=s(["EEEE, d 'de' MMMM 'de' y","d 'de' MMMM 'de' y","d 'de' MMM 'de' y","dd/MM/yy"],t.s)
 B.lq=s(["Januar","Februar","M\xe4rz","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],t.s)
 B.x9=s(["\u0b30","\u0b38\u0b4b","\u0b2e","\u0b2c\u0b41","\u0b17\u0b41","\u0b36\u0b41","\u0b36"],t.s)
 B.xa=s(["\u0b9e\u0bbe","\u0ba4\u0bbf","\u0b9a\u0bc6","\u0baa\u0bc1","\u0bb5\u0bbf","\u0bb5\u0bc6","\u0b9a"],t.s)
@@ -128459,37 +128460,39 @@ B.WT=new A.eZ("C\xf3mo funciona el contrato de honorarios?","El pedido es el con
 B.WP=new A.eZ("Qu\xe9 trae de exclusivo la app?","NFS-e y NF-e con control en tiempo real, cuentas por cobrar y por pagar, pro-labore, utilidades, n\xf3mina, IR, libro de caja, asistente IA y soporte. La app transmite los datos al despacho (CRC) cuando est\xe1 habilitada. En los planes con seguimiento, un contador habilitado firma los libros.")
 B.WM=new A.eZ("B\xe1sico o planes contables con contador activo?","B\xe1sico Microemprendedor Individual (MEI): 12 cuotas de R$ 40,00. B\xe1sico Fidelizado (MEI): cuota de R$ 38,33/mes, renovada cada 12 meses; al contado anual R$ 456,99 (de R$ 711,82, descuento de R$ 254,83). Autocontabilidad en la app. Planes con contador activo: sistema con IA y contador habilitado que firma los libros. Esencial es el m\xe1s elegido por ME. Cambio de plan: suporte@perfectgestdev.com.")
 B.WX=new A.eZ("Hay un equipo de contadores?","No. Hay un contador habilitado y un sistema inteligente; usted acompa\xf1a en la aplicaci\xf3n en tiempo real (con la habilitaci\xf3n, los datos llegan al despacho).")
-B.a3Q=s([B.WO,B.WR,B.WT,B.WP,B.WM,B.WX],t.VL)
+B.a3R=s([B.WO,B.WR,B.WT,B.WP,B.WM,B.WX],t.VL)
 B.xb=s(["\u0c9c","\u0cab\u0cc6","\u0cae\u0cbe","\u0c8f","\u0cae\u0cc7","\u0c9c\u0cc2","\u0c9c\u0cc1","\u0c86","\u0cb8\u0cc6","\u0c85","\u0ca8","\u0ca1\u0cbf"],t.s)
 B.xc=s(["\u062d","\u0646","\u062b","\u0631","\u062e","\u062c","\u0633"],t.s)
 B.xd=s(["\u0416","\u0414","\u0428","\u0428","\u0411","\u0416","\u0418"],t.s)
-B.a3S=s(["de gener","de febrer","de mar\xe7","d\u2019abril","de maig","de juny","de juliol","d\u2019agost","de setembre","d\u2019octubre","de novembre","de desembre"],t.s)
-B.a3T=s(["EEEE, d MMMM y\u202f'\u0433'.","d MMMM y\u202f'\u0433'.","d.MM.y\u202f'\u0433'.","d.MM.yy\u202f'\u0433'."],t.s)
+B.a3T=s(["de gener","de febrer","de mar\xe7","d\u2019abril","de maig","de juny","de juliol","d\u2019agost","de setembre","d\u2019octubre","de novembre","de desembre"],t.s)
+B.a3U=s(["EEEE, d MMMM y\u202f'\u0433'.","d MMMM y\u202f'\u0433'.","d.MM.y\u202f'\u0433'.","d.MM.yy\u202f'\u0433'."],t.s)
 B.xe=s(["\u091c\u0928\u0935\u0930\u0940","\u092b\u093c\u0930\u0935\u0930\u0940","\u092e\u093e\u0930\u094d\u091a","\u0905\u092a\u094d\u0930\u0948\u0932","\u092e\u0908","\u091c\u0942\u0928","\u091c\u0941\u0932\u093e\u0908","\u0905\u0917\u0938\u094d\u0924","\u0938\u093f\u0924\u0902\u092c\u0930","\u0905\u0915\u094d\u0924\u0942\u092c\u0930","\u0928\u0935\u0902\u092c\u0930","\u0926\u093f\u0938\u0902\u092c\u0930"],t.s)
-B.a3V=s(["\u0441\u0442\u0443","\u043b\u044e\u0442","\u0441\u0430\u043a","\u043a\u0440\u0430","\u043c\u0430\u0439","\u0447\u044d\u0440","\u043b\u0456\u043f","\u0436\u043d\u0456","\u0432\u0435\u0440","\u043a\u0430\u0441","\u043b\u0456\u0441","\u0441\u043d\u0435"],t.s)
+B.a3W=s(["Para Microempresa (ME)","Libro de caja","Cuentas por cobrar y por pagar","Pro-labore","Retiro de utilidades","Obligaciones del mes","Asistente de inteligencia artificial",u.f,u.C,"Hasta 10 notas fiscales por mes",u.M,u.b,"Soporte del estudio"],t.s)
+B.a3X=s(["\u0441\u0442\u0443","\u043b\u044e\u0442","\u0441\u0430\u043a","\u043a\u0440\u0430","\u043c\u0430\u0439","\u0447\u044d\u0440","\u043b\u0456\u043f","\u0436\u043d\u0456","\u0432\u0435\u0440","\u043a\u0430\u0441","\u043b\u0456\u0441","\u0441\u043d\u0435"],t.s)
 B.eA=s(["j","f","m","a","m","j","j","a","s","o","n","d"],t.s)
-B.a3Y=s(["1-\u056b\u0576 \u0565\u057c\u0561\u0574\u057d\u0575\u0561\u056f","2-\u0580\u0564 \u0565\u057c\u0561\u0574\u057d\u0575\u0561\u056f","3-\u0580\u0564 \u0565\u057c\u0561\u0574\u057d\u0575\u0561\u056f","4-\u0580\u0564 \u0565\u057c\u0561\u0574\u057d\u0575\u0561\u056f"],t.s)
+B.a4_=s(["1-\u056b\u0576 \u0565\u057c\u0561\u0574\u057d\u0575\u0561\u056f","2-\u0580\u0564 \u0565\u057c\u0561\u0574\u057d\u0575\u0561\u056f","3-\u0580\u0564 \u0565\u057c\u0561\u0574\u057d\u0575\u0561\u056f","4-\u0580\u0564 \u0565\u057c\u0561\u0574\u057d\u0575\u0561\u056f"],t.s)
+B.a40=s(["For growing Microenterprise (ME)","Cash book","Accounts receivable and payable","Owner drawings","Profit withdrawals","Monthly duties","Artificial intelligence assistant",u.J,u.A,"Up to 20 invoices per month",u.Z,u.z,"Office support"],t.s)
 B.xf=s(["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"],t.s)
 B.xg=s(["\u039a\u03c5\u03c1","\u0394\u03b5\u03c5","\u03a4\u03c1\u03af","\u03a4\u03b5\u03c4","\u03a0\u03ad\u03bc","\u03a0\u03b1\u03c1","\u03a3\u03ac\u03b2"],t.s)
-B.a3Z=s(["\u041c\u042d\u04e8","\u041c\u042d"],t.s)
+B.a41=s(["\u041c\u042d\u04e8","\u041c\u042d"],t.s)
 B.xh=s(["\u1007\u1014\u103a","\u1016\u1031","\u1019\u1010\u103a","\u1027","\u1019\u1031","\u1007\u103d\u1014\u103a","\u1007\u1030","\u1029","\u1005\u1000\u103a","\u1021\u1031\u102c\u1000\u103a","\u1014\u102d\u102f","\u1012\u102e"],t.s)
 B.xi=s(["Ch\u1ee7 Nh\u1eadt","Th\u1ee9 Hai","Th\u1ee9 Ba","Th\u1ee9 T\u01b0","Th\u1ee9 N\u0103m","Th\u1ee9 S\xe1u","Th\u1ee9 B\u1ea3y"],t.s)
 B.xj=s(["I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII"],t.s)
 B.xk=s(["pr. Kr.","po Kr."],t.s)
-B.a40=s(["\u1001\u101b\u1005\u103a\u1010\u1031\u102c\u103a \u1019\u1015\u1031\u102b\u103a\u1019\u102e\u1014\u103e\u1005\u103a","\u1001\u101b\u1005\u103a\u1014\u103e\u1005\u103a"],t.s)
+B.a43=s(["\u1001\u101b\u1005\u103a\u1010\u1031\u102c\u103a \u1019\u1015\u1031\u102b\u103a\u1019\u102e\u1014\u103e\u1005\u103a","\u1001\u101b\u1005\u103a\u1014\u103e\u1005\u103a"],t.s)
 B.xl=s(["jan","feb","mar","apr","maj","jun","jul","avg","sep","okt","nov","dec"],t.s)
-B.a41=s(["vorm.","nam."],t.s)
+B.a44=s(["vorm.","nam."],t.s)
 B.xm=s(["\u0cad\u0cbe","\u0cb8\u0ccb","\u0cae\u0c82","\u0cac\u0cc1","\u0c97\u0cc1","\u0cb6\u0cc1","\u0cb6"],t.s)
 B.xn=s(["ian.","feb.","mar.","apr.","mai","iun.","iul.","aug.","sept.","oct.","nov.","dec."],t.s)
-B.a48=s(["voor Christus","n\xe1 Christus"],t.s)
+B.a4b=s(["voor Christus","n\xe1 Christus"],t.s)
 B.a_L=new A.a5("1. Natureza dos dados","O PerfectGest-Clinica III pode tratar dados pessoais sens\xedveis (dados de sa\xfade) inseridos pela cl\xednica ou profissional que utiliza o software (ex.: prontu\xe1rio e hist\xf3rico de consultas).")
 B.a_y=new A.a5("2. Pap\xe9is LGPD","\u2022 Controlador: cl\xednica ou profissional de sa\xfade que utiliza o software (define finalidades e meios do tratamento).\n\u2022 Operador do software: Perfect Gest Dev (PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA).\n\u2022 Suboperadores (quando aplic\xe1vel):\n  \u2014 Microsoft (pagamentos de subscri\xe7\xe3o via Microsoft Store)\n  \u2014 Meta/WhatsApp (mensagens, se configurado pela cl\xednica)\n  \u2014 Firebase/Google (componentes t\xe9cnicos, se activados)")
 B.a_V=new A.a5("3. Minimiza\xe7\xe3o e armazenamento","\u2022 Dados cl\xednicos permanecem no dispositivo (SQLite local).\n\u2022 Logs de auditoria guardam metadados (quem / quando / o qu\xea), sem conte\xfado cl\xednico.")
 B.ZH=new A.a5("4. Direitos do titular (Art. 18 LGPD)","O app oferece suporte operacional para:\n\u2022 acesso e corre\xe7\xe3o via ficha do paciente;\n\u2022 exporta\xe7\xe3o de relat\xf3rio LGPD (ADMIN) em PDF/CSV (quando dispon\xedvel);\n\u2022 portabilidade via backup encriptado.\n\nPara exercer direitos sobre dados de sa\xfade, contactar primeiro a cl\xednica (controlador).")
 B.a_x=new A.a5("5. Seguran\xe7a recomendada (boas pr\xe1ticas)","\u2022 Activar BitLocker no Windows (recomendado);\n\u2022 Usar senhas fortes e perfis adequados (ADMIN / DOUTOR / OPERADOR);\n\u2022 Activar encripta\xe7\xe3o da base de dados no app (opcional);\n\u2022 Usar backup ZIP encriptado e guardar a senha em local seguro.")
 B.ZV=new A.a5("6. Contato","D\xfavidas t\xe9cnicas sobre o produto: suporte@perfectgestdev.com\nSolicita\xe7\xf5es LGPD sobre dados cl\xednicos: contactar a cl\xednica (controlador).")
-B.a49=s([B.a_L,B.a_y,B.a_V,B.ZH,B.a_x,B.ZV],t.h)
-B.a4a=s(["{1} ({0})","{1} ({0})","{1} ({0})","{1} ({0})"],t.s)
+B.a4c=s([B.a_L,B.a_y,B.a_V,B.ZH,B.a_x,B.ZV],t.h)
+B.a4d=s(["{1} ({0})","{1} ({0})","{1} ({0})","{1} ({0})"],t.s)
 B.a0_=new A.a5("1. Alcance","PerfectGest-Clinica III es un sistema de gestion clinica para Windows. La app almacena datos clinicos localmente en el dispositivo (contenedor MSIX). La clinica o profesional que utiliza el software es responsable de la insercion y gestion de los datos.")
 B.a0l=new A.a5("2. Datos tratados","La app trata datos introducidos por el usuario (ej.: pacientes, historial clinico, agenda, equipo). Por defecto, no enviamos contenido clinico a la nube.\n\n2.1 Datos locales (por defecto)\n\u2022 Pacientes e historial clinico (salud) \u2014 SQLite local\n\u2022 Agenda y registros de operacion \u2014 SQLite local\n\u2022 Sesion/cuenta local y perfiles (ADMIN/MEDICO/OPERADOR) \u2014 SQLite local\n\n2.2 Datos que pueden salir del dispositivo (opcionales / por configuracion)\n\u2022 Pagos de suscripcion: Microsoft Store (Microsoft Corporation). Perfect Gest Dev no almacena datos de tarjeta.\n\u2022 WhatsApp Cloud API: si lo configura la clinica, los mensajes se envian a Meta (WhatsApp).\n\u2022 Firebase (opcional): licencias remotas y configuracion tecnica (sin historial clinico).\n\u2022 Informe tecnico de inestabilidad (con consentimiento): informe anonimo sin datos de pacientes.")
 B.a0g=new A.a5("3. Finalidades","\u2022 Operar las funcionalidades de la app (gestion clinica y organizacional)\n\u2022 Soporte tecnico cuando se solicite\n\u2022 Cumplimiento de obligaciones legales/regulatorias")
@@ -128498,14 +128501,14 @@ B.a_p=new A.a5("5. Seguridad","\u2022 Auditoria de acceso: metadatos (sin conten
 B.ZR=new A.a5("6. Retencion y eliminacion","\u2022 Los datos permanecen en el dispositivo mientras la app este instalada\n\u2022 La desinstalacion elimina datos del contenedor MSIX; las copias exportadas son responsabilidad de la clinica")
 B.a0q=new A.a5("7. Derechos del titular","\u2022 Acceso/correccion via ficha del paciente\n\u2022 Informe LGPD (ADMIN) en PDF/CSV\n\u2022 Portabilidad via copia cifrada\n\u2022 Solicitudes adicionales: contactar la clinica (controlador) o suporte@perfectgestdev.com (soporte tecnico)")
 B.a_7=new A.a5("8. Contacto","suporte@perfectgestdev.com")
-B.a4b=s([B.a0_,B.a0l,B.a0g,B.a0k,B.a_p,B.ZR,B.a0q,B.a_7],t.h)
+B.a4e=s([B.a0_,B.a0l,B.a0g,B.a0k,B.a_p,B.ZR,B.a0q,B.a_7],t.h)
 B.xo=s(["Ean","Feabh","M\xe1rta","Aib","Beal","Meith","I\xfail","L\xfan","MF\xf3mh","DF\xf3mh","Samh","Noll"],t.s)
-B.a4c=s(["1. \u043a\u0432.","2. \u043a\u0432.","3. \u043a\u0432.","4. \u043a\u0432."],t.s)
+B.a4f=s(["1. \u043a\u0432.","2. \u043a\u0432.","3. \u043a\u0432.","4. \u043a\u0432."],t.s)
 B.xp=s(["\u10d8\u10d0\u10dc\u10d5\u10d0\u10e0\u10d8","\u10d7\u10d4\u10d1\u10d4\u10e0\u10d5\u10d0\u10da\u10d8","\u10db\u10d0\u10e0\u10e2\u10d8","\u10d0\u10de\u10e0\u10d8\u10da\u10d8","\u10db\u10d0\u10d8\u10e1\u10d8","\u10d8\u10d5\u10dc\u10d8\u10e1\u10d8","\u10d8\u10d5\u10da\u10d8\u10e1\u10d8","\u10d0\u10d2\u10d5\u10d8\u10e1\u10e2\u10dd","\u10e1\u10d4\u10e5\u10e2\u10d4\u10db\u10d1\u10d4\u10e0\u10d8","\u10dd\u10e5\u10e2\u10dd\u10db\u10d1\u10d4\u10e0\u10d8","\u10dc\u10dd\u10d4\u10db\u10d1\u10d4\u10e0\u10d8","\u10d3\u10d4\u10d9\u10d4\u10db\u10d1\u10d4\u10e0\u10d8"],t.s)
-B.a4e=s(["\u0a08\u0a38\u0a35\u0a40 \u0a2a\u0a42\u0a30\u0a35","\u0a08\u0a38\u0a35\u0a40 \u0a38\u0a70\u0a28"],t.s)
-B.a4f=s(["1\u129b\u12cd \u1229\u1265","2\u129b\u12cd \u1229\u1265","3\u129b\u12cd \u1229\u1265","4\u129b\u12cd \u1229\u1265"],t.s)
-B.a4h=s(["\u0642\u0628\u0644 \u0627\u0632 \u0645\u06cc\u0644\u0627\u062f","\u0645\u06cc\u0644\u0627\u062f\u06cc"],t.s)
-B.a4i=s(["\u062c\u0646\u0648\u0631\u064a","\u0641\u0628\u0631\u0648\u0631\u064a","\u0645\u0627\u0631\u0686","\u0627\u067e\u0631\u06cc\u0644","\u0645\u06cd","\u062c\u0648\u0646","\u062c\u0648\u0644\u0627\u06cc","\u0627\u06ab\u0633\u062a","\u0633\u067e\u062a\u0645\u0628\u0631","\u0627\u06a9\u062a\u0648\u0628\u0631","\u0646\u0648\u0645\u0628\u0631","\u062f\u0633\u0645\u0628\u0631"],t.s)
+B.a4h=s(["\u0a08\u0a38\u0a35\u0a40 \u0a2a\u0a42\u0a30\u0a35","\u0a08\u0a38\u0a35\u0a40 \u0a38\u0a70\u0a28"],t.s)
+B.a4i=s(["1\u129b\u12cd \u1229\u1265","2\u129b\u12cd \u1229\u1265","3\u129b\u12cd \u1229\u1265","4\u129b\u12cd \u1229\u1265"],t.s)
+B.a4k=s(["\u0642\u0628\u0644 \u0627\u0632 \u0645\u06cc\u0644\u0627\u062f","\u0645\u06cc\u0644\u0627\u062f\u06cc"],t.s)
+B.a4l=s(["\u062c\u0646\u0648\u0631\u064a","\u0641\u0628\u0631\u0648\u0631\u064a","\u0645\u0627\u0631\u0686","\u0627\u067e\u0631\u06cc\u0644","\u0645\u06cd","\u062c\u0648\u0646","\u062c\u0648\u0644\u0627\u06cc","\u0627\u06ab\u0633\u062a","\u0633\u067e\u062a\u0645\u0628\u0631","\u0627\u06a9\u062a\u0648\u0628\u0631","\u0646\u0648\u0645\u0628\u0631","\u062f\u0633\u0645\u0628\u0631"],t.s)
 B.aCt=new A.iN(0,1)
 B.aCy=new A.iN(0.5,1)
 B.aCB=new A.iN(0.5375,0.75)
@@ -128517,23 +128520,23 @@ B.aCC=new A.iN(0.8875,0.25)
 B.aCA=new A.iN(0.925,0.5)
 B.aCu=new A.iN(0.9625,0.75)
 B.aCv=new A.iN(1,1)
-B.a4j=s([B.aCt,B.aCy,B.aCB,B.aCD,B.aCz,B.aCx,B.aCw,B.aCC,B.aCA,B.aCu,B.aCv],A.ac("A<iN>"))
-B.a4k=s(["\u0561","\u0570"],t.s)
+B.a4m=s([B.aCt,B.aCy,B.aCB,B.aCD,B.aCz,B.aCx,B.aCw,B.aCC,B.aCA,B.aCu,B.aCv],A.ac("A<iN>"))
+B.a4n=s(["\u0561","\u0570"],t.s)
 B.ej=new A.oy(0,"left")
 B.hY=new A.oy(1,"right")
 B.a9=new A.oy(2,"center")
 B.jN=new A.oy(3,"justify")
 B.a5=new A.oy(4,"start")
 B.ek=new A.oy(5,"end")
-B.a4m=s([B.ej,B.hY,B.a9,B.jN,B.a5,B.ek],A.ac("A<oy>"))
+B.a4p=s([B.ej,B.hY,B.a9,B.jN,B.a5,B.ek],A.ac("A<oy>"))
 B.ao=s(["{1} {0}","{1} {0}","{1} {0}","{1} {0}"],t.s)
 B.xq=s(["n","p","u","s","\u0161","p","s"],t.s)
-B.a4n=s(["I \u10d9\u10d5\u10d0\u10e0\u10e2\u10d0\u10da\u10d8","II \u10d9\u10d5\u10d0\u10e0\u10e2\u10d0\u10da\u10d8","III \u10d9\u10d5\u10d0\u10e0\u10e2\u10d0\u10da\u10d8","IV \u10d9\u10d5\u10d0\u10e0\u10e2\u10d0\u10da\u10d8"],t.s)
-B.a4o=s(["prije nove ere","nove ere"],t.s)
-B.a4p=s(["\uc624\uc804","\uc624\ud6c4"],t.s)
-B.a4q=s(["\u062c","\u0641","\u0645","\u0627","\u0645","\u062c","\u062c","\u0627","\u0633","\u0627","\u0646","\u062f"],t.s)
-B.a4r=s(["leden","\xfanor","b\u0159ezen","duben","kv\u011bten","\u010derven","\u010dervenec","srpen","z\xe1\u0159\xed","\u0159\xedjen","listopad","prosinec"],t.s)
-B.a4s=s(["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","wrze\u015bnia","pa\u017adziernika","listopada","grudnia"],t.s)
+B.a4q=s(["I \u10d9\u10d5\u10d0\u10e0\u10e2\u10d0\u10da\u10d8","II \u10d9\u10d5\u10d0\u10e0\u10e2\u10d0\u10da\u10d8","III \u10d9\u10d5\u10d0\u10e0\u10e2\u10d0\u10da\u10d8","IV \u10d9\u10d5\u10d0\u10e0\u10e2\u10d0\u10da\u10d8"],t.s)
+B.a4r=s(["prije nove ere","nove ere"],t.s)
+B.a4s=s(["\uc624\uc804","\uc624\ud6c4"],t.s)
+B.a4t=s(["\u062c","\u0641","\u0645","\u0627","\u0645","\u062c","\u062c","\u0627","\u0633","\u0627","\u0646","\u062f"],t.s)
+B.a4u=s(["leden","\xfanor","b\u0159ezen","duben","kv\u011bten","\u010derven","\u010dervenec","srpen","z\xe1\u0159\xed","\u0159\xedjen","listopad","prosinec"],t.s)
+B.a4v=s(["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","wrze\u015bnia","pa\u017adziernika","listopada","grudnia"],t.s)
 B.a0c=new A.a5("Introduction","Last updated: 11 November 2026\nThe Or\xe7amentos e Gest\xe3o app processes the data described in this policy. This policy covers this app only, under Brazil's LGPD and Google Play rules. Trade name: Or\xe7amentos e Gest\xe3o. Website: https://perfectgestdev.com.")
 B.a_l=new A.a5("Controller and contact","For access, correction or deletion: suporte@perfectgestdev.com.")
 B.ZQ=new A.a5("What the app does","Or\xe7amentos e Gest\xe3o is operational management on the phone: commercial agenda (clients and suppliers), quotes, work orders, cash, PDFs and local backup. You can use operations without a required subscription. An optional Pro plan exists (Google Play Billing; price on Play). No in-app ads.")
@@ -128543,27 +128546,27 @@ B.ZS=new A.a5("Notifications","Notifications, if any, are local on the device.")
 B.a0M=new A.a5("Rights","You can delete data in Settings or uninstall the app. Files you exported remain where you saved them. Firebase telemetry: request by email (up to 15 business days).")
 B.a07=new A.a5("Changes","Updates are published on this page. In-app reference version: kPublicLegalDocumentsVersion.")
 B.a0H=new A.a5("Legal identification (LGPD / Google Play)","Controller: PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA, CNPJ 66.889.409/0001-19. Website: https://perfectgestdev.com. Contact: suporte@perfectgestdev.com.")
-B.a4u=s([B.a0c,B.a_l,B.ZQ,B.ZK,B.ZE,B.ZS,B.a0M,B.a07,B.a0H],t.h)
+B.a4x=s([B.a0c,B.a_l,B.ZQ,B.ZK,B.ZE,B.ZS,B.a0M,B.a07,B.a0H],t.h)
 B.xr=s(["p. n. e.","n. e."],t.s)
-B.a4v=s(["f\xf8r Kristus","efter Kristus"],t.s)
+B.a4y=s(["f\xf8r Kristus","efter Kristus"],t.s)
 B.xs=s(["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"],t.s)
 B.j0=s(["1. kvartal","2. kvartal","3. kvartal","4. kvartal"],t.s)
-B.a6F=s([2,1.13276676],t.n)
-B.a2f=s([2.18349805,1.20311921],t.n)
-B.abK=s([2.33888662,1.28698796],t.n)
-B.ac2=s([2.48660575,1.36351941],t.n)
-B.a4M=s([2.62226596,1.44717976],t.n)
-B.a5x=s([2.7514899,1.53385819],t.n)
-B.a9f=s([3.36298265,1.98288283],t.n)
-B.a7j=s([4.08649929,2.23811846],t.n)
-B.a8I=s([4.85481134,2.47563463],t.n)
-B.a5_=s([5.62945551,2.72948597],t.n)
-B.a6I=s([6.43023796,2.98020421],t.n)
-B.xt=s([B.a6F,B.a2f,B.abK,B.ac2,B.a4M,B.a5x,B.a9f,B.a7j,B.a8I,B.a5_,B.a6I],t.zg)
-B.a4w=s(["EEEE\u060c d MMMM\u060c y","d MMMM\u060c y","d MMM\u060c y","d/M/yy"],t.s)
-B.a4x=s(["v.Chr.","n.Chr."],t.s)
-B.a4z=s(["\u0b95\u0bbf.\u0bae\u0bc1.","\u0b95\u0bbf.\u0baa\u0bbf."],t.s)
-B.a4A=s(["\u1798\u17bb\u1793\u200b\u1782\u17d2\u179a\u17b7\u179f\u17d2\u178f\u179f\u1780\u179a\u17b6\u1787","\u1782\u17d2\u179a\u17b7\u179f\u17d2\u178f\u179f\u1780\u179a\u17b6\u1787"],t.s)
+B.a6G=s([2,1.13276676],t.n)
+B.a2g=s([2.18349805,1.20311921],t.n)
+B.abI=s([2.33888662,1.28698796],t.n)
+B.ac0=s([2.48660575,1.36351941],t.n)
+B.a4P=s([2.62226596,1.44717976],t.n)
+B.a5z=s([2.7514899,1.53385819],t.n)
+B.a9e=s([3.36298265,1.98288283],t.n)
+B.a7l=s([4.08649929,2.23811846],t.n)
+B.a8H=s([4.85481134,2.47563463],t.n)
+B.a53=s([5.62945551,2.72948597],t.n)
+B.a6J=s([6.43023796,2.98020421],t.n)
+B.xt=s([B.a6G,B.a2g,B.abI,B.ac0,B.a4P,B.a5z,B.a9e,B.a7l,B.a8H,B.a53,B.a6J],t.zg)
+B.a4z=s(["EEEE\u060c d MMMM\u060c y","d MMMM\u060c y","d MMM\u060c y","d/M/yy"],t.s)
+B.a4A=s(["v.Chr.","n.Chr."],t.s)
+B.a4C=s(["\u0b95\u0bbf.\u0bae\u0bc1.","\u0b95\u0bbf.\u0baa\u0bbf."],t.s)
+B.a4D=s(["\u1798\u17bb\u1793\u200b\u1782\u17d2\u179a\u17b7\u179f\u17d2\u178f\u179f\u1780\u179a\u17b6\u1787","\u1782\u17d2\u179a\u17b7\u179f\u17d2\u178f\u179f\u1780\u179a\u17b6\u1787"],t.s)
 B.xu=s(["\u099c\u09be\u09a8\u09c1\u09f1\u09be\u09f0\u09c0","\u09ab\u09c7\u09ac\u09cd\u09f0\u09c1\u09f1\u09be\u09f0\u09c0","\u09ae\u09be\u09f0\u09cd\u099a","\u098f\u09aa\u09cd\u09f0\u09bf\u09b2","\u09ae\u09c7\u2019","\u099c\u09c1\u09a8","\u099c\u09c1\u09b2\u09be\u0987","\u0986\u0997\u09b7\u09cd\u099f","\u099b\u09c7\u09aa\u09cd\u09a4\u09c7\u09ae\u09cd\u09ac\u09f0","\u0985\u0995\u09cd\u099f\u09cb\u09ac\u09f0","\u09a8\u09f1\u09c7\u09ae\u09cd\u09ac\u09f0","\u09a1\u09bf\u099a\u09c7\u09ae\u09cd\u09ac\u09f0"],t.s)
 B.a_X=new A.a5("1. Naturaleza de los datos","PerfectGest-Clinica III puede tratar datos personales sensibles (datos de salud) introducidos por la clinica o profesional que utiliza el software (ej.: historial clinico y consultas).")
 B.a0J=new A.a5("2. Roles LGPD","\u2022 Controlador: clinica o profesional de salud que utiliza el software (define finalidades y medios del tratamiento).\n\u2022 Operador del software: Perfect Gest Dev (PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA).\n\u2022 Suboperadores (cuando aplique):\n  \u2014 Microsoft (pagos de suscripcion via Microsoft Store)\n  \u2014 Meta/WhatsApp (mensajes, si lo configura la clinica)\n  \u2014 Firebase/Google (componentes tecnicos, si estan activados)")
@@ -128571,35 +128574,36 @@ B.a_Y=new A.a5("3. Minimizacion y almacenamiento","\u2022 Los datos clinicos per
 B.ZB=new A.a5("4. Derechos del titular (Art. 18 LGPD)","La app ofrece soporte operacional para:\n\u2022 acceso y correccion via ficha del paciente;\n\u2022 exportacion de informe LGPD (ADMIN) en PDF/CSV (cuando este disponible);\n\u2022 portabilidad via copia cifrada.\n\nPara ejercer derechos sobre datos de salud, contactar primero la clinica (controlador).")
 B.a_N=new A.a5("5. Seguridad recomendada (buenas practicas)","\u2022 Activar BitLocker en Windows (recomendado);\n\u2022 Usar contrasenas fuertes y perfiles adecuados (ADMIN / MEDICO / OPERADOR);\n\u2022 Activar cifrado de base de datos en la app (opcional);\n\u2022 Usar copia ZIP cifrada y guardar la contrasena en lugar seguro.")
 B.ZI=new A.a5("6. Contacto","Dudas tecnicas sobre el producto: suporte@perfectgestdev.com\nSolicitudes LGPD sobre datos clinicos: contactar la clinica (controlador).")
-B.a4B=s([B.a_X,B.a0J,B.a_Y,B.ZB,B.a_N,B.ZI],t.h)
+B.a4E=s([B.a_X,B.a0J,B.a_Y,B.ZB,B.a_N,B.ZI],t.h)
 B.xv=s(["J","F","M","A","M","J","J","O","S","O","N","D"],t.s)
 B.xw=s(["CN","Th 2","Th 3","Th 4","Th 5","Th 6","Th 7"],t.s)
 B.xx=s(["\u05d0\u05f3","\u05d1\u05f3","\u05d2\u05f3","\u05d3\u05f3","\u05d4\u05f3","\u05d5\u05f3","\u05e9\u05f3"],t.s)
 B.xy=s(["\u0ead\u0eb2","\u0e88","\u0ead","\u0e9e","\u0e9e\u0eab","\u0eaa\u0eb8","\u0eaa"],t.s)
 B.by=s(["AM","PM"],t.s)
-B.a4F=s(["\xee.Hr.","d.Hr."],t.s)
+B.a4I=s(["\xee.Hr.","d.Hr."],t.s)
 B.bq=s(["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],t.s)
 B.xz=s(["\u0e44\u0e15\u0e23\u0e21\u0e32\u0e2a 1","\u0e44\u0e15\u0e23\u0e21\u0e32\u0e2a 2","\u0e44\u0e15\u0e23\u0e21\u0e32\u0e2a 3","\u0e44\u0e15\u0e23\u0e21\u0e32\u0e2a 4"],t.s)
-B.a4G=s(["\u0c15\u0c4d\u0c30\u0c40\u0c38\u0c4d\u0c24\u0c41 \u0c2a\u0c42\u0c30\u0c4d\u0c35\u0c02","\u0c15\u0c4d\u0c30\u0c40\u0c38\u0c4d\u0c24\u0c41 \u0c36\u0c15\u0c02"],t.s)
-B.a4I=s(["\u043f\u0440\u0435\u0434 \u043d\u0430\u0448\u0430\u0442\u0430 \u0435\u0440\u0430","\u043e\u0434 \u043d\u0430\u0448\u0430\u0442\u0430 \u0435\u0440\u0430"],t.s)
-B.a4J=s(["Arial"],t.s)
-B.a4K=s([B.nK,B.nL],A.ac("A<Cw>"))
-B.a4L=s(["\u0411\u0456\u0437\u0434\u0456\u04a3 \u0437\u0430\u043c\u0430\u043d\u044b\u043c\u044b\u0437\u0493\u0430 \u0434\u0435\u0439\u0456\u043d","\u0431\u0456\u0437\u0434\u0456\u04a3 \u0437\u0430\u043c\u0430\u043d\u044b\u043c\u044b\u0437"],t.s)
+B.a4J=s(["\u0c15\u0c4d\u0c30\u0c40\u0c38\u0c4d\u0c24\u0c41 \u0c2a\u0c42\u0c30\u0c4d\u0c35\u0c02","\u0c15\u0c4d\u0c30\u0c40\u0c38\u0c4d\u0c24\u0c41 \u0c36\u0c15\u0c02"],t.s)
+B.a4L=s(["\u043f\u0440\u0435\u0434 \u043d\u0430\u0448\u0430\u0442\u0430 \u0435\u0440\u0430","\u043e\u0434 \u043d\u0430\u0448\u0430\u0442\u0430 \u0435\u0440\u0430"],t.s)
+B.a4M=s(["Arial"],t.s)
+B.a4N=s([B.nK,B.nL],A.ac("A<Cw>"))
+B.a4O=s(["\u0411\u0456\u0437\u0434\u0456\u04a3 \u0437\u0430\u043c\u0430\u043d\u044b\u043c\u044b\u0437\u0493\u0430 \u0434\u0435\u0439\u0456\u043d","\u0431\u0456\u0437\u0434\u0456\u04a3 \u0437\u0430\u043c\u0430\u043d\u044b\u043c\u044b\u0437"],t.s)
 B.xA=s(["\u0ab0\u0ab5\u0abf\u0ab5\u0abe\u0ab0","\u0ab8\u0acb\u0aae\u0ab5\u0abe\u0ab0","\u0aae\u0a82\u0a97\u0ab3\u0ab5\u0abe\u0ab0","\u0aac\u0ac1\u0aa7\u0ab5\u0abe\u0ab0","\u0a97\u0ac1\u0ab0\u0ac1\u0ab5\u0abe\u0ab0","\u0ab6\u0ac1\u0a95\u0acd\u0ab0\u0ab5\u0abe\u0ab0","\u0ab6\u0aa8\u0abf\u0ab5\u0abe\u0ab0"],t.s)
 B.lr=s(["janvier","f\xe9vrier","mars","avril","mai","juin","juillet","ao\xfbt","septembre","octobre","novembre","d\xe9cembre"],t.s)
 B.xB=s(["urtarrila","otsaila","martxoa","apirila","maiatza","ekaina","uztaila","abuztua","iraila","urria","azaroa","abendua"],t.s)
-B.a4N=s(["sv\u0113tdiena","pirmdiena","otrdiena","tre\u0161diena","ceturtdiena","piektdiena","sestdiena"],t.s)
-B.a4O=s(["janu\xe1r","febru\xe1r","marec","apr\xedl","m\xe1j","j\xfan","j\xfal","august","september","okt\xf3ber","november","december"],t.s)
+B.a4Q=s(["sv\u0113tdiena","pirmdiena","otrdiena","tre\u0161diena","ceturtdiena","piektdiena","sestdiena"],t.s)
+B.a4R=s(["janu\xe1r","febru\xe1r","marec","apr\xedl","m\xe1j","j\xfan","j\xfal","august","september","okt\xf3ber","november","december"],t.s)
 B.bZ=s(["BC","AD"],t.s)
-B.a4P=s(["B.","B.e.","\xc7.a.","\xc7.","C.a.","C.","\u015e."],t.s)
-B.a4Q=s(["-apple-system","BlinkMacSystemFont"],t.s)
-B.a4R=s(["EEEE, d. MMMM y.","d. MMMM y.","d. MMM y.","dd. MM. y."],t.s)
+B.a4S=s(["B.","B.e.","\xc7.a.","\xc7.","C.a.","C.","\u015e."],t.s)
+B.a4T=s(["-apple-system","BlinkMacSystemFont"],t.s)
+B.a4U=s(["EEEE, d. MMMM y.","d. MMMM y.","d. MMM y.","dd. MM. y."],t.s)
 B.xC=s(["\u043d\u0434","\u043f\u043d","\u0430\u045e","\u0441\u0440","\u0447\u0446","\u043f\u0442","\u0441\u0431"],t.s)
 B.ho=s(["s\xf8ndag","mandag","tirsdag","onsdag","torsdag","fredag","l\xf8rdag"],t.s)
-B.a4S=s(["I \u0443\u043b\u0438\u0440\u0430\u043b","II \u0443\u043b\u0438\u0440\u0430\u043b","III \u0443\u043b\u0438\u0440\u0430\u043b","IV \u0443\u043b\u0438\u0440\u0430\u043b"],t.s)
+B.a4V=s(["I \u0443\u043b\u0438\u0440\u0430\u043b","II \u0443\u043b\u0438\u0440\u0430\u043b","III \u0443\u043b\u0438\u0440\u0430\u043b","IV \u0443\u043b\u0438\u0440\u0430\u043b"],t.s)
 B.xD=s(["niedziela","poniedzia\u0142ek","wtorek","\u015broda","czwartek","pi\u0105tek","sobota"],t.s)
+B.a4X=s(["For busier Microenterprise (ME)","Cash book","Accounts receivable and payable","Owner drawings","Profit withdrawals","Monthly duties","Artificial intelligence assistant",u.J,u.A,"150 invoice issues per month",u.Z,u.z,"Support requests"],t.s)
 B.xE=s(["janv.","f\xe9vr.","mars","avr.","mai","juin","juill.","ao\xfbt","sept.","oct.","nov.","d\xe9c."],t.s)
-B.a4U=s(["prie\u0161 Krist\u0173","po Kristaus"],t.s)
+B.a4Y=s(["prie\u0161 Krist\u0173","po Kristaus"],t.s)
 B.ls=s(["a.\u202fm.","p.\u202fm."],t.s)
 B.xF=s(["jaanuar","veebruar","m\xe4rts","aprill","mai","juuni","juuli","august","september","oktoober","november","detsember"],t.s)
 B.xG=s(["BlinkMacSystemFont"],t.s)
@@ -128611,20 +128615,19 @@ B.ZJ=new A.a5("4. Liability","Support tool only. It does not replace professiona
 B.a_s=new A.a5("5. Intellectual property","Revocable, non-exclusive licence.")
 B.a0R=new A.a5("6. Law","Laws of Brazil; venue Caxias do Sul/RS, without prejudice to consumer rights.")
 B.a_A=new A.a5("7. Contact","suporte@perfectgestdev.com")
-B.a4W=s([B.a01,B.a_h,B.a0Q,B.a_5,B.ZJ,B.a_s,B.a0R,B.a_A],t.h)
-B.a4X=s(["pred Kr.","po Kr."],t.s)
-B.a4Y=s([18,15,10,12,15,18,15,12,12],t.n)
-B.a4Z=s(["tammikuu","helmikuu","maaliskuu","huhtikuu","toukokuu","kes\xe4kuu","hein\xe4kuu","elokuu","syyskuu","lokakuu","marraskuu","joulukuu"],t.s)
-B.a50=s(["1. ceturksnis","2. ceturksnis","3. ceturksnis","4. ceturksnis"],t.s)
-B.a51=s(["\u0434\u043e \u043d. \u0435.","\u043d. \u0435."],t.s)
-B.a52=s(["EEEE, d MMMM 'del' y","d MMMM 'del' y","d MMM y","d/M/yy"],t.s)
+B.a5_=s([B.a01,B.a_h,B.a0Q,B.a_5,B.ZJ,B.a_s,B.a0R,B.a_A],t.h)
+B.a50=s(["pred Kr.","po Kr."],t.s)
+B.a51=s([18,15,10,12,15,18,15,12,12],t.n)
+B.a52=s(["tammikuu","helmikuu","maaliskuu","huhtikuu","toukokuu","kes\xe4kuu","hein\xe4kuu","elokuu","syyskuu","lokakuu","marraskuu","joulukuu"],t.s)
+B.a54=s(["1. ceturksnis","2. ceturksnis","3. ceturksnis","4. ceturksnis"],t.s)
+B.a55=s(["\u0434\u043e \u043d. \u0435.","\u043d. \u0435."],t.s)
+B.a56=s(["EEEE, d MMMM 'del' y","d MMMM 'del' y","d MMM y","d/M/yy"],t.s)
 B.xH=s(["\u0e27\u0e31\u0e19\u0e2d\u0e32\u0e17\u0e34\u0e15\u0e22\u0e4c","\u0e27\u0e31\u0e19\u0e08\u0e31\u0e19\u0e17\u0e23\u0e4c","\u0e27\u0e31\u0e19\u0e2d\u0e31\u0e07\u0e04\u0e32\u0e23","\u0e27\u0e31\u0e19\u0e1e\u0e38\u0e18","\u0e27\u0e31\u0e19\u0e1e\u0e24\u0e2b\u0e31\u0e2a\u0e1a\u0e14\u0e35","\u0e27\u0e31\u0e19\u0e28\u0e38\u0e01\u0e23\u0e4c","\u0e27\u0e31\u0e19\u0e40\u0e2a\u0e32\u0e23\u0e4c"],t.s)
-B.a54=s(["CC","OC"],t.s)
-B.a55=s(["S","L","M","K","M","C","L","S","W","P","L","G"],t.s)
-B.a56=s(["For busier Microenterprise (ME)","Cash book","Accounts receivable and payable","Owner drawings","Profit withdrawals","Monthly duties","Artificial intelligence assistant",u.J,u.A,"150 invoice issues per month",u.cK,u.z,"Support requests"],t.s)
+B.a58=s(["CC","OC"],t.s)
+B.a59=s(["S","L","M","K","M","C","L","S","W","P","L","G"],t.s)
 B.eB=s(["S","M","T","O","T","F","L"],t.s)
-B.a58=s(["\u0570\u0578\u0582\u0576\u057e\u0561\u0580\u056b","\u0583\u0565\u057f\u0580\u057e\u0561\u0580\u056b","\u0574\u0561\u0580\u057f\u056b","\u0561\u057a\u0580\u056b\u056c\u056b","\u0574\u0561\u0575\u056b\u057d\u056b","\u0570\u0578\u0582\u0576\u056b\u057d\u056b","\u0570\u0578\u0582\u056c\u056b\u057d\u056b","\u0585\u0563\u0578\u057d\u057f\u0578\u057d\u056b","\u057d\u0565\u057a\u057f\u0565\u0574\u0562\u0565\u0580\u056b","\u0570\u0578\u056f\u057f\u0565\u0574\u0562\u0565\u0580\u056b","\u0576\u0578\u0575\u0565\u0574\u0562\u0565\u0580\u056b","\u0564\u0565\u056f\u057f\u0565\u0574\u0562\u0565\u0580\u056b"],t.s)
-B.a5a=s(["\xc71","\xc72","\xc73","\xc74"],t.s)
+B.a5b=s(["\u0570\u0578\u0582\u0576\u057e\u0561\u0580\u056b","\u0583\u0565\u057f\u0580\u057e\u0561\u0580\u056b","\u0574\u0561\u0580\u057f\u056b","\u0561\u057a\u0580\u056b\u056c\u056b","\u0574\u0561\u0575\u056b\u057d\u056b","\u0570\u0578\u0582\u0576\u056b\u057d\u056b","\u0570\u0578\u0582\u056c\u056b\u057d\u056b","\u0585\u0563\u0578\u057d\u057f\u0578\u057d\u056b","\u057d\u0565\u057a\u057f\u0565\u0574\u0562\u0565\u0580\u056b","\u0570\u0578\u056f\u057f\u0565\u0574\u0562\u0565\u0580\u056b","\u0576\u0578\u0575\u0565\u0574\u0562\u0565\u0580\u056b","\u0564\u0565\u056f\u057f\u0565\u0574\u0562\u0565\u0580\u056b"],t.s)
+B.a5d=s(["\xc71","\xc72","\xc73","\xc74"],t.s)
 B.akN=new A.fQ("v4_incolor","Vidro incolor 4 mm (padr\xe3o)")
 B.akP=new A.fQ("v4_fume","Vidro 4 mm fum\xea")
 B.akS=new A.fQ("v6_incolor","Vidro 6 mm incolor")
@@ -128641,59 +128644,57 @@ B.akR=new A.fQ("vt8_fume","Vidro temperado 8 mm fum\xea")
 B.akW=new A.fQ("vt10_incolor","Vidro temperado 10 mm incolor")
 B.al0=new A.fQ("vt10_fume","Vidro temperado 10 mm fum\xea")
 B.eC=s([B.akN,B.akP,B.akS,B.akY,B.akZ,B.akQ,B.al_,B.akX,B.akU,B.akV,B.akT,B.akO,B.akR,B.akW,B.al0],A.ac("A<fQ>"))
-B.a5b=s(["Ch1","Ch2","Ch3","Ch4"],t.s)
-B.a5c=s(["gen.","febr.","mar\xe7","abr.","maig","juny","jul.","ag.","set.","oct.","nov.","des."],t.s)
-B.a5d=s(["Para Microempresa (ME) en crecimiento","Libro de caja","Cuentas por cobrar y por pagar","Pro-labore","Retiro de utilidades","Obligaciones del mes","Asistente de inteligencia artificial",u.f,u.C,"Hasta 20 notas fiscales por mes",'Hasta 2 empleados con contrato formal\n( Contratar / incluir el servicio de "Contador hace la n\xf3mina" junto con el plan.)',u.b,"Soporte del estudio"],t.s)
+B.a5e=s(["Ch1","Ch2","Ch3","Ch4"],t.s)
+B.a5f=s(["gen.","febr.","mar\xe7","abr.","maig","juny","jul.","ag.","set.","oct.","nov.","des."],t.s)
 B.xI=s(["\u0930\u0935\u093f","\u0938\u094b\u092e","\u092e\u0902\u0917\u0932","\u092c\u0941\u0927","\u0917\u0941\u0930\u0941","\u0936\u0941\u0915\u094d\u0930","\u0936\u0928\u093f"],t.s)
 B.d1=s(["D","L","M","M","J","V","S"],t.s)
 B.xJ=s(["\u0b9c\u0ba9.","\u0baa\u0bbf\u0baa\u0bcd.","\u0bae\u0bbe\u0bb0\u0bcd.","\u0b8f\u0baa\u0bcd.","\u0bae\u0bc7","\u0b9c\u0bc2\u0ba9\u0bcd","\u0b9c\u0bc2\u0bb2\u0bc8","\u0b86\u0b95.","\u0b9a\u0bc6\u0baa\u0bcd.","\u0b85\u0b95\u0bcd.","\u0ba8\u0bb5.","\u0b9f\u0bbf\u0b9a."],t.s)
-B.a5e=s(["avanti Cristo","dopo Cristo"],t.s)
+B.a5g=s(["avanti Cristo","dopo Cristo"],t.s)
 B.a_R=new A.a5("Introducci\xf3n","Ultima actualizacion: 11 de noviembre de 2026\nOr\xe7amentos e Gest\xe3o es local-first. Agenda, presupuestos y caja no se envian automaticamente a servidores de la desarrolladora. Sitio: https://perfectgestdev.com.")
 B.a04=new A.a5("Como eliminar","- En la app: Ajustes \u2192 eliminar datos en este aparato\n- Android: Ajustes \u2192 Apps \u2192 Or\xe7amentos e Gest\xe3o \u2192 Almacenamiento \u2192 Borrar datos\n- Desinstalar la aplicacion\n\nSin copia externa no hay recuperacion. Borre copias compartidas donde las guardo.")
 B.a0m=new A.a5("Telemetria","Eventos genericos de Firebase y registro tecnico minimo (Firestore). Correo suporte@perfectgestdev.com. Hasta 15 dias habiles. La eliminacion local no borra por si sola el registro en Google.")
-B.a5f=s([B.a_R,B.a04,B.a0m],t.h)
+B.a5h=s([B.a_R,B.a04,B.a0m],t.h)
 B.xK=s(["\u09b0\u09ac\u09bf","\u09b8\u09cb\u09ae","\u09ae\u0999\u09cd\u0997\u09b2","\u09ac\u09c1\u09a7","\u09ac\u09c3\u09b9\u09b8\u09cd\u09aa\u09a4\u09bf","\u09b6\u09c1\u0995\u09cd\u09b0","\u09b6\u09a8\u09bf"],t.s)
 B.xL=s(["Jan","Feb","Mac","Apr","Mei","Jun","Jul","Ogo","Sep","Okt","Nov","Dis"],t.s)
-B.a5g=s(["EEEE 'den' d. MMMM y","d. MMMM y","d. MMM y","dd.MM.y"],t.s)
-B.a5i=s(["ap.","ip."],t.s)
+B.a5i=s(["EEEE 'den' d. MMMM y","d. MMMM y","d. MMM y","dd.MM.y"],t.s)
+B.a5k=s(["ap.","ip."],t.s)
 B.hp=s(["Ene","Peb","Mar","Abr","May","Hun","Hul","Ago","Set","Okt","Nob","Dis"],t.s)
 B.lt=s(["Jan","Feb","M\xe4r","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"],t.s)
-B.a5l=s(["af","am","ar","as","az","be","bg","bn","bo","bs","ca","cs","cy","da","de","el","en","es","et","eu","fa","fi","fil","fr","ga","gl","gsw","gu","he","hi","hr","hu","hy","id","is","it","ja","ka","kk","km","kn","ko","ky","lo","lt","lv","mk","ml","mn","mr","ms","my","nb","ne","nl","no","or","pa","pl","pt","ro","ru","si","sk","sl","sq","sr","sv","sw","ta","te","th","tl","tr","ug","uk","ur","uz","vi","zh","zu"],t.s)
-B.a5m=s(["\u043f\u0440\u0432\u0438 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","\u0434\u0440\u0443\u0433\u0438 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","\u0442\u0440\u0435\u045b\u0438 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","\u0447\u0435\u0442\u0432\u0440\u0442\u0438 \u043a\u0432\u0430\u0440\u0442\u0430\u043b"],t.s)
+B.a5n=s(["af","am","ar","as","az","be","bg","bn","bo","bs","ca","cs","cy","da","de","el","en","es","et","eu","fa","fi","fil","fr","ga","gl","gsw","gu","he","hi","hr","hu","hy","id","is","it","ja","ka","kk","km","kn","ko","ky","lo","lt","lv","mk","ml","mn","mr","ms","my","nb","ne","nl","no","or","pa","pl","pt","ro","ru","si","sk","sl","sq","sr","sv","sw","ta","te","th","tl","tr","ug","uk","ur","uz","vi","zh","zu"],t.s)
+B.a5o=s(["\u043f\u0440\u0432\u0438 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","\u0434\u0440\u0443\u0433\u0438 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","\u0442\u0440\u0435\u045b\u0438 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","\u0447\u0435\u0442\u0432\u0440\u0442\u0438 \u043a\u0432\u0430\u0440\u0442\u0430\u043b"],t.s)
 B.hq=s(["Segoe UI Web","Helvetica Neue","Arial","sans-serif"],t.s)
-B.a5n=s(["1. hiruhilekoa","2. hiruhilekoa","3. hiruhilekoa","4. hiruhilekoa"],t.s)
+B.a5p=s(["1. hiruhilekoa","2. hiruhilekoa","3. hiruhilekoa","4. hiruhilekoa"],t.s)
 B.lu=s(["{1}, {0}","{1}, {0}","{1}, {0}","{1} {0}"],t.s)
 B.xM=s(["\u17a2","\u1785","\u17a2","\u1796","\u1796","\u179f","\u179f"],t.s)
 B.xN=s(["januar","februar","mart","april","maj","jun","jul","avgust","septembar","oktobar","novembar","decembar"],t.s)
 B.br=s(["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],t.s)
 B.xO=s(["\u053f","\u0535","\u0535","\u0549","\u0540","\u0548","\u0547"],t.s)
 B.hr=s(["\u661f\u671f\u65e5","\u661f\u671f\u4e00","\u661f\u671f\u4e8c","\u661f\u671f\u4e09","\u661f\u671f\u56db","\u661f\u671f\u4e94","\u661f\u671f\u516d"],t.s)
-B.a5p=s(["\u0d1e\u0d3e","\u0d24\u0d3f","\u0d1a\u0d4a","\u0d2c\u0d41","\u0d35\u0d4d\u0d2f\u0d3e","\u0d35\u0d46","\u0d36"],t.s)
+B.a5r=s(["\u0d1e\u0d3e","\u0d24\u0d3f","\u0d1a\u0d4a","\u0d2c\u0d41","\u0d35\u0d4d\u0d2f\u0d3e","\u0d35\u0d46","\u0d36"],t.s)
 B.lv=s(["\u1798\u1780\u179a\u17b6","\u1780\u17bb\u1798\u17d2\u1797\u17c8","\u1798\u17b8\u1793\u17b6","\u1798\u17c1\u179f\u17b6","\u17a7\u179f\u1797\u17b6","\u1798\u17b7\u1790\u17bb\u1793\u17b6","\u1780\u1780\u17d2\u1780\u178a\u17b6","\u179f\u17b8\u17a0\u17b6","\u1780\u1789\u17d2\u1789\u17b6","\u178f\u17bb\u179b\u17b6","\u179c\u17b7\u1785\u17d2\u1786\u17b7\u1780\u17b6","\u1792\u17d2\u1793\u17bc"],t.s)
-B.a5q=s(["pred Kristom","po Kristovi"],t.s)
-B.a5r=s(["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],t.s)
-B.a5s=s(["\u0e81\u0ec8\u0ead\u0e99 \u0e84.\u0eaa.","\u0e84.\u0eaa."],t.s)
+B.a5s=s(["pred Kristom","po Kristovi"],t.s)
+B.a5t=s(["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],t.s)
+B.a5u=s(["\u0e81\u0ec8\u0ead\u0e99 \u0e84.\u0eaa.","\u0e84.\u0eaa."],t.s)
 B.xP=s(["zo","ma","di","wo","do","vr","za"],t.s)
 B.a03=new A.a5("Introduction","Last updated: 11 November 2026\nOr\xe7amentos e Gest\xe3o is local-first. Agenda, quotes and cash are not sent automatically to the developer's servers. Website: https://perfectgestdev.com.")
 B.a0a=new A.a5("How to delete","- In the app: Settings \u2192 delete data on this device\n- Android: Settings \u2192 Apps \u2192 Or\xe7amentos e Gest\xe3o \u2192 Storage \u2192 Clear data\n- Uninstall the app\n\nWithout an external copy there is no recovery. Delete shared backups/PDFs where you saved them.")
 B.a0S=new A.a5("Telemetry","Generic Firebase events and a minimal technical record (Firestore). Email suporte@perfectgestdev.com (subject: Technical data deletion). Up to 15 business days. Local deletion does not by itself erase the Google-side record.")
-B.a5u=s([B.a03,B.a0a,B.a0S],t.h)
-B.a5v=s(["\u044f\u043d\u0432.","\u0444\u0435\u0432.","\u043c\u0430\u0440.","\u0430\u043f\u0440.","\u043c\u0430\u0439","\u0438\u044e\u043d.","\u0438\u044e\u043b.","\u0430\u0432\u0433.","\u0441\u0435\u043d.","\u043e\u043a\u0442.","\u043d\u043e\u044f.","\u0434\u0435\u043a."],t.s)
-B.a5w=s(["EEEE, d 'de' MMMM 'de' y","d 'de' MMMM 'de' y","d MMM y","dd/MM/yy"],t.s)
+B.a5w=s([B.a03,B.a0a,B.a0S],t.h)
+B.a5x=s(["\u044f\u043d\u0432.","\u0444\u0435\u0432.","\u043c\u0430\u0440.","\u0430\u043f\u0440.","\u043c\u0430\u0439","\u0438\u044e\u043d.","\u0438\u044e\u043b.","\u0430\u0432\u0433.","\u0441\u0435\u043d.","\u043e\u043a\u0442.","\u043d\u043e\u044f.","\u0434\u0435\u043a."],t.s)
+B.a5y=s(["EEEE, d 'de' MMMM 'de' y","d 'de' MMMM 'de' y","d MMM y","dd/MM/yy"],t.s)
 B.xQ=s(["\u0436\u0441","\u0434\u0441","\u0441\u0441","\u0441\u0440","\u0431\u0441","\u0436\u043c","\u0441\u0431"],t.s)
 B.xR=s(["\u056f\u056b\u0580\u0561\u056f\u056b","\u0565\u0580\u056f\u0578\u0582\u0577\u0561\u0562\u0569\u056b","\u0565\u0580\u0565\u0584\u0577\u0561\u0562\u0569\u056b","\u0579\u0578\u0580\u0565\u0584\u0577\u0561\u0562\u0569\u056b","\u0570\u056b\u0576\u0563\u0577\u0561\u0562\u0569\u056b","\u0578\u0582\u0580\u0562\u0561\u0569","\u0577\u0561\u0562\u0561\u0569"],t.s)
 B.xS=s(["\u09b0","\u09b8\u09cb","\u09ae","\u09ac\u09c1","\u09ac\u09c3","\u09b6\u09c1","\u09b6"],t.s)
 B.xT=s(["\u0d89\u0dbb\u0dd2\u0daf\u0dcf","\u0dc3\u0db3\u0dd4\u0daf\u0dcf","\u0d85\u0d9f\u0dc4","\u0db6\u0daf\u0dcf\u0daf\u0dcf","\u0db6\u0dca\u200d\u0dbb\u0dc4\u0dc3\u0dca","\u0dc3\u0dd2\u0d9a\u0dd4","\u0dc3\u0dd9\u0db1"],t.s)
-B.a5y=s(["F1","F2","F3","F4"],t.s)
-B.a5A=s(["1. \u010detrtletje","2. \u010detrtletje","3. \u010detrtletje","4. \u010detrtletje"],t.s)
-B.a5C=s(["I ketvirtis","II ketvirtis","III ketvirtis","IV ketvirtis"],t.s)
-B.a5D=s(["1:a kvartalet","2:a kvartalet","3:e kvartalet","4:e kvartalet"],t.s)
+B.a5A=s(["F1","F2","F3","F4"],t.s)
+B.a5C=s(["1. \u010detrtletje","2. \u010detrtletje","3. \u010detrtletje","4. \u010detrtletje"],t.s)
+B.a5E=s(["I ketvirtis","II ketvirtis","III ketvirtis","IV ketvirtis"],t.s)
+B.a5F=s(["1:a kvartalet","2:a kvartalet","3:e kvartalet","4:e kvartalet"],t.s)
 B.xV=s(["\u044f\u043d\u0443\u0430\u0440\u0438","\u0444\u0435\u0432\u0440\u0443\u0430\u0440\u0438","\u043c\u0430\u0440\u0442","\u0430\u043f\u0440\u0438\u043b","\u043c\u0430\u0439","\u044e\u043d\u0438","\u044e\u043b\u0438","\u0430\u0432\u0433\u0443\u0441\u0442","\u0441\u0435\u043f\u0442\u0435\u043c\u0432\u0440\u0438","\u043e\u043a\u0442\u043e\u043c\u0432\u0440\u0438","\u043d\u043e\u0435\u043c\u0432\u0440\u0438","\u0434\u0435\u043a\u0435\u043c\u0432\u0440\u0438"],t.s)
 B.pL=s(["\u0698\u0627\u0646\u0648\u06cc\u0647","\u0641\u0648\u0631\u06cc\u0647","\u0645\u0627\u0631\u0633","\u0622\u0648\u0631\u06cc\u0644","\u0645\u0647","\u0698\u0648\u0626\u0646","\u0698\u0648\u0626\u06cc\u0647","\u0627\u0648\u062a","\u0633\u067e\u062a\u0627\u0645\u0628\u0631","\u0627\u06a9\u062a\u0628\u0631","\u0646\u0648\u0627\u0645\u0628\u0631","\u062f\u0633\u0627\u0645\u0628\u0631"],t.s)
 B.xW=s(["e diel","e h\xebn\xeb","e mart\xeb","e m\xebrkur\xeb","e enjte","e premte","e shtun\xeb"],t.s)
-B.a5F=s([u.N,"Libro de caja","Cuentas por cobrar y por pagar","Pro-labore","Retiro de utilidades","Obligaciones del mes","Asistente de inteligencia artificial",u.f,u.C,"Hasta 30 notas fiscales por mes",u.b4,u.b,"Solicitudes por el Soporte"],t.s)
-B.a5G=s(["\u0441\u0456\u0447\u043d\u044f","\u043b\u044e\u0442\u043e\u0433\u043e","\u0431\u0435\u0440\u0435\u0437\u043d\u044f","\u043a\u0432\u0456\u0442\u043d\u044f","\u0442\u0440\u0430\u0432\u043d\u044f","\u0447\u0435\u0440\u0432\u043d\u044f","\u043b\u0438\u043f\u043d\u044f","\u0441\u0435\u0440\u043f\u043d\u044f","\u0432\u0435\u0440\u0435\u0441\u043d\u044f","\u0436\u043e\u0432\u0442\u043d\u044f","\u043b\u0438\u0441\u0442\u043e\u043f\u0430\u0434\u0430","\u0433\u0440\u0443\u0434\u043d\u044f"],t.s)
-B.a5H=s(["Sv\u0113td.","Pirmd.","Otrd.","Tre\u0161d.","Ceturtd.","Piektd.","Sestd."],t.s)
+B.a5H=s(["\u0441\u0456\u0447\u043d\u044f","\u043b\u044e\u0442\u043e\u0433\u043e","\u0431\u0435\u0440\u0435\u0437\u043d\u044f","\u043a\u0432\u0456\u0442\u043d\u044f","\u0442\u0440\u0430\u0432\u043d\u044f","\u0447\u0435\u0440\u0432\u043d\u044f","\u043b\u0438\u043f\u043d\u044f","\u0441\u0435\u0440\u043f\u043d\u044f","\u0432\u0435\u0440\u0435\u0441\u043d\u044f","\u0436\u043e\u0432\u0442\u043d\u044f","\u043b\u0438\u0441\u0442\u043e\u043f\u0430\u0434\u0430","\u0433\u0440\u0443\u0434\u043d\u044f"],t.s)
+B.a5I=s(["Sv\u0113td.","Pirmd.","Otrd.","Tre\u0161d.","Ceturtd.","Piektd.","Sestd."],t.s)
 B.xX=s(["urt.","ots.","mar.","api.","mai.","eka.","uzt.","abu.","ira.","urr.","aza.","abe."],t.s)
 B.xY=s(["1-\u0440 \u0441\u0430\u0440","2-\u0440 \u0441\u0430\u0440","3-\u0440 \u0441\u0430\u0440","4-\u0440 \u0441\u0430\u0440","5-\u0440 \u0441\u0430\u0440","6-\u0440 \u0441\u0430\u0440","7-\u0440 \u0441\u0430\u0440","8-\u0440 \u0441\u0430\u0440","9-\u0440 \u0441\u0430\u0440","10-\u0440 \u0441\u0430\u0440","11-\u0440 \u0441\u0430\u0440","12-\u0440 \u0441\u0430\u0440"],t.s)
 B.xZ=s(["Oca","\u015eub","Mar","Nis","May","Haz","Tem","A\u011fu","Eyl","Eki","Kas","Ara"],t.s)
@@ -128701,90 +128702,91 @@ B.y_=s(["\u0e21\u0e01\u0e23\u0e32\u0e04\u0e21","\u0e01\u0e38\u0e21\u0e20\u0e32\u
 B.cF=new A.mS(0,"label")
 B.cd=new A.mS(1,"avatar")
 B.dS=new A.mS(2,"deleteIcon")
-B.a5N=s([B.cF,B.cd,B.dS],A.ac("A<mS>"))
-B.a5O=s(["\u0908. \u0938. \u092a\u0942.","\u0907. \u0938."],t.s)
-B.a5Q=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
-B.a5R=s(["\u05dc\u05e4\u05e0\u05d9 \u05d4\u05e1\u05e4\u05d9\u05e8\u05d4","\u05dc\u05e1\u05e4\u05d9\u05e8\u05d4"],t.s)
-B.a5S=s(["I \u10d9\u10d5.","II \u10d9\u10d5.","III \u10d9\u10d5.","IV \u10d9\u10d5."],t.s)
+B.a5O=s([B.cF,B.cd,B.dS],A.ac("A<mS>"))
+B.a5P=s(["\u0908. \u0938. \u092a\u0942.","\u0907. \u0938."],t.s)
+B.a5R=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
+B.a5S=s(["\u05dc\u05e4\u05e0\u05d9 \u05d4\u05e1\u05e4\u05d9\u05e8\u05d4","\u05dc\u05e1\u05e4\u05d9\u05e8\u05d4"],t.s)
+B.a5T=s(["I \u10d9\u10d5.","II \u10d9\u10d5.","III \u10d9\u10d5.","IV \u10d9\u10d5."],t.s)
 B.y0=s(["janv.","f\xe9vr.","mars","avr.","mai","juin","juil.","ao\xfbt","sept.","oct.","nov.","d\xe9c."],t.s)
-B.a5T=s(["1\u0ca8\u0cc7 \u0ca4\u0ccd\u0cb0\u0cc8\u0cae\u0cbe\u0cb8\u0cbf\u0c95","2\u0ca8\u0cc7 \u0ca4\u0ccd\u0cb0\u0cc8\u0cae\u0cbe\u0cb8\u0cbf\u0c95","3\u0ca8\u0cc7 \u0ca4\u0ccd\u0cb0\u0cc8\u0cae\u0cbe\u0cb8\u0cbf\u0c95","4\u0ca8\u0cc7 \u0ca4\u0ccd\u0cb0\u0cc8\u0cae\u0cbe\u0cb8\u0cbf\u0c95"],t.s)
-B.a5U=s(["Ion","Chw","Maw","Ebr","Mai","Meh","Gor","Awst","Medi","Hyd","Tach","Rhag"],t.s)
+B.a5U=s(["1\u0ca8\u0cc7 \u0ca4\u0ccd\u0cb0\u0cc8\u0cae\u0cbe\u0cb8\u0cbf\u0c95","2\u0ca8\u0cc7 \u0ca4\u0ccd\u0cb0\u0cc8\u0cae\u0cbe\u0cb8\u0cbf\u0c95","3\u0ca8\u0cc7 \u0ca4\u0ccd\u0cb0\u0cc8\u0cae\u0cbe\u0cb8\u0cbf\u0c95","4\u0ca8\u0cc7 \u0ca4\u0ccd\u0cb0\u0cc8\u0cae\u0cbe\u0cb8\u0cbf\u0c95"],t.s)
+B.a5V=s(["Ion","Chw","Maw","Ebr","Mai","Meh","Gor","Awst","Medi","Hyd","Tach","Rhag"],t.s)
 B.y1=s(["ika-1 quarter","ika-2 quarter","ika-3 quarter","ika-4 na quarter"],t.s)
-B.a5V=s(["Suku pertama","Suku Ke-2","Suku Ke-3","Suku Ke-4"],t.s)
-B.a5W=s(["1. \u010dtvrtlet\xed","2. \u010dtvrtlet\xed","3. \u010dtvrtlet\xed","4. \u010dtvrtlet\xed"],t.s)
+B.a5W=s(["Suku pertama","Suku Ke-2","Suku Ke-3","Suku Ke-4"],t.s)
+B.a5X=s(["1. \u010dtvrtlet\xed","2. \u010dtvrtlet\xed","3. \u010dtvrtlet\xed","4. \u010dtvrtlet\xed"],t.s)
 B.y2=s(["\u0a9c\u0abe\u0aa8\u0acd\u0aaf\u0ac1\u0a86\u0ab0\u0ac0","\u0aab\u0ac7\u0aac\u0acd\u0ab0\u0ac1\u0a86\u0ab0\u0ac0","\u0aae\u0abe\u0ab0\u0acd\u0a9a","\u0a8f\u0aaa\u0acd\u0ab0\u0abf\u0ab2","\u0aae\u0ac7","\u0a9c\u0ac2\u0aa8","\u0a9c\u0ac1\u0ab2\u0abe\u0a88","\u0a91\u0a97\u0ab8\u0acd\u0a9f","\u0ab8\u0aaa\u0acd\u0a9f\u0ac7\u0aae\u0acd\u0aac\u0ab0","\u0a91\u0a95\u0acd\u0a9f\u0acb\u0aac\u0ab0","\u0aa8\u0ab5\u0ac7\u0aae\u0acd\u0aac\u0ab0","\u0aa1\u0abf\u0ab8\u0ac7\u0aae\u0acd\u0aac\u0ab0"],t.s)
-B.a5Z=s(["EEEE, dd MMMM y","dd MMMM y","dd MMM y","y/MM/dd"],t.s)
+B.a6_=s(["EEEE, dd MMMM y","dd MMMM y","dd MMM y","y/MM/dd"],t.s)
 B.y3=s(["\u1303\u1295","\u134c\u1265","\u121b\u122d\u127d","\u12a4\u1355\u122a","\u121c\u12ed","\u1301\u1295","\u1301\u120b\u12ed","\u12a6\u1308\u1235","\u1234\u1355\u1274","\u12a6\u12ad\u1276","\u1296\u126c\u121d","\u12f2\u1234\u121d"],t.s)
 B.y4=s(["jan.","feb.","mar.","apr.","maj","jun.","jul.","avg.","sep.","okt.","nov.","dec."],t.s)
 B.lw=s(["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"],t.s)
-B.a60=s([1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298],t.t)
+B.a61=s([1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298],t.t)
 B.lx=s(["1.\xba trimestre","2.\xba trimestre","3.\xba trimestre","4.\xba trimestre"],t.s)
-B.a62=s(["H.mm.ss zzzz","H.mm.ss z","H.mm.ss","H.mm"],t.s)
-B.a63=s(["\u043d\u044d\u0433\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0445\u043e\u0451\u0440\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0433\u0443\u0440\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0434\u04e9\u0440\u04e9\u0432\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0442\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0437\u0443\u0440\u0433\u0430\u0430\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0434\u043e\u043b\u043e\u043e\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u043d\u0430\u0439\u043c\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0435\u0441\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0430\u0440\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0430\u0440\u0432\u0430\u043d \u043d\u044d\u0433\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0430\u0440\u0432\u0430\u043d \u0445\u043e\u0451\u0440\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440"],t.s)
-B.a65=s(["1-\u0440 \u0443\u043b\u0438\u0440\u0430\u043b","2-\u0440 \u0443\u043b\u0438\u0440\u0430\u043b","3-\u0440 \u0443\u043b\u0438\u0440\u0430\u043b","4-\u0440 \u0443\u043b\u0438\u0440\u0430\u043b"],t.s)
+B.a63=s(["H.mm.ss zzzz","H.mm.ss z","H.mm.ss","H.mm"],t.s)
+B.a64=s(["\u043d\u044d\u0433\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0445\u043e\u0451\u0440\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0433\u0443\u0440\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0434\u04e9\u0440\u04e9\u0432\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0442\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0437\u0443\u0440\u0433\u0430\u0430\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0434\u043e\u043b\u043e\u043e\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u043d\u0430\u0439\u043c\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0435\u0441\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0430\u0440\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0430\u0440\u0432\u0430\u043d \u043d\u044d\u0433\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0430\u0440\u0432\u0430\u043d \u0445\u043e\u0451\u0440\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440"],t.s)
+B.a66=s(["1-\u0440 \u0443\u043b\u0438\u0440\u0430\u043b","2-\u0440 \u0443\u043b\u0438\u0440\u0430\u043b","3-\u0440 \u0443\u043b\u0438\u0440\u0430\u043b","4-\u0440 \u0443\u043b\u0438\u0440\u0430\u043b"],t.s)
 B.pM=s(["\u7b2c1\u5b63","\u7b2c2\u5b63","\u7b2c3\u5b63","\u7b2c4\u5b63"],t.s)
 B.y5=s(["\u0b1c\u0b3e","\u0b2b\u0b47","\u0b2e\u0b3e","\u0b05","\u0b2e\u0b07","\u0b1c\u0b41","\u0b1c\u0b41","\u0b05","\u0b38\u0b47","\u0b05","\u0b28","\u0b21\u0b3f"],t.s)
-B.a67=s(["Janeiro","Fevereiro","Mar\xe7o","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"],t.s)
+B.a68=s(["Janeiro","Fevereiro","Mar\xe7o","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"],t.s)
 B.eD=s(["E","F","M","A","M","J","J","A","S","O","N","D"],t.s)
 B.y6=s(["Ean\xe1ir","Feabhra","M\xe1rta","Aibre\xe1n","Bealtaine","Meitheamh","I\xfail","L\xfanasa","Me\xe1n F\xf3mhair","Deireadh F\xf3mhair","Samhain","Nollaig"],t.s)
-B.a68=s(["1.er trimestre","2.\xba trimestre","3.er trimestre","4.\xba trimestre"],t.s)
-B.a69=s(["1-chorak","2-chorak","3-chorak","4-chorak"],t.s)
-B.a6a=s(["\u0e1b\u0e35\u0e01\u0e48\u0e2d\u0e19\u0e04\u0e23\u0e34\u0e2a\u0e15\u0e01\u0e32\u0e25","\u0e04\u0e23\u0e34\u0e2a\u0e15\u0e4c\u0e28\u0e31\u0e01\u0e23\u0e32\u0e0a"],t.s)
+B.a69=s(["1.er trimestre","2.\xba trimestre","3.er trimestre","4.\xba trimestre"],t.s)
+B.a6a=s(["1-chorak","2-chorak","3-chorak","4-chorak"],t.s)
+B.a6b=s(["\u0e1b\u0e35\u0e01\u0e48\u0e2d\u0e19\u0e04\u0e23\u0e34\u0e2a\u0e15\u0e01\u0e32\u0e25","\u0e04\u0e23\u0e34\u0e2a\u0e15\u0e4c\u0e28\u0e31\u0e01\u0e23\u0e32\u0e0a"],t.s)
 B.y7=s(["\u65e5\u66dc\u65e5","\u6708\u66dc\u65e5","\u706b\u66dc\u65e5","\u6c34\u66dc\u65e5","\u6728\u66dc\u65e5","\u91d1\u66dc\u65e5","\u571f\u66dc\u65e5"],t.s)
-B.a6b=s(["Emisi\xf3n de NFS-e y NF-e en la palma de la mano, en tiempo real","Control de las notas emitidas y recibidas por el CNPJ","Cuentas por cobrar y cuentas por pagar","Pro-labore y retiro de utilidades","N\xf3mina e impuesto de renta","Libro de caja y cierre del mes en el celular","Asistente IA para dudas del d\xeda a d\xeda","Contador habilitado que firma los libros en los planes con seguimiento","Rutinas del d\xeda a d\xeda en el aparato, con LGPD"],t.s)
+B.a6c=s(["Emisi\xf3n de NFS-e y NF-e en la palma de la mano, en tiempo real","Control de las notas emitidas y recibidas por el CNPJ","Cuentas por cobrar y cuentas por pagar","Pro-labore y retiro de utilidades","N\xf3mina e impuesto de renta","Libro de caja y cierre del mes en el celular","Asistente IA para dudas del d\xeda a d\xeda","Contador habilitado que firma los libros en los planes con seguimiento","Rutinas del d\xeda a d\xeda en el aparato, con LGPD"],t.s)
 B.y8=s(["\u044f\u043d\u0432\u0430\u0440\u044c","\u0444\u0435\u0432\u0440\u0430\u043b\u044c","\u043c\u0430\u0440\u0442","\u0430\u043f\u0440\u0435\u043b\u044c","\u043c\u0430\u0439","\u0438\u044e\u043d\u044c","\u0438\u044e\u043b\u044c","\u0430\u0432\u0433\u0443\u0441\u0442","\u0441\u0435\u043d\u0442\u044f\u0431\u0440\u044c","\u043e\u043a\u0442\u044f\u0431\u0440\u044c","\u043d\u043e\u044f\u0431\u0440\u044c","\u0434\u0435\u043a\u0430\u0431\u0440\u044c"],t.s)
 B.y9=s(["M","S","S","R","K","J","S"],t.s)
 B.ya=s(["\u043d\u0435\u0434.","\u043f\u043e\u043d.","\u0432\u0442\u043e.","\u0441\u0440\u0435.","\u0447\u0435\u0442.","\u043f\u0435\u0442.","\u0441\u0430\u0431."],t.s)
 B.ly=s(["dg.","dl.","dt.","dc.","dj.","dv.","ds."],t.s)
-B.a6d=s(["f.h.","e.h."],t.s)
+B.a6e=s(["f.h.","e.h."],t.s)
 B.yb=s(["\u0436\u0435\u043a\u0441\u0435\u043d\u0431\u0456","\u0434\u04af\u0439\u0441\u0435\u043d\u0431\u0456","\u0441\u0435\u0439\u0441\u0435\u043d\u0431\u0456","\u0441\u04d9\u0440\u0441\u0435\u043d\u0431\u0456","\u0431\u0435\u0439\u0441\u0435\u043d\u0431\u0456","\u0436\u04b1\u043c\u0430","\u0441\u0435\u043d\u0431\u0456"],t.s)
 B.yc=s(["\u0ead\u0eb2\u0e97\u0eb4\u0e94","\u0e88\u0eb1\u0e99","\u0ead\u0eb1\u0e87\u0e84\u0eb2\u0e99","\u0e9e\u0eb8\u0e94","\u0e9e\u0eb0\u0eab\u0eb1\u0e94","\u0eaa\u0eb8\u0e81","\u0ec0\u0eaa\u0ebb\u0eb2"],t.s)
-B.a6f=s(["\u17a2\u17b6\u1791\u17b7\u178f\u17d2\u1799","\u1785\u1793\u17d2\u1791","\u17a2\u1784\u17d2\u1782\u17b6\u179a","\u1796\u17bb\u1792","\u1796\u17d2\u179a\u17a0\u179f\u17d2\u1794\u178f\u17b7\u17cd","\u179f\u17bb\u1780\u17d2\u179a","\u179f\u17c5\u179a\u17cd"],t.s)
-B.a6i=s(["{1}\u060c \u0633\u0627\u0639\u062a {0}","{1}\u060c \u0633\u0627\u0639\u062a {0}","{1}\u060c\u200f {0}","{1}\u060c\u200f {0}"],t.s)
-B.a6j=s(["\u0ca4\u0ccd\u0cb0\u0cc8 1","\u0ca4\u0ccd\u0cb0\u0cc8 2","\u0ca4\u0ccd\u0cb0\u0cc8 3","\u0ca4\u0ccd\u0cb0\u0cc8 4"],t.s)
-B.a6k=s(["p\u0159ed na\u0161\xedm letopo\u010dtem","na\u0161eho letopo\u010dtu"],t.s)
-B.a6l=s(["X","F","M","A","M","X","X","A","S","O","N","D"],t.s)
-B.a6m=s(["p.d.","m.d."],t.s)
-B.a6n=s(["ikota yesi-1","ikota yesi-2","ikota yesi-3","ikota yesi-4"],t.s)
-B.a6o=s(["\u0434\u0430 \u043d\u0430\u0440\u0430\u0434\u0436\u044d\u043d\u043d\u044f \u0425\u0440\u044b\u0441\u0442\u043e\u0432\u0430","\u0430\u0434 \u043d\u0430\u0440\u0430\u0434\u0436\u044d\u043d\u043d\u044f \u0425\u0440\u044b\u0441\u0442\u043e\u0432\u0430"],t.s)
-B.a6p=s(["tammikuuta","helmikuuta","maaliskuuta","huhtikuuta","toukokuuta","kes\xe4kuuta","hein\xe4kuuta","elokuuta","syyskuuta","lokakuuta","marraskuuta","joulukuuta"],t.s)
+B.a6g=s(["\u17a2\u17b6\u1791\u17b7\u178f\u17d2\u1799","\u1785\u1793\u17d2\u1791","\u17a2\u1784\u17d2\u1782\u17b6\u179a","\u1796\u17bb\u1792","\u1796\u17d2\u179a\u17a0\u179f\u17d2\u1794\u178f\u17b7\u17cd","\u179f\u17bb\u1780\u17d2\u179a","\u179f\u17c5\u179a\u17cd"],t.s)
+B.a6j=s(["{1}\u060c \u0633\u0627\u0639\u062a {0}","{1}\u060c \u0633\u0627\u0639\u062a {0}","{1}\u060c\u200f {0}","{1}\u060c\u200f {0}"],t.s)
+B.a6k=s(["\u0ca4\u0ccd\u0cb0\u0cc8 1","\u0ca4\u0ccd\u0cb0\u0cc8 2","\u0ca4\u0ccd\u0cb0\u0cc8 3","\u0ca4\u0ccd\u0cb0\u0cc8 4"],t.s)
+B.a6l=s(["p\u0159ed na\u0161\xedm letopo\u010dtem","na\u0161eho letopo\u010dtu"],t.s)
+B.a6m=s(["X","F","M","A","M","X","X","A","S","O","N","D"],t.s)
+B.a6n=s(["p.d.","m.d."],t.s)
+B.a6o=s(["ikota yesi-1","ikota yesi-2","ikota yesi-3","ikota yesi-4"],t.s)
+B.a6p=s(["\u0434\u0430 \u043d\u0430\u0440\u0430\u0434\u0436\u044d\u043d\u043d\u044f \u0425\u0440\u044b\u0441\u0442\u043e\u0432\u0430","\u0430\u0434 \u043d\u0430\u0440\u0430\u0434\u0436\u044d\u043d\u043d\u044f \u0425\u0440\u044b\u0441\u0442\u043e\u0432\u0430"],t.s)
+B.a6q=s(["tammikuuta","helmikuuta","maaliskuuta","huhtikuuta","toukokuuta","kes\xe4kuuta","hein\xe4kuuta","elokuuta","syyskuuta","lokakuuta","marraskuuta","joulukuuta"],t.s)
 B.yd=s(["ig.","al.","ar.","az.","og.","or.","lr."],t.s)
 B.ye=s(["\u0930\u0935\u093f\u0935\u093e\u0930","\u0938\u094b\u092e\u0935\u093e\u0930","\u092e\u0902\u0917\u0932\u0935\u093e\u0930","\u092c\u0941\u0927\u0935\u093e\u0930","\u0917\u0941\u0930\u0941\u0935\u093e\u0930","\u0936\u0941\u0915\u094d\u0930\u0935\u093e\u0930","\u0936\u0928\u093f\u0935\u093e\u0930"],t.s)
-B.a6r=s(["\xd6\xd6","\xd6S"],t.s)
-B.a6s=s(["\u0c95\u0ccd\u0cb0\u0cbf.\u0caa\u0cc2","\u0c95\u0ccd\u0cb0\u0cbf.\u0cb6"],t.s)
-B.a6t=s(["EEEE\u0e17\u0e35\u0e48 d MMMM G y","d MMMM G y","d MMM y","d/M/yy"],t.s)
-B.a6u=s(["prie\u0161piet","popiet"],t.s)
-B.a6v=s(["K.a.","K.o."],t.s)
-B.a6w=s(["1\u0ab2\u0acb \u0aa4\u0acd\u0ab0\u0abf\u0aae\u0abe\u0ab8","2\u0a9c\u0acb \u0aa4\u0acd\u0ab0\u0abf\u0aae\u0abe\u0ab8","3\u0a9c\u0acb \u0aa4\u0acd\u0ab0\u0abf\u0aae\u0abe\u0ab8","4\u0aa5\u0acb \u0aa4\u0acd\u0ab0\u0abf\u0aae\u0abe\u0ab8"],t.s)
+B.a6s=s(["\xd6\xd6","\xd6S"],t.s)
+B.a6t=s(["\u0c95\u0ccd\u0cb0\u0cbf.\u0caa\u0cc2","\u0c95\u0ccd\u0cb0\u0cbf.\u0cb6"],t.s)
+B.a6u=s(["EEEE\u0e17\u0e35\u0e48 d MMMM G y","d MMMM G y","d MMM y","d/M/yy"],t.s)
+B.a6v=s(["prie\u0161piet","popiet"],t.s)
+B.a6w=s(["K.a.","K.o."],t.s)
+B.a6x=s(["1\u0ab2\u0acb \u0aa4\u0acd\u0ab0\u0abf\u0aae\u0abe\u0ab8","2\u0a9c\u0acb \u0aa4\u0acd\u0ab0\u0abf\u0aae\u0abe\u0ab8","3\u0a9c\u0acb \u0aa4\u0acd\u0ab0\u0abf\u0aae\u0abe\u0ab8","4\u0aa5\u0acb \u0aa4\u0acd\u0ab0\u0abf\u0aae\u0abe\u0ab8"],t.s)
 B.yf=s(["s\xf8n.","man.","tirs.","ons.","tors.","fre.","l\xf8r."],t.s)
 B.yg=s(["\u7d00\u5143\u524d","\u897f\u66a6"],t.s)
 B.yh=s(["\u0a9c\u0abe","\u0aab\u0ac7","\u0aae\u0abe","\u0a8f","\u0aae\u0ac7","\u0a9c\u0ac2","\u0a9c\u0ac1","\u0a91","\u0ab8","\u0a91","\u0aa8","\u0aa1\u0abf"],t.s)
-B.a6y=s(["1e kwartaal","2e kwartaal","3e kwartaal","4e kwartaal"],t.s)
-B.a6z=s(["de.","du."],t.s)
-B.a6A=s(["i. e.","i. sz."],t.s)
+B.a6z=s(["1e kwartaal","2e kwartaal","3e kwartaal","4e kwartaal"],t.s)
+B.a6A=s(["de.","du."],t.s)
+B.a6B=s(["i. e.","i. sz."],t.s)
 B.yi=s(["Ahad","Isnin","Selasa","Rabu","Khamis","Jumaat","Sabtu"],t.s)
 B.yj=s(["sunnudagur","m\xe1nudagur","\xferi\xf0judagur","mi\xf0vikudagur","fimmtudagur","f\xf6studagur","laugardagur"],t.s)
-B.a6D=s(["\u0b2a\u0b42","\u0b05"],t.s)
+B.a6E=s(["\u0b2a\u0b42","\u0b05"],t.s)
 B.yk=s(["\u1007\u1014\u103a\u1014\u101d\u102b\u101b\u102e","\u1016\u1031\u1016\u1031\u102c\u103a\u101d\u102b\u101b\u102e","\u1019\u1010\u103a","\u1027\u1015\u103c\u102e","\u1019\u1031","\u1007\u103d\u1014\u103a","\u1007\u1030\u101c\u102d\u102f\u1004\u103a","\u1029\u1002\u102f\u1010\u103a","\u1005\u1000\u103a\u1010\u1004\u103a\u1018\u102c","\u1021\u1031\u102c\u1000\u103a\u1010\u102d\u102f\u1018\u102c","\u1014\u102d\u102f\u101d\u1004\u103a\u1018\u102c","\u1012\u102e\u1007\u1004\u103a\u1018\u102c"],t.s)
 B.lz=s(["\u9031\u65e5","\u9031\u4e00","\u9031\u4e8c","\u9031\u4e09","\u9031\u56db","\u9031\u4e94","\u9031\u516d"],t.s)
 B.yl=s(["G","F","M","A","M","G","L","A","S","O","N","D"],t.s)
 B.fm=s(["K1","K2","K3","K4"],t.s)
-B.a6J=s(["KK","BK"],t.s)
+B.a6K=s(["KK","BK"],t.s)
 B.lA=s(["s\xf8n.","man.","tir.","ons.","tor.","fre.","l\xf8r."],t.s)
-B.a6K=s(["m.","p."],t.s)
-B.a6L=s(["KV1","KV2","KV3","KV4"],t.s)
+B.a6L=s(["m.","p."],t.s)
+B.a6M=s(["KV1","KV2","KV3","KV4"],t.s)
+B.a6N=s([u.H,"Livro Caixa","Contas a receber e a pagar","Pr\xf3-labore","Retirada de lucros","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,u.h,"150 emiss\xf5es de Notas Fiscais por m\xeas",u.F,u.k,"Solicita\xe7\xf5es pelo Suporte"],t.s)
 B.lB=s(["n","p","u","s","\u010d","p","s"],t.s)
-B.a6M=s(["1Hh","2Hh","3Hh","4Hh"],t.s)
+B.a6O=s(["1Hh","2Hh","3Hh","4Hh"],t.s)
 B.ym=s(["\u17a2\u17b6\u1791\u17b7\u178f\u17d2\u1799","\u1785\u1793\u17d2\u1791","\u17a2\u1784\u17d2\u1782\u17b6\u179a","\u1796\u17bb\u1792","\u1796\u17d2\u179a\u17a0","\u179f\u17bb\u1780\u17d2\u179a","\u179f\u17c5\u179a\u17cd"],t.s)
 B.yn=s(["\u0b9c\u0ba9\u0bb5\u0bb0\u0bbf","\u0baa\u0bbf\u0baa\u0bcd\u0bb0\u0bb5\u0bb0\u0bbf","\u0bae\u0bbe\u0bb0\u0bcd\u0b9a\u0bcd","\u0b8f\u0baa\u0bcd\u0bb0\u0bb2\u0bcd","\u0bae\u0bc7","\u0b9c\u0bc2\u0ba9\u0bcd","\u0b9c\u0bc2\u0bb2\u0bc8","\u0b86\u0b95\u0bb8\u0bcd\u0b9f\u0bcd","\u0b9a\u0bc6\u0baa\u0bcd\u0b9f\u0bae\u0bcd\u0baa\u0bb0\u0bcd","\u0b85\u0b95\u0bcd\u0b9f\u0bcb\u0baa\u0bb0\u0bcd","\u0ba8\u0bb5\u0bae\u0bcd\u0baa\u0bb0\u0bcd","\u0b9f\u0bbf\u0b9a\u0bae\u0bcd\u0baa\u0bb0\u0bcd"],t.s)
-B.a6N=s(["\u0434\u0430 \u043d.\u044d.","\u043d.\u044d."],t.s)
-B.a6O=s(["\xeenainte de Hristos","dup\u0103 Hristos"],t.s)
+B.a6P=s(["\u0434\u0430 \u043d.\u044d.","\u043d.\u044d."],t.s)
+B.a6Q=s(["\xeenainte de Hristos","dup\u0103 Hristos"],t.s)
 B.lC=s(["nedjelja","ponedjeljak","utorak","srijeda","\u010detvrtak","petak","subota"],t.s)
 B.lD=s(["\u0627\u062a\u0648\u0627\u0631","\u067e\u06cc\u0631","\u0645\u0646\u06af\u0644","\u0628\u062f\u06be","\u062c\u0645\u0639\u0631\u0627\u062a","\u062c\u0645\u0639\u06c1","\u06c1\u0641\u062a\u06c1"],t.s)
 B.yo=s(["\u0441\u0456\u0447.","\u043b\u044e\u0442.","\u0431\u0435\u0440.","\u043a\u0432\u0456\u0442.","\u0442\u0440\u0430\u0432.","\u0447\u0435\u0440\u0432.","\u043b\u0438\u043f.","\u0441\u0435\u0440\u043f.","\u0432\u0435\u0440.","\u0436\u043e\u0432\u0442.","\u043b\u0438\u0441\u0442.","\u0433\u0440\u0443\u0434."],t.s)
-B.a6P=s(["m.a.","milodiy"],t.s)
-B.a6Q=s(["\u042f\u043d\u0432","\u0424\u0435\u0432","\u041c\u0430\u0440","\u0410\u043f\u0440","\u041c\u0430\u0439","\u0418\u044e\u043d","\u0418\u044e\u043b","\u0410\u0432\u0433","\u0421\u0435\u043d","\u041e\u043a\u0442","\u041d\u043e\u044f","\u0414\u0435\u043a"],t.s)
-B.a6S=s(["1. \u0442\u0440\u0438\u043c.","2. \u0442\u0440\u0438\u043c.","3. \u0442\u0440\u0438\u043c.","4. \u0442\u0440\u0438\u043c."],t.s)
+B.a6R=s(["m.a.","milodiy"],t.s)
+B.a6S=s(["\u042f\u043d\u0432","\u0424\u0435\u0432","\u041c\u0430\u0440","\u0410\u043f\u0440","\u041c\u0430\u0439","\u0418\u044e\u043d","\u0418\u044e\u043b","\u0410\u0432\u0433","\u0421\u0435\u043d","\u041e\u043a\u0442","\u041d\u043e\u044f","\u0414\u0435\u043a"],t.s)
+B.a6U=s(["1. \u0442\u0440\u0438\u043c.","2. \u0442\u0440\u0438\u043c.","3. \u0442\u0440\u0438\u043c.","4. \u0442\u0440\u0438\u043c."],t.s)
 B.bW=new A.fW(0,"icon")
 B.ce=new A.fW(1,"input")
 B.bk=new A.fW(2,"label")
@@ -128796,31 +128798,31 @@ B.c3=new A.fW(7,"suffixIcon")
 B.ds=new A.fW(8,"helperError")
 B.dt=new A.fW(9,"counter")
 B.eW=new A.fW(10,"container")
-B.a6T=s([B.bW,B.ce,B.bk,B.cs,B.ct,B.cu,B.bc,B.c3,B.ds,B.dt,B.eW],A.ac("A<fW>"))
+B.a6V=s([B.bW,B.ce,B.bk,B.cs,B.ct,B.cu,B.bc,B.c3,B.ds,B.dt,B.eW],A.ac("A<fW>"))
 B.yp=s(["s\xf6n","m\xe5n","tis","ons","tors","fre","l\xf6r"],t.s)
 B.fn=s(["a.C.","d.C."],t.s)
-B.a6U=s(["\u0d1e","\u0d24\u0d3f","\u0d1a\u0d4a","\u0d2c\u0d41","\u0d35\u0d4d\u0d2f\u0d3e","\u0d35\u0d46","\u0d36"],t.s)
+B.a6W=s(["\u0d1e","\u0d24\u0d3f","\u0d1a\u0d4a","\u0d2c\u0d41","\u0d35\u0d4d\u0d2f\u0d3e","\u0d35\u0d46","\u0d36"],t.s)
 B.dk=s(["a.m.","p.m."],t.s)
-B.a6W=s(["\u1229\u12651","\u1229\u12652","\u1229\u12653","\u1229\u12654"],t.s)
+B.a6Y=s(["\u1229\u12651","\u1229\u12652","\u1229\u12653","\u1229\u12654"],t.s)
 B.a0w=new A.a5("O que e o Or\xe7amentos e Gest\xe3o?","Aplicacao de gestao no telemovel, com dados locais (SQLite). Agenda (clientes e fornecedores), orcamentos, ordens de servico, caixa e PDF. Site: https://perfectgestdev.com. Sem anuncios in-app.")
 B.a_k=new A.a5("Funciona sem internet?","Sim, o uso diario e offline-first. Analytics, Remote Config e Firestore tecnico podem usar rede.")
 B.a_z=new A.a5("Ha assinatura?","As operacoes podem ser usadas sem assinatura obrigatoria. Existe Plano Pro opcional na Google Play (preco na loja).")
 B.a_D=new A.a5("Como exporto os meus dados?","Configuracoes \u2192 exportar ZIP JSON, ou backup local. Voce escolhe com quem partilhar.")
 B.a_g=new A.a5("Como apago os dados?","Configuracoes \u2192 eliminar dados neste aparelho, ou desinstalar. Telemetria: e-mail suporte@perfectgestdev.com.")
 B.a_F=new A.a5("Sugestoes?","Aba Empresa ou e-mail suporte@perfectgestdev.com.")
-B.a6X=s([B.wh,B.a0w,B.a_k,B.a_z,B.a_D,B.a_g,B.a_F],t.h)
-B.a6Y=s(["\u0e81\u0ec8\u0ead\u0e99\u0e97\u0ec8\u0ebd\u0e87","\u0eab\u0ebc\u0eb1\u0e87\u0e97\u0ec8\u0ebd\u0e87"],t.s)
+B.a6Z=s([B.wh,B.a0w,B.a_k,B.a_z,B.a_D,B.a_g,B.a_F],t.h)
+B.a7_=s(["\u0e81\u0ec8\u0ead\u0e99\u0e97\u0ec8\u0ebd\u0e87","\u0eab\u0ebc\u0eb1\u0e87\u0e97\u0ec8\u0ebd\u0e87"],t.s)
 B.yq=s(["jan.","febr.","m\xe1rc.","\xe1pr.","m\xe1j.","j\xfan.","j\xfal.","aug.","szept.","okt.","nov.","dec."],t.s)
 B.yr=s(["yanvar","fevral","mart","aprel","may","iyun","iyul","avqust","sentyabr","oktyabr","noyabr","dekabr"],t.s)
 B.af_=new A.dg("en",null,"US")
 B.ys=s([B.af_],t.ss)
-B.a6Z=s(["\u049b\u0430\u04a3\u0442\u0430\u0440","\u0430\u049b\u043f\u0430\u043d","\u043d\u0430\u0443\u0440\u044b\u0437","\u0441\u04d9\u0443\u0456\u0440","\u043c\u0430\u043c\u044b\u0440","\u043c\u0430\u0443\u0441\u044b\u043c","\u0448\u0456\u043b\u0434\u0435","\u0442\u0430\u043c\u044b\u0437","\u049b\u044b\u0440\u043a\u04af\u0439\u0435\u043a","\u049b\u0430\u0437\u0430\u043d","\u049b\u0430\u0440\u0430\u0448\u0430","\u0436\u0435\u043b\u0442\u043e\u049b\u0441\u0430\u043d"],t.s)
+B.a70=s(["\u049b\u0430\u04a3\u0442\u0430\u0440","\u0430\u049b\u043f\u0430\u043d","\u043d\u0430\u0443\u0440\u044b\u0437","\u0441\u04d9\u0443\u0456\u0440","\u043c\u0430\u043c\u044b\u0440","\u043c\u0430\u0443\u0441\u044b\u043c","\u0448\u0456\u043b\u0434\u0435","\u0442\u0430\u043c\u044b\u0437","\u049b\u044b\u0440\u043a\u04af\u0439\u0435\u043a","\u049b\u0430\u0437\u0430\u043d","\u049b\u0430\u0440\u0430\u0448\u0430","\u0436\u0435\u043b\u0442\u043e\u049b\u0441\u0430\u043d"],t.s)
 B.yt=s(["\u05d9\u05e0\u05d5\u05f3","\u05e4\u05d1\u05e8\u05f3","\u05de\u05e8\u05e5","\u05d0\u05e4\u05e8\u05f3","\u05de\u05d0\u05d9","\u05d9\u05d5\u05e0\u05d9","\u05d9\u05d5\u05dc\u05d9","\u05d0\u05d5\u05d2\u05f3","\u05e1\u05e4\u05d8\u05f3","\u05d0\u05d5\u05e7\u05f3","\u05e0\u05d5\u05d1\u05f3","\u05d3\u05e6\u05de\u05f3"],t.s)
 B.yu=s(["Jan","Feb","Mar","Apr","May","June","July","Aug","Sept","Oct","Nov","Dec"],t.s)
-B.a70=s(["1\u0c35 \u0c24\u0c4d\u0c30\u0c48\u0c2e\u0c3e\u0c38\u0c3f\u0c15\u0c02","2\u0c35 \u0c24\u0c4d\u0c30\u0c48\u0c2e\u0c3e\u0c38\u0c3f\u0c15\u0c02","3\u0c35 \u0c24\u0c4d\u0c30\u0c48\u0c2e\u0c3e\u0c38\u0c3f\u0c15\u0c02","4\u0c35 \u0c24\u0c4d\u0c30\u0c48\u0c2e\u0c3e\u0c38\u0c3f\u0c15\u0c02"],t.s)
-B.a71=s(["1\u0b2e \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38","2\u0b5f \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38","3\u0b5f \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38","4\u0b30\u0b4d\u0b25 \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38"],t.s)
+B.a72=s(["1\u0c35 \u0c24\u0c4d\u0c30\u0c48\u0c2e\u0c3e\u0c38\u0c3f\u0c15\u0c02","2\u0c35 \u0c24\u0c4d\u0c30\u0c48\u0c2e\u0c3e\u0c38\u0c3f\u0c15\u0c02","3\u0c35 \u0c24\u0c4d\u0c30\u0c48\u0c2e\u0c3e\u0c38\u0c3f\u0c15\u0c02","4\u0c35 \u0c24\u0c4d\u0c30\u0c48\u0c2e\u0c3e\u0c38\u0c3f\u0c15\u0c02"],t.s)
+B.a73=s(["1\u0b2e \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38","2\u0b5f \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38","3\u0b5f \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38","4\u0b30\u0b4d\u0b25 \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38"],t.s)
 B.yv=s([0,41,61,101,131,181,251,301,360],t.n)
-B.a73=s(["\u0642\u0628\u0644 \u0627\u0644\u0645\u064a\u0644\u0627\u062f","\u0645\u064a\u0644\u0627\u062f\u064a"],t.s)
+B.a75=s(["\u0642\u0628\u0644 \u0627\u0644\u0645\u064a\u0644\u0627\u062f","\u0645\u064a\u0644\u0627\u062f\u064a"],t.s)
 B.yw=s(["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"],t.s)
 B.aCg=new A.oO(0,0)
 B.aCl=new A.oO(1,0.05)
@@ -128829,72 +128831,72 @@ B.aCk=new A.oO(6,0.11)
 B.aCi=new A.oO(8,0.12)
 B.aCh=new A.oO(12,0.14)
 B.yx=s([B.aCg,B.aCl,B.aCj,B.aCk,B.aCi,B.aCh],A.ac("A<oO>"))
-B.a78=s(["HH:mm:ss, zzzz","HH:mm:ss z","HH:mm:ss","HH:mm"],t.s)
+B.a7a=s(["HH:mm:ss, zzzz","HH:mm:ss z","HH:mm:ss","HH:mm"],t.s)
 B.lE=s(["\u041d\u044f","\u0414\u0430","\u041c\u044f","\u041b\u0445","\u041f\u04af","\u0411\u0430","\u0411\u044f"],t.s)
-B.a79=s(["EEEE, y. 'gada' d. MMMM","y. 'gada' d. MMMM","y. 'gada' d. MMM","dd.MM.yy"],t.s)
+B.a7b=s(["EEEE, y. 'gada' d. MMMM","y. 'gada' d. MMMM","y. 'gada' d. MMM","dd.MM.yy"],t.s)
 B.yy=s(["\u0d1e\u0d3e\u0d2f\u0d7c","\u0d24\u0d3f\u0d19\u0d4d\u0d15\u0d7e","\u0d1a\u0d4a\u0d35\u0d4d\u0d35","\u0d2c\u0d41\u0d27\u0d7b","\u0d35\u0d4d\u0d2f\u0d3e\u0d34\u0d02","\u0d35\u0d46\u0d33\u0d4d\u0d33\u0d3f","\u0d36\u0d28\u0d3f"],t.s)
-B.a7d=s(["sv\u0113td.","pirmd.","otrd.","tre\u0161d.","ceturtd.","piektd.","sestd."],t.s)
+B.a7f=s(["sv\u0113td.","pirmd.","otrd.","tre\u0161d.","ceturtd.","piektd.","sestd."],t.s)
 B.Ai=s([],t.t)
-B.a3w=s([6,18],t.t)
-B.a3x=s([6,22],t.t)
-B.a3A=s([6,26],t.t)
-B.a3G=s([6,30],t.t)
-B.a3M=s([6,34],t.t)
-B.a3y=s([6,22,38],t.t)
-B.a3z=s([6,24,42],t.t)
-B.a3B=s([6,26,46],t.t)
-B.a3F=s([6,28,50],t.t)
-B.a3H=s([6,30,54],t.t)
-B.a3L=s([6,32,58],t.t)
-B.a3N=s([6,34,62],t.t)
-B.a3C=s([6,26,46,66],t.t)
-B.a3D=s([6,26,48,70],t.t)
-B.a3E=s([6,26,50,74],t.t)
-B.a3I=s([6,30,54,78],t.t)
-B.a3J=s([6,30,56,82],t.t)
-B.a3K=s([6,30,58,86],t.t)
-B.a3O=s([6,34,62,90],t.t)
-B.a3g=s([6,28,50,72,94],t.t)
-B.a9m=s([6,26,50,74,98],t.t)
-B.ace=s([6,30,54,78,102],t.t)
-B.a77=s([6,28,54,80,106],t.t)
-B.aa1=s([6,32,58,84,110],t.t)
-B.a64=s([6,30,58,86,114],t.t)
-B.a5z=s([6,34,62,90,118],t.t)
+B.a3x=s([6,18],t.t)
+B.a3y=s([6,22],t.t)
+B.a3B=s([6,26],t.t)
+B.a3H=s([6,30],t.t)
+B.a3N=s([6,34],t.t)
+B.a3z=s([6,22,38],t.t)
+B.a3A=s([6,24,42],t.t)
+B.a3C=s([6,26,46],t.t)
+B.a3G=s([6,28,50],t.t)
+B.a3I=s([6,30,54],t.t)
+B.a3M=s([6,32,58],t.t)
+B.a3O=s([6,34,62],t.t)
+B.a3D=s([6,26,46,66],t.t)
+B.a3E=s([6,26,48,70],t.t)
+B.a3F=s([6,26,50,74],t.t)
+B.a3J=s([6,30,54,78],t.t)
+B.a3K=s([6,30,56,82],t.t)
+B.a3L=s([6,30,58,86],t.t)
+B.a3P=s([6,34,62,90],t.t)
+B.a3h=s([6,28,50,72,94],t.t)
+B.a9k=s([6,26,50,74,98],t.t)
+B.acc=s([6,30,54,78,102],t.t)
+B.a79=s([6,28,54,80,106],t.t)
+B.aa_=s([6,32,58,84,110],t.t)
+B.a65=s([6,30,58,86,114],t.t)
+B.a5B=s([6,34,62,90,118],t.t)
 B.aeX=s([6,26,50,74,98,122],t.t)
-B.aaS=s([6,30,54,78,102,126],t.t)
-B.adE=s([6,26,52,78,104,130],t.t)
-B.a9E=s([6,30,56,82,108,134],t.t)
-B.aen=s([6,34,60,86,112,138],t.t)
-B.a4l=s([6,30,58,86,114,142],t.t)
-B.adr=s([6,34,62,90,118,146],t.t)
-B.a9A=s([6,30,54,78,102,126,150],t.t)
-B.aai=s([6,24,50,76,102,128,154],t.t)
-B.a8d=s([6,28,54,80,106,132,158],t.t)
-B.a9W=s([6,32,58,84,110,136,162],t.t)
+B.aaP=s([6,30,54,78,102,126],t.t)
+B.adC=s([6,26,52,78,104,130],t.t)
+B.a9C=s([6,30,56,82,108,134],t.t)
+B.aem=s([6,34,60,86,112,138],t.t)
+B.a4o=s([6,30,58,86,114,142],t.t)
+B.adp=s([6,34,62,90,118,146],t.t)
+B.a9y=s([6,30,54,78,102,126,150],t.t)
+B.aaf=s([6,24,50,76,102,128,154],t.t)
+B.a8e=s([6,28,54,80,106,132,158],t.t)
+B.a9U=s([6,32,58,84,110,136,162],t.t)
 B.a1f=s([6,26,54,82,110,138,166],t.t)
-B.a66=s([6,30,58,86,114,142,170],t.t)
-B.a7e=s([B.Ai,B.a3w,B.a3x,B.a3A,B.a3G,B.a3M,B.a3y,B.a3z,B.a3B,B.a3F,B.a3H,B.a3L,B.a3N,B.a3C,B.a3D,B.a3E,B.a3I,B.a3J,B.a3K,B.a3O,B.a3g,B.a9m,B.ace,B.a77,B.aa1,B.a64,B.a5z,B.aeX,B.aaS,B.adE,B.a9E,B.aen,B.a4l,B.adr,B.a9A,B.aai,B.a8d,B.a9W,B.a1f,B.a66],t.Zb)
-B.a7f=s(["\u0431.\u0437.\u0447.","\u0431.\u0437."],t.s)
-B.a7g=s(["thg 1","thg 2","thg 3","thg 4","thg 5","thg 6","thg 7","thg 8","thg 9","thg 10","thg 11","thg 12"],t.s)
-B.a7i=s(["pre nove ere","nove ere"],t.s)
+B.a67=s([6,30,58,86,114,142,170],t.t)
+B.a7g=s([B.Ai,B.a3x,B.a3y,B.a3B,B.a3H,B.a3N,B.a3z,B.a3A,B.a3C,B.a3G,B.a3I,B.a3M,B.a3O,B.a3D,B.a3E,B.a3F,B.a3J,B.a3K,B.a3L,B.a3P,B.a3h,B.a9k,B.acc,B.a79,B.aa_,B.a65,B.a5B,B.aeX,B.aaP,B.adC,B.a9C,B.aem,B.a4o,B.adp,B.a9y,B.aaf,B.a8e,B.a9U,B.a1f,B.a67],t.Zb)
+B.a7h=s(["\u0431.\u0437.\u0447.","\u0431.\u0437."],t.s)
+B.a7i=s(["thg 1","thg 2","thg 3","thg 4","thg 5","thg 6","thg 7","thg 8","thg 9","thg 10","thg 11","thg 12"],t.s)
+B.a7k=s(["pre nove ere","nove ere"],t.s)
 B.yz=s(["\u0a10\u0a24","\u0a38\u0a4b\u0a2e","\u0a2e\u0a70\u0a17\u0a32","\u0a2c\u0a41\u0a71\u0a27","\u0a35\u0a40\u0a30","\u0a38\u0a3c\u0a41\u0a71\u0a15\u0a30","\u0a38\u0a3c\u0a28\u0a3f\u0a71\u0a1a\u0a30"],t.s)
 B.yA=s(["Januari","Februari","Machi","Aprili","Mei","Juni","Julai","Agosti","Septemba","Oktoba","Novemba","Desemba"],t.s)
 B.lF=s(["Linggo","Lunes","Martes","Miyerkules","Huwebes","Biyernes","Sabado"],t.s)
 B.yB=s(["Ionawr","Chwefror","Mawrth","Ebrill","Mai","Mehefin","Gorffennaf","Awst","Medi","Hydref","Tachwedd","Rhagfyr"],t.s)
-B.a7l=s(["1. \u010det.","2. \u010det.","3. \u010det.","4. \u010det."],t.s)
+B.a7n=s(["1. \u010det.","2. \u010det.","3. \u010det.","4. \u010det."],t.s)
 B.yC=s(["av. J.-C.","ap. J.-C."],t.s)
-B.a7m=s(["zzzz HH:mm:ss","z HH:mm:ss","HH:mm:ss","HH:mm"],t.s)
-B.a7n=s(["{1}\u060c {0}","{1}\u060c {0}","{1}\u060c {0}","{1}\u060c {0}"],t.s)
-B.a7o=s(["\u0421","\u041b","\u0411","\u041a","\u0422","\u0427","\u041b","\u0421","\u0412","\u0416","\u041b","\u0413"],t.s)
+B.a7o=s(["zzzz HH:mm:ss","z HH:mm:ss","HH:mm:ss","HH:mm"],t.s)
+B.a7p=s(["{1}\u060c {0}","{1}\u060c {0}","{1}\u060c {0}","{1}\u060c {0}"],t.s)
+B.a7q=s(["\u0421","\u041b","\u0411","\u041a","\u0422","\u0427","\u041b","\u0421","\u0412","\u0416","\u041b","\u0413"],t.s)
 B.yD=s(["1-\u0439 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","2-\u0439 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","3-\u0439 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","4-\u0439 \u043a\u0432\u0430\u0440\u0442\u0430\u043b"],t.s)
 B.yE=s(["xan.","feb.","mar.","abr.","maio","xu\xf1o","xul.","ago.","set.","out.","nov.","dec."],t.s)
-B.a7q=s(["p.K.","mb.K."],t.s)
+B.a7s=s(["p.K.","mb.K."],t.s)
 B.yF=s(["Yak","Dush","Sesh","Chor","Pay","Jum","Shan"],t.s)
-B.a7x=s(["EEEE d MMMM y","d MMMM y","d MMM y","dd/MM/yy"],t.s)
-B.a7y=s(["\u0574.\u0569.\u0561.","\u0574.\u0569."],t.s)
-B.a7z=s(["tremujori i par\xeb","tremujori i dyt\xeb","tremujori i tret\xeb","tremujori i kat\xebrt"],t.s)
-B.a7A=s(["\u0a2a\u0a39\u0a3f\u0a32\u0a40 \u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a40","\u0a26\u0a42\u0a1c\u0a40 \u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a40","\u0a24\u0a40\u0a1c\u0a40 \u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a40","\u0a1a\u0a4c\u0a25\u0a40 \u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a40"],t.s)
+B.a7z=s(["EEEE d MMMM y","d MMMM y","d MMM y","dd/MM/yy"],t.s)
+B.a7A=s(["\u0574.\u0569.\u0561.","\u0574.\u0569."],t.s)
+B.a7B=s(["tremujori i par\xeb","tremujori i dyt\xeb","tremujori i tret\xeb","tremujori i kat\xebrt"],t.s)
+B.a7C=s(["\u0a2a\u0a39\u0a3f\u0a32\u0a40 \u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a40","\u0a26\u0a42\u0a1c\u0a40 \u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a40","\u0a24\u0a40\u0a1c\u0a40 \u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a40","\u0a1a\u0a4c\u0a25\u0a40 \u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a40"],t.s)
 B.yG=s(["\u0cad\u0cbe\u0ca8\u0cc1\u0cb5\u0cbe\u0cb0","\u0cb8\u0ccb\u0cae\u0cb5\u0cbe\u0cb0","\u0cae\u0c82\u0c97\u0cb3\u0cb5\u0cbe\u0cb0","\u0cac\u0cc1\u0ca7\u0cb5\u0cbe\u0cb0","\u0c97\u0cc1\u0cb0\u0cc1\u0cb5\u0cbe\u0cb0","\u0cb6\u0cc1\u0c95\u0ccd\u0cb0\u0cb5\u0cbe\u0cb0","\u0cb6\u0ca8\u0cbf\u0cb5\u0cbe\u0cb0"],t.s)
 B.WY=new A.eZ("What is Emissor de NF?","Office fee of R$ 673.00 for R$ 480.00, plus the app R$ 19.99. Total R$ 499.99/month. Accounting + 150 invoice issues included in the plan per month through the app.")
 B.WW=new A.eZ("What is CNPJ T\xe9cnico?","App subscription on Google Play: R$ 19.99/month. Monthly total: R$ 19.99. Cash for the year: R$ 239.88. On the phone: cash book, accounts, pro-labore, profits, income tax, Carn\xea-Le\xe3o, reports and Google Drive backup. This card sends a request to the office.")
@@ -128902,15 +128904,15 @@ B.WU=new A.eZ("How does the fee contract work?","The request is the office fee c
 B.X0=new A.eZ("What exclusive features does the app bring?","NFS-e and NF-e with real-time control, accounts receivable and payable, owner drawings, profits, payroll, income tax, cash book, AI assistant and support. The app transmits data to the office (CRC) when enabled. On plans with follow-up, a licensed accountant signs the books.")
 B.WV=new A.eZ("Basic or accounting plans with an active accountant?","Basic Individual Microentrepreneur (MEI): 12 installments of R$ 40.00. Basic Loyalty (MEI): installment of R$ 38.33/month, renewed every 12 months; annual cash R$ 456.99 (from R$ 711.82, R$ 254.83 off). Self-accounting in the app. Plans with an active accountant: AI system and a licensed accountant signing the books. Essential is the most chosen plan for ME. Plan changes: suporte@perfectgestdev.com.")
 B.X1=new A.eZ("Is there a team of accountants?","No. There is one licensed accountant and an intelligent system; you follow everything in the app in real time (once enabled, the data reaches the office).")
-B.a7C=s([B.WY,B.WW,B.WU,B.X0,B.WV,B.X1],t.VL)
+B.a7E=s([B.WY,B.WW,B.WU,B.X0,B.WV,B.X1],t.VL)
 B.yH=s(["S","M","D","W","D","V","S"],t.s)
-B.a7D=s(["vm.","nm."],t.s)
+B.a7F=s(["vm.","nm."],t.s)
 B.yI=s(["\u0da2","\u0db4\u0dd9","\u0db8\u0dcf","\u0d85","\u0db8\u0dd0","\u0da2\u0dd6","\u0da2\u0dd6","\u0d85","\u0dc3\u0dd0","\u0d94","\u0db1\u0dd9","\u0daf\u0dd9"],t.s)
 B.yJ=s(["\u0a10","\u0a38\u0a4b","\u0a2e\u0a70","\u0a2c\u0a41\u0a71","\u0a35\u0a40","\u0a38\u0a3c\u0a41\u0a71","\u0a38\u0a3c"],t.s)
-B.a7F=s(["\u0c24\u0c4d\u0c30\u0c481","\u0c24\u0c4d\u0c30\u0c482","\u0c24\u0c4d\u0c30\u0c483","\u0c24\u0c4d\u0c30\u0c484"],t.s)
+B.a7H=s(["\u0c24\u0c4d\u0c30\u0c481","\u0c24\u0c4d\u0c30\u0c482","\u0c24\u0c4d\u0c30\u0c483","\u0c24\u0c4d\u0c30\u0c484"],t.s)
 B.yK=s([0,21,51,121,151,191,271,321,360],t.n)
-B.a7G=s(["1-ci kv.","2-ci kv.","3-c\xfc kv.","4-c\xfc kv."],t.s)
-B.a7H=s(["y\u5e74M\u6708d\u65e5EEEE","y\u5e74M\u6708d\u65e5","y\u5e74M\u6708d\u65e5","d/M/y"],t.s)
+B.a7I=s(["1-ci kv.","2-ci kv.","3-c\xfc kv.","4-c\xfc kv."],t.s)
+B.a7J=s(["y\u5e74M\u6708d\u65e5EEEE","y\u5e74M\u6708d\u65e5","y\u5e74M\u6708d\u65e5","d/M/y"],t.s)
 B.ak9=new A.c7("janela_correr_2","Janela de correr 2 folhas","Janelas de correr",B.iW,"")
 B.akd=new A.c7("janela_correr_2_fixa_movel","Janela de correr de 2 folhas (uma fixa e uma m\xf3vel)","Janelas de correr",B.iW,"")
 B.ld=new A.bz(59066,"MaterialIcons",!1)
@@ -128965,65 +128967,64 @@ B.akh=new A.c7("ripado_amadeirado","Ripado com perfil amadeirado","Brises e Ripa
 B.XC=new A.bz(58144,"MaterialIcons",!1)
 B.akq=new A.c7("ripado_cor","Ripado com perfil de cor (branco, preto, bronze)","Brises e Ripados",B.XC,"")
 B.eE=s([B.ak9,B.akd,B.akp,B.akt,B.akn,B.akx,B.akB,B.aku,B.akz,B.akk,B.ako,B.akF,B.akJ,B.akK,B.akL,B.akH,B.akc,B.akf,B.akg,B.akm,B.akr,B.akI,B.akl,B.akA,B.aks,B.akD,B.akE,B.aki,B.akC,B.aka,B.ake,B.aky,B.akj,B.akb,B.akv,B.akw,B.akG,B.akh,B.akq],t.k0)
-B.a7I=s(["emissor_nf","cnpj_tecnico","mei","me","abertura","transformacao_mei_me","viabilidade"],t.s)
+B.a7K=s(["emissor_nf","cnpj_tecnico","mei","me","abertura","transformacao_mei_me","viabilidade"],t.s)
 B.lG=s(["\u0627\u0644\u0623\u062d\u062f","\u0627\u0644\u0627\u062b\u0646\u064a\u0646","\u0627\u0644\u062b\u0644\u0627\u062b\u0627\u0621","\u0627\u0644\u0623\u0631\u0628\u0639\u0627\u0621","\u0627\u0644\u062e\u0645\u064a\u0633","\u0627\u0644\u062c\u0645\u0639\u0629","\u0627\u0644\u0633\u0628\u062a"],t.s)
-B.a7J=s(["antes de Cristo","despois de Cristo"],t.s)
+B.a7L=s(["antes de Cristo","despois de Cristo"],t.s)
 B.yL=s(["EEEE d MMMM y","d MMMM y","d MMM y","d/M/yy"],t.s)
-B.a7K=s(["th\xe1ng 1","th\xe1ng 2","th\xe1ng 3","th\xe1ng 4","th\xe1ng 5","th\xe1ng 6","th\xe1ng 7","th\xe1ng 8","th\xe1ng 9","th\xe1ng 10","th\xe1ng 11","th\xe1ng 12"],t.s)
+B.a7M=s(["th\xe1ng 1","th\xe1ng 2","th\xe1ng 3","th\xe1ng 4","th\xe1ng 5","th\xe1ng 6","th\xe1ng 7","th\xe1ng 8","th\xe1ng 9","th\xe1ng 10","th\xe1ng 11","th\xe1ng 12"],t.s)
 B.yM=s(["Jan","Feb","Mac","Apr","Mei","Jun","Jul","Ago","Sep","Okt","Nov","Des"],t.s)
 B.yN=s(["EEEE, d. MMMM y.","d. MMMM y.","d. M. y.","d. M. y."],t.s)
-B.a7L=s(["J","F","M","E","M","J","J","A","S","O","N","D"],t.s)
-B.a7M=s(["\u0554\u0580\u056b\u057d\u057f\u0578\u057d\u056b\u0581 \u0561\u057c\u0561\u057b","\u0554\u0580\u056b\u057d\u057f\u0578\u057d\u056b\u0581 \u0570\u0565\u057f\u0578"],t.s)
-B.a7N=s(["EEEE \u062f y \u062f MMMM d","y MMMM d","y MMM d","y/M/d"],t.s)
-B.a7O=s(["1-\u0448\u044b \u043a\u0432\u0430\u0440\u0442\u0430\u043b","2-\u0433\u0456 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","3-\u0446\u0456 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","4-\u0442\u044b \u043a\u0432\u0430\u0440\u0442\u0430\u043b"],t.s)
-B.a7P=s(["r.n.","i.n."],t.s)
+B.a7N=s(["J","F","M","E","M","J","J","A","S","O","N","D"],t.s)
+B.a7O=s(["\u0554\u0580\u056b\u057d\u057f\u0578\u057d\u056b\u0581 \u0561\u057c\u0561\u057b","\u0554\u0580\u056b\u057d\u057f\u0578\u057d\u056b\u0581 \u0570\u0565\u057f\u0578"],t.s)
+B.a7P=s(["EEEE \u062f y \u062f MMMM d","y MMMM d","y MMM d","y/M/d"],t.s)
+B.a7Q=s(["1-\u0448\u044b \u043a\u0432\u0430\u0440\u0442\u0430\u043b","2-\u0433\u0456 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","3-\u0446\u0456 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","4-\u0442\u044b \u043a\u0432\u0430\u0440\u0442\u0430\u043b"],t.s)
+B.a7R=s(["r.n.","i.n."],t.s)
 B.yO=s(["I","F","M","A","M","I","I","A","S","O","N","D"],t.s)
-B.a7Q=s(["\u0698\u0627\u0646\u0648\u06cc\u0647\u0654","\u0641\u0648\u0631\u06cc\u0647\u0654","\u0645\u0627\u0631\u0633","\u0622\u0648\u0631\u06cc\u0644","\u0645\u0647\u0654","\u0698\u0648\u0626\u0646","\u0698\u0648\u0626\u06cc\u0647\u0654","\u0627\u0648\u062a","\u0633\u067e\u062a\u0627\u0645\u0628\u0631","\u0627\u06a9\u062a\u0628\u0631","\u0646\u0648\u0627\u0645\u0628\u0631","\u062f\u0633\u0627\u0645\u0628\u0631"],t.s)
-B.a7R=s(["\u0635","\u0645"],t.s)
-B.a7S=s(["para Krishtit","mbas Krishtit"],t.s)
-B.a7T=s(["PG","PTG"],t.s)
-B.a7U=s(["sausis","vasaris","kovas","balandis","gegu\u017e\u0117","bir\u017eelis","liepa","rugpj\u016btis","rugs\u0117jis","spalis","lapkritis","gruodis"],t.s)
-B.a7V=s(["D","L","M","M","X","V","S"],t.s)
-B.a7W=s(["N","P","W","\u015a","C","P","S"],t.s)
+B.a7S=s(["\u0698\u0627\u0646\u0648\u06cc\u0647\u0654","\u0641\u0648\u0631\u06cc\u0647\u0654","\u0645\u0627\u0631\u0633","\u0622\u0648\u0631\u06cc\u0644","\u0645\u0647\u0654","\u0698\u0648\u0626\u0646","\u0698\u0648\u0626\u06cc\u0647\u0654","\u0627\u0648\u062a","\u0633\u067e\u062a\u0627\u0645\u0628\u0631","\u0627\u06a9\u062a\u0628\u0631","\u0646\u0648\u0627\u0645\u0628\u0631","\u062f\u0633\u0627\u0645\u0628\u0631"],t.s)
+B.a7T=s(["\u0635","\u0645"],t.s)
+B.a7U=s(["para Krishtit","mbas Krishtit"],t.s)
+B.a7V=s(["PG","PTG"],t.s)
+B.a7W=s(["sausis","vasaris","kovas","balandis","gegu\u017e\u0117","bir\u017eelis","liepa","rugpj\u016btis","rugs\u0117jis","spalis","lapkritis","gruodis"],t.s)
+B.a7X=s(["D","L","M","M","X","V","S"],t.s)
+B.a7Y=s(["N","P","W","\u015a","C","P","S"],t.s)
 B.yP=s(["\u0b9e\u0bbe\u0baf\u0bbf\u0bb1\u0bc1","\u0ba4\u0bbf\u0b99\u0bcd\u0b95\u0bb3\u0bcd","\u0b9a\u0bc6\u0bb5\u0bcd\u0bb5\u0bbe\u0baf\u0bcd","\u0baa\u0bc1\u0ba4\u0ba9\u0bcd","\u0bb5\u0bbf\u0baf\u0bbe\u0bb4\u0ba9\u0bcd","\u0bb5\u0bc6\u0bb3\u0bcd\u0bb3\u0bbf","\u0b9a\u0ba9\u0bbf"],t.s)
-B.a7X=s(["1-\u056b\u0576 \u0565\u057c\u0574\u057d.","2-\u0580\u0564 \u0565\u057c\u0574\u057d.","3-\u0580\u0564 \u0565\u057c\u0574\u057d.","4-\u0580\u0564 \u0565\u057c\u0574\u057d."],t.s)
+B.a7Z=s(["1-\u056b\u0576 \u0565\u057c\u0574\u057d.","2-\u0580\u0564 \u0565\u057c\u0574\u057d.","3-\u0580\u0564 \u0565\u057c\u0574\u057d.","4-\u0580\u0564 \u0565\u057c\u0574\u057d."],t.s)
 B.yQ=s(["Robo ya 1","Robo ya 2","Robo ya 3","Robo ya 4"],t.s)
-B.a7Y=s(["d MMMM y EEEE","d MMMM y","d MMM y","d.MM.y"],t.s)
-B.a7Z=s(["EEEE d. MMMM y","d. MMMM y","d. M. y","dd.MM.yy"],t.s)
+B.a8_=s(["d MMMM y EEEE","d MMMM y","d MMM y","d.MM.y"],t.s)
+B.a80=s(["EEEE d. MMMM y","d. MMMM y","d. M. y","dd.MM.yy"],t.s)
 B.yR=s(["Y","F","M","A","M","I","I","A","S","O","N","D"],t.s)
-B.a8_=s(["\u05dc\u05e4\u05e0\u05d4\u05f4\u05e1","\u05dc\u05e1\u05e4\u05d9\u05e8\u05d4"],t.s)
+B.a81=s(["\u05dc\u05e4\u05e0\u05d4\u05f4\u05e1","\u05dc\u05e1\u05e4\u05d9\u05e8\u05d4"],t.s)
 B.yS=s(["\uc77c\uc694\uc77c","\uc6d4\uc694\uc77c","\ud654\uc694\uc77c","\uc218\uc694\uc77c","\ubaa9\uc694\uc77c","\uae08\uc694\uc77c","\ud1a0\uc694\uc77c"],t.s)
 B.yT=s(["f\xf8r Kristus","etter Kristus"],t.s)
-B.a80=s(["EEEE d MMMM y","d MMMM y","d MMM y","dd-MM-y"],t.s)
+B.a82=s(["EEEE d MMMM y","d MMMM y","d MMM y","dd-MM-y"],t.s)
 B.yU=s(["\u0540","\u0553","\u0544","\u0531","\u0544","\u0540","\u0540","\u0555","\u054d","\u0540","\u0546","\u0534"],t.s)
 B.yV=s(["\u0c06\u0c26\u0c3f","\u0c38\u0c4b\u0c2e","\u0c2e\u0c02\u0c17\u0c33","\u0c2c\u0c41\u0c27","\u0c17\u0c41\u0c30\u0c41","\u0c36\u0c41\u0c15\u0c4d\u0c30","\u0c36\u0c28\u0c3f"],t.s)
-B.a81=s(["1ste kwartaal","2de kwartaal","3de kwartaal","4de kwartaal"],t.s)
-B.a82=s(["1. nelj\xe4nnes","2. nelj\xe4nnes","3. nelj\xe4nnes","4. nelj\xe4nnes"],t.s)
-B.a83=s(["EEEE, MMMM d, y","MMMM d, y","MMM d, y","y-MM-dd"],t.s)
+B.a83=s(["1ste kwartaal","2de kwartaal","3de kwartaal","4de kwartaal"],t.s)
+B.a84=s(["1. nelj\xe4nnes","2. nelj\xe4nnes","3. nelj\xe4nnes","4. nelj\xe4nnes"],t.s)
+B.a85=s(["EEEE, MMMM d, y","MMMM d, y","MMM d, y","y-MM-dd"],t.s)
 B.b9=s(["Q1","Q2","Q3","Q4"],t.s)
 B.yW=s(["\u0e2d\u0e32.","\u0e08.","\u0e2d.","\u0e1e.","\u0e1e\u0e24.","\u0e28.","\u0e2a."],t.s)
 B.yX=s(["\u0d1c\u0d28\u0d41","\u0d2b\u0d46\u0d2c\u0d4d\u0d30\u0d41","\u0d2e\u0d3e\u0d7c","\u0d0f\u0d2a\u0d4d\u0d30\u0d3f","\u0d2e\u0d47\u0d2f\u0d4d","\u0d1c\u0d42\u0d7a","\u0d1c\u0d42\u0d32\u0d48","\u0d13\u0d17","\u0d38\u0d46\u0d2a\u0d4d\u0d31\u0d4d\u0d31\u0d02","\u0d12\u0d15\u0d4d\u0d1f\u0d4b","\u0d28\u0d35\u0d02","\u0d21\u0d3f\u0d38\u0d02"],t.s)
 B.yY=s(["\u0e2d\u0e32","\u0e08","\u0e2d","\u0e1e","\u0e1e\u0e24","\u0e28","\u0e2a"],t.s)
-B.a84=s(["v.C.","n.C."],t.s)
-B.a86=s(["fyrir Krist","eftir Krist"],t.s)
+B.a86=s(["v.C.","n.C."],t.s)
+B.a88=s(["fyrir Krist","eftir Krist"],t.s)
 B.z_=s(["U","O","M","A","M","E","U","A","I","U","A","A"],t.s)
 B.z0=s(["CN","T2","T3","T4","T5","T6","T7"],t.s)
 B.z1=s(["dum.","lun.","mar.","mie.","joi","vin.","s\xe2m."],t.s)
-B.a88=s(["\u1325\u12cb\u1275","\u12a8\u1230\u12d3\u1275"],t.s)
-B.a8a=s(["\u0442\u04a3","\u0442\u043a"],t.s)
-B.a8b=s(["Para Microempresa (ME)","Libro de caja","Cuentas por cobrar y por pagar","Pro-labore","Retiro de utilidades","Obligaciones del mes","Asistente de inteligencia artificial",u.f,u.C,"Hasta 10 notas fiscales por mes",'0 empleados con contrato formal en este plan\n( Contratar / incluir el servicio de "Contador hace la n\xf3mina" junto con el plan.)',u.b,"Soporte del estudio"],t.s)
+B.a8a=s(["\u1325\u12cb\u1275","\u12a8\u1230\u12d3\u1275"],t.s)
+B.a8c=s(["\u0442\u04a3","\u0442\u043a"],t.s)
 B.hs=s(["S","M","D","M","D","F","S"],t.s)
 B.Pc=new A.Q3(2,"outer")
 B.uc=new A.q(0.09803921568627451,0,0,0,B.i)
 B.j=new A.f(0,0)
 B.Qa=new A.bu(0.2,B.Pc,B.uc,B.j,11)
-B.a8f=s([B.Qa],t.V)
-B.a8g=s(["\u1015\u1011\u1019 \u101e\u102f\u1036\u1038\u101c\u1015\u1010\u103a","\u1012\u102f\u1010\u102d\u101a \u101e\u102f\u1036\u1038\u101c\u1015\u1010\u103a","\u1010\u1010\u102d\u101a \u101e\u102f\u1036\u1038\u101c\u1015\u1010\u103a","\u1005\u1010\u102f\u1010\u1039\u1011 \u101e\u102f\u1036\u1038\u101c\u1015\u1010\u103a"],t.s)
+B.a8g=s([B.Qa],t.V)
+B.a8h=s(["\u1015\u1011\u1019 \u101e\u102f\u1036\u1038\u101c\u1015\u1010\u103a","\u1012\u102f\u1010\u102d\u101a \u101e\u102f\u1036\u1038\u101c\u1015\u1010\u103a","\u1010\u1010\u102d\u101a \u101e\u102f\u1036\u1038\u101c\u1015\u1010\u103a","\u1005\u1010\u102f\u1010\u1039\u1011 \u101e\u102f\u1036\u1038\u101c\u1015\u1010\u103a"],t.s)
 B.z2=s(["\u10d8\u10d0\u10dc","\u10d7\u10d4\u10d1","\u10db\u10d0\u10e0","\u10d0\u10de\u10e0","\u10db\u10d0\u10d8","\u10d8\u10d5\u10dc","\u10d8\u10d5\u10da","\u10d0\u10d2\u10d5","\u10e1\u10d4\u10e5","\u10dd\u10e5\u10e2","\u10dc\u10dd\u10d4","\u10d3\u10d4\u10d9"],t.s)
 B.lH=s(["januar","februar","mars","april","mai","juni","juli","august","september","oktober","november","desember"],t.s)
 B.z3=s(["\u1010","\u1010","\u1021","\u1017","\u1000","\u101e","\u1005"],t.s)
 B.pO=s(["EEEE, d MMMM y","d MMMM y","d MMM y","dd/MM/y"],t.s)
-B.a8h=s(["R1","R2","R3","R4"],t.s)
+B.a8i=s(["R1","R2","R3","R4"],t.s)
 B.z4=s(["\u091c","\u092b\u093c","\u092e\u093e","\u0905","\u092e","\u091c\u0942","\u091c\u0941","\u0905","\u0938\u093f","\u0905","\u0928","\u0926\u093f"],t.s)
 B.a_E=new A.a5("Introducci\xf3n","Ultima actualizacion: 11 de noviembre de 2026\nLa aplicacion Or\xe7amentos e Gest\xe3o trata los datos descritos en esta politica. Esta politica cubre solo esta aplicacion, conforme a la LGPD y las normas de Google Play. Nombre comercial: Or\xe7amentos e Gest\xe3o. Sitio: https://perfectgestdev.com.")
 B.a_3=new A.a5("Responsable y contacto","Acceso, rectificacion o supresion: suporte@perfectgestdev.com.")
@@ -129034,11 +129035,11 @@ B.a_0=new A.a5("Notificaciones","Si existen, son locales en el aparato.")
 B.a0v=new A.a5("Derechos","Puede borrar datos en Ajustes o desinstalar. Los archivos que exporte quedan donde los guarde. Telemetria Firebase: solicitud por correo (hasta 15 dias habiles).")
 B.a_2=new A.a5("Cambios","Las actualizaciones se publican en esta pagina. Version de referencia en la app: kPublicLegalDocumentsVersion.")
 B.a_U=new A.a5("Identificacion legal (LGPD / Google Play)","Responsable: PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA, CNPJ 66.889.409/0001-19. Sitio: https://perfectgestdev.com. Contacto: suporte@perfectgestdev.com.")
-B.a8j=s([B.a_E,B.a_3,B.a_e,B.a_j,B.a0n,B.a_0,B.a0v,B.a_2,B.a_U],t.h)
-B.a8m=s(["RC","AD"],t.s)
+B.a8k=s([B.a_E,B.a_3,B.a_e,B.a_j,B.a0n,B.a_0,B.a0v,B.a_2,B.a_U],t.h)
+B.a8n=s(["RC","AD"],t.s)
 B.z5=s(["P","P","S","\xc7","P","C","C"],t.s)
-B.a8n=s(["priek\u0161p.","p\u0113cp."],t.s)
-B.a8o=s(["EEEE, dd MMMM, y","d MMMM, y","d MMM. y","dd.MM.yy"],t.s)
+B.a8o=s(["priek\u0161p.","p\u0113cp."],t.s)
+B.a8p=s(["EEEE, dd MMMM, y","d MMMM, y","d MMM. y","dd.MM.yy"],t.s)
 B.z6=s(["sty","lut","mar","kwi","maj","cze","lip","sie","wrz","pa\u017a","lis","gru"],t.s)
 B.z7=s(["\u09a6\u09c7\u0993","\u09b8\u09cb\u09ae","\u09ae\u0999\u09cd\u0997\u09b2","\u09ac\u09c1\u09a7","\u09ac\u09c3\u09b9","\u09b6\u09c1\u0995\u09cd\u09f0","\u09b6\u09a8\u09bf"],t.s)
 B.z8=s(["S","P","O","T","C","P","S"],t.s)
@@ -129050,13 +129051,12 @@ B.RR=new A.a6S()
 B.Se=new A.acb()
 B.RN=new A.a5V()
 B.pP=s([B.RB,B.RR,B.Se,B.RN],A.ac("A<er<P>>"))
-B.a8q=s(["\u0e95\u0ea11","\u0e95\u0ea12","\u0e95\u0ea13","\u0e95\u0ea14"],t.s)
-B.a8r=s(["y. MMMM d., EEEE","y. MMMM d.","y. MMM d.","y. MM. dd."],t.s)
-B.a8s=s(["\u062c\u0646\u0648\u0631\u064a","\u0641\u06d0\u0628\u0631\u0648\u0631\u064a","\u0645\u0627\u0631\u0686","\u0627\u067e\u0631\u06cc\u0644","\u0645\u06cd","\u062c\u0648\u0646","\u062c\u0648\u0644\u0627\u06cc","\u0627\u06ab\u0633\u062a","\u0633\u067e\u062a\u0645\u0628\u0631","\u0627\u06a9\u062a\u0648\u0628\u0631","\u0646\u0648\u0645\u0628\u0631","\u062f\u0633\u0645\u0628\u0631"],t.s)
+B.a8r=s(["\u0e95\u0ea11","\u0e95\u0ea12","\u0e95\u0ea13","\u0e95\u0ea14"],t.s)
+B.a8s=s(["y. MMMM d., EEEE","y. MMMM d.","y. MMM d.","y. MM. dd."],t.s)
+B.a8t=s(["\u062c\u0646\u0648\u0631\u064a","\u0641\u06d0\u0628\u0631\u0648\u0631\u064a","\u0645\u0627\u0631\u0686","\u0627\u067e\u0631\u06cc\u0644","\u0645\u06cd","\u062c\u0648\u0646","\u062c\u0648\u0644\u0627\u06cc","\u0627\u06ab\u0633\u062a","\u0633\u067e\u062a\u0645\u0628\u0631","\u0627\u06a9\u062a\u0648\u0628\u0631","\u0646\u0648\u0645\u0628\u0631","\u062f\u0633\u0645\u0628\u0631"],t.s)
 B.zb=s(["\u0c06\u0c26\u0c3f\u0c35\u0c3e\u0c30\u0c02","\u0c38\u0c4b\u0c2e\u0c35\u0c3e\u0c30\u0c02","\u0c2e\u0c02\u0c17\u0c33\u0c35\u0c3e\u0c30\u0c02","\u0c2c\u0c41\u0c27\u0c35\u0c3e\u0c30\u0c02","\u0c17\u0c41\u0c30\u0c41\u0c35\u0c3e\u0c30\u0c02","\u0c36\u0c41\u0c15\u0c4d\u0c30\u0c35\u0c3e\u0c30\u0c02","\u0c36\u0c28\u0c3f\u0c35\u0c3e\u0c30\u0c02"],t.s)
 B.lJ=s(["\u042f","\u0424","\u041c","\u0410","\u041c","\u0418","\u0418","\u0410","\u0421","\u041e","\u041d","\u0414"],t.s)
 B.zc=s(["V","H","K","Sze","Cs","P","Szo"],t.s)
-B.a8t=s(["For Microenterprise (ME)","Cash book","Accounts receivable and payable","Owner drawings","Profit withdrawals","Monthly duties","Artificial intelligence assistant",u.J,u.A,"Up to 10 invoices per month",'0 employees on the payroll in this plan\n( Hire / include the "Accountant does payroll" service with the plan.)',u.z,"Office support"],t.s)
 B.a8u=s(["S1","S2","S3","S4"],t.s)
 B.zd=s(["\u091c\u093e","\u092b\u0947","\u092e\u093e","\u090f","\u092e\u0947","\u091c\u0942","\u091c\u0941","\u0911","\u0938","\u0911","\u0928\u094b","\u0921\u093f"],t.s)
 B.ze=s(["\u897f\u5143\u524d","\u897f\u5143"],t.s)
@@ -129083,14 +129083,13 @@ B.a8C=s(["\u0a88\u0ab8\u0ab5\u0ac0\u0ab8\u0aa8 \u0aaa\u0ac2\u0ab0\u0acd\u0ab5\u0
 B.a8D=s(["y\u202f'\u043e\u043d\u044b' MMMM'\u044b\u043d' d, EEEE '\u0433\u0430\u0440\u0430\u0433'","y\u202f'\u043e\u043d\u044b' MMMM'\u044b\u043d' d","y\u202f'\u043e\u043d\u044b' MMM'\u044b\u043d' d","y.MM.dd"],t.s)
 B.a8E=s(["TO","TK"],t.s)
 B.a8F=s(["EEEE, d MMMM y\u202f'\u0433'.","d MMMM y\u202f'\u0433'.","d MMM y\u202f'\u0433'.","dd.MM.y"],t.s)
-B.a8H=s([u.N,"Libro de caja","Cuentas por cobrar y por pagar","Pro-labore","Retiro de utilidades","Obligaciones del mes","Asistente de inteligencia artificial",u.f,u.C,"150 emisiones de Notas Fiscales por mes",u.b4,u.b,"Solicitudes por el Soporte"],t.s)
 B.zq=s(["Sondag","Maandag","Dinsdag","Woensdag","Donderdag","Vrydag","Saterdag"],t.s)
 B.aP=new A.IK(0,"upstream")
-B.a8J=s([B.aP,B.o],A.ac("A<IK>"))
+B.a8I=s([B.aP,B.o],A.ac("A<IK>"))
 B.aT=new A.IO(0,"rtl")
 B.m=new A.IO(1,"ltr")
 B.pQ=s([B.aT,B.m],A.ac("A<IO>"))
-B.a8L=s(["\u1014\u1036\u1014\u1000\u103a","\u100a\u1014\u1031"],t.s)
+B.a8K=s(["\u1014\u1036\u1014\u1000\u103a","\u100a\u1014\u1031"],t.s)
 B.cj=s(["h:mm:ss\u202fa zzzz","h:mm:ss\u202fa z","h:mm:ss\u202fa","h:mm\u202fa"],t.s)
 B.zr=s(["\u0b9c","\u0baa\u0bbf","\u0bae\u0bbe","\u0b8f","\u0bae\u0bc7","\u0b9c\u0bc2","\u0b9c\u0bc2","\u0b86","\u0b9a\u0bc6","\u0b85","\u0ba8","\u0b9f\u0bbf"],t.s)
 B.zs=s(["\u0d89\u0dbb\u0dd2\u0daf\u0dcf","\u0dc3\u0db3\u0dd4\u0daf\u0dcf","\u0d85\u0d9f\u0dc4\u0dbb\u0dd4\u0dc0\u0dcf\u0daf\u0dcf","\u0db6\u0daf\u0dcf\u0daf\u0dcf","\u0db6\u0dca\u200d\u0dbb\u0dc4\u0dc3\u0dca\u0db4\u0dad\u0dd2\u0db1\u0dca\u0daf\u0dcf","\u0dc3\u0dd2\u0d9a\u0dd4\u0dbb\u0dcf\u0daf\u0dcf","\u0dc3\u0dd9\u0db1\u0dc3\u0dd4\u0dbb\u0dcf\u0daf\u0dcf"],t.s)
@@ -129098,9 +129097,9 @@ B.zt=s(["igandea","astelehena","asteartea","asteazkena","osteguna","ostirala","l
 B.zu=s(["nedelja","ponedeljak","utorak","sreda","\u010detvrtak","petak","subota"],t.s)
 B.pR=s(["EEEE, d. MMMM y","d. MMMM y","dd.MM.y","dd.MM.yy"],t.s)
 B.zv=s(["\u0458\u0430\u043d\u0443\u0430\u0440\u0438","\u0444\u0435\u0432\u0440\u0443\u0430\u0440\u0438","\u043c\u0430\u0440\u0442","\u0430\u043f\u0440\u0438\u043b","\u043c\u0430\u0458","\u0458\u0443\u043d\u0438","\u0458\u0443\u043b\u0438","\u0430\u0432\u0433\u0443\u0441\u0442","\u0441\u0435\u043f\u0442\u0435\u043c\u0432\u0440\u0438","\u043e\u043a\u0442\u043e\u043c\u0432\u0440\u0438","\u043d\u043e\u0435\u043c\u0432\u0440\u0438","\u0434\u0435\u043a\u0435\u043c\u0432\u0440\u0438"],t.s)
-B.a8N=s(["1. kv.","2. kv.","3. kv.","4. kv."],t.s)
-B.a8O=s(["EEEE, d MMMM y","d MMMM y","d MMM y","dd.MM.y"],t.s)
-B.a8R=s(["1-\u0447\u0435\u0439.","2-\u0447\u0435\u0439.","3-\u0447\u0435\u0439.","4-\u0447\u0435\u0439."],t.s)
+B.a8M=s(["1. kv.","2. kv.","3. kv.","4. kv."],t.s)
+B.a8N=s(["EEEE, d MMMM y","d MMMM y","d MMM y","dd.MM.y"],t.s)
+B.a8Q=s(["1-\u0447\u0435\u0439.","2-\u0447\u0435\u0439.","3-\u0447\u0435\u0439.","4-\u0447\u0435\u0439."],t.s)
 B.a0B=new A.a5("1. Aceita\xe7\xe3o","Ao instalar ou utilizar o PerfectGest-Clinica III, o utilizador concorda com estes Termos.")
 B.a0A=new A.a5("2. Escopo","O app \xe9 uma ferramenta de apoio \xe0 gest\xe3o cl\xednica e organizacional. N\xe3o substitui, em hip\xf3tese alguma, julgamento profissional, diagn\xf3stico ou tratamento m\xe9dico.")
 B.a_c=new A.a5("3. Contas e responsabilidades","\u2022 O utilizador \xe9 respons\xe1vel por manter as credenciais (utilizador e senha) em seguran\xe7a.\n\u2022 A cl\xednica ou profissional que utiliza o software \xe9 respons\xe1vel pelo conte\xfado inserido e pelo uso adequado do sistema.")
@@ -129111,82 +129110,81 @@ B.a_o=new A.a5("7. Limita\xe7\xe3o de responsabilidade","Empregamos esfor\xe7os 
 B.a00=new A.a5("8. Encerramento","Podemos suspender o acesso em caso de viola\xe7\xe3o destes Termos ou por exig\xeancia legal.")
 B.a_C=new A.a5("9. Altera\xe7\xf5es","Podemos actualizar estes Termos. A continua\xe7\xe3o do uso ap\xf3s altera\xe7\xf5es significativas significa aceita\xe7\xe3o da vers\xe3o actualizada.")
 B.a0O=new A.a5("10. Contato","suporte@perfectgestdev.com")
-B.a8S=s([B.a0B,B.a0A,B.a_c,B.Zz,B.a_K,B.a0b,B.a_o,B.a00,B.a_C,B.a0O],t.h)
-B.a8T=s(["\u0d9a\u0dcf\u0dbb\u0dca:1","\u0d9a\u0dcf\u0dbb\u0dca:2","\u0d9a\u0dcf\u0dbb\u0dca:3","\u0d9a\u0dcf\u0dbb\u0dca:4"],t.s)
+B.a8R=s([B.a0B,B.a0A,B.a_c,B.Zz,B.a_K,B.a0b,B.a_o,B.a00,B.a_C,B.a0O],t.h)
+B.a8S=s(["\u0d9a\u0dcf\u0dbb\u0dca:1","\u0d9a\u0dcf\u0dbb\u0dca:2","\u0d9a\u0dcf\u0dbb\u0dca:3","\u0d9a\u0dcf\u0dbb\u0dca:4"],t.s)
 B.zw=s(["ISonto","UMsombuluko","ULwesibili","ULwesithathu","ULwesine","ULwesihlanu","UMgqibelo"],t.s)
-B.a8Z=s(["\u03c0.\u03a7.","\u03bc.\u03a7."],t.s)
-B.a9_=s(["\u0642.\u0645.","\u0645."],t.s)
+B.a8Y=s(["\u03c0.\u03a7.","\u03bc.\u03a7."],t.s)
+B.a8Z=s(["\u0642.\u0645.","\u0645."],t.s)
 B.zx=s(["\u1007","\u1016","\u1019","\u1027","\u1019","\u1007","\u1007","\u1029","\u1005","\u1021","\u1014","\u1012"],t.s)
 B.zy=s(["EEEE, d 'de' MMMM 'de' y","d 'de' MMMM 'de' y","d MMM y","d/M/yy"],t.s)
-B.a90=s(["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],t.s)
-B.a91=s(["dop.","pop."],t.s)
-B.a92=s(["1. nelj.","2. nelj.","3. nelj.","4. nelj."],t.s)
-B.a93=s(["\u0441\u0442\u0443","\u043b\u044e\u0442","\u0441\u0430\u043a","\u043a\u0440\u0430","\u043c\u0430\u044f","\u0447\u044d\u0440","\u043b\u0456\u043f","\u0436\u043d\u0456","\u0432\u0435\u0440","\u043a\u0430\u0441","\u043b\u0456\u0441","\u0441\u043d\u0435"],t.s)
+B.a9_=s(["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],t.s)
+B.a90=s(["dop.","pop."],t.s)
+B.a91=s(["1. nelj.","2. nelj.","3. nelj.","4. nelj."],t.s)
+B.a92=s(["\u0441\u0442\u0443","\u043b\u044e\u0442","\u0441\u0430\u043a","\u043a\u0440\u0430","\u043c\u0430\u044f","\u0447\u044d\u0440","\u043b\u0456\u043f","\u0436\u043d\u0456","\u0432\u0435\u0440","\u043a\u0430\u0441","\u043b\u0456\u0441","\u0441\u043d\u0435"],t.s)
 B.zz=s(["\u056f\u056b\u0580","\u0565\u0580\u056f","\u0565\u0580\u0584","\u0579\u0580\u0584","\u0570\u0576\u0563","\u0578\u0582\u0580","\u0577\u0562\u0569"],t.s)
 B.Sf=new A.x0(0,"auto")
 B.Sg=new A.x0(1,"full")
 B.Sh=new A.x0(2,"chromium")
-B.a95=s([B.Sf,B.Sg,B.Sh],A.ac("A<x0>"))
+B.a94=s([B.Sf,B.Sg,B.Sh],A.ac("A<x0>"))
 B.zA=s(["\u09a6","\u09b8","\u09ae","\u09ac","\u09ac","\u09b6","\u09b6"],t.s)
-B.a96=s(["\u1798\u17bb\u1793 \u1782.\u179f.","\u1782.\u179f."],t.s)
+B.a95=s(["\u1798\u17bb\u1793 \u1782.\u179f.","\u1782.\u179f."],t.s)
 B.lK=s(["\u0458","\u0444","\u043c","\u0430","\u043c","\u0458","\u0458","\u0430","\u0441","\u043e","\u043d","\u0434"],t.s)
 B.eF=s(["Lin","Lun","Mar","Miy","Huw","Biy","Sab"],t.s)
-B.a99=s(["M\xd6","MS"],t.s)
+B.a98=s(["M\xd6","MS"],t.s)
 B.zB=s(["\u0a1c\u0a28\u0a35\u0a30\u0a40","\u0a2b\u0a3c\u0a30\u0a35\u0a30\u0a40","\u0a2e\u0a3e\u0a30\u0a1a","\u0a05\u0a2a\u0a4d\u0a30\u0a48\u0a32","\u0a2e\u0a08","\u0a1c\u0a42\u0a28","\u0a1c\u0a41\u0a32\u0a3e\u0a08","\u0a05\u0a17\u0a38\u0a24","\u0a38\u0a24\u0a70\u0a2c\u0a30","\u0a05\u0a15\u0a24\u0a42\u0a2c\u0a30","\u0a28\u0a35\u0a70\u0a2c\u0a30","\u0a26\u0a38\u0a70\u0a2c\u0a30"],t.s)
 B.ah=s(["HH:mm:ss zzzz","HH:mm:ss z","HH:mm:ss","HH:mm"],t.s)
 B.eX=new A.lz(0,"leading")
 B.da=new A.lz(1,"title")
 B.eY=new A.lz(2,"subtitle")
 B.i7=new A.lz(3,"trailing")
-B.a9a=s([B.eX,B.da,B.eY,B.i7],A.ac("A<lz>"))
-B.a9b=s(["\u0644\u0647 \u0645\u06cc\u0644\u0627\u062f \u0648\u0693\u0627\u0646\u062f\u06d0","\u0645."],t.s)
-B.a9c=s(["I kw.","II kw.","III kw.","IV kw."],t.s)
-B.a9d=s(["\u0399\u03b1\u03bd","\u03a6\u03b5\u03b2","\u039c\u03ac\u03c1","\u0391\u03c0\u03c1","\u039c\u03ac\u03b9","\u0399\u03bf\u03cd\u03bd","\u0399\u03bf\u03cd\u03bb","\u0391\u03cd\u03b3","\u03a3\u03b5\u03c0","\u039f\u03ba\u03c4","\u039d\u03bf\u03ad","\u0394\u03b5\u03ba"],t.s)
-B.a9e=s(["\u7b2c1\u56db\u534a\u671f","\u7b2c2\u56db\u534a\u671f","\u7b2c3\u56db\u534a\u671f","\u7b2c4\u56db\u534a\u671f"],t.s)
+B.a99=s([B.eX,B.da,B.eY,B.i7],A.ac("A<lz>"))
+B.a9a=s(["\u0644\u0647 \u0645\u06cc\u0644\u0627\u062f \u0648\u0693\u0627\u0646\u062f\u06d0","\u0645."],t.s)
+B.a9b=s(["I kw.","II kw.","III kw.","IV kw."],t.s)
+B.a9c=s(["\u0399\u03b1\u03bd","\u03a6\u03b5\u03b2","\u039c\u03ac\u03c1","\u0391\u03c0\u03c1","\u039c\u03ac\u03b9","\u0399\u03bf\u03cd\u03bd","\u0399\u03bf\u03cd\u03bb","\u0391\u03cd\u03b3","\u03a3\u03b5\u03c0","\u039f\u03ba\u03c4","\u039d\u03bf\u03ad","\u0394\u03b5\u03ba"],t.s)
+B.a9d=s(["\u7b2c1\u56db\u534a\u671f","\u7b2c2\u56db\u534a\u671f","\u7b2c3\u56db\u534a\u671f","\u7b2c4\u56db\u534a\u671f"],t.s)
 B.zC=s(["Minggu","Senin","Selasa","Rabu","Kamis","Jumat","Sabtu"],t.s)
-B.a9i=s(["\u091c\u0928","\u092b\u0947\u092c","\u092e\u093e\u0930\u094d\u091a","\u0905\u092a\u094d\u0930","\u092e\u0947","\u091c\u0941\u0928","\u091c\u0941\u0932","\u0905\u0917","\u0938\u0947\u092a","\u0905\u0915\u094d\u091f\u094b","\u0928\u094b\u092d\u0947","\u0921\u093f\u0938\u0947"],t.s)
+B.a9h=s(["\u091c\u0928","\u092b\u0947\u092c","\u092e\u093e\u0930\u094d\u091a","\u0905\u092a\u094d\u0930","\u092e\u0947","\u091c\u0941\u0928","\u091c\u0941\u0932","\u0905\u0917","\u0938\u0947\u092a","\u0905\u0915\u094d\u091f\u094b","\u0928\u094b\u092d\u0947","\u0921\u093f\u0938\u0947"],t.s)
 B.zD=s(["\u0a1c\u0a28","\u0a2b\u0a3c\u0a30","\u0a2e\u0a3e\u0a30\u0a1a","\u0a05\u0a2a\u0a4d\u0a30\u0a48","\u0a2e\u0a08","\u0a1c\u0a42\u0a28","\u0a1c\u0a41\u0a32\u0a3e","\u0a05\u0a17","\u0a38\u0a24\u0a70","\u0a05\u0a15\u0a24\u0a42","\u0a28\u0a35\u0a70","\u0a26\u0a38\u0a70"],t.s)
-B.a9j=s(["EEEE, d-MMMM, y","d-MMMM, y","d-MMM, y","dd/MM/yy"],t.s)
+B.a9i=s(["EEEE, d-MMMM, y","d-MMMM, y","d-MMM, y","dd/MM/yy"],t.s)
 B.ht=s(["v. Chr.","n. Chr."],t.s)
 B.zE=s(["dom.","luns","mar.","m\xe9r.","xov.","ven.","s\xe1b."],t.s)
 B.zF=s(["zondag","maandag","dinsdag","woensdag","donderdag","vrijdag","zaterdag"],t.s)
-B.a9l=s(["For growing Microenterprise (ME)","Cash book","Accounts receivable and payable","Owner drawings","Profit withdrawals","Monthly duties","Artificial intelligence assistant",u.J,u.A,"Up to 20 invoices per month",'Up to 2 employees on the payroll\n( Hire / include the "Accountant does payroll" service with the plan.)',u.z,"Office support"],t.s)
-B.a9n=s(["Kuartal ke-1","Kuartal ke-2","Kuartal ke-3","Kuartal ke-4"],t.s)
-B.a9o=s([B.fa,B.ev,B.iG,B.fb],A.ac("A<lX>"))
+B.a9l=s(["Kuartal ke-1","Kuartal ke-2","Kuartal ke-3","Kuartal ke-4"],t.s)
+B.a9m=s([B.fa,B.ev,B.iG,B.fb],A.ac("A<lX>"))
 B.zG=s(["\u043d\u044f\u0434\u0437\u0435\u043b\u044f","\u043f\u0430\u043d\u044f\u0434\u0437\u0435\u043b\u0430\u043a","\u0430\u045e\u0442\u043e\u0440\u0430\u043a","\u0441\u0435\u0440\u0430\u0434\u0430","\u0447\u0430\u0446\u0432\u0435\u0440","\u043f\u044f\u0442\u043d\u0456\u0446\u0430","\u0441\u0443\u0431\u043e\u0442\u0430"],t.s)
-B.a9p=s(["Yan","Fev","Mar","Apr","May","Iyn","Iyl","Avg","Sen","Okt","Noy","Dek"],t.s)
+B.a9n=s(["Yan","Fev","Mar","Apr","May","Iyn","Iyl","Avg","Sen","Okt","Noy","Dek"],t.s)
 B.zH=s(["\u0432\u0441","\u043f\u043d","\u0432\u0442","\u0441\u0440","\u0447\u0442","\u043f\u0442","\u0441\u0431"],t.s)
-B.a9q=s(["Q1","Q2","3\u0b5f \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38","4\u0b30\u0b4d\u0b25 \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38"],t.s)
-B.a9r=s(["stycze\u0144","luty","marzec","kwiecie\u0144","maj","czerwiec","lipiec","sierpie\u0144","wrzesie\u0144","pa\u017adziernik","listopad","grudzie\u0144"],t.s)
+B.a9o=s(["Q1","Q2","3\u0b5f \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38","4\u0b30\u0b4d\u0b25 \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38"],t.s)
+B.a9p=s(["stycze\u0144","luty","marzec","kwiecie\u0144","maj","czerwiec","lipiec","sierpie\u0144","wrzesie\u0144","pa\u017adziernik","listopad","grudzie\u0144"],t.s)
 B.zI=s(["domenica","luned\xec","marted\xec","mercoled\xec","gioved\xec","venerd\xec","sabato"],t.s)
-B.a9v=s(["Bh:mm:ss [zzzz]","Bh:mm:ss [z]","Bh:mm:ss","Bh:mm"],t.s)
+B.a9t=s(["Bh:mm:ss [zzzz]","Bh:mm:ss [z]","Bh:mm:ss","Bh:mm"],t.s)
 B.zJ=s(["Januari","Februari","Mac","April","Mei","Jun","Julai","Ogos","September","Oktober","November","Disember"],t.s)
-B.a9w=s(["a h\uc2dc m\ubd84 s\ucd08 zzzz","a h\uc2dc m\ubd84 s\ucd08 z","a h:mm:ss","a h:mm"],t.s)
+B.a9u=s(["a h\uc2dc m\ubd84 s\ucd08 zzzz","a h\uc2dc m\ubd84 s\ucd08 z","a h:mm:ss","a h:mm"],t.s)
 B.zK=s(["\u0c9c\u0ca8\u0cb5\u0cb0\u0cbf","\u0cab\u0cc6\u0cac\u0ccd\u0cb0\u0cb5\u0cb0\u0cbf","\u0cae\u0cbe\u0cb0\u0ccd\u0c9a\u0ccd","\u0c8f\u0caa\u0ccd\u0cb0\u0cbf\u0cb2\u0ccd","\u0cae\u0cc7","\u0c9c\u0cc2\u0ca8\u0ccd","\u0c9c\u0cc1\u0cb2\u0cc8","\u0c86\u0c97\u0cb8\u0ccd\u0c9f\u0ccd","\u0cb8\u0cc6\u0caa\u0ccd\u0c9f\u0cc6\u0c82\u0cac\u0cb0\u0ccd","\u0c85\u0c95\u0ccd\u0c9f\u0ccb\u0cac\u0cb0\u0ccd","\u0ca8\u0cb5\u0cc6\u0c82\u0cac\u0cb0\u0ccd","\u0ca1\u0cbf\u0cb8\u0cc6\u0c82\u0cac\u0cb0\u0ccd"],t.s)
 B.zL=s(["\u067e\u06c1\u0644\u06cc \u0633\u06c1 \u0645\u0627\u06c1\u06cc","\u062f\u0648\u0633\u0631\u06cc \u0633\u06c1 \u0645\u0627\u06c1\u06cc","\u062a\u06cc\u0633\u0631\u06cc \u0633\u06c1 \u0645\u0627\u06c1\u06cc","\u0686\u0648\u062a\u0647\u06cc \u0633\u06c1 \u0645\u0627\u06c1\u06cc"],t.s)
-B.a9x=s(["\u0642.\u0645","\u0645"],t.s)
-B.a9y=s(["x.","f.","m.","a.","m.","x.","x.","a.","s.","o.","n.","d."],t.s)
-B.a9z=s(["tremujori I","tremujori II","tremujori III","tremujori IV"],t.s)
-B.a9B=s(["Su.","M.","Tu.","W.","Th.","F.","Sa."],t.s)
-B.a9C=s(["\u0441\u0442\u0443\u0434\u0437\u0435\u043d\u044c","\u043b\u044e\u0442\u044b","\u0441\u0430\u043a\u0430\u0432\u0456\u043a","\u043a\u0440\u0430\u0441\u0430\u0432\u0456\u043a","\u043c\u0430\u0439","\u0447\u044d\u0440\u0432\u0435\u043d\u044c","\u043b\u0456\u043f\u0435\u043d\u044c","\u0436\u043d\u0456\u0432\u0435\u043d\u044c","\u0432\u0435\u0440\u0430\u0441\u0435\u043d\u044c","\u043a\u0430\u0441\u0442\u0440\u044b\u0447\u043d\u0456\u043a","\u043b\u0456\u0441\u0442\u0430\u043f\u0430\u0434","\u0441\u043d\u0435\u0436\u0430\u043d\u044c"],t.s)
+B.a9v=s(["\u0642.\u0645","\u0645"],t.s)
+B.a9w=s(["x.","f.","m.","a.","m.","x.","x.","a.","s.","o.","n.","d."],t.s)
+B.a9x=s(["tremujori I","tremujori II","tremujori III","tremujori IV"],t.s)
+B.a9z=s(["Su.","M.","Tu.","W.","Th.","F.","Sa."],t.s)
+B.a9A=s(["\u0441\u0442\u0443\u0434\u0437\u0435\u043d\u044c","\u043b\u044e\u0442\u044b","\u0441\u0430\u043a\u0430\u0432\u0456\u043a","\u043a\u0440\u0430\u0441\u0430\u0432\u0456\u043a","\u043c\u0430\u0439","\u0447\u044d\u0440\u0432\u0435\u043d\u044c","\u043b\u0456\u043f\u0435\u043d\u044c","\u0436\u043d\u0456\u0432\u0435\u043d\u044c","\u0432\u0435\u0440\u0430\u0441\u0435\u043d\u044c","\u043a\u0430\u0441\u0442\u0440\u044b\u0447\u043d\u0456\u043a","\u043b\u0456\u0441\u0442\u0430\u043f\u0430\u0434","\u0441\u043d\u0435\u0436\u0430\u043d\u044c"],t.s)
 B.zM=s(["nedelja","ponedeljek","torek","sreda","\u010detrtek","petek","sobota"],t.s)
 B.zN=s(["\u092a\u0939\u093f\u0932\u094b \u0924\u094d\u0930\u0948\u092e\u093e\u0938\u093f\u0915","\u0926\u094b\u0938\u094d\u0930\u094b \u0924\u094d\u0930\u0948\u092e\u093e\u0938\u093f\u0915","\u0924\u0947\u0938\u094d\u0930\u094b \u0924\u094d\u0930\u0948\u092e\u093e\u0938\u093f\u0915","\u091a\u094c\u0925\u094b \u0924\u094d\u0930\u0948\u092e\u093e\u0938\u093f\u0915"],t.s)
 B.zO=s(["domingo","segunda","ter\xe7a","quarta","quinta","sexta","s\xe1bado"],t.s)
-B.a9G=s(["1er trimestre","2.\xba trimestre","3.\xba trimestre","4.\xba trimestre"],t.s)
-B.a9H=s(["pr. Kr.","po. Kr."],t.s)
-B.a9I=s(["Sul","Llun","Maw","Mer","Iau","Gwen","Sad"],t.s)
+B.a9E=s(["1er trimestre","2.\xba trimestre","3.\xba trimestre","4.\xba trimestre"],t.s)
+B.a9F=s(["pr. Kr.","po. Kr."],t.s)
+B.a9G=s(["Sul","Llun","Maw","Mer","Iau","Gwen","Sad"],t.s)
 B.hu=s(["1\uc6d4","2\uc6d4","3\uc6d4","4\uc6d4","5\uc6d4","6\uc6d4","7\uc6d4","8\uc6d4","9\uc6d4","10\uc6d4","11\uc6d4","12\uc6d4"],t.s)
-B.a9J=s(["\u0441","\u043b","\u0431","\u043a","\u0442","\u0447","\u043b","\u0441","\u0432","\u0436","\u043b","\u0433"],t.s)
+B.a9H=s(["\u0441","\u043b","\u0431","\u043a","\u0442","\u0447","\u043b","\u0441","\u0432","\u0436","\u043b","\u0433"],t.s)
 B.lL=s(["D","S","T","Q","Q","S","S"],t.s)
-B.a9K=s(["a. C.","d. C."],t.s)
+B.a9I=s(["a. C.","d. C."],t.s)
 B.bL=new A.hH(1,"fuchsia")
-B.a9L=s([B.ar,B.bL,B.W,B.bM,B.bi,B.bN],A.ac("A<hH>"))
-B.a9M=s(["1-ci kvartal","2-ci kvartal","3-c\xfc kvartal","4-c\xfc kvartal"],t.s)
-B.a9N=s(["\u0644\u0647 \u0645\u06cc\u0644\u0627\u062f \u0685\u062e\u0647 \u0648\u0693\u0627\u0646\u062f\u06d0","\u0644\u0647 \u0645\u06cc\u0644\u0627\u062f \u0685\u062e\u0647 \u0648\u0631\u0648\u0633\u062a\u0647"],t.s)
-B.a9O=s(["EEEE, d MMMM y","d MMMM y","d MMM y","d/MM/yy"],t.s)
-B.a9P=s(["Emiss\xe3o de NFS-e e NF-e na palma da m\xe3o, em tempo real","Controle das notas emitidas e tomadas pelo CNPJ","Contas a receber e contas a pagar","Pr\xf3-labore e retirada de lucros","Folha de pagamento e Imposto de renda","Livro Caixa e fecho do m\xeas no celular","Assistente IA para tirar d\xfavidas do dia a dia","Contador habilitado assinando os livros nos planos com acompanhamento","Rotinas do dia a dia no aparelho, com LGPD"],t.s)
-B.a9Q=s(["EEEE, d. MMMM y","d. MMMM y","d. MMM y","d. M. yy"],t.s)
-B.a9S=s(["\u0a88.\u0ab8.\u0aaa\u0ac2\u0ab0\u0acd\u0ab5\u0ac7","\u0a88.\u0ab8."],t.s)
+B.a9J=s([B.ar,B.bL,B.W,B.bM,B.bi,B.bN],A.ac("A<hH>"))
+B.a9K=s(["1-ci kvartal","2-ci kvartal","3-c\xfc kvartal","4-c\xfc kvartal"],t.s)
+B.a9L=s(["\u0644\u0647 \u0645\u06cc\u0644\u0627\u062f \u0685\u062e\u0647 \u0648\u0693\u0627\u0646\u062f\u06d0","\u0644\u0647 \u0645\u06cc\u0644\u0627\u062f \u0685\u062e\u0647 \u0648\u0631\u0648\u0633\u062a\u0647"],t.s)
+B.a9M=s(["EEEE, d MMMM y","d MMMM y","d MMM y","d/MM/yy"],t.s)
+B.a9N=s(["Emiss\xe3o de NFS-e e NF-e na palma da m\xe3o, em tempo real","Controle das notas emitidas e tomadas pelo CNPJ","Contas a receber e contas a pagar","Pr\xf3-labore e retirada de lucros","Folha de pagamento e Imposto de renda","Livro Caixa e fecho do m\xeas no celular","Assistente IA para tirar d\xfavidas do dia a dia","Contador habilitado assinando os livros nos planos com acompanhamento","Rotinas do dia a dia no aparelho, com LGPD"],t.s)
+B.a9O=s(["EEEE, d. MMMM y","d. MMMM y","d. MMM y","d. M. yy"],t.s)
+B.a9Q=s(["\u0a88.\u0ab8.\u0aaa\u0ac2\u0ab0\u0acd\u0ab5\u0ac7","\u0a88.\u0ab8."],t.s)
 B.zP=s(["\u0698","\u0641","\u0645","\u0622","\u0645","\u0698","\u0698","\u0627","\u0633","\u0627","\u0646","\u062f"],t.s)
 B.Ok=new A.Ap(0,"topLeft")
 B.On=new A.Ap(3,"bottomRight")
@@ -129196,80 +129194,79 @@ B.Ol=new A.Ap(1,"topRight")
 B.Om=new A.Ap(2,"bottomLeft")
 B.aCa=new A.oN(B.Ol,B.Om)
 B.aCb=new A.oN(B.Om,B.Ol)
-B.a9T=s([B.aC9,B.aCc,B.aCa,B.aCb],A.ac("A<oN>"))
+B.a9R=s([B.aC9,B.aCc,B.aCa,B.aCb],A.ac("A<oN>"))
 B.zQ=s(["GN","FB","M\xc7","AB","MG","JN","JL","AG","ST","OC","NV","DS"],t.s)
-B.a9U=s(["H:mm:ss '\u0447'. zzzz","H:mm:ss '\u0447'. z","H:mm:ss","H:mm"],t.s)
+B.a9S=s(["H:mm:ss '\u0447'. zzzz","H:mm:ss '\u0447'. z","H:mm:ss","H:mm"],t.s)
 B.zR=s(["Z","M","D","W","D","V","Z"],t.s)
-B.a9V=s(["1. kvt.","2. kvt.","3. kvt.","4. kvt."],t.s)
-B.a9X=s(["\u0399\u03b1\u03bd\u03bf\u03c5\u03b1\u03c1\u03af\u03bf\u03c5","\u03a6\u03b5\u03b2\u03c1\u03bf\u03c5\u03b1\u03c1\u03af\u03bf\u03c5","\u039c\u03b1\u03c1\u03c4\u03af\u03bf\u03c5","\u0391\u03c0\u03c1\u03b9\u03bb\u03af\u03bf\u03c5","\u039c\u03b1\u0390\u03bf\u03c5","\u0399\u03bf\u03c5\u03bd\u03af\u03bf\u03c5","\u0399\u03bf\u03c5\u03bb\u03af\u03bf\u03c5","\u0391\u03c5\u03b3\u03bf\u03cd\u03c3\u03c4\u03bf\u03c5","\u03a3\u03b5\u03c0\u03c4\u03b5\u03bc\u03b2\u03c1\u03af\u03bf\u03c5","\u039f\u03ba\u03c4\u03c9\u03b2\u03c1\u03af\u03bf\u03c5","\u039d\u03bf\u03b5\u03bc\u03b2\u03c1\u03af\u03bf\u03c5","\u0394\u03b5\u03ba\u03b5\u03bc\u03b2\u03c1\u03af\u03bf\u03c5"],t.s)
+B.a9T=s(["1. kvt.","2. kvt.","3. kvt.","4. kvt."],t.s)
+B.a9V=s(["\u0399\u03b1\u03bd\u03bf\u03c5\u03b1\u03c1\u03af\u03bf\u03c5","\u03a6\u03b5\u03b2\u03c1\u03bf\u03c5\u03b1\u03c1\u03af\u03bf\u03c5","\u039c\u03b1\u03c1\u03c4\u03af\u03bf\u03c5","\u0391\u03c0\u03c1\u03b9\u03bb\u03af\u03bf\u03c5","\u039c\u03b1\u0390\u03bf\u03c5","\u0399\u03bf\u03c5\u03bd\u03af\u03bf\u03c5","\u0399\u03bf\u03c5\u03bb\u03af\u03bf\u03c5","\u0391\u03c5\u03b3\u03bf\u03cd\u03c3\u03c4\u03bf\u03c5","\u03a3\u03b5\u03c0\u03c4\u03b5\u03bc\u03b2\u03c1\u03af\u03bf\u03c5","\u039f\u03ba\u03c4\u03c9\u03b2\u03c1\u03af\u03bf\u03c5","\u039d\u03bf\u03b5\u03bc\u03b2\u03c1\u03af\u03bf\u03c5","\u0394\u03b5\u03ba\u03b5\u03bc\u03b2\u03c1\u03af\u03bf\u03c5"],t.s)
 B.lM=s(["EEEE d MMMM y","d MMMM y","d MMM y","dd/MM/y"],t.s)
 B.zS=s(["J","F","M","\xc1","M","J","J","A","Sz","O","N","D"],t.s)
 B.zT=s(["\u043d\u0435\u0434\u0435\u043b\u044f","\u043f\u043e\u043d\u0435\u0434\u0435\u043b\u043d\u0438\u043a","\u0432\u0442\u043e\u0440\u043d\u0438\u043a","\u0441\u0440\u044f\u0434\u0430","\u0447\u0435\u0442\u0432\u044a\u0440\u0442\u044a\u043a","\u043f\u0435\u0442\u044a\u043a","\u0441\u044a\u0431\u043e\u0442\u0430"],t.s)
 B.zU=s(["\u09a6\u09c7\u0993\u09ac\u09be\u09f0","\u09b8\u09cb\u09ae\u09ac\u09be\u09f0","\u09ae\u0999\u09cd\u0997\u09b2\u09ac\u09be\u09f0","\u09ac\u09c1\u09a7\u09ac\u09be\u09f0","\u09ac\u09c3\u09b9\u09b8\u09cd\u09aa\u09a4\u09bf\u09ac\u09be\u09f0","\u09b6\u09c1\u0995\u09cd\u09f0\u09ac\u09be\u09f0","\u09b6\u09a8\u09bf\u09ac\u09be\u09f0"],t.s)
 B.zV=s(["hh:mm:ss a zzzz","hh:mm:ss a z","hh:mm:ss a","hh:mm a"],t.s)
-B.aa2=s(["EEEE d. MMMM y","d. MMMM y","d. M. y","d. M. y"],t.s)
+B.aa0=s(["EEEE d. MMMM y","d. MMMM y","d. M. y","d. M. y"],t.s)
 B.zW=s(["duminic\u0103","luni","mar\u021bi","miercuri","joi","vineri","s\xe2mb\u0103t\u0103"],t.s)
 B.zX=s(["O","\u015e","M","N","M","H","T","A","E","E","K","A"],t.s)
 B.zY=s(["\u044f\u043d\u0443","\u0444\u0435\u0432","\u043c\u0430\u0440\u0442","\u0430\u043f\u0440","\u043c\u0430\u0439","\u044e\u043d\u0438","\u044e\u043b\u0438","\u0430\u0432\u0433","\u0441\u0435\u043f","\u043e\u043a\u0442","\u043d\u043e\u0435","\u0434\u0435\u043a"],t.s)
 B.RF=new A.a3j()
 B.zZ=s([B.RF],t.VS)
-B.aa3=s(["EEEE, d MMMM y","d MMMM y","d MMM y","d/M/y"],t.s)
-B.aa4=s(["\u03c0.\u03bc.","\u03bc.\u03bc."],t.s)
-B.aa5=s(["aC","dC"],t.s)
+B.aa1=s(["EEEE, d MMMM y","d MMMM y","d MMM y","d/M/y"],t.s)
+B.aa2=s(["\u03c0.\u03bc.","\u03bc.\u03bc."],t.s)
+B.aa3=s(["aC","dC"],t.s)
 B.A_=s(["\u0644\u0648\u0645\u0693\u06cd \u0631\u0628\u0639\u0647","\u06f2\u0645\u0647 \u0631\u0628\u0639\u0647","\u06f3\u0645\u0647 \u0631\u0628\u0639\u0647","\u06f4\u0645\u0647 \u0631\u0628\u0639\u0647"],t.s)
-B.aa7=s(["\u043c\u0430\u043d\u0430\u0439 \u044d\u0440\u0438\u043d\u0438\u0439 \u04e9\u043c\u043d\u04e9\u0445","\u043c\u0430\u043d\u0430\u0439 \u044d\u0440\u0438\u043d\u0438\u0439"],t.s)
+B.aa5=s(["\u043c\u0430\u043d\u0430\u0439 \u044d\u0440\u0438\u043d\u0438\u0439 \u04e9\u043c\u043d\u04e9\u0445","\u043c\u0430\u043d\u0430\u0439 \u044d\u0440\u0438\u043d\u0438\u0439"],t.s)
 B.A0=s(["\u05d9\u05d5\u05dd \u05e8\u05d0\u05e9\u05d5\u05df","\u05d9\u05d5\u05dd \u05e9\u05e0\u05d9","\u05d9\u05d5\u05dd \u05e9\u05dc\u05d9\u05e9\u05d9","\u05d9\u05d5\u05dd \u05e8\u05d1\u05d9\u05e2\u05d9","\u05d9\u05d5\u05dd \u05d7\u05de\u05d9\u05e9\u05d9","\u05d9\u05d5\u05dd \u05e9\u05d9\u05e9\u05d9","\u05d9\u05d5\u05dd \u05e9\u05d1\u05ea"],t.s)
 B.dJ=s(["a","p"],t.s)
 B.lN=s(["\u0930","\u0938\u094b","\u092e\u0902","\u092c\u0941","\u0917\u0941","\u0936\u0941","\u0936"],t.s)
-B.aab=s(["\u0d1e\u0d3e\u0d2f\u0d31\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d24\u0d3f\u0d19\u0d4d\u0d15\u0d33\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d1a\u0d4a\u0d35\u0d4d\u0d35\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d2c\u0d41\u0d27\u0d28\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d35\u0d4d\u0d2f\u0d3e\u0d34\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d35\u0d46\u0d33\u0d4d\u0d33\u0d3f\u0d2f\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d36\u0d28\u0d3f\u0d2f\u0d3e\u0d34\u0d4d\u200c\u0d1a"],t.s)
-B.aad=s([35,30,20,25,30,35,30,25,25],t.n)
+B.aa9=s(["\u0d1e\u0d3e\u0d2f\u0d31\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d24\u0d3f\u0d19\u0d4d\u0d15\u0d33\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d1a\u0d4a\u0d35\u0d4d\u0d35\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d2c\u0d41\u0d27\u0d28\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d35\u0d4d\u0d2f\u0d3e\u0d34\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d35\u0d46\u0d33\u0d4d\u0d33\u0d3f\u0d2f\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d36\u0d28\u0d3f\u0d2f\u0d3e\u0d34\u0d4d\u200c\u0d1a"],t.s)
+B.aab=s([35,30,20,25,30,35,30,25,25],t.n)
 B.cN=s(["am","pm"],t.s)
-B.aae=s([u.H,"Livro Caixa","Contas a receber e a pagar","Pr\xf3-labore","Retirada de lucros","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,u.h,"At\xe9 30 notas fiscais por m\xeas",u.v,u.k,"Solicita\xe7\xf5es pelo Suporte"],t.s)
 B.hv=s(["ene","feb","mar","abr","may","jun","jul","ago","sept","oct","nov","dic"],t.s)
-B.aag=s(["\u0a08. \u0a2a\u0a42.","\u0a38\u0a70\u0a28"],t.s)
+B.aad=s(["\u0a08. \u0a2a\u0a42.","\u0a38\u0a70\u0a28"],t.s)
 B.A1=s(["\u0908\u0938\u093e \u092a\u0942\u0930\u094d\u0935","\u0938\u0928\u094d"],t.s)
-B.aah=s(["\u043f\u0440.\u0425\u0440.","\u0441\u043b.\u0425\u0440."],t.s)
+B.aae=s(["\u043f\u0440.\u0425\u0440.","\u0441\u043b.\u0425\u0440."],t.s)
 B.A3=s(["januari","februari","mars","april","maj","juni","juli","augusti","september","oktober","november","december"],t.s)
 B.A2=s(["\u10d8","\u10d7","\u10db","\u10d0","\u10db","\u10d8","\u10d8","\u10d0","\u10e1","\u10dd","\u10dc","\u10d3"],t.s)
-B.aaj=s(["\u0434\u043f","\u043f\u043f"],t.s)
+B.aag=s(["\u0434\u043f","\u043f\u043f"],t.s)
 B.A4=s(["Pazar","Pazartesi","Sal\u0131","\xc7ar\u015famba","Per\u015fembe","Cuma","Cumartesi"],t.s)
-B.aal=s(["b","h"],t.s)
-B.aam=s(["HH:mm:ss (zzzz)","HH:mm:ss z","HH:mm:ss","HH:mm"],t.s)
-B.aan=s(["H\u6642mm\u5206ss\u79d2 zzzz","H:mm:ss z","H:mm:ss","H:mm"],t.s)
-B.aao=s(["\u0996\u09cd\u09f0\u09c0\u09b7\u09cd\u099f\u09aa\u09c2\u09f0\u09cd\u09ac","\u0996\u09cd\u09f0\u09c0\u09b7\u09cd\u099f\u09be\u09ac\u09cd\u09a6"],t.s)
+B.aai=s(["b","h"],t.s)
+B.aaj=s(["HH:mm:ss (zzzz)","HH:mm:ss z","HH:mm:ss","HH:mm"],t.s)
+B.aak=s(["H\u6642mm\u5206ss\u79d2 zzzz","H:mm:ss z","H:mm:ss","H:mm"],t.s)
+B.aal=s(["\u0996\u09cd\u09f0\u09c0\u09b7\u09cd\u099f\u09aa\u09c2\u09f0\u09cd\u09ac","\u0996\u09cd\u09f0\u09c0\u09b7\u09cd\u099f\u09be\u09ac\u09cd\u09a6"],t.s)
 B.A5=s(["\u0412","\u041f","\u0412","\u0421","\u0427","\u041f","\u0421"],t.s)
-B.aaq=s(["\u0d15\u0d4d\u0d30\u0d3f\u0d38\u0d4d\u200c\u0d24\u0d41\u0d35\u0d3f\u0d28\u0d4d \u0d2e\u0d41\u0d2e\u0d4d\u0d2a\u0d4d","\u0d06\u0d28\u0d4d\u0d28\u0d4b \u0d21\u0d4a\u0d2e\u0d3f\u0d28\u0d3f"],t.s)
+B.aan=s(["\u0d15\u0d4d\u0d30\u0d3f\u0d38\u0d4d\u200c\u0d24\u0d41\u0d35\u0d3f\u0d28\u0d4d \u0d2e\u0d41\u0d2e\u0d4d\u0d2a\u0d4d","\u0d06\u0d28\u0d4d\u0d28\u0d4b \u0d21\u0d4a\u0d2e\u0d3f\u0d28\u0d3f"],t.s)
 B.A6=s(["\u0d1c","\u0d2b\u0d46","\u0d2e\u0d3e","\u0d0f","\u0d2e\u0d46","\u0d1c\u0d42\u0d7a","\u0d1c\u0d42","\u0d13","\u0d38\u0d46","\u0d12","\u0d28","\u0d21\u0d3f"],t.s)
-B.aar=s(["enne Kristust","p\xe4rast Kristust"],t.s)
+B.aao=s(["enne Kristust","p\xe4rast Kristust"],t.s)
 B.A7=s(["\u099c\u09be\u09a8\u09c1","\u09ab\u09c7\u09ac\u09cd\u09f0\u09c1","\u09ae\u09be\u09f0\u09cd\u099a","\u098f\u09aa\u09cd\u09f0\u09bf\u09b2","\u09ae\u09c7\u2019","\u099c\u09c1\u09a8","\u099c\u09c1\u09b2\u09be\u0987","\u0986\u0997","\u099b\u09c7\u09aa\u09cd\u09a4\u09c7","\u0985\u0995\u09cd\u099f\u09cb","\u09a8\u09f1\u09c7","\u09a1\u09bf\u099a\u09c7"],t.s)
 B.A8=s(["\u0b30\u0b2c\u0b3f","\u0b38\u0b4b\u0b2e","\u0b2e\u0b19\u0b4d\u0b17\u0b33","\u0b2c\u0b41\u0b27","\u0b17\u0b41\u0b30\u0b41","\u0b36\u0b41\u0b15\u0b4d\u0b30","\u0b36\u0b28\u0b3f"],t.s)
-B.aau=s(["\u099c\u09be\u09a8\u09c1","\u09ab\u09c7\u09ac","\u09ae\u09be\u09b0\u09cd\u099a","\u098f\u09aa\u09cd\u09b0\u09bf\u09b2","\u09ae\u09c7","\u099c\u09c1\u09a8","\u099c\u09c1\u09b2\u09be\u0987","\u0986\u0997\u09b8\u09cd\u099f","\u09b8\u09c7\u09aa\u09cd\u099f\u09c7\u09ae\u09cd\u09ac\u09b0","\u0985\u0995\u09cd\u099f\u09cb\u09ac\u09b0","\u09a8\u09ad\u09c7\u09ae\u09cd\u09ac\u09b0","\u09a1\u09bf\u09b8\u09c7\u09ae\u09cd\u09ac\u09b0"],t.s)
-B.aav=s(["eKr.","jKr."],t.s)
+B.aar=s(["\u099c\u09be\u09a8\u09c1","\u09ab\u09c7\u09ac","\u09ae\u09be\u09b0\u09cd\u099a","\u098f\u09aa\u09cd\u09b0\u09bf\u09b2","\u09ae\u09c7","\u099c\u09c1\u09a8","\u099c\u09c1\u09b2\u09be\u0987","\u0986\u0997\u09b8\u09cd\u099f","\u09b8\u09c7\u09aa\u09cd\u099f\u09c7\u09ae\u09cd\u09ac\u09b0","\u0985\u0995\u09cd\u099f\u09cb\u09ac\u09b0","\u09a8\u09ad\u09c7\u09ae\u09cd\u09ac\u09b0","\u09a1\u09bf\u09b8\u09c7\u09ae\u09cd\u09ac\u09b0"],t.s)
+B.aas=s(["eKr.","jKr."],t.s)
 B.d2=s(["h:mm:ss a zzzz","h:mm:ss a z","h:mm:ss a","h:mm a"],t.s)
-B.aax=s(["click","scroll"],t.s)
-B.aay=s(["EEEE\u060c d MMMM y","d MMMM y","dd\u200f/MM\u200f/y","d\u200f/M\u200f/y"],t.s)
+B.aau=s(["click","scroll"],t.s)
+B.aav=s(["EEEE\u060c d MMMM y","d MMMM y","dd\u200f/MM\u200f/y","d\u200f/M\u200f/y"],t.s)
 B.eG=s(["dom","lun","mar","mi\xe9","jue","vie","s\xe1b"],t.s)
-B.aaz=s(["EEEE, d. MMMM y.","d. MMMM y.","d. MMM y.","d. M. y."],t.s)
-B.aaA=s(["EEEE, d MMMM y","d MMMM y","d MMM y","d.MM.y"],t.s)
-B.aaB=s(["EEEE dd MMMM y","dd MMMM y","dd MMM y","y-MM-dd"],t.s)
+B.aaw=s(["EEEE, d. MMMM y.","d. MMMM y.","d. MMM y.","d. M. y."],t.s)
+B.aax=s(["EEEE, d MMMM y","d MMMM y","d MMM y","d.MM.y"],t.s)
+B.aay=s(["EEEE dd MMMM y","dd MMMM y","dd MMM y","y-MM-dd"],t.s)
 B.A9=s(["Y","D","S","C","P","J","S"],t.s)
 B.QC=new A.ph()
 B.mH=new A.ZA(1,"page")
 B.mI=new A.fS(B.cw,B.mH)
-B.aaE=s([B.QC,B.mI],A.ac("A<bC>"))
+B.aaB=s([B.QC,B.mI],A.ac("A<bC>"))
 B.Aa=s(["\u05d9\u05e0\u05d5\u05d0\u05e8","\u05e4\u05d1\u05e8\u05d5\u05d0\u05e8","\u05de\u05e8\u05e5","\u05d0\u05e4\u05e8\u05d9\u05dc","\u05de\u05d0\u05d9","\u05d9\u05d5\u05e0\u05d9","\u05d9\u05d5\u05dc\u05d9","\u05d0\u05d5\u05d2\u05d5\u05e1\u05d8","\u05e1\u05e4\u05d8\u05de\u05d1\u05e8","\u05d0\u05d5\u05e7\u05d8\u05d5\u05d1\u05e8","\u05e0\u05d5\u05d1\u05de\u05d1\u05e8","\u05d3\u05e6\u05de\u05d1\u05e8"],t.s)
-B.aaG=s(["\u7b2c\u4e00\u5b63\u5ea6","\u7b2c\u4e8c\u5b63\u5ea6","\u7b2c\u4e09\u5b63\u5ea6","\u7b2c\u56db\u5b63\u5ea6"],t.s)
+B.aaD=s(["\u7b2c\u4e00\u5b63\u5ea6","\u7b2c\u4e8c\u5b63\u5ea6","\u7b2c\u4e09\u5b63\u5ea6","\u7b2c\u56db\u5b63\u5ea6"],t.s)
 B.Ab=s(["af","am","ar","as","az","be","bg","bn","bo","bs","ca","cs","cy","da","de","el","en","es","et","eu","fa","fi","fil","fr","ga","gl","gsw","gu","he","hi","hr","hu","hy","id","is","it","ja","ka","kk","km","kn","ko","ky","lo","lt","lv","mk","ml","mn","mr","ms","my","nb","ne","nl","no","or","pa","pl","ps","pt","ro","ru","si","sk","sl","sq","sr","sv","sw","ta","te","th","tl","tr","ug","uk","ur","uz","vi","zh","zu"],t.s)
-B.aaI=s(["Sul","Llun","Maw","Mer","Iau","Gwe","Sad"],t.s)
+B.aaF=s(["Sul","Llun","Maw","Mer","Iau","Gwe","Sad"],t.s)
 B.lO=s(["\u06cc\u06a9\u0634\u0646\u0628\u0647","\u062f\u0648\u0634\u0646\u0628\u0647","\u0633\u0647\u200c\u0634\u0646\u0628\u0647","\u0686\u0647\u0627\u0631\u0634\u0646\u0628\u0647","\u067e\u0646\u062c\u0634\u0646\u0628\u0647","\u062c\u0645\u0639\u0647","\u0634\u0646\u0628\u0647"],t.s)
-B.aaJ=s(["\u0b16\u0b4d\u0b30\u0b40\u0b37\u0b4d\u0b1f\u0b2a\u0b42\u0b30\u0b4d\u0b2c","\u0b16\u0b4d\u0b30\u0b40\u0b37\u0b4d\u0b1f\u0b3e\u0b2c\u0b4d\u0b26"],t.s)
+B.aaG=s(["\u0b16\u0b4d\u0b30\u0b40\u0b37\u0b4d\u0b1f\u0b2a\u0b42\u0b30\u0b4d\u0b2c","\u0b16\u0b4d\u0b30\u0b40\u0b37\u0b4d\u0b1f\u0b3e\u0b2c\u0b4d\u0b26"],t.s)
 B.Ac=s(["\u039a","\u0394","\u03a4","\u03a4","\u03a0","\u03a0","\u03a3"],t.s)
 B.Ae=s(["nede\u013ea","pondelok","utorok","streda","\u0161tvrtok","piatok","sobota"],t.s)
 B.Af=s(["Ahd","Isn","Sel","Rab","Kha","Jum","Sab"],t.s)
 B.Ag=s(["ned\u011ble","pond\u011bl\xed","\xfater\xfd","st\u0159eda","\u010dtvrtek","p\xe1tek","sobota"],t.s)
-B.aaL=s(["H:mm:ss (zzzz)","H:mm:ss (z)","HH:mm:ss","HH:mm"],t.s)
-B.aaM=s(["eKr","pKr"],t.s)
-B.aaN=s(["EEEE, d 'de' MMMM 'de' y","d 'de' MMMM 'de' y","d MMM y","d/M/y"],t.s)
+B.aaI=s(["H:mm:ss (zzzz)","H:mm:ss (z)","HH:mm:ss","HH:mm"],t.s)
+B.aaJ=s(["eKr","pKr"],t.s)
+B.aaK=s(["EEEE, d 'de' MMMM 'de' y","d 'de' MMMM 'de' y","d MMM y","d/M/y"],t.s)
 B.a1C=s([1,26,19],t.t)
 B.a1B=s([1,26,16],t.t)
 B.a1A=s([1,26,13],t.t)
@@ -129285,191 +129282,191 @@ B.a1W=s([2,35,13],t.t)
 B.a1y=s([1,100,80],t.t)
 B.a1Z=s([2,50,32],t.t)
 B.a1Y=s([2,50,24],t.t)
-B.a2Q=s([4,25,9],t.t)
+B.a2R=s([4,25,9],t.t)
 B.a1z=s([1,134,108],t.t)
 B.a2_=s([2,67,43],t.t)
-B.a6g=s([2,33,15,2,34,16],t.t)
-B.a5P=s([2,33,11,2,34,12],t.t)
+B.a6h=s([2,33,15,2,34,16],t.t)
+B.a5Q=s([2,33,11,2,34,12],t.t)
 B.a20=s([2,86,68],t.t)
-B.a2U=s([4,43,27],t.t)
-B.a2T=s([4,43,19],t.t)
-B.a2S=s([4,43,15],t.t)
+B.a2V=s([4,43,27],t.t)
+B.a2U=s([4,43,19],t.t)
+B.a2T=s([4,43,15],t.t)
 B.a21=s([2,98,78],t.t)
-B.a2V=s([4,49,31],t.t)
-B.a9s=s([2,32,14,4,33,15],t.t)
-B.a8k=s([4,39,13,1,40,14],t.t)
+B.a2W=s([4,49,31],t.t)
+B.a9q=s([2,32,14,4,33,15],t.t)
+B.a8l=s([4,39,13,1,40,14],t.t)
 B.a1U=s([2,121,97],t.t)
-B.a9Y=s([2,60,38,2,61,39],t.t)
-B.acn=s([4,40,18,2,41,19],t.t)
-B.adp=s([4,40,14,2,41,15],t.t)
+B.a9W=s([2,60,38,2,61,39],t.t)
+B.acm=s([4,40,18,2,41,19],t.t)
+B.adn=s([4,40,14,2,41,15],t.t)
 B.a1V=s([2,146,116],t.t)
 B.a1T=s([3,58,36,2,59,37],t.t)
-B.a8K=s([4,36,16,4,37,17],t.t)
-B.acK=s([4,36,12,4,37,13],t.t)
-B.aa8=s([2,86,68,2,87,69],t.t)
-B.a5I=s([4,69,43,1,70,44],t.t)
+B.a8J=s([4,36,16,4,37,17],t.t)
+B.acH=s([4,36,12,4,37,13],t.t)
+B.aa6=s([2,86,68,2,87,69],t.t)
+B.a5J=s([4,69,43,1,70,44],t.t)
 B.aex=s([6,43,19,2,44,20],t.t)
-B.aa6=s([6,43,15,2,44,16],t.t)
-B.a2O=s([4,101,81],t.t)
-B.aaf=s([1,80,50,4,81,51],t.t)
-B.a6R=s([4,50,22,4,51,23],t.t)
-B.aaH=s([3,36,12,8,37,13],t.t)
-B.aco=s([2,116,92,2,117,93],t.t)
-B.a57=s([6,58,36,2,59,37],t.t)
-B.a7p=s([4,46,20,6,47,21],t.t)
-B.a5h=s([7,42,14,4,43,15],t.t)
-B.a2P=s([4,133,107],t.t)
-B.adO=s([8,59,37,1,60,38],t.t)
-B.aeb=s([8,44,20,4,45,21],t.t)
+B.aa4=s([6,43,15,2,44,16],t.t)
+B.a2P=s([4,101,81],t.t)
+B.aac=s([1,80,50,4,81,51],t.t)
+B.a6T=s([4,50,22,4,51,23],t.t)
+B.aaE=s([3,36,12,8,37,13],t.t)
+B.acn=s([2,116,92,2,117,93],t.t)
+B.a5a=s([6,58,36,2,59,37],t.t)
+B.a7r=s([4,46,20,6,47,21],t.t)
+B.a5j=s([7,42,14,4,43,15],t.t)
+B.a2Q=s([4,133,107],t.t)
+B.adM=s([8,59,37,1,60,38],t.t)
+B.aea=s([8,44,20,4,45,21],t.t)
 B.aeR=s([12,33,11,4,34,12],t.t)
 B.a8x=s([3,145,115,1,146,116],t.t)
-B.a3X=s([4,64,40,5,65,41],t.t)
-B.abn=s([11,36,16,5,37,17],t.t)
-B.a8l=s([11,36,12,5,37,13],t.t)
-B.a98=s([5,109,87,1,110,88],t.t)
-B.a9Z=s([5,65,41,5,66,42],t.t)
-B.a6G=s([5,54,24,7,55,25],t.t)
+B.a3Z=s([4,64,40,5,65,41],t.t)
+B.abk=s([11,36,16,5,37,17],t.t)
+B.a8m=s([11,36,12,5,37,13],t.t)
+B.a97=s([5,109,87,1,110,88],t.t)
+B.a9X=s([5,65,41,5,66,42],t.t)
+B.a6H=s([5,54,24,7,55,25],t.t)
 B.a1l=s([11,36,12],t.t)
-B.a5Y=s([5,122,98,1,123,99],t.t)
-B.aby=s([7,73,45,3,74,46],t.t)
-B.a8p=s([15,43,19,2,44,20],t.t)
-B.a72=s([3,45,15,13,46,16],t.t)
-B.a8Y=s([1,135,107,5,136,108],t.t)
+B.a5Z=s([5,122,98,1,123,99],t.t)
+B.abv=s([7,73,45,3,74,46],t.t)
+B.a8q=s([15,43,19,2,44,20],t.t)
+B.a74=s([3,45,15,13,46,16],t.t)
+B.a8X=s([1,135,107,5,136,108],t.t)
 B.a1g=s([10,74,46,1,75,47],t.t)
-B.aat=s([1,50,22,15,51,23],t.t)
-B.a5E=s([2,42,14,17,43,15],t.t)
-B.a9R=s([5,150,120,1,151,121],t.t)
-B.a7k=s([9,69,43,4,70,44],t.t)
-B.a8M=s([17,50,22,1,51,23],t.t)
-B.abS=s([2,42,14,19,43,15],t.t)
-B.a6V=s([3,141,113,4,142,114],t.t)
-B.aeu=s([3,70,44,11,71,45],t.t)
-B.a4T=s([17,47,21,4,48,22],t.t)
+B.aaq=s([1,50,22,15,51,23],t.t)
+B.a5G=s([2,42,14,17,43,15],t.t)
+B.a9P=s([5,150,120,1,151,121],t.t)
+B.a7m=s([9,69,43,4,70,44],t.t)
+B.a8L=s([17,50,22,1,51,23],t.t)
+B.abQ=s([2,42,14,19,43,15],t.t)
+B.a6X=s([3,141,113,4,142,114],t.t)
+B.aet=s([3,70,44,11,71,45],t.t)
+B.a4W=s([17,47,21,4,48,22],t.t)
 B.a29=s([9,39,13,16,40,14],t.t)
-B.a5B=s([3,135,107,5,136,108],t.t)
-B.a6_=s([3,67,41,13,68,42],t.t)
-B.ads=s([15,54,24,5,55,25],t.t)
-B.aeh=s([15,43,15,10,44,16],t.t)
+B.a5D=s([3,135,107,5,136,108],t.t)
+B.a60=s([3,67,41,13,68,42],t.t)
+B.adq=s([15,54,24,5,55,25],t.t)
+B.aeg=s([15,43,15,10,44,16],t.t)
 B.a1P=s([4,144,116,4,145,117],t.t)
 B.a1o=s([17,68,42],t.t)
-B.a4C=s([17,50,22,6,51,23],t.t)
+B.a4F=s([17,50,22,6,51,23],t.t)
 B.a8B=s([19,46,16,6,47,17],t.t)
-B.a8c=s([2,139,111,7,140,112],t.t)
+B.a8d=s([2,139,111,7,140,112],t.t)
 B.a1p=s([17,74,46],t.t)
-B.a4D=s([7,54,24,16,55,25],t.t)
+B.a4G=s([7,54,24,16,55,25],t.t)
 B.a27=s([34,37,13],t.t)
-B.aa9=s([4,151,121,5,152,122],t.t)
-B.aaD=s([4,75,47,14,76,48],t.t)
-B.a7h=s([11,54,24,14,55,25],t.t)
+B.aa7=s([4,151,121,5,152,122],t.t)
+B.aaA=s([4,75,47,14,76,48],t.t)
+B.a7j=s([11,54,24,14,55,25],t.t)
 B.a1i=s([16,45,15,14,46,16],t.t)
-B.adV=s([6,147,117,4,148,118],t.t)
-B.a6E=s([6,73,45,14,74,46],t.t)
+B.adT=s([6,147,117,4,148,118],t.t)
+B.a6F=s([6,73,45,14,74,46],t.t)
 B.a1Q=s([11,54,24,16,55,25],t.t)
-B.a94=s([30,46,16,2,47,17],t.t)
-B.a5X=s([8,132,106,4,133,107],t.t)
-B.a2J=s([8,75,47,13,76,48],t.t)
-B.acV=s([7,54,24,22,55,25],t.t)
-B.a4H=s([22,45,15,13,46,16],t.t)
-B.adX=s([10,142,114,2,143,115],t.t)
-B.a8P=s([19,74,46,4,75,47],t.t)
-B.a5o=s([28,50,22,6,51,23],t.t)
-B.a9F=s([33,46,16,4,47,17],t.t)
-B.a5j=s([8,152,122,4,153,123],t.t)
-B.aa0=s([22,73,45,3,74,46],t.t)
-B.acI=s([8,53,23,26,54,24],t.t)
-B.a6q=s([12,45,15,28,46,16],t.t)
-B.a59=s([3,147,117,10,148,118],t.t)
-B.adj=s([3,73,45,23,74,46],t.t)
+B.a93=s([30,46,16,2,47,17],t.t)
+B.a5Y=s([8,132,106,4,133,107],t.t)
+B.a2K=s([8,75,47,13,76,48],t.t)
+B.acS=s([7,54,24,22,55,25],t.t)
+B.a4K=s([22,45,15,13,46,16],t.t)
+B.adW=s([10,142,114,2,143,115],t.t)
+B.a8O=s([19,74,46,4,75,47],t.t)
+B.a5q=s([28,50,22,6,51,23],t.t)
+B.a9D=s([33,46,16,4,47,17],t.t)
+B.a5l=s([8,152,122,4,153,123],t.t)
+B.a9Z=s([22,73,45,3,74,46],t.t)
+B.acF=s([8,53,23,26,54,24],t.t)
+B.a6r=s([12,45,15,28,46,16],t.t)
+B.a5c=s([3,147,117,10,148,118],t.t)
+B.adg=s([3,73,45,23,74,46],t.t)
 B.a8G=s([4,54,24,31,55,25],t.t)
-B.abR=s([11,45,15,31,46,16],t.t)
-B.a9D=s([7,146,116,7,147,117],t.t)
+B.abP=s([11,45,15,31,46,16],t.t)
+B.a9B=s([7,146,116,7,147,117],t.t)
 B.aeS=s([21,73,45,7,74,46],t.t)
-B.a8Q=s([1,53,23,37,54,24],t.t)
+B.a8P=s([1,53,23,37,54,24],t.t)
 B.a8y=s([19,45,15,26,46,16],t.t)
-B.aeJ=s([5,145,115,10,146,116],t.t)
-B.a75=s([19,75,47,10,76,48],t.t)
-B.ad9=s([15,54,24,25,55,25],t.t)
-B.acJ=s([23,45,15,25,46,16],t.t)
+B.aeI=s([5,145,115,10,146,116],t.t)
+B.a77=s([19,75,47,10,76,48],t.t)
+B.ad6=s([15,54,24,25,55,25],t.t)
+B.acG=s([23,45,15,25,46,16],t.t)
 B.aeQ=s([13,145,115,3,146,116],t.t)
-B.abt=s([2,74,46,29,75,47],t.t)
-B.a3U=s([42,54,24,1,55,25],t.t)
-B.a5K=s([23,45,15,28,46,16],t.t)
+B.abq=s([2,74,46,29,75,47],t.t)
+B.a3V=s([42,54,24,1,55,25],t.t)
+B.a5L=s([23,45,15,28,46,16],t.t)
 B.a1n=s([17,145,115],t.t)
-B.abW=s([10,74,46,23,75,47],t.t)
-B.a2L=s([10,54,24,35,55,25],t.t)
-B.aaw=s([19,45,15,35,46,16],t.t)
-B.a9h=s([17,145,115,1,146,116],t.t)
+B.abU=s([10,74,46,23,75,47],t.t)
+B.a2M=s([10,54,24,35,55,25],t.t)
+B.aat=s([19,45,15,35,46,16],t.t)
+B.a9g=s([17,145,115,1,146,116],t.t)
 B.aeZ=s([14,74,46,21,75,47],t.t)
-B.a61=s([29,54,24,19,55,25],t.t)
-B.abu=s([11,45,15,46,46,16],t.t)
-B.a5J=s([13,145,115,6,146,116],t.t)
-B.abE=s([14,74,46,23,75,47],t.t)
-B.aaO=s([44,54,24,7,55,25],t.t)
-B.abi=s([59,46,16,1,47,17],t.t)
-B.aaK=s([12,151,121,7,152,122],t.t)
-B.a6e=s([12,75,47,26,76,48],t.t)
-B.a4d=s([39,54,24,14,55,25],t.t)
-B.aaP=s([22,45,15,41,46,16],t.t)
-B.a74=s([6,151,121,14,152,122],t.t)
+B.a62=s([29,54,24,19,55,25],t.t)
+B.abr=s([11,45,15,46,46,16],t.t)
+B.a5K=s([13,145,115,6,146,116],t.t)
+B.abC=s([14,74,46,23,75,47],t.t)
+B.aaL=s([44,54,24,7,55,25],t.t)
+B.abf=s([59,46,16,1,47,17],t.t)
+B.aaH=s([12,151,121,7,152,122],t.t)
+B.a6f=s([12,75,47,26,76,48],t.t)
+B.a4g=s([39,54,24,14,55,25],t.t)
+B.aaM=s([22,45,15,41,46,16],t.t)
+B.a76=s([6,151,121,14,152,122],t.t)
 B.a1v=s([6,75,47,34,76,48],t.t)
-B.abe=s([46,54,24,10,55,25],t.t)
-B.a6C=s([2,45,15,64,46,16],t.t)
-B.ae6=s([17,152,122,4,153,123],t.t)
-B.a3R=s([29,74,46,14,75,47],t.t)
-B.aas=s([49,54,24,10,55,25],t.t)
-B.adu=s([24,45,15,46,46,16],t.t)
-B.a9t=s([4,152,122,18,153,123],t.t)
-B.aa_=s([13,74,46,32,75,47],t.t)
-B.a6h=s([48,54,24,14,55,25],t.t)
+B.abb=s([46,54,24,10,55,25],t.t)
+B.a6D=s([2,45,15,64,46,16],t.t)
+B.ae5=s([17,152,122,4,153,123],t.t)
+B.a3S=s([29,74,46,14,75,47],t.t)
+B.aap=s([49,54,24,10,55,25],t.t)
+B.ads=s([24,45,15,46,46,16],t.t)
+B.a9r=s([4,152,122,18,153,123],t.t)
+B.a9Y=s([13,74,46,32,75,47],t.t)
+B.a6i=s([48,54,24,14,55,25],t.t)
 B.aeT=s([42,45,15,32,46,16],t.t)
-B.aek=s([20,147,117,4,148,118],t.t)
-B.adJ=s([40,75,47,7,76,48],t.t)
-B.adS=s([43,54,24,22,55,25],t.t)
-B.aac=s([10,45,15,67,46,16],t.t)
-B.a5k=s([19,148,118,6,149,119],t.t)
-B.a7E=s([18,75,47,31,76,48],t.t)
-B.a5L=s([34,54,24,34,55,25],t.t)
-B.a76=s([20,45,15,61,46,16],t.t)
-B.lP=s([B.a1C,B.a1B,B.a1A,B.a1D,B.a1H,B.a1G,B.a1F,B.a1E,B.a1J,B.a1I,B.a1X,B.a1W,B.a1y,B.a1Z,B.a1Y,B.a2Q,B.a1z,B.a2_,B.a6g,B.a5P,B.a20,B.a2U,B.a2T,B.a2S,B.a21,B.a2V,B.a9s,B.a8k,B.a1U,B.a9Y,B.acn,B.adp,B.a1V,B.a1T,B.a8K,B.acK,B.aa8,B.a5I,B.aex,B.aa6,B.a2O,B.aaf,B.a6R,B.aaH,B.aco,B.a57,B.a7p,B.a5h,B.a2P,B.adO,B.aeb,B.aeR,B.a8x,B.a3X,B.abn,B.a8l,B.a98,B.a9Z,B.a6G,B.a1l,B.a5Y,B.aby,B.a8p,B.a72,B.a8Y,B.a1g,B.aat,B.a5E,B.a9R,B.a7k,B.a8M,B.abS,B.a6V,B.aeu,B.a4T,B.a29,B.a5B,B.a6_,B.ads,B.aeh,B.a1P,B.a1o,B.a4C,B.a8B,B.a8c,B.a1p,B.a4D,B.a27,B.aa9,B.aaD,B.a7h,B.a1i,B.adV,B.a6E,B.a1Q,B.a94,B.a5X,B.a2J,B.acV,B.a4H,B.adX,B.a8P,B.a5o,B.a9F,B.a5j,B.aa0,B.acI,B.a6q,B.a59,B.adj,B.a8G,B.abR,B.a9D,B.aeS,B.a8Q,B.a8y,B.aeJ,B.a75,B.ad9,B.acJ,B.aeQ,B.abt,B.a3U,B.a5K,B.a1n,B.abW,B.a2L,B.aaw,B.a9h,B.aeZ,B.a61,B.abu,B.a5J,B.abE,B.aaO,B.abi,B.aaK,B.a6e,B.a4d,B.aaP,B.a74,B.a1v,B.abe,B.a6C,B.ae6,B.a3R,B.aas,B.adu,B.a9t,B.aa_,B.a6h,B.aeT,B.aek,B.adJ,B.adS,B.aac,B.a5k,B.a7E,B.a5L,B.a76],t.Zb)
-B.aaQ=s(["sunnuntai","maanantai","tiistai","keskiviikko","torstai","perjantai","lauantai"],t.s)
+B.aej=s([20,147,117,4,148,118],t.t)
+B.adH=s([40,75,47,7,76,48],t.t)
+B.adQ=s([43,54,24,22,55,25],t.t)
+B.aaa=s([10,45,15,67,46,16],t.t)
+B.a5m=s([19,148,118,6,149,119],t.t)
+B.a7G=s([18,75,47,31,76,48],t.t)
+B.a5M=s([34,54,24,34,55,25],t.t)
+B.a78=s([20,45,15,61,46,16],t.t)
+B.lP=s([B.a1C,B.a1B,B.a1A,B.a1D,B.a1H,B.a1G,B.a1F,B.a1E,B.a1J,B.a1I,B.a1X,B.a1W,B.a1y,B.a1Z,B.a1Y,B.a2R,B.a1z,B.a2_,B.a6h,B.a5Q,B.a20,B.a2V,B.a2U,B.a2T,B.a21,B.a2W,B.a9q,B.a8l,B.a1U,B.a9W,B.acm,B.adn,B.a1V,B.a1T,B.a8J,B.acH,B.aa6,B.a5J,B.aex,B.aa4,B.a2P,B.aac,B.a6T,B.aaE,B.acn,B.a5a,B.a7r,B.a5j,B.a2Q,B.adM,B.aea,B.aeR,B.a8x,B.a3Z,B.abk,B.a8m,B.a97,B.a9X,B.a6H,B.a1l,B.a5Z,B.abv,B.a8q,B.a74,B.a8X,B.a1g,B.aaq,B.a5G,B.a9P,B.a7m,B.a8L,B.abQ,B.a6X,B.aet,B.a4W,B.a29,B.a5D,B.a60,B.adq,B.aeg,B.a1P,B.a1o,B.a4F,B.a8B,B.a8d,B.a1p,B.a4G,B.a27,B.aa7,B.aaA,B.a7j,B.a1i,B.adT,B.a6F,B.a1Q,B.a93,B.a5Y,B.a2K,B.acS,B.a4K,B.adW,B.a8O,B.a5q,B.a9D,B.a5l,B.a9Z,B.acF,B.a6r,B.a5c,B.adg,B.a8G,B.abP,B.a9B,B.aeS,B.a8P,B.a8y,B.aeI,B.a77,B.ad6,B.acG,B.aeQ,B.abq,B.a3V,B.a5L,B.a1n,B.abU,B.a2M,B.aat,B.a9g,B.aeZ,B.a62,B.abr,B.a5K,B.abC,B.aaL,B.abf,B.aaH,B.a6f,B.a4g,B.aaM,B.a76,B.a1v,B.abb,B.a6D,B.ae5,B.a3S,B.aap,B.ads,B.a9r,B.a9Y,B.a6i,B.aeT,B.aej,B.adH,B.adQ,B.aaa,B.a5m,B.a7G,B.a5M,B.a78],t.Zb)
+B.aaN=s(["sunnuntai","maanantai","tiistai","keskiviikko","torstai","perjantai","lauantai"],t.s)
 B.lQ=s(["\u65e5","\u6708","\u706b","\u6c34","\u6728","\u91d1","\u571f"],t.s)
-B.aaR=s(["EEEE, d. MMMM y","d. MMMM y","d. MMM y","dd.MM.yy"],t.s)
+B.aaO=s(["EEEE, d. MMMM y","d. MMMM y","d. MMM y","dd.MM.yy"],t.s)
 B.Ah=s(["S","M","\xde","M","F","F","L"],t.s)
-B.ab7=s([],t.QP)
+B.ab4=s([],t.QP)
 B.An=s([],t.Py)
 B.Am=s([],t.iC)
 B.pS=s([],A.ac("A<j0>"))
 B.Al=s([],t.vV)
-B.ab4=s([],t.Ug)
+B.ab1=s([],t.Ug)
 B.Ao=s([],A.ac("A<buL>"))
-B.aaW=s([],t.E)
-B.aaZ=s([],t.fJ)
-B.aaV=s([],t.ER)
+B.aaT=s([],t.E)
+B.aaW=s([],t.fJ)
+B.aaS=s([],t.ER)
 B.aDO=s([],t.ss)
 B.Aj=s([],t.H7)
 B.Ak=s([],t.tc)
 B.lS=s([],t.jl)
-B.aaY=s([],t.Iu)
-B.ab_=s([],t.tr)
-B.ab9=s([],t.wi)
-B.ab6=s([],A.ac("A<mo<@>>"))
+B.aaV=s([],t.Iu)
+B.aaX=s([],t.tr)
+B.ab6=s([],t.wi)
+B.ab3=s([],A.ac("A<mo<@>>"))
 B.pT=s([],t.AO)
-B.ab1=s([],t.D1)
+B.aaZ=s([],t.D1)
 B.j1=s([],t.QF)
-B.aba=s([],t.Lx)
-B.ab0=s([],t.AS)
-B.ab3=s([],t.wO)
-B.ab2=s([],t.p)
-B.aaU=s([],t.n)
+B.ab7=s([],t.Lx)
+B.aaY=s([],t.AS)
+B.ab0=s([],t.wO)
+B.ab_=s([],t.p)
+B.aaR=s([],t.n)
 B.Ap=s([],t.ee)
-B.aaX=s([],t._m)
-B.abb=s(["H \u0e19\u0e32\u0e2c\u0e34\u0e01\u0e32 mm \u0e19\u0e32\u0e17\u0e35 ss \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 zzzz","H \u0e19\u0e32\u0e2c\u0e34\u0e01\u0e32 mm \u0e19\u0e32\u0e17\u0e35 ss \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 z","HH:mm:ss","HH:mm"],t.s)
+B.aaU=s([],t._m)
+B.ab8=s(["H \u0e19\u0e32\u0e2c\u0e34\u0e01\u0e32 mm \u0e19\u0e32\u0e17\u0e35 ss \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 zzzz","H \u0e19\u0e32\u0e2c\u0e34\u0e01\u0e32 mm \u0e19\u0e32\u0e17\u0e35 ss \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 z","HH:mm:ss","HH:mm"],t.s)
 B.j2=s(["EEEE, d MMMM, y","d MMMM, y","d MMM, y","d/M/yy"],t.s)
 B.lT=s(["\u0b1c\u0b3e\u0b28\u0b41\u0b06\u0b30\u0b40","\u0b2b\u0b47\u0b2c\u0b43\u0b06\u0b30\u0b40","\u0b2e\u0b3e\u0b30\u0b4d\u0b1a\u0b4d\u0b1a","\u0b05\u0b2a\u0b4d\u0b30\u0b47\u0b32","\u0b2e\u0b07","\u0b1c\u0b41\u0b28","\u0b1c\u0b41\u0b32\u0b3e\u0b07","\u0b05\u0b17\u0b37\u0b4d\u0b1f","\u0b38\u0b47\u0b2a\u0b4d\u0b1f\u0b47\u0b2e\u0b4d\u0b2c\u0b30","\u0b05\u0b15\u0b4d\u0b1f\u0b4b\u0b2c\u0b30","\u0b28\u0b2d\u0b47\u0b2e\u0b4d\u0b2c\u0b30","\u0b21\u0b3f\u0b38\u0b47\u0b2e\u0b4d\u0b2c\u0b30"],t.s)
 B.Aq=s(["diumenge","dilluns","dimarts","dimecres","dijous","divendres","dissabte"],t.s)
 B.Ar=s(["die","h\xebn","mar","m\xebr","enj","pre","sht"],t.s)
-B.abc=s(["przed nasz\u0105 er\u0105","naszej ery"],t.s)
-B.abd=s(["\u0406 \u0442\u049b\u0441.","\u0406\u0406 \u0442\u049b\u0441.","\u0406\u0406\u0406 \u0442\u049b\u0441.","IV \u0442\u049b\u0441."],t.s)
+B.ab9=s(["przed nasz\u0105 er\u0105","naszej ery"],t.s)
+B.aba=s(["\u0406 \u0442\u049b\u0441.","\u0406\u0406 \u0442\u049b\u0441.","\u0406\u0406\u0406 \u0442\u049b\u0441.","IV \u0442\u049b\u0441."],t.s)
 B.As=s(["\u0c9c\u0ca8","\u0cab\u0cc6\u0cac\u0ccd\u0cb0","\u0cae\u0cbe\u0cb0\u0ccd\u0c9a\u0ccd","\u0c8f\u0caa\u0ccd\u0cb0\u0cbf","\u0cae\u0cc7","\u0c9c\u0cc2\u0ca8\u0ccd","\u0c9c\u0cc1\u0cb2\u0cc8","\u0c86\u0c97","\u0cb8\u0cc6\u0caa\u0ccd\u0c9f\u0cc6\u0c82","\u0c85\u0c95\u0ccd\u0c9f\u0ccb","\u0ca8\u0cb5\u0cc6\u0c82","\u0ca1\u0cbf\u0cb8\u0cc6\u0c82"],t.s)
 B.X_=new A.eZ("O que \xe9 o Emissor de NF?","Honor\xe1rio de R$ 673,00 por R$ 480,00, mais o app R$ 19,99. Total R$ 499,99/m\xeas. Contabilidade + 150 emiss\xf5es de Notas Fiscais dentro do plano por m\xeas pelo aplicativo.")
 B.WN=new A.eZ("O que \xe9 o CNPJ T\xe9cnico?","Assinatura do App na Google Play: R$ 19,99/m\xeas. Total mensal: R$ 19,99. \xc0 vista no ano: R$ 239,88. No aparelho: livro caixa, contas, pr\xf3-labore, lucros, IR, Carn\xea-Le\xe3o, relat\xf3rios e backup no Google Drive. O pedido deste card chega ao escrit\xf3rio para solicitar os servi\xe7os.")
@@ -129477,20 +129474,20 @@ B.WQ=new A.eZ("Como funciona o contrato de honor\xe1rios?","O pedido \xe9 o cont
 B.WS=new A.eZ("O que o app traz de exclusivo?","NFS-e e NF-e com controle em tempo real, contas a receber e a pagar, pr\xf3-labore, lucros, folha, IR, Livro Caixa, assistente IA e suporte. O app transmite os dados ao escrit\xf3rio (CRC) quando habilitado. Nos planos com acompanhamento, um contador habilitado assina os livros.")
 B.X2=new A.eZ("B\xe1sico ou planos cont\xe1beis com contador ativo?","B\xe1sico Microempreendedor Individual (MEI): 12 parcelas de R$ 40,00. B\xe1sico Fidelizado (MEI): parcela de R$ 38,33/m\xeas, renovada a cada 12 meses; \xe0 vista anual R$ 456,99 (de R$ 711,82, desconto de R$ 254,83). Autocontabilidade no app. Planos com contador ativo: sistema com IA e contador habilitado assinando os livros. Essencial \xe9 o mais escolhido por ME. Mudan\xe7a de plano: suporte@perfectgestdev.com.")
 B.WZ=new A.eZ("Quem cuida da contabilidade?","H\xe1 um Programador/Contador certificado que trabalhao com um sistema fechado de IA ativa que auxilia na solu\xe7\xe3o dos problemas e cuida das obrigal\xe7\xf5es.\nVoc\xea acompanha no aplicativo em tempo real, os dados da sua contabilidade s\xe3o processados no seu tele-movel, \n No dia 01 voc\xea envia para confer\xeancia os livros, esses livros s\xe3o checados eletronicamente por meio de inteligencia artifivial em um circuito fechado, em seguida \xe9 devolvido os livros assinados para voc\xea arquivar.")
-B.abf=s([B.X_,B.WN,B.WQ,B.WS,B.X2,B.WZ],t.VL)
+B.abc=s([B.X_,B.WN,B.WQ,B.WS,B.X2,B.WZ],t.VL)
 B.At=s(["\u064a","\u0641","\u0645","\u0623","\u0648","\u0646","\u0644","\u063a","\u0633","\u0643","\u0628","\u062f"],t.s)
 B.Au=s(["jan.","feb.","mars","apr.","mai","juni","juli","aug.","sep.","okt.","nov.","des."],t.s)
 B.Av=s(["\u0930\u0935\u093f","\u0938\u094b\u092e","\u092e\u0902\u0917\u0933","\u092c\u0941\u0927","\u0917\u0941\u0930\u0941","\u0936\u0941\u0915\u094d\u0930","\u0936\u0928\u093f"],t.s)
 B.Aw=s(["avant J\xe9sus-Christ","apr\xe8s J\xe9sus-Christ"],t.s)
 B.Ax=s(["Januar","Februar","M\xe4rz","April","Mai","Juni","Juli","Auguscht","Sept\xe4mber","Oktoober","Nov\xe4mber","Dez\xe4mber"],t.s)
 B.pV=s(["HH.mm.ss zzzz","HH.mm.ss z","HH.mm.ss","HH.mm"],t.s)
-B.abg=s(["pirms m\u016bsu \u0113ras","m\u016bsu \u0113r\u0101"],t.s)
+B.abd=s(["pirms m\u016bsu \u0113ras","m\u016bsu \u0113r\u0101"],t.s)
 B.Ay=s(["H:mm:ss (zzzz)","H:mm:ss z","H:mm:ss","H:mm"],t.s)
-B.abh=s(["\u043f. \u043d. \u0435.","\u043d. \u0435."],t.s)
+B.abe=s(["\u043f. \u043d. \u0435.","\u043d. \u0435."],t.s)
 B.Az=s(["So","Mo","Di","Mi","Do","Fr","Sa"],t.s)
 B.AA=s(["\u1303\u1295\u12cb\u122a","\u134c\u1265\u1229\u12cb\u122a","\u121b\u122d\u127d","\u12a4\u1355\u122a\u120d","\u121c\u12ed","\u1301\u1295","\u1301\u120b\u12ed","\u12a6\u1308\u1235\u1275","\u1234\u1355\u1274\u121d\u1260\u122d","\u12a6\u12ad\u1276\u1260\u122d","\u1296\u126c\u121d\u1260\u122d","\u12f2\u1234\u121d\u1260\u122d"],t.s)
 B.AB=s(["sun.","m\xe1n.","\xferi.","mi\xf0.","fim.","f\xf6s.","lau."],t.s)
-B.abj=s(["{1} - {0}","{1} - {0}","{1}, {0}","{1}, {0}"],t.s)
+B.abg=s(["{1} - {0}","{1} - {0}","{1}, {0}","{1}, {0}"],t.s)
 B.a0G=new A.a5("Introdu\xe7\xe3o","Last updated: 11 November 2026")
 B.a0t=new A.a5("What is Or\xe7amentos e Gest\xe3o?","A phone app for day-to-day management with local SQLite data: agenda (clients and suppliers), quotes, work orders, cash and PDF. Website: https://perfectgestdev.com. No in-app ads.")
 B.a0P=new A.a5("Does it work offline?","Yes for daily use. Analytics, Remote Config and technical Firestore may use the network.")
@@ -129498,13 +129495,13 @@ B.a_M=new A.a5("Is there a subscription?","Operations can be used without a requ
 B.a_8=new A.a5("How do I export data?","Settings \u2192 JSON ZIP export, or local backup. You choose who to share with.")
 B.ZC=new A.a5("How do I delete data?","Settings \u2192 delete data on this device, or uninstall. Telemetry: suporte@perfectgestdev.com.")
 B.ZO=new A.a5("Suggestions?","Company tab or suporte@perfectgestdev.com.")
-B.abk=s([B.a0G,B.a0t,B.a0P,B.a_M,B.a_8,B.ZC,B.ZO],t.h)
+B.abh=s([B.a0G,B.a0t,B.a0P,B.a_M,B.a_8,B.ZC,B.ZO],t.h)
 B.AC=s(["EEEE d MMMM y","d MMMM y","d MMM y","y-MM-dd"],t.s)
 B.AD=s(["sekmadienis","pirmadienis","antradienis","tre\u010diadienis","ketvirtadienis","penktadienis","\u0161e\u0161tadienis"],t.s)
-B.abl=s(["fm","em"],t.s)
+B.abi=s(["fm","em"],t.s)
 B.AE=s(["\u0458\u0430\u043d\u0443\u0430\u0440","\u0444\u0435\u0431\u0440\u0443\u0430\u0440","\u043c\u0430\u0440\u0442","\u0430\u043f\u0440\u0438\u043b","\u043c\u0430\u0458","\u0458\u0443\u043d","\u0458\u0443\u043b","\u0430\u0432\u0433\u0443\u0441\u0442","\u0441\u0435\u043f\u0442\u0435\u043c\u0431\u0430\u0440","\u043e\u043a\u0442\u043e\u0431\u0430\u0440","\u043d\u043e\u0432\u0435\u043c\u0431\u0430\u0440","\u0434\u0435\u0446\u0435\u043c\u0431\u0430\u0440"],t.s)
-B.abm=s(["\u0642.\u0638.","\u0628.\u0638."],t.s)
-B.abo=s(["h:mm:ss\u202fa, zzzz","h:mm:ss\u202fa, z","h:mm:ss\u202fa","h:mm\u202fa"],t.s)
+B.abj=s(["\u0642.\u0638.","\u0628.\u0638."],t.s)
+B.abl=s(["h:mm:ss\u202fa, zzzz","h:mm:ss\u202fa, z","h:mm:ss\u202fa","h:mm\u202fa"],t.s)
 B.lU=s(["dim.","lun.","mar.","mer.","jeu.","ven.","sam."],t.s)
 B.a_w=new A.a5("1. Scope","PerfectGest-Clinica III is a clinical management system for Windows. The app stores clinical data locally on the device (MSIX container). The clinic or health professional using the software is responsible for entering and managing data.")
 B.a0j=new A.a5("2. Data processed","The app processes data entered by the user (e.g. patients, medical records, schedule, team). By default, we do not send clinical content to the cloud.\n\n2.1 Local data (by default)\n\u2022 Patients and medical records (health) \u2014 local SQLite\n\u2022 Schedule and operation logs \u2014 local SQLite\n\u2022 Local session/account and roles (ADMIN/DOCTOR/OPERATOR) \u2014 local SQLite\n\n2.2 Data that may leave the device (optional / by configuration)\n\u2022 Subscription payments: Microsoft Store (Microsoft Corporation). Perfect Gest Dev does not store card data.\n\u2022 WhatsApp Cloud API: if configured by the clinic, messages are sent to Meta (WhatsApp).\n\u2022 Firebase (optional): remote licenses and technical settings (no medical records).\n\u2022 Technical crash report (with consent): anonymous report with no patient data.")
@@ -129514,51 +129511,52 @@ B.a_6=new A.a5("5. Security","\u2022 Access audit: metadata (no clinical content
 B.a09=new A.a5("6. Retention and deletion","\u2022 Data remains on the device while the app is installed\n\u2022 Uninstalling removes data from the MSIX container; exported backups remain the clinic's responsibility")
 B.a_m=new A.a5("7. Data subject rights","\u2022 Access/correction via patient record\n\u2022 LGPD report (ADMIN) in PDF/CSV\n\u2022 Portability via encrypted backup\n\u2022 Additional requests: contact the clinic (controller) or suporte@perfectgestdev.com (technical support)")
 B.ZP=new A.a5("8. Contact","suporte@perfectgestdev.com")
-B.abp=s([B.a_w,B.a0j,B.ZN,B.a_P,B.a_6,B.a09,B.a_m,B.ZP],t.h)
+B.abm=s([B.a_w,B.a0j,B.ZN,B.a_P,B.a_6,B.a09,B.a_m,B.ZP],t.h)
 B.lV=s(["\u516c\u5143\u524d","\u516c\u5143"],t.s)
-B.abq=s(["1T","2T","3T","4T"],t.s)
+B.abn=s(["1T","2T","3T","4T"],t.s)
 B.AF=s(["\u043d\u0435\u0434\u0435\u0459\u0430","\u043f\u043e\u043d\u0435\u0434\u0435\u0459\u0430\u043a","\u0443\u0442\u043e\u0440\u0430\u043a","\u0441\u0440\u0435\u0434\u0430","\u0447\u0435\u0442\u0432\u0440\u0442\u0430\u043a","\u043f\u0435\u0442\u0430\u043a","\u0441\u0443\u0431\u043e\u0442\u0430"],t.s)
 B.aZ=s(["S","M","T","W","T","F","S"],t.s)
-B.abr=s(["g","a"],t.s)
-B.abv=s(["Assinatura do App (Google Play): R$ 19,99/m\xeas","Total mensal: R$ 19,99","\xc0 vista no ano: R$ 239,88","In\xedcio, lan\xe7ar no livro caixa e fecho do m\xeas","Contas a receber e a pagar","Controle da faixa","Pr\xf3-labore: fechar o m\xeas e gravar no livro","Lucros e antecipa\xe7\xe3o","IR e Carn\xea-Le\xe3o, com os dados e o DARF no aparelho","Relat\xf3rios em PDF e CSV","Backup no Google Drive","Exportar e importar JSON no aparelho","Configura\xe7\xf5es, privacidade e dados no aparelho"],t.s)
-B.abw=s(["\u12d3/\u12d3","\u12d3/\u121d"],t.s)
-B.abx=s(["dop.","odp."],t.s)
-B.abz=s(["y-'\u0436'., d-MMMM, EEEE","y-'\u0436'., d-MMMM","y-'\u0436'., d-MMM","d/M/yy"],t.s)
+B.abo=s(["g","a"],t.s)
+B.abs=s(["Assinatura do App (Google Play): R$ 19,99/m\xeas","Total mensal: R$ 19,99","\xc0 vista no ano: R$ 239,88","In\xedcio, lan\xe7ar no livro caixa e fecho do m\xeas","Contas a receber e a pagar","Controle da faixa","Pr\xf3-labore: fechar o m\xeas e gravar no livro","Lucros e antecipa\xe7\xe3o","IR e Carn\xea-Le\xe3o, com os dados e o DARF no aparelho","Relat\xf3rios em PDF e CSV","Backup no Google Drive","Exportar e importar JSON no aparelho","Configura\xe7\xf5es, privacidade e dados no aparelho"],t.s)
+B.abt=s(["\u12d3/\u12d3","\u12d3/\u121d"],t.s)
+B.abu=s(["dop.","odp."],t.s)
+B.abw=s(["y-'\u0436'., d-MMMM, EEEE","y-'\u0436'., d-MMMM","y-'\u0436'., d-MMM","d/M/yy"],t.s)
 B.AG=s(["I","Ch","M","E","M","M","G","A","M","H","T","Rh"],t.s)
 B.AH=s(["\u044f","\u0444","\u043c","\u0430","\u043c","\u044e","\u044e","\u0430","\u0441","\u043e","\u043d","\u0434"],t.s)
-B.abA=s(["chwarter 1af","2il chwarter","3ydd chwarter","4ydd chwarter"],t.s)
+B.abx=s([u.H,"Livro Caixa","Contas a receber e a pagar","Pr\xf3-labore","Retirada de lucros","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,u.h,"At\xe9 30 notas fiscais por m\xeas",u.F,u.k,"Solicita\xe7\xf5es pelo Suporte"],t.s)
+B.aby=s(["chwarter 1af","2il chwarter","3ydd chwarter","4ydd chwarter"],t.s)
 B.AI=s(["\u09b0\u09ac\u09bf\u09ac\u09be\u09b0","\u09b8\u09cb\u09ae\u09ac\u09be\u09b0","\u09ae\u0999\u09cd\u0997\u09b2\u09ac\u09be\u09b0","\u09ac\u09c1\u09a7\u09ac\u09be\u09b0","\u09ac\u09c3\u09b9\u09b8\u09cd\u09aa\u09a4\u09bf\u09ac\u09be\u09b0","\u09b6\u09c1\u0995\u09cd\u09b0\u09ac\u09be\u09b0","\u09b6\u09a8\u09bf\u09ac\u09be\u09b0"],t.s)
 B.AJ=s(["\u099c\u09be","\u09ab\u09c7","\u09ae\u09be","\u098f","\u09ae\u09c7","\u099c\u09c1\u09a8","\u099c\u09c1","\u0986","\u09b8\u09c7","\u0985","\u09a8","\u09a1\u09bf"],t.s)
-B.abC=s(["Tr\u01b0\u1edbc Ch\xfaa Gi\xe1ng Sinh","Sau C\xf4ng Nguy\xean"],t.s)
-B.abD=s(["1\u03bf \u03c4\u03c1\u03af\u03bc\u03b7\u03bd\u03bf","2\u03bf \u03c4\u03c1\u03af\u03bc\u03b7\u03bd\u03bf","3\u03bf \u03c4\u03c1\u03af\u03bc\u03b7\u03bd\u03bf","4\u03bf \u03c4\u03c1\u03af\u03bc\u03b7\u03bd\u03bf"],t.s)
+B.abA=s(["Tr\u01b0\u1edbc Ch\xfaa Gi\xe1ng Sinh","Sau C\xf4ng Nguy\xean"],t.s)
+B.abB=s(["1\u03bf \u03c4\u03c1\u03af\u03bc\u03b7\u03bd\u03bf","2\u03bf \u03c4\u03c1\u03af\u03bc\u03b7\u03bd\u03bf","3\u03bf \u03c4\u03c1\u03af\u03bc\u03b7\u03bd\u03bf","4\u03bf \u03c4\u03c1\u03af\u03bc\u03b7\u03bd\u03bf"],t.s)
 B.Q=s(["J","F","M","A","M","J","J","A","S","O","N","D"],t.s)
-B.abF=s(["I k.","II k.","III k.","IV k."],t.s)
-B.abG=s(["\u092a\u094d\u0930\u0925\u092e \u0924\u093f\u092e\u093e\u0939\u0940","\u0926\u094d\u0935\u093f\u0924\u0940\u092f \u0924\u093f\u092e\u093e\u0939\u0940","\u0924\u0943\u0924\u0940\u092f \u0924\u093f\u092e\u093e\u0939\u0940","\u091a\u0924\u0941\u0930\u094d\u0925 \u0924\u093f\u092e\u093e\u0939\u0940"],t.s)
+B.abD=s(["I k.","II k.","III k.","IV k."],t.s)
+B.abE=s(["\u092a\u094d\u0930\u0925\u092e \u0924\u093f\u092e\u093e\u0939\u0940","\u0926\u094d\u0935\u093f\u0924\u0940\u092f \u0924\u093f\u092e\u093e\u0939\u0940","\u0924\u0943\u0924\u0940\u092f \u0924\u093f\u092e\u093e\u0939\u0940","\u091a\u0924\u0941\u0930\u094d\u0925 \u0924\u093f\u092e\u093e\u0939\u0940"],t.s)
 B.AK=s(["7","1","2","3","4","5","6"],t.s)
-B.abH=s(["p.n.e.","n.e."],t.s)
-B.abI=s(["\u0e81\u0ec8\u0ead\u0e99\u0e84\u0ea3\u0eb4\u0e94\u0eaa\u0eb1\u0e81\u0e81\u0eb0\u0ea5\u0eb2\u0e94","\u0e84\u0ea3\u0eb4\u0e94\u0eaa\u0eb1\u0e81\u0e81\u0eb0\u0ea5\u0eb2\u0e94"],t.s)
+B.abF=s(["p.n.e.","n.e."],t.s)
+B.abG=s(["\u0e81\u0ec8\u0ead\u0e99\u0e84\u0ea3\u0eb4\u0e94\u0eaa\u0eb1\u0e81\u0e81\u0eb0\u0ea5\u0eb2\u0e94","\u0e84\u0ea3\u0eb4\u0e94\u0eaa\u0eb1\u0e81\u0e81\u0eb0\u0ea5\u0eb2\u0e94"],t.s)
 B.AL=s(["\u0cad\u0cbe\u0ca8\u0cc1","\u0cb8\u0ccb\u0cae","\u0cae\u0c82\u0c97\u0cb3","\u0cac\u0cc1\u0ca7","\u0c97\u0cc1\u0cb0\u0cc1","\u0cb6\u0cc1\u0c95\u0ccd\u0cb0","\u0cb6\u0ca8\u0cbf"],t.s)
-B.abJ=s(["\u10eb\u10d5. \u10ec.","\u10d0\u10ee. \u10ec."],t.s)
+B.abH=s(["\u10eb\u10d5. \u10ec.","\u10d0\u10ee. \u10ec."],t.s)
 B.AM=s(["\u0ab0\u0ab5\u0abf","\u0ab8\u0acb\u0aae","\u0aae\u0a82\u0a97\u0ab3","\u0aac\u0ac1\u0aa7","\u0a97\u0ac1\u0ab0\u0ac1","\u0ab6\u0ac1\u0a95\u0acd\u0ab0","\u0ab6\u0aa8\u0abf"],t.s)
-B.abL=s(["y\u5e74M\u6708d\u65e5EEEE","y\u5e74M\u6708d\u65e5","y/MM/dd","y/MM/dd"],t.s)
+B.abJ=s(["y\u5e74M\u6708d\u65e5EEEE","y\u5e74M\u6708d\u65e5","y/MM/dd","y/MM/dd"],t.s)
 B.AN=s(["\u1303","\u134c","\u121b","\u12a4","\u121c","\u1301","\u1301","\u12a6","\u1234","\u12a6","\u1296","\u12f2"],t.s)
-B.abM=s(["EEEE, d MMMM, y","d MMMM, y","dd-MM-y","d-M-y"],t.s)
-B.abN=s(["\u0570\u0578\u0582\u0576\u057e\u0561\u0580","\u0583\u0565\u057f\u0580\u057e\u0561\u0580","\u0574\u0561\u0580\u057f","\u0561\u057a\u0580\u056b\u056c","\u0574\u0561\u0575\u056b\u057d","\u0570\u0578\u0582\u0576\u056b\u057d","\u0570\u0578\u0582\u056c\u056b\u057d","\u0585\u0563\u0578\u057d\u057f\u0578\u057d","\u057d\u0565\u057a\u057f\u0565\u0574\u0562\u0565\u0580","\u0570\u0578\u056f\u057f\u0565\u0574\u0562\u0565\u0580","\u0576\u0578\u0575\u0565\u0574\u0562\u0565\u0580","\u0564\u0565\u056f\u057f\u0565\u0574\u0562\u0565\u0580"],t.s)
+B.abK=s(["EEEE, d MMMM, y","d MMMM, y","dd-MM-y","d-M-y"],t.s)
+B.abL=s(["\u0570\u0578\u0582\u0576\u057e\u0561\u0580","\u0583\u0565\u057f\u0580\u057e\u0561\u0580","\u0574\u0561\u0580\u057f","\u0561\u057a\u0580\u056b\u056c","\u0574\u0561\u0575\u056b\u057d","\u0570\u0578\u0582\u0576\u056b\u057d","\u0570\u0578\u0582\u056c\u056b\u057d","\u0585\u0563\u0578\u057d\u057f\u0578\u057d","\u057d\u0565\u057a\u057f\u0565\u0574\u0562\u0565\u0580","\u0570\u0578\u056f\u057f\u0565\u0574\u0562\u0565\u0580","\u0576\u0578\u0575\u0565\u0574\u0562\u0565\u0580","\u0564\u0565\u056f\u057f\u0565\u0574\u0562\u0565\u0580"],t.s)
 B.AO=s(["bazar","bazar ert\u0259si","\xe7\u0259r\u015f\u0259nb\u0259 ax\u015fam\u0131","\xe7\u0259r\u015f\u0259nb\u0259","c\xfcm\u0259 ax\u015fam\u0131","c\xfcm\u0259","\u015f\u0259nb\u0259"],t.s)
-B.abO=s(["yanvar","fevral","mart","aprel","may","iyun","iyul","avgust","sentabr","oktabr","noyabr","dekabr"],t.s)
+B.abM=s(["yanvar","fevral","mart","aprel","may","iyun","iyul","avgust","sentabr","oktabr","noyabr","dekabr"],t.s)
 B.AP=s(["\u0c1c\u0c28\u0c35\u0c30\u0c3f","\u0c2b\u0c3f\u0c2c\u0c4d\u0c30\u0c35\u0c30\u0c3f","\u0c2e\u0c3e\u0c30\u0c4d\u0c1a\u0c3f","\u0c0f\u0c2a\u0c4d\u0c30\u0c3f\u0c32\u0c4d","\u0c2e\u0c47","\u0c1c\u0c42\u0c28\u0c4d","\u0c1c\u0c41\u0c32\u0c48","\u0c06\u0c17\u0c38\u0c4d\u0c1f\u0c41","\u0c38\u0c46\u0c2a\u0c4d\u0c1f\u0c46\u0c02\u0c2c\u0c30\u0c4d","\u0c05\u0c15\u0c4d\u0c1f\u0c4b\u0c2c\u0c30\u0c4d","\u0c28\u0c35\u0c02\u0c2c\u0c30\u0c4d","\u0c21\u0c3f\u0c38\u0c46\u0c02\u0c2c\u0c30\u0c4d"],t.s)
-B.abP=s(["y MMMM d EEEE","y MMMM d","y MMM d","d/M/yy"],t.s)
+B.abN=s(["y MMMM d EEEE","y MMMM d","y MMM d","d/M/yy"],t.s)
 B.AQ=s(["j","sh","m","p","m","q","k","g","sh","t","n","dh"],t.s)
-B.abQ=s(["\u0633\u0647\u200c\u0645\u0627\u0647\u0647\u0654 \u0627\u0648\u0644","\u0633\u0647\u200c\u0645\u0627\u0647\u0647\u0654 \u062f\u0648\u0645","\u0633\u0647\u200c\u0645\u0627\u0647\u0647\u0654 \u0633\u0648\u0645","\u0633\u0647\u200c\u0645\u0627\u0647\u0647\u0654 \u0686\u0647\u0627\u0631\u0645"],t.s)
+B.abO=s(["\u0633\u0647\u200c\u0645\u0627\u0647\u0647\u0654 \u0627\u0648\u0644","\u0633\u0647\u200c\u0645\u0627\u0647\u0647\u0654 \u062f\u0648\u0645","\u0633\u0647\u200c\u0645\u0627\u0647\u0647\u0654 \u0633\u0648\u0645","\u0633\u0647\u200c\u0645\u0627\u0647\u0647\u0654 \u0686\u0647\u0627\u0631\u0645"],t.s)
 B.AR=s(["\u12a5\u1211\u12f5","\u1230\u129e","\u121b\u12ad\u1230","\u1228\u1261\u12d5","\u1210\u1219\u1235","\u12d3\u122d\u1265","\u1245\u12f3\u121c"],t.s)
 B.AS=s(["\u043d\u0435\u0434\u0456\u043b\u044f","\u043f\u043e\u043d\u0435\u0434\u0456\u043b\u043e\u043a","\u0432\u0456\u0432\u0442\u043e\u0440\u043e\u043a","\u0441\u0435\u0440\u0435\u0434\u0430","\u0447\u0435\u0442\u0432\u0435\u0440","\u043f\u02bc\u044f\u0442\u043d\u0438\u0446\u044f","\u0441\u0443\u0431\u043e\u0442\u0430"],t.s)
 B.AT=s(["\u0a1c","\u0a2b\u0a3c","\u0a2e\u0a3e","\u0a05","\u0a2e","\u0a1c\u0a42","\u0a1c\u0a41","\u0a05","\u0a38","\u0a05","\u0a28","\u0a26"],t.s)
 B.AU=s(["Son","Mso","Bil","Tha","Sin","Hla","Mgq"],t.s)
 B.AV=s(["jan","feb","mar","apr","maj","jun","jul","aug","sep","okt","nov","dec"],t.s)
 B.AW=s(["\u091c\u093e\u0928\u0947","\u092b\u0947\u092c\u094d\u0930\u0941","\u092e\u093e\u0930\u094d\u091a","\u090f\u092a\u094d\u0930\u093f","\u092e\u0947","\u091c\u0942\u0928","\u091c\u0941\u0932\u0948","\u0911\u0917","\u0938\u092a\u094d\u091f\u0947\u0902","\u0911\u0915\u094d\u091f\u094b","\u0928\u094b\u0935\u094d\u0939\u0947\u0902","\u0921\u093f\u0938\u0947\u0902"],t.s)
-B.abU=s(["\u0996\u09cd\u09f0\u09c0\u0983 \u09aa\u09c2\u0983","\u0996\u09cd\u09f0\u09c0\u0983"],t.s)
+B.abS=s(["\u0996\u09cd\u09f0\u09c0\u0983 \u09aa\u09c2\u0983","\u0996\u09cd\u09f0\u09c0\u0983"],t.s)
 B.AX=s(["\u05d9\u05d5\u05dd \u05d0\u05f3","\u05d9\u05d5\u05dd \u05d1\u05f3","\u05d9\u05d5\u05dd \u05d2\u05f3","\u05d9\u05d5\u05dd \u05d3\u05f3","\u05d9\u05d5\u05dd \u05d4\u05f3","\u05d9\u05d5\u05dd \u05d5\u05f3","\u05e9\u05d1\u05ea"],t.s)
-B.abV=s(["EEEE, d MMMM y","d MMMM y","d MMM y","d.M.yy"],t.s)
+B.abT=s(["EEEE, d MMMM y","d MMMM y","d MMM y","d.M.yy"],t.s)
 B.AY=s(["Jan.","Feb.","M\xe4rz","Apr.","Mai","Juni","Juli","Aug.","Sept.","Okt.","Nov.","Dez."],t.s)
 B.ajL=new A.f(1.2,1.2)
 B.ajG=new A.f(2,2.5)
@@ -129566,102 +129564,101 @@ B.ajU=new A.f(-1,-1)
 B.ajB=new A.f(-1.5,-2)
 B.AZ=s([B.ajL,B.ajG,B.ajU,B.ajB],A.ac("A<f>"))
 B.B_=s(["Sunntig","M\xe4\xe4ntig","Ziischtig","Mittwuch","Dunschtig","Friitig","Samschtig"],t.s)
-B.abX=s(["pred Kristusom","po Kristusu"],t.s)
+B.abV=s(["pred Kristusom","po Kristusu"],t.s)
 B.B0=s(["ianuarie","februarie","martie","aprilie","mai","iunie","iulie","august","septembrie","octombrie","noiembrie","decembrie"],t.s)
 B.lW=s(["\u043d","\u043f","\u0432","\u0441","\u0447","\u043f","\u0441"],t.s)
-B.abY=s(["\u17a2\u17b6\u1791\u17b7\u178f\u17d2\u1799","\u1785\u17d0\u1793\u17d2\u1791","\u17a2\u1784\u17d2\u1782\u17b6\u179a","\u1796\u17bb\u1792","\u1796\u17d2\u179a\u17a0\u179f\u17d2\u1794\u178f\u17b7\u17cd","\u179f\u17bb\u1780\u17d2\u179a","\u179f\u17c5\u179a\u17cd"],t.s)
+B.abW=s(["\u17a2\u17b6\u1791\u17b7\u178f\u17d2\u1799","\u1785\u17d0\u1793\u17d2\u1791","\u17a2\u1784\u17d2\u1782\u17b6\u179a","\u1796\u17bb\u1792","\u1796\u17d2\u179a\u17a0\u179f\u17d2\u1794\u178f\u17b7\u17cd","\u179f\u17bb\u1780\u17d2\u179a","\u179f\u17c5\u179a\u17cd"],t.s)
 B.B1=s(["yan","fev","mar","apr","may","iyn","iyl","avq","sen","okt","noy","dek"],t.s)
-B.abZ=s(["H \u0ec2\u0ea1\u0e87 m \u0e99\u0eb2\u0e97\u0eb5 ss \u0ea7\u0eb4\u0e99\u0eb2\u0e97\u0eb5 zzzz","H \u0ec2\u0ea1\u0e87 m \u0e99\u0eb2\u0e97\u0eb5 ss \u0ea7\u0eb4\u0e99\u0eb2\u0e97\u0eb5 z","H:mm:ss","H:mm"],t.s)
+B.abX=s(["H \u0ec2\u0ea1\u0e87 m \u0e99\u0eb2\u0e97\u0eb5 ss \u0ea7\u0eb4\u0e99\u0eb2\u0e97\u0eb5 zzzz","H \u0ec2\u0ea1\u0e87 m \u0e99\u0eb2\u0e97\u0eb5 ss \u0ea7\u0eb4\u0e99\u0eb2\u0e97\u0eb5 z","H:mm:ss","H:mm"],t.s)
 B.B2=s(["\u0b9e\u0bbe\u0baf\u0bbf.","\u0ba4\u0bbf\u0b99\u0bcd.","\u0b9a\u0bc6\u0bb5\u0bcd.","\u0baa\u0bc1\u0ba4.","\u0bb5\u0bbf\u0baf\u0bbe.","\u0bb5\u0bc6\u0bb3\u0bcd.","\u0b9a\u0ba9\u0bbf"],t.s)
-B.ac_=s(["1r trimestre","2n trimestre","3r trimestre","4t trimestre"],t.s)
+B.abY=s(["1r trimestre","2n trimestre","3r trimestre","4t trimestre"],t.s)
 B.B3=s(["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"],t.s)
-B.ac0=s(["prvi kvartal","drugi kvartal","tre\u0107i kvartal","\u010detvrti kvartal"],t.s)
+B.abZ=s(["prvi kvartal","drugi kvartal","tre\u0107i kvartal","\u010detvrti kvartal"],t.s)
 B.B4=s(["saus.","vas.","kov.","bal.","geg.","bir\u017e.","liep.","rugp.","rugs.","spal.","lapkr.","gruod."],t.s)
 B.B5=s(["{1}, {0}","{1}, {0}","{1} {0}","{1} {0}"],t.s)
-B.ac1=s(["I kwarta\u0142","II kwarta\u0142","III kwarta\u0142","IV kwarta\u0142"],t.s)
-B.ac3=s(["\u0431\u0438\u0437\u0434\u0438\u043d \u0437\u0430\u043c\u0430\u043d\u0433\u0430 \u0447\u0435\u0439\u0438\u043d","\u0431\u0438\u0437\u0434\u0438\u043d \u0437\u0430\u043c\u0430\u043d"],t.s)
-B.ac4=s(["\u043f\u0440\u0435\u0442\u043f\u043b.","\u043f\u043e\u043f\u043b."],t.s)
+B.ac_=s(["I kwarta\u0142","II kwarta\u0142","III kwarta\u0142","IV kwarta\u0142"],t.s)
+B.ac1=s(["\u0431\u0438\u0437\u0434\u0438\u043d \u0437\u0430\u043c\u0430\u043d\u0433\u0430 \u0447\u0435\u0439\u0438\u043d","\u0431\u0438\u0437\u0434\u0438\u043d \u0437\u0430\u043c\u0430\u043d"],t.s)
+B.ac2=s(["\u043f\u0440\u0435\u0442\u043f\u043b.","\u043f\u043e\u043f\u043b."],t.s)
 B.mr=new A.f(0,2)
 B.Q8=new A.bu(0.75,B.a_,B.uc,B.mr,1.5)
-B.ac5=s([B.Q8],t.V)
-B.ac6=s(["\u0924\u093f1","\u0924\u093f2","\u0924\u093f3","\u0924\u093f4"],t.s)
-B.ac7=s(["sije\u010danj","velja\u010da","o\u017eujak","travanj","svibanj","lipanj","srpanj","kolovoz","rujan","listopad","studeni","prosinac"],t.s)
-B.ac8=s(["Sv\u0113tdiena","Pirmdiena","Otrdiena","Tre\u0161diena","Ceturtdiena","Piektdiena","Sestdiena"],t.s)
-B.ac9=s(["s","l","m","k","m","c","l","s","w","p","l","g"],t.s)
+B.ac3=s([B.Q8],t.V)
+B.ac4=s(["\u0924\u093f1","\u0924\u093f2","\u0924\u093f3","\u0924\u093f4"],t.s)
+B.ac5=s(["sije\u010danj","velja\u010da","o\u017eujak","travanj","svibanj","lipanj","srpanj","kolovoz","rujan","listopad","studeni","prosinac"],t.s)
+B.ac6=s(["Sv\u0113tdiena","Pirmdiena","Otrdiena","Tre\u0161diena","Ceturtdiena","Piektdiena","Sestdiena"],t.s)
+B.ac7=s(["s","l","m","k","m","c","l","s","w","p","l","g"],t.s)
 B.B6=s(["jan\xfaar","febr\xfaar","mars","apr\xedl","ma\xed","j\xfan\xed","j\xfal\xed","\xe1g\xfast","september","okt\xf3ber","n\xf3vember","desember"],t.s)
-B.aca=s(["\uae30\uc6d0\uc804","\uc11c\uae30"],t.s)
-B.acb=s(["y \u0569. MMMM d, EEEE","dd MMMM, y \u0569.","dd MMM, y \u0569.","dd.MM.yy"],t.s)
+B.ac8=s(["\uae30\uc6d0\uc804","\uc11c\uae30"],t.s)
+B.ac9=s(["y \u0569. MMMM d, EEEE","dd MMMM, y \u0569.","dd MMM, y \u0569.","dd.MM.yy"],t.s)
 B.B7=s(["\u0d12\u0d28\u0d4d\u0d28\u0d3e\u0d02 \u0d2a\u0d3e\u0d26\u0d02","\u0d30\u0d23\u0d4d\u0d1f\u0d3e\u0d02 \u0d2a\u0d3e\u0d26\u0d02","\u0d2e\u0d42\u0d28\u0d4d\u0d28\u0d3e\u0d02 \u0d2a\u0d3e\u0d26\u0d02","\u0d28\u0d3e\u0d32\u0d3e\u0d02 \u0d2a\u0d3e\u0d26\u0d02"],t.s)
-B.acd=s(["1-\u0447\u0435\u0439\u0440\u0435\u043a","2-\u0447\u0435\u0439\u0440\u0435\u043a","3-\u0447\u0435\u0439\u0440\u0435\u043a","4-\u0447\u0435\u0439\u0440\u0435\u043a"],t.s)
+B.acb=s(["1-\u0447\u0435\u0439\u0440\u0435\u043a","2-\u0447\u0435\u0439\u0440\u0435\u043a","3-\u0447\u0435\u0439\u0440\u0435\u043a","4-\u0447\u0435\u0439\u0440\u0435\u043a"],t.s)
 B.B8=s(["S","Ll","M","M","I","G","S"],t.s)
-B.acg=s(["Cyn Crist","Oed Crist"],t.s)
-B.ach=s(["gener","febrer","mar\xe7","abril","maig","juny","juliol","agost","setembre","octubre","novembre","desembre"],t.s)
-B.aci=s(["\u092a\u0939\u0932\u0940 \u0924\u093f\u092e\u093e\u0939\u0940","\u0926\u0942\u0938\u0930\u0940 \u0924\u093f\u092e\u093e\u0939\u0940","\u0924\u0940\u0938\u0930\u0940 \u0924\u093f\u092e\u093e\u0939\u0940","\u091a\u094c\u0925\u0940 \u0924\u093f\u092e\u093e\u0939\u0940"],t.s)
+B.ace=s(["Cyn Crist","Oed Crist"],t.s)
+B.acf=s(["gener","febrer","mar\xe7","abril","maig","juny","juliol","agost","setembre","octubre","novembre","desembre"],t.s)
+B.acg=s(["Para Microempresa (ME) en crecimiento","Libro de caja","Cuentas por cobrar y por pagar","Pro-labore","Retiro de utilidades","Obligaciones del mes","Asistente de inteligencia artificial",u.f,u.C,"Hasta 20 notas fiscales por mes",u.M,u.b,"Soporte del estudio"],t.s)
+B.ach=s(["\u092a\u0939\u0932\u0940 \u0924\u093f\u092e\u093e\u0939\u0940","\u0926\u0942\u0938\u0930\u0940 \u0924\u093f\u092e\u093e\u0939\u0940","\u0924\u0940\u0938\u0930\u0940 \u0924\u093f\u092e\u093e\u0939\u0940","\u091a\u094c\u0925\u0940 \u0924\u093f\u092e\u093e\u0939\u0940"],t.s)
 B.B9=s(["D","L","M","X","J","V","S"],t.s)
-B.acj=s(["EEEE, d \u05d1MMMM y","d \u05d1MMMM y","d \u05d1MMM y","d.M.y"],t.s)
+B.aci=s(["EEEE, d \u05d1MMMM y","d \u05d1MMMM y","d \u05d1MMM y","d.M.y"],t.s)
 B.Ba=s(["\u041d","\u041f","\u0412","\u0421","\u0427","\u041f","\u0421"],t.s)
-B.ack=s(["EEEE, d. MMMM y","d. MMMM y","d. MMM y","d.M.y"],t.s)
+B.acj=s(["EEEE, d. MMMM y","d. MMMM y","d. MMM y","d.M.y"],t.s)
 B.hw=s(["{1} {0}","{1} {0}","{1}, {0}","{1}, {0}"],t.s)
 B.hx=s(["\u65e5","\u4e00","\u4e8c","\u4e09","\u56db","\u4e94","\u516d"],t.s)
 B.Bb=s(["\u10d9\u10d5\u10d8","\u10dd\u10e0\u10e8","\u10e1\u10d0\u10db","\u10dd\u10d7\u10ee","\u10ee\u10e3\u10d7","\u10de\u10d0\u10e0","\u10e8\u10d0\u10d1"],t.s)
 B.Bc=s(["\u0a9c\u0abe\u0aa8\u0acd\u0aaf\u0ac1","\u0aab\u0ac7\u0aac\u0acd\u0ab0\u0ac1","\u0aae\u0abe\u0ab0\u0acd\u0a9a","\u0a8f\u0aaa\u0acd\u0ab0\u0abf\u0ab2","\u0aae\u0ac7","\u0a9c\u0ac2\u0aa8","\u0a9c\u0ac1\u0ab2\u0abe\u0a88","\u0a91\u0a97\u0ab8\u0acd\u0a9f","\u0ab8\u0aaa\u0acd\u0a9f\u0ac7","\u0a91\u0a95\u0acd\u0a9f\u0acb","\u0aa8\u0ab5\u0ac7","\u0aa1\u0abf\u0ab8\u0ac7"],t.s)
 B.Bd=s(["ned.","pon.","tor.","sre.","\u010det.","pet.","sob."],t.s)
-B.acp=s(["\u0da2\u0db1","\u0db4\u0dd9\u0db6","\u0db8\u0dcf\u0dbb\u0dca","\u0d85\u0db4\u0dca\u200d\u0dbb\u0dda\u0dbd\u0dca","\u0db8\u0dd0\u0dba\u0dd2","\u0da2\u0dd6\u0db1\u0dd2","\u0da2\u0dd6\u0dbd\u0dd2","\u0d85\u0d9c\u0ddd","\u0dc3\u0dd0\u0db4\u0dca","\u0d94\u0d9a\u0dca","\u0db1\u0ddc\u0dc0\u0dd0","\u0daf\u0dd9\u0dc3\u0dd0"],t.s)
+B.aco=s(["\u0da2\u0db1","\u0db4\u0dd9\u0db6","\u0db8\u0dcf\u0dbb\u0dca","\u0d85\u0db4\u0dca\u200d\u0dbb\u0dda\u0dbd\u0dca","\u0db8\u0dd0\u0dba\u0dd2","\u0da2\u0dd6\u0db1\u0dd2","\u0da2\u0dd6\u0dbd\u0dd2","\u0d85\u0d9c\u0ddd","\u0dc3\u0dd0\u0db4\u0dca","\u0d94\u0d9a\u0dca","\u0db1\u0ddc\u0dc0\u0dd0","\u0daf\u0dd9\u0dc3\u0dd0"],t.s)
 B.Be=s(["jan.","feb.","mars","apr.","maj","juni","juli","aug.","sep.","okt.","nov.","dec."],t.s)
-B.acr=s(["p\u0159. n. l.","n. l."],t.s)
+B.acq=s(["p\u0159. n. l.","n. l."],t.s)
 B.Bf=s(["niedz.","pon.","wt.","\u015br.","czw.","pt.","sob."],t.s)
-B.act=s(["d MMMM y, EEEE","d MMMM y","d MMM y","dd.MM.yy"],t.s)
-B.acu=s(["abans de Crist","despr\xe9s de Crist"],t.s)
+B.acs=s(["d MMMM y, EEEE","d MMMM y","d MMM y","dd.MM.yy"],t.s)
+B.act=s(["abans de Crist","despr\xe9s de Crist"],t.s)
 B.Bg=s(["janv.","febr.","marts","apr.","maijs","j\u016bn.","j\u016bl.","aug.","sept.","okt.","nov.","dec."],t.s)
 B.d3=s(["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sept","Oct","Nov","Dec"],t.s)
 B.Bh=s(["D\xe9 Domhnaigh","D\xe9 Luain","D\xe9 M\xe1irt","D\xe9 C\xe9adaoin","D\xe9ardaoin","D\xe9 hAoine","D\xe9 Sathairn"],t.s)
-B.acv=s(["1-\u0448\u044b \u043a\u0432.","2-\u0433\u0456 \u043a\u0432.","3-\u0446\u0456 \u043a\u0432.","4-\u0442\u044b \u043a\u0432."],t.s)
-B.acw=s(["trimestrul I","trimestrul al II-lea","trimestrul al III-lea","trimestrul al IV-lea"],t.s)
+B.acu=s(["1-\u0448\u044b \u043a\u0432.","2-\u0433\u0456 \u043a\u0432.","3-\u0446\u0456 \u043a\u0432.","4-\u0442\u044b \u043a\u0432."],t.s)
+B.acv=s(["trimestrul I","trimestrul al II-lea","trimestrul al III-lea","trimestrul al IV-lea"],t.s)
 B.Bi=s(["D","L","M","M","G","V","S"],t.s)
-B.acx=s(["\u0406 \u0442\u043e\u049b\u0441\u0430\u043d","\u0406\u0406 \u0442\u043e\u049b\u0441\u0430\u043d","\u0406\u0406\u0406 \u0442\u043e\u049b\u0441\u0430\u043d","IV \u0442\u043e\u049b\u0441\u0430\u043d"],t.s)
+B.acw=s(["\u0406 \u0442\u043e\u049b\u0441\u0430\u043d","\u0406\u0406 \u0442\u043e\u049b\u0441\u0430\u043d","\u0406\u0406\u0406 \u0442\u043e\u049b\u0441\u0430\u043d","IV \u0442\u043e\u049b\u0441\u0430\u043d"],t.s)
 B.lX=s(["\u1010\u1014\u1004\u103a\u1039\u1002\u1014\u103d\u1031","\u1010\u1014\u1004\u103a\u1039\u101c\u102c","\u1021\u1004\u103a\u1039\u1002\u102b","\u1017\u102f\u1012\u1039\u1013\u101f\u1030\u1038","\u1000\u103c\u102c\u101e\u1015\u1010\u1031\u1038","\u101e\u1031\u102c\u1000\u103c\u102c","\u1005\u1014\u1031"],t.s)
-B.acy=s(["1. \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0438\u0435","2. \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0438\u0435","3. \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0438\u0435","4. \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0438\u0435"],t.s)
+B.acx=s(["1. \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0438\u0435","2. \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0438\u0435","3. \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0438\u0435","4. \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0438\u0435"],t.s)
 B.Bj=s(["N","P","\xda","S","\u010c","P","S"],t.s)
-B.acz=s(["Para Microempresa (ME) em crescimento","Livro Caixa","Contas a receber e a pagar","Pr\xf3-labore","Retirada de lucros","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,u.h,"At\xe9 20 notas fiscais por m\xeas",'At\xe9 2 empregados com carteira assinada\n( Contratar / Incluir o servi\xe7o de "Contador Faz a Folha" junto com o plano.)',u.k,"Suporte do escrit\xf3rio"],t.s)
-B.acA=s(["y, MMMM d, EEEE","y, MMMM d","y, MMM d","d/M/yy"],t.s)
-B.acB=s(["1 \u0dc0\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dad\u0dd4\u0dc0","2 \u0dc0\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dad\u0dd4\u0dc0","3 \u0dc0\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dad\u0dd4\u0dc0","4 \u0dc0\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dad\u0dd4\u0dc0"],t.s)
-B.acC=s(["EEEE, d MMMM y\u202f'\u0433'.","d MMMM y\u202f'\u0433'.","d MMM y\u202f'\u0433'.","d.MM.yy"],t.s)
+B.acy=s(["y, MMMM d, EEEE","y, MMMM d","y, MMM d","d/M/yy"],t.s)
+B.acz=s(["1 \u0dc0\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dad\u0dd4\u0dc0","2 \u0dc0\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dad\u0dd4\u0dc0","3 \u0dc0\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dad\u0dd4\u0dc0","4 \u0dc0\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dad\u0dd4\u0dc0"],t.s)
+B.acA=s(["EEEE, d MMMM y\u202f'\u0433'.","d MMMM y\u202f'\u0433'.","d MMM y\u202f'\u0433'.","d.MM.yy"],t.s)
 B.lY=s(["\u0e21.\u0e04.","\u0e01.\u0e1e.","\u0e21\u0e35.\u0e04.","\u0e40\u0e21.\u0e22.","\u0e1e.\u0e04.","\u0e21\u0e34.\u0e22.","\u0e01.\u0e04.","\u0e2a.\u0e04.","\u0e01.\u0e22.","\u0e15.\u0e04.","\u0e1e.\u0e22.","\u0e18.\u0e04."],t.s)
-B.acD=s(["\u041d\u044d\u0433\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0425\u043e\u0451\u0440\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0413\u0443\u0440\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0414\u04e9\u0440\u04e9\u0432\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0422\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0417\u0443\u0440\u0433\u0430\u0430\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0414\u043e\u043b\u043e\u043e\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u041d\u0430\u0439\u043c\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0415\u0441\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0410\u0440\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0410\u0440\u0432\u0430\u043d \u043d\u044d\u0433\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0410\u0440\u0432\u0430\u043d \u0445\u043e\u0451\u0440\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440"],t.s)
-B.acE=s([u.H,"Livro Caixa","Contas a receber e a pagar","Pr\xf3-labore","Retirada de lucros","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,u.h,"150 emiss\xf5es de Notas Fiscais por m\xeas",u.v,u.k,"Solicita\xe7\xf5es pelo Suporte"],t.s)
+B.acB=s(["\u041d\u044d\u0433\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0425\u043e\u0451\u0440\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0413\u0443\u0440\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0414\u04e9\u0440\u04e9\u0432\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0422\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0417\u0443\u0440\u0433\u0430\u0430\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0414\u043e\u043b\u043e\u043e\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u041d\u0430\u0439\u043c\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0415\u0441\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0410\u0440\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0410\u0440\u0432\u0430\u043d \u043d\u044d\u0433\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0410\u0440\u0432\u0430\u043d \u0445\u043e\u0451\u0440\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440"],t.s)
 B.Bk=s(["dom.","seg.","ter.","qua.","qui.","sex.","s\xe1b."],t.s)
 B.Bl=s(["n","p","t","s","\u010d","p","s"],t.s)
-B.acF=s(["\u0434\u043e \u043d\u0430\u0448\u043e\u0457 \u0435\u0440\u0438","\u043d\u0430\u0448\u043e\u0457 \u0435\u0440\u0438"],t.s)
-B.acG=s(["\u1018\u102e\u1005\u102e","\u1021\u1012\u1031\u102e"],t.s)
+B.acC=s(["\u0434\u043e \u043d\u0430\u0448\u043e\u0457 \u0435\u0440\u0438","\u043d\u0430\u0448\u043e\u0457 \u0435\u0440\u0438"],t.s)
+B.acD=s(["\u1018\u102e\u1005\u102e","\u1021\u1012\u1031\u102e"],t.s)
 B.Bm=s(["S","M","T","K","T","P","L"],t.s)
 B.Bn=s(["So.","Ma.","Di.","Wo.","Do.","Vr.","Sa."],t.s)
-B.acH=s(["\u10eb\u10d5\u10d4\u10da\u10d8 \u10ec\u10d4\u10da\u10d7\u10d0\u10e6\u10e0\u10d8\u10ea\u10ee\u10d5\u10d8\u10d7","\u10d0\u10ee\u10d0\u10da\u10d8 \u10ec\u10d4\u10da\u10d7\u10d0\u10e6\u10e0\u10d8\u10ea\u10ee\u10d5\u10d8\u10d7"],t.s)
+B.acE=s(["\u10eb\u10d5\u10d4\u10da\u10d8 \u10ec\u10d4\u10da\u10d7\u10d0\u10e6\u10e0\u10d8\u10ea\u10ee\u10d5\u10d8\u10d7","\u10d0\u10ee\u10d0\u10da\u10d8 \u10ec\u10d4\u10da\u10d7\u10d0\u10e6\u10e0\u10d8\u10ea\u10ee\u10d5\u10d8\u10d7"],t.s)
 B.Bo=s(["\u0432\u043e\u0441\u043a\u0440\u0435\u0441\u0435\u043d\u044c\u0435","\u043f\u043e\u043d\u0435\u0434\u0435\u043b\u044c\u043d\u0438\u043a","\u0432\u0442\u043e\u0440\u043d\u0438\u043a","\u0441\u0440\u0435\u0434\u0430","\u0447\u0435\u0442\u0432\u0435\u0440\u0433","\u043f\u044f\u0442\u043d\u0438\u0446\u0430","\u0441\u0443\u0431\u0431\u043e\u0442\u0430"],t.s)
 B.j3=s([B.f_,B.dw,B.kc,B.kd,B.nJ],t.QP)
-B.acL=s(["sije\u010dnja","velja\u010de","o\u017eujka","travnja","svibnja","lipnja","srpnja","kolovoza","rujna","listopada","studenoga","prosinca"],t.s)
+B.acI=s(["sije\u010dnja","velja\u010de","o\u017eujka","travnja","svibnja","lipnja","srpnja","kolovoza","rujna","listopada","studenoga","prosinca"],t.s)
 B.Bp=s(["\u0ab0","\u0ab8\u0acb","\u0aae\u0a82","\u0aac\u0ac1","\u0a97\u0ac1","\u0ab6\u0ac1","\u0ab6"],t.s)
 B.Bq=s(["\u049a","\u0410","\u041d","\u0421","\u041c","\u041c","\u0428","\u0422","\u049a","\u049a","\u049a","\u0416"],t.s)
 B.Br=s(["\u099c\u09be\u09a8\u09c1\u09af\u09bc\u09be\u09b0\u09c0","\u09ab\u09c7\u09ac\u09cd\u09b0\u09c1\u09af\u09bc\u09be\u09b0\u09c0","\u09ae\u09be\u09b0\u09cd\u099a","\u098f\u09aa\u09cd\u09b0\u09bf\u09b2","\u09ae\u09c7","\u099c\u09c1\u09a8","\u099c\u09c1\u09b2\u09be\u0987","\u0986\u0997\u09b8\u09cd\u099f","\u09b8\u09c7\u09aa\u09cd\u099f\u09c7\u09ae\u09cd\u09ac\u09b0","\u0985\u0995\u09cd\u099f\u09cb\u09ac\u09b0","\u09a8\u09ad\u09c7\u09ae\u09cd\u09ac\u09b0","\u09a1\u09bf\u09b8\u09c7\u09ae\u09cd\u09ac\u09b0"],t.s)
-B.acM=s(["p.m.\u0113.","m.\u0113."],t.s)
-B.acN=s(["EEEE, MMMM d, y","MMMM d, y","MMM d, y","d/M/yy"],t.s)
+B.acJ=s(["p.m.\u0113.","m.\u0113."],t.s)
+B.acK=s(["EEEE, MMMM d, y","MMMM d, y","MMM d, y","d/M/yy"],t.s)
 B.a06=new A.a5("1. Nature of data","PerfectGest-Clinica III may process sensitive personal data (health data) entered by the clinic or professional using the software (e.g. medical records and visit history).")
 B.a_1=new A.a5("2. LGPD roles","\u2022 Controller: clinic or health professional using the software (defines purposes and means of processing).\n\u2022 Software operator: Perfect Gest Dev (PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA).\n\u2022 Sub-processors (when applicable):\n  \u2014 Microsoft (subscription payments via Microsoft Store)\n  \u2014 Meta/WhatsApp (messages, if configured by the clinic)\n  \u2014 Firebase/Google (technical components, if enabled)")
 B.ZA=new A.a5("3. Minimization and storage","\u2022 Clinical data remains on the device (local SQLite).\n\u2022 Audit logs store metadata (who / when / what), without clinical content.")
 B.a0i=new A.a5("4. Data subject rights (LGPD Art. 18)","The app provides operational support for:\n\u2022 access and correction via patient record;\n\u2022 LGPD report export (ADMIN) in PDF/CSV (when available);\n\u2022 portability via encrypted backup.\n\nTo exercise rights regarding health data, contact the clinic first (controller).")
 B.a0E=new A.a5("5. Recommended security (best practices)","\u2022 Enable BitLocker on Windows (recommended);\n\u2022 Use strong passwords and appropriate roles (ADMIN / DOCTOR / OPERATOR);\n\u2022 Enable database encryption in the app (optional);\n\u2022 Use encrypted ZIP backup and store the password securely.")
 B.Zy=new A.a5("6. Contact","Technical questions about the product: suporte@perfectgestdev.com\nLGPD requests regarding clinical data: contact the clinic (controller).")
-B.acO=s([B.a06,B.a_1,B.ZA,B.a0i,B.a0E,B.Zy],t.h)
-B.acP=s(["voor Christus","na Christus"],t.s)
-B.acQ=s(["\u04af.\u04e9.","\u04af.\u0445."],t.s)
+B.acL=s([B.a06,B.a_1,B.ZA,B.a0i,B.a0E,B.Zy],t.h)
+B.acM=s(["voor Christus","na Christus"],t.s)
+B.acN=s(["\u04af.\u04e9.","\u04af.\u0445."],t.s)
 B.aiv=new A.yp(0,"silver")
 B.aiw=new A.yp(1,"gold")
 B.aix=new A.yp(2,"copper")
-B.acR=s([B.aiv,B.aiw,B.aix],A.ac("A<yp>"))
+B.acO=s([B.aiv,B.aiw,B.aix],A.ac("A<yp>"))
 B.Bs=s(["H:mm:ss (zzzz)","H:mm:ss (z)","H:mm:ss","H:mm"],t.s)
 B.Bt=s(["\u0b30\u0b2c\u0b3f\u0b2c\u0b3e\u0b30","\u0b38\u0b4b\u0b2e\u0b2c\u0b3e\u0b30","\u0b2e\u0b19\u0b4d\u0b17\u0b33\u0b2c\u0b3e\u0b30","\u0b2c\u0b41\u0b27\u0b2c\u0b3e\u0b30","\u0b17\u0b41\u0b30\u0b41\u0b2c\u0b3e\u0b30","\u0b36\u0b41\u0b15\u0b4d\u0b30\u0b2c\u0b3e\u0b30","\u0b36\u0b28\u0b3f\u0b2c\u0b3e\u0b30"],t.s)
 B.Bu=s(["1er trimestre","2e trimestre","3e trimestre","4e trimestre"],t.s)
 B.lZ=s(["jan.","fev.","mar.","abr.","mai.","jun.","jul.","ago.","set.","out.","nov.","dez."],t.s)
-B.acS=s(["\u0c09","\u0c38\u0c3e"],t.s)
+B.acP=s(["\u0c09","\u0c38\u0c3e"],t.s)
 B.Bv=s(["ne","po","ut","st","\u0161t","pi","so"],t.s)
 B.pW=s(["1. Quartal","2. Quartal","3. Quartal","4. Quartal"],t.s)
 B.Bw=s(["\u0458\u0430\u043d","\u0444\u0435\u0431","\u043c\u0430\u0440","\u0430\u043f\u0440","\u043c\u0430\u0458","\u0458\u0443\u043d","\u0458\u0443\u043b","\u0430\u0432\u0433","\u0441\u0435\u043f","\u043e\u043a\u0442","\u043d\u043e\u0432","\u0434\u0435\u0446"],t.s)
@@ -129673,65 +129670,66 @@ B.a08=new A.a5("5. Seguran\xe7a","\u2022 Auditoria de acesso: metadados (sem con
 B.ZD=new A.a5("6. Reten\xe7\xe3o e elimina\xe7\xe3o","\u2022 Dados no dispositivo enquanto o app estiver instalado\n\u2022 Desinstala\xe7\xe3o remove dados do contentor MSIX; backups exportados ficam sob responsabilidade da cl\xednica")
 B.a_J=new A.a5("7. Direitos do titular","\u2022 Acesso/corre\xe7\xe3o via ficha do paciente\n\u2022 Relat\xf3rio LGPD (ADMIN) em PDF/CSV\n\u2022 Portabilidade via backup encriptado\n\u2022 Pedidos adicionais: contactar a cl\xednica (controlador) ou suporte@perfectgestdev.com (suporte t\xe9cnico)")
 B.a0K=new A.a5("8. Contato","suporte@perfectgestdev.com")
-B.acT=s([B.ZW,B.a0z,B.a0T,B.a0d,B.a08,B.ZD,B.a_J,B.a0K],t.h)
+B.acQ=s([B.ZW,B.a0z,B.a0T,B.a0d,B.a08,B.ZD,B.a_J,B.a0K],t.h)
 B.eH=s(["domingo","lunes","martes","mi\xe9rcoles","jueves","viernes","s\xe1bado"],t.s)
-B.acW=s(["\u0399\u03b1\u03bd\u03bf\u03c5\u03ac\u03c1\u03b9\u03bf\u03c2","\u03a6\u03b5\u03b2\u03c1\u03bf\u03c5\u03ac\u03c1\u03b9\u03bf\u03c2","\u039c\u03ac\u03c1\u03c4\u03b9\u03bf\u03c2","\u0391\u03c0\u03c1\u03af\u03bb\u03b9\u03bf\u03c2","\u039c\u03ac\u03b9\u03bf\u03c2","\u0399\u03bf\u03cd\u03bd\u03b9\u03bf\u03c2","\u0399\u03bf\u03cd\u03bb\u03b9\u03bf\u03c2","\u0391\u03cd\u03b3\u03bf\u03c5\u03c3\u03c4\u03bf\u03c2","\u03a3\u03b5\u03c0\u03c4\u03ad\u03bc\u03b2\u03c1\u03b9\u03bf\u03c2","\u039f\u03ba\u03c4\u03ce\u03b2\u03c1\u03b9\u03bf\u03c2","\u039d\u03bf\u03ad\u03bc\u03b2\u03c1\u03b9\u03bf\u03c2","\u0394\u03b5\u03ba\u03ad\u03bc\u03b2\u03c1\u03b9\u03bf\u03c2"],t.s)
-B.acX=s(["\u0a2a\u0a42.\u0a26\u0a41.","\u0a2c\u0a3e.\u0a26\u0a41."],t.s)
-B.acY=s(["\u042f\u043d\u0432\u0430\u0440\u044c","\u0424\u0435\u0432\u0440\u0430\u043b\u044c","\u041c\u0430\u0440\u0442","\u0410\u043f\u0440\u0435\u043b\u044c","\u041c\u0430\u0439","\u0418\u044e\u043d\u044c","\u0418\u044e\u043b\u044c","\u0410\u0432\u0433\u0443\u0441\u0442","\u0421\u0435\u043d\u0442\u044f\u0431\u0440\u044c","\u041e\u043a\u0442\u044f\u0431\u0440\u044c","\u041d\u043e\u044f\u0431\u0440\u044c","\u0414\u0435\u043a\u0430\u0431\u0440\u044c"],t.s)
-B.ad_=s(["Krisztus el\u0151tt","id\u0151sz\xe1m\xedt\xe1sunk szerint"],t.s)
+B.acT=s(["\u0399\u03b1\u03bd\u03bf\u03c5\u03ac\u03c1\u03b9\u03bf\u03c2","\u03a6\u03b5\u03b2\u03c1\u03bf\u03c5\u03ac\u03c1\u03b9\u03bf\u03c2","\u039c\u03ac\u03c1\u03c4\u03b9\u03bf\u03c2","\u0391\u03c0\u03c1\u03af\u03bb\u03b9\u03bf\u03c2","\u039c\u03ac\u03b9\u03bf\u03c2","\u0399\u03bf\u03cd\u03bd\u03b9\u03bf\u03c2","\u0399\u03bf\u03cd\u03bb\u03b9\u03bf\u03c2","\u0391\u03cd\u03b3\u03bf\u03c5\u03c3\u03c4\u03bf\u03c2","\u03a3\u03b5\u03c0\u03c4\u03ad\u03bc\u03b2\u03c1\u03b9\u03bf\u03c2","\u039f\u03ba\u03c4\u03ce\u03b2\u03c1\u03b9\u03bf\u03c2","\u039d\u03bf\u03ad\u03bc\u03b2\u03c1\u03b9\u03bf\u03c2","\u0394\u03b5\u03ba\u03ad\u03bc\u03b2\u03c1\u03b9\u03bf\u03c2"],t.s)
+B.acU=s(["\u0a2a\u0a42.\u0a26\u0a41.","\u0a2c\u0a3e.\u0a26\u0a41."],t.s)
+B.acV=s(["\u042f\u043d\u0432\u0430\u0440\u044c","\u0424\u0435\u0432\u0440\u0430\u043b\u044c","\u041c\u0430\u0440\u0442","\u0410\u043f\u0440\u0435\u043b\u044c","\u041c\u0430\u0439","\u0418\u044e\u043d\u044c","\u0418\u044e\u043b\u044c","\u0410\u0432\u0433\u0443\u0441\u0442","\u0421\u0435\u043d\u0442\u044f\u0431\u0440\u044c","\u041e\u043a\u0442\u044f\u0431\u0440\u044c","\u041d\u043e\u044f\u0431\u0440\u044c","\u0414\u0435\u043a\u0430\u0431\u0440\u044c"],t.s)
+B.acX=s(["Krisztus el\u0151tt","id\u0151sz\xe1m\xedt\xe1sunk szerint"],t.s)
 B.m_=s(["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"],t.s)
-B.ad0=s([B.f0,B.id,B.t9,B.ke,B.ta],A.ac("A<kP>"))
-B.ad1=s(["Roimh Chr\xedost","Anno Domini"],t.s)
+B.acY=s([B.f0,B.id,B.t9,B.ke,B.ta],A.ac("A<kP>"))
+B.acZ=s(["Roimh Chr\xedost","Anno Domini"],t.s)
 B.Bx=s(["\u4e00\u6708","\u4e8c\u6708","\u4e09\u6708","\u56db\u6708","\u4e94\u6708","\u516d\u6708","\u4e03\u6708","\u516b\u6708","\u4e5d\u6708","\u5341\u6708","\u5341\u4e00\u6708","\u5341\u4e8c\u6708"],t.s)
-B.ad2=s(["EEEE, dd MMMM y","d MMMM y","d MMM y","dd/MM/yy"],t.s)
+B.ad_=s(["EEEE, dd MMMM y","d MMMM y","d MMM y","dd/MM/yy"],t.s)
 B.By=s(["\u0c06","\u0c38\u0c4b","\u0c2e","\u0c2c\u0c41","\u0c17\u0c41","\u0c36\u0c41","\u0c36"],t.s)
 B.Bz=s(["\u043d","\u043f","\u0443","\u0441","\u0447","\u043f","\u0441"],t.s)
 B.a_4=new A.a5("Introdu\xe7\xe3o","Ultima atualizacao: 11 de novembro de 2026\nO Or\xe7amentos e Gest\xe3o e local-first. Dados de agenda, orcamentos e caixa nao sao enviados automaticamente para servidores da desenvolvedora. Site: https://perfectgestdev.com.")
 B.a0D=new A.a5("Como eliminar","- Na app: Configuracoes \u2192 eliminar dados neste aparelho\n- Android: Definicoes \u2192 Apps \u2192 Or\xe7amentos e Gest\xe3o \u2192 Armazenamento \u2192 Limpar dados\n- Desinstalar o aplicativo\n\nSem copia externa nao ha recuperacao. Backups e PDFs que voce partilhou devem ser apagados no destino (WhatsApp, e-mail, Drive).")
 B.a0s=new A.a5("Telemetria","Eventos genericos Firebase e registo tecnico minimo (Firestore). Pedido por e-mail: suporte@perfectgestdev.com (assunto: Solicitacao de Exclusao de Dados Tecnicos). Prazo: ate 15 dias uteis. A eliminacao local nao apaga sozinha o registo na Google.")
-B.ad3=s([B.a_4,B.a0D,B.a0s],t.h)
-B.ad4=s(["\u0d9a\u0dca\u200d\u0dbb\u0dd2.\u0db4\u0dd6.","\u0d9a\u0dca\u200d\u0dbb\u0dd2.\u0dc0."],t.s)
-B.ad5=s(["EEEE d MMMM y","d MMMM y","d MMM y","y/M/d"],t.s)
+B.ad0=s([B.a_4,B.a0D,B.a0s],t.h)
+B.ad1=s(["\u0d9a\u0dca\u200d\u0dbb\u0dd2.\u0db4\u0dd6.","\u0d9a\u0dca\u200d\u0dbb\u0dd2.\u0dc0."],t.s)
+B.ad2=s(["EEEE d MMMM y","d MMMM y","d MMM y","y/M/d"],t.s)
 B.BA=s(["sij","velj","o\u017eu","tra","svi","lip","srp","kol","ruj","lis","stu","pro"],t.s)
-B.ad6=s(["\u0908\u0938\u093e-\u092a\u0942\u0930\u094d\u0935","\u0908\u0938\u0935\u0940 \u0938\u0928"],t.s)
-B.ad7=s(["y\u5e74M\u6708d\u65e5 EEEE","y\u5e74M\u6708d\u65e5","y\u5e74M\u6708d\u65e5","y/M/d"],t.s)
-B.ada=s(["\u063a.\u0645.","\u063a.\u0648."],t.s)
-B.adb=s(["Suscripci\xf3n de la app (Google Play): R$ 19,99/mes","Total mensual: R$ 19,99","Al contado en el a\xf1o: R$ 239,88","Inicio, lanzar en el libro de caja y cierre del mes","Cuentas por cobrar y por pagar","Control de la franja","Pro-labore: cerrar el mes y registrarlo en el libro","Lucros y anticipaci\xf3n","IR y Carn\xea-Le\xe3o, con los datos y el DARF en el aparato","Informes en PDF y CSV","Copia en Google Drive","Exportar e importar JSON en el aparato","Configuraci\xf3n, privacidad y datos en el aparato"],t.s)
-B.adc=s(["janu\xe1ra","febru\xe1ra","marca","apr\xedla","m\xe1ja","j\xfana","j\xfala","augusta","septembra","okt\xf3bra","novembra","decembra"],t.s)
-B.add=s(["f\xf6re Kristus","efter Kristus"],t.s)
-B.ade=s(["\u043d\u044f\u043c","\u0434\u0430\u0432\u0430\u0430","\u043c\u044f\u0433\u043c\u0430\u0440","\u043b\u0445\u0430\u0433\u0432\u0430","\u043f\u04af\u0440\u044d\u0432","\u0431\u0430\u0430\u0441\u0430\u043d","\u0431\u044f\u043c\u0431\u0430"],t.s)
-B.adf=s(["\u03c0\u03c1\u03bf \u03a7\u03c1\u03b9\u03c3\u03c4\u03bf\u03cd","\u03bc\u03b5\u03c4\u03ac \u03a7\u03c1\u03b9\u03c3\u03c4\u03cc\u03bd"],t.s)
-B.adg=s(["\u0d2c\u0d3f.\u0d38\u0d3f.","\u0d0e\u0d21\u0d3f"],t.s)
-B.adh=s(["For busier Microenterprise (ME)","Cash book","Accounts receivable and payable","Owner drawings","Profit withdrawals","Monthly duties","Artificial intelligence assistant",u.J,u.A,"Up to 30 invoices per month",u.cK,u.z,"Support requests"],t.s)
+B.ad3=s(["\u0908\u0938\u093e-\u092a\u0942\u0930\u094d\u0935","\u0908\u0938\u0935\u0940 \u0938\u0928"],t.s)
+B.ad4=s(["y\u5e74M\u6708d\u65e5 EEEE","y\u5e74M\u6708d\u65e5","y\u5e74M\u6708d\u65e5","y/M/d"],t.s)
+B.ad7=s(["\u063a.\u0645.","\u063a.\u0648."],t.s)
+B.ad8=s(["For busier Microenterprise (ME)","Cash book","Accounts receivable and payable","Owner drawings","Profit withdrawals","Monthly duties","Artificial intelligence assistant",u.J,u.A,"Up to 30 invoices per month",u.Z,u.z,"Support requests"],t.s)
+B.ad9=s(["Suscripci\xf3n de la app (Google Play): R$ 19,99/mes","Total mensual: R$ 19,99","Al contado en el a\xf1o: R$ 239,88","Inicio, lanzar en el libro de caja y cierre del mes","Cuentas por cobrar y por pagar","Control de la franja","Pro-labore: cerrar el mes y registrarlo en el libro","Lucros y anticipaci\xf3n","IR y Carn\xea-Le\xe3o, con los datos y el DARF en el aparato","Informes en PDF y CSV","Copia en Google Drive","Exportar e importar JSON en el aparato","Configuraci\xf3n, privacidad y datos en el aparato"],t.s)
+B.ada=s(["janu\xe1ra","febru\xe1ra","marca","apr\xedla","m\xe1ja","j\xfana","j\xfala","augusta","septembra","okt\xf3bra","novembra","decembra"],t.s)
+B.adb=s(["f\xf6re Kristus","efter Kristus"],t.s)
+B.adc=s(["\u043d\u044f\u043c","\u0434\u0430\u0432\u0430\u0430","\u043c\u044f\u0433\u043c\u0430\u0440","\u043b\u0445\u0430\u0433\u0432\u0430","\u043f\u04af\u0440\u044d\u0432","\u0431\u0430\u0430\u0441\u0430\u043d","\u0431\u044f\u043c\u0431\u0430"],t.s)
+B.add=s(["\u03c0\u03c1\u03bf \u03a7\u03c1\u03b9\u03c3\u03c4\u03bf\u03cd","\u03bc\u03b5\u03c4\u03ac \u03a7\u03c1\u03b9\u03c3\u03c4\u03cc\u03bd"],t.s)
+B.ade=s(["\u0d2c\u0d3f.\u0d38\u0d3f.","\u0d0e\u0d21\u0d3f"],t.s)
 B.BB=s(["domingo","luns","martes","m\xe9rcores","xoves","venres","s\xe1bado"],t.s)
-B.adi=s(["Para Microemprendedor Individual (MEI)","Honorarios en 12 cuotas de R$ 40,00","Autocontabilidad en la aplicaci\xf3n","Libro de caja","Cuentas por cobrar y por pagar","Obligaciones del mes","Asistente de inteligencia artificial",u.f,"Hasta 5 notas fiscales (NFs) por mes",u.O,u.b,u.I],t.s)
+B.adf=s(["Para Microemprendedor Individual (MEI)","Honorarios en 12 cuotas de R$ 40,00","Autocontabilidad en la aplicaci\xf3n","Libro de caja","Cuentas por cobrar y por pagar","Obligaciones del mes","Asistente de inteligencia artificial",u.f,"Hasta 5 notas fiscales (NFs) por mes",u.y,u.b,u.I],t.s)
 B.BC=s(["\u0d1c\u0d28\u0d41\u0d35\u0d30\u0d3f","\u0d2b\u0d46\u0d2c\u0d4d\u0d30\u0d41\u0d35\u0d30\u0d3f","\u0d2e\u0d3e\u0d7c\u0d1a\u0d4d\u0d1a\u0d4d","\u0d0f\u0d2a\u0d4d\u0d30\u0d3f\u0d7d","\u0d2e\u0d47\u0d2f\u0d4d","\u0d1c\u0d42\u0d7a","\u0d1c\u0d42\u0d32\u0d48","\u0d13\u0d17\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d4d","\u0d38\u0d46\u0d2a\u0d4d\u0d31\u0d4d\u0d31\u0d02\u0d2c\u0d7c","\u0d12\u0d15\u0d4d\u200c\u0d1f\u0d4b\u0d2c\u0d7c","\u0d28\u0d35\u0d02\u0d2c\u0d7c","\u0d21\u0d3f\u0d38\u0d02\u0d2c\u0d7c"],t.s)
-B.adk=s(["sausio","vasario","kovo","baland\u017eio","gegu\u017e\u0117s","bir\u017eelio","liepos","rugpj\u016b\u010dio","rugs\u0117jo","spalio","lapkri\u010dio","gruod\u017eio"],t.s)
-B.adl=s(["miloddan avvalgi","milodiy"],t.s)
-B.adn=s(["ledna","\xfanora","b\u0159ezna","dubna","kv\u011btna","\u010dervna","\u010dervence","srpna","z\xe1\u0159\xed","\u0159\xedjna","listopadu","prosince"],t.s)
+B.adh=s(["sausio","vasario","kovo","baland\u017eio","gegu\u017e\u0117s","bir\u017eelio","liepos","rugpj\u016b\u010dio","rugs\u0117jo","spalio","lapkri\u010dio","gruod\u017eio"],t.s)
+B.adi=s(["For Microenterprise (ME)","Cash book","Accounts receivable and payable","Owner drawings","Profit withdrawals","Monthly duties","Artificial intelligence assistant",u.J,u.A,"Up to 10 invoices per month",u.Z,u.z,"Office support"],t.s)
+B.adj=s(["miloddan avvalgi","milodiy"],t.s)
+B.adl=s(["ledna","\xfanora","b\u0159ezna","dubna","kv\u011btna","\u010dervna","\u010dervence","srpna","z\xe1\u0159\xed","\u0159\xedjna","listopadu","prosince"],t.s)
 B.m0=s(["\u043d\u0434","\u043f\u043d","\u0432\u0442","\u0441\u0440","\u0447\u0442","\u043f\u0442","\u0441\u0431"],t.s)
 B.BD=s(["S","V","K","B","G","B","L","R","R","S","L","G"],t.s)
 B.BE=s(["Januarie","Februarie","Maart","April","Mei","Junie","Julie","Augustus","September","Oktober","November","Desember"],t.s)
-B.a42=s([0.001200833568784504,0.002389694492170889,0.0002795742885861124],t.n)
-B.aaF=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
-B.a4V=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
-B.adt=s([B.a42,B.aaF,B.a4V],t.zg)
-B.adv=s(["\u099c\u09be\u09a8\u09c1","\u09ab\u09c7\u09ac","\u09ae\u09be\u09b0\u09cd\u099a","\u098f\u09aa\u09cd\u09b0\u09bf","\u09ae\u09c7","\u099c\u09c1\u09a8","\u099c\u09c1\u09b2","\u0986\u0997","\u09b8\u09c7\u09aa","\u0985\u0995\u09cd\u099f\u09cb","\u09a8\u09ad\u09c7","\u09a1\u09bf\u09b8\u09c7"],t.s)
-B.adw=s([45,95,45,20,45,90,45,45,45],t.n)
-B.adx=s(["y MMMM d, EEEE","y MMMM d","y MMM d","y-MM-dd"],t.s)
+B.a45=s([0.001200833568784504,0.002389694492170889,0.0002795742885861124],t.n)
+B.aaC=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
+B.a4Z=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
+B.adr=s([B.a45,B.aaC,B.a4Z],t.zg)
+B.adt=s(["\u099c\u09be\u09a8\u09c1","\u09ab\u09c7\u09ac","\u09ae\u09be\u09b0\u09cd\u099a","\u098f\u09aa\u09cd\u09b0\u09bf","\u09ae\u09c7","\u099c\u09c1\u09a8","\u099c\u09c1\u09b2","\u0986\u0997","\u09b8\u09c7\u09aa","\u0985\u0995\u09cd\u099f\u09cb","\u09a8\u09ad\u09c7","\u09a1\u09bf\u09b8\u09c7"],t.s)
+B.adu=s([45,95,45,20,45,90,45,45,45],t.n)
+B.adv=s(["y MMMM d, EEEE","y MMMM d","y MMM d","y-MM-dd"],t.s)
 B.BF=s(["led","\xfano","b\u0159e","dub","kv\u011b","\u010dvn","\u010dvc","srp","z\xe1\u0159","\u0159\xedj","lis","pro"],t.s)
-B.ady=s([120,120,20,45,20,15,20,120,120],t.n)
+B.adw=s([120,120,20,45,20,15,20,120,120],t.n)
 B.BG=s(["antes de Cristo","depois de Cristo"],t.s)
-B.adz=s(["trim. I","trim. II","trim. III","trim. IV"],t.s)
-B.adB=s(["Yanvar","Fevral","Mart","Aprel","May","Iyun","Iyul","Avgust","Sentabr","Oktabr","Noyabr","Dekabr"],t.s)
-B.ZX=new A.a5("Introdu\xe7\xe3o",u.F)
+B.adx=s(["trim. I","trim. II","trim. III","trim. IV"],t.s)
+B.adz=s(["Yanvar","Fevral","Mart","Aprel","May","Iyun","Iyul","Avgust","Sentabr","Oktabr","Noyabr","Dekabr"],t.s)
+B.ZX=new A.a5("Introdu\xe7\xe3o",u.a1)
 B.ZZ=new A.a5("Que es Or\xe7amentos e Gest\xe3o?","Aplicacion de gestion en el telefono, con datos locales (SQLite): agenda (clientes y proveedores), presupuestos, ordenes de servicio, caja y PDF. Sitio: https://perfectgestdev.com. Sin anuncios in-app.")
 B.a02=new A.a5("Funciona sin internet?","Si, el uso diario es offline-first. Analytics, Remote Config y Firestore tecnico pueden usar red.")
 B.a_u=new A.a5("Hay suscripcion?","Las operaciones se pueden usar sin suscripcion obligatoria. Existe Plan Pro opcional en Google Play (precio en la tienda).")
 B.a0x=new A.a5("Como exporto datos?","Ajustes \u2192 ZIP JSON, o copia local. Usted elige con quien compartir.")
 B.a0e=new A.a5("Como borro datos?","Ajustes \u2192 eliminar datos en este aparato, o desinstalar. Telemetria: suporte@perfectgestdev.com.")
 B.a0C=new A.a5("Sugerencias?","Pestana Empresa o suporte@perfectgestdev.com.")
-B.adC=s([B.ZX,B.ZZ,B.a02,B.a_u,B.a0x,B.a0e,B.a0C],t.h)
+B.adA=s([B.ZX,B.ZZ,B.a02,B.a_u,B.a0x,B.a0e,B.a0C],t.h)
 B.BH=s(["Ocak","\u015eubat","Mart","Nisan","May\u0131s","Haziran","Temmuz","A\u011fustos","Eyl\xfcl","Ekim","Kas\u0131m","Aral\u0131k"],t.s)
 B.b0=new A.iF(0,"touch")
 B.c1=new A.iF(1,"mouse")
@@ -129739,14 +129737,14 @@ B.bT=new A.iF(2,"stylus")
 B.d5=new A.iF(3,"invertedStylus")
 B.c2=new A.iF(4,"trackpad")
 B.cC=new A.iF(5,"unknown")
-B.adD=s([B.b0,B.c1,B.bT,B.d5,B.c2,B.cC],A.ac("A<iF>"))
+B.adB=s([B.b0,B.c1,B.bT,B.d5,B.c2,B.cC],A.ac("A<iF>"))
 B.BI=s(["\u0c1c\u0c28","\u0c2b\u0c3f\u0c2c\u0c4d\u0c30","\u0c2e\u0c3e\u0c30\u0c4d\u0c1a\u0c3f","\u0c0f\u0c2a\u0c4d\u0c30\u0c3f","\u0c2e\u0c47","\u0c1c\u0c42\u0c28\u0c4d","\u0c1c\u0c41\u0c32\u0c48","\u0c06\u0c17","\u0c38\u0c46\u0c2a\u0c4d\u0c1f\u0c46\u0c02","\u0c05\u0c15\u0c4d\u0c1f\u0c4b","\u0c28\u0c35\u0c02","\u0c21\u0c3f\u0c38\u0c46\u0c02"],t.s)
-B.adG=s(["For Individual Microentrepreneurs (MEI)","Self-accounting in the app","Cash book","Accounts receivable and payable","Monthly duties","Artificial intelligence assistant",u.J,"Up to 5 invoices (NFs) per month",u.bI,u.z,u.bR],t.s)
-B.adH=s(["\u043f\u0440\u0435\u0434\u0438 \u0425\u0440\u0438\u0441\u0442\u0430","\u0441\u043b\u0435\u0434 \u0425\u0440\u0438\u0441\u0442\u0430"],t.s)
+B.adE=s(["For Individual Microentrepreneurs (MEI)","Self-accounting in the app","Cash book","Accounts receivable and payable","Monthly duties","Artificial intelligence assistant",u.J,"Up to 5 invoices (NFs) per month",u.bI,u.z,u.bR],t.s)
+B.adF=s(["\u043f\u0440\u0435\u0434\u0438 \u0425\u0440\u0438\u0441\u0442\u0430","\u0441\u043b\u0435\u0434 \u0425\u0440\u0438\u0441\u0442\u0430"],t.s)
 B.SL=new A.q(0.4,0,0,0,B.i)
 B.ji=new A.f(0,4)
 B.Qd=new A.bu(0,B.a_,B.SL,B.ji,10)
-B.adI=s([B.Qd],t.V)
+B.adG=s([B.Qd],t.V)
 B.BJ=s(["\u0441","\u043b","\u0441","\u043a","\u043c","\u0447","\u043b","\u0436","\u0432","\u043a","\u043b","\u0441"],t.s)
 B.hz=new A.jh(0,"controlModifier")
 B.hA=new A.jh(1,"shiftModifier")
@@ -129759,19 +129757,19 @@ B.qi=new A.jh(7,"functionModifier")
 B.Hw=new A.jh(8,"symbolModifier")
 B.BK=s([B.hz,B.hA,B.hB,B.hC,B.qf,B.qg,B.qh,B.qi,B.Hw],A.ac("A<jh>"))
 B.BL=s(["E","P","M","A","M","Hun","Hul","Ago","Set","Okt","Nob","Dis"],t.s)
-B.adK=s(["Kabla ya Kristo","Baada ya Kristo"],t.s)
-B.adL=s(["\u0db4\u0dd9.\u0dc0.","\u0db4.\u0dc0."],t.s)
+B.adI=s(["Kabla ya Kristo","Baada ya Kristo"],t.s)
+B.adJ=s(["\u0db4\u0dd9.\u0dc0.","\u0db4.\u0dc0."],t.s)
 B.BM=s(["\u0d89","\u0dc3","\u0d85","\u0db6","\u0db6\u0dca\u200d\u0dbb","\u0dc3\u0dd2","\u0dc3\u0dd9"],t.s)
-B.adM=s(["eram\u0131zdan \u0259vv\u0259l","yeni era"],t.s)
+B.adK=s(["eram\u0131zdan \u0259vv\u0259l","yeni era"],t.s)
 B.dl=s(["1st quarter","2nd quarter","3rd quarter","4th quarter"],t.s)
-B.adN=s(["\u0e01\u0e48\u0e2d\u0e19 \u0e04.\u0e28.","\u0e04.\u0e28."],t.s)
-B.adP=s(["y\ub144 MMMM d\uc77c EEEE","y\ub144 MMMM d\uc77c","y. M. d.","yy. M. d."],t.s)
+B.adL=s(["\u0e01\u0e48\u0e2d\u0e19 \u0e04.\u0e28.","\u0e04.\u0e28."],t.s)
+B.adN=s(["y\ub144 MMMM d\uc77c EEEE","y\ub144 MMMM d\uc77c","y. M. d.","yy. M. d."],t.s)
 B.BN=s(["jan","shk","mar","pri","maj","qer","korr","gush","sht","tet","n\xebn","dhj"],t.s)
 B.BO=s(["januari","februari","maart","april","mei","juni","juli","augustus","september","oktober","november","december"],t.s)
-B.adQ=s(["cccc d. MMMM y","d. MMMM y","d.M.y","d.M.y"],t.s)
-B.adR=s(["\u09e7\u09ae\u0983 \u09a4\u09bf\u0983","\u09e8\u09af\u09bc\u0983 \u09a4\u09bf\u0983","\u09e9\u09af\u09bc\u0983 \u09a4\u09bf\u0983","\u09ea\u09f0\u09cd\u09a5\u0983 \u09a4\u09bf\u0983"],t.s)
+B.adO=s(["cccc d. MMMM y","d. MMMM y","d.M.y","d.M.y"],t.s)
+B.adP=s(["\u09e7\u09ae\u0983 \u09a4\u09bf\u0983","\u09e8\u09af\u09bc\u0983 \u09a4\u09bf\u0983","\u09e9\u09af\u09bc\u0983 \u09a4\u09bf\u0983","\u09ea\u09f0\u09cd\u09a5\u0983 \u09a4\u09bf\u0983"],t.s)
 B.BP=s(["S","M","B","T","S","H","M"],t.s)
-B.adT=s(["\u0c95\u0ccd\u0cb0\u0cbf\u0cb8\u0ccd\u0ca4 \u0caa\u0cc2\u0cb0\u0ccd\u0cb5","\u0c95\u0ccd\u0cb0\u0cbf\u0cb8\u0ccd\u0ca4 \u0cb6\u0c95"],t.s)
+B.adR=s(["\u0c95\u0ccd\u0cb0\u0cbf\u0cb8\u0ccd\u0ca4 \u0caa\u0cc2\u0cb0\u0ccd\u0cb5","\u0c95\u0ccd\u0cb0\u0cbf\u0cb8\u0ccd\u0ca4 \u0cb6\u0c95"],t.s)
 B.m1=s(["antes de Cristo","despu\xe9s de Cristo"],t.s)
 B.pX=s([!0,!1],t.HZ)
 B.m2=s(["\uc77c","\uc6d4","\ud654","\uc218","\ubaa9","\uae08","\ud1a0"],t.s)
@@ -129786,26 +129784,27 @@ B.a_Q=new A.a5("Notificacoes","Podem existir notificacoes locais no aparelho. Na
 B.a0u=new A.a5("Direitos","Pode eliminar dados na app (Configuracoes) ou desinstalar o aplicativo. Backups e PDFs que voce exportou ficam onde os guardou. Telemetria Firebase: pedido por e-mail (prazo ate 15 dias uteis).")
 B.a_B=new A.a5("Alteracoes","Alteracoes a esta politica serao publicadas nesta pagina. Versao de referencia na app: kPublicLegalDocumentsVersion.")
 B.a_G=new A.a5("Identificacao legal (LGPD / Google Play)","Controlador: PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA, CNPJ 66.889.409/0001-19. Site: https://perfectgestdev.com. Contato: suporte@perfectgestdev.com.")
-B.adU=s([B.a_H,B.a_O,B.a_v,B.a_I,B.ZT,B.a_Q,B.a0u,B.a_B,B.a_G],t.h)
+B.adS=s([B.a_H,B.a_O,B.a_v,B.a_I,B.ZT,B.a_Q,B.a0u,B.a_B,B.a_G],t.h)
 B.cy=s(["1\u6708","2\u6708","3\u6708","4\u6708","5\u6708","6\u6708","7\u6708","8\u6708","9\u6708","10\u6708","11\u6708","12\u6708"],t.s)
-B.adZ=s(["Kristo aurretik","Kristo ondoren"],t.s)
+B.adV=s([u.N,"Libro de caja","Cuentas por cobrar y por pagar","Pro-labore","Retiro de utilidades","Obligaciones del mes","Asistente de inteligencia artificial",u.f,u.C,"150 emisiones de Notas Fiscales por mes",u.M,u.b,"Solicitudes por el Soporte"],t.s)
+B.adY=s(["Kristo aurretik","Kristo ondoren"],t.s)
 B.BR=s(["\u043d\u0435\u0434","\u043f\u043e\u043d","\u0443\u0442\u043e","\u0441\u0440\u0435","\u0447\u0435\u0442","\u043f\u0435\u0442","\u0441\u0443\u0431"],t.s)
-B.ae_=s(["d.","l.","m.","m.","x.","v.","s."],t.s)
-B.ae0=s(["1. \u0161tvr\u0165rok","2. \u0161tvr\u0165rok","3. \u0161tvr\u0165rok","4. \u0161tvr\u0165rok"],t.s)
-B.ae1=s(["1kv","2kv","3kv","4kv"],t.s)
+B.adZ=s(["d.","l.","m.","m.","x.","v.","s."],t.s)
+B.ae_=s(["1. \u0161tvr\u0165rok","2. \u0161tvr\u0165rok","3. \u0161tvr\u0165rok","4. \u0161tvr\u0165rok"],t.s)
+B.ae0=s(["1kv","2kv","3kv","4kv"],t.s)
 B.BS=s(["\u091c\u0928\u0970","\u092b\u093c\u0930\u0970","\u092e\u093e\u0930\u094d\u091a","\u0905\u092a\u094d\u0930\u0948\u0932","\u092e\u0908","\u091c\u0942\u0928","\u091c\u0941\u0932\u0970","\u0905\u0917\u0970","\u0938\u093f\u0924\u0970","\u0905\u0915\u094d\u0924\u0942\u0970","\u0928\u0935\u0970","\u0926\u093f\u0938\u0970"],t.s)
-B.ae2=s(["\u044f\u043d\u0432.","\u0444\u0435\u0432\u0440.","\u043c\u0430\u0440.","\u0430\u043f\u0440.","\u043c\u0430\u044f","\u0438\u044e\u043d.","\u0438\u044e\u043b.","\u0430\u0432\u0433.","\u0441\u0435\u043d\u0442.","\u043e\u043a\u0442.","\u043d\u043e\u044f\u0431.","\u0434\u0435\u043a."],t.s)
-B.ae3=s(["\u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a401","\u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a402","\u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a403","\u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a404"],t.s)
+B.ae1=s(["\u044f\u043d\u0432.","\u0444\u0435\u0432\u0440.","\u043c\u0430\u0440.","\u0430\u043f\u0440.","\u043c\u0430\u044f","\u0438\u044e\u043d.","\u0438\u044e\u043b.","\u0430\u0432\u0433.","\u0441\u0435\u043d\u0442.","\u043e\u043a\u0442.","\u043d\u043e\u044f\u0431.","\u0434\u0435\u043a."],t.s)
+B.ae2=s(["\u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a401","\u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a402","\u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a403","\u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a404"],t.s)
 B.BT=s(["janar","shkurt","mars","prill","maj","qershor","korrik","gusht","shtator","tetor","n\xebntor","dhjetor"],t.s)
 B.BU=s(["Min","Sen","Sel","Rab","Kam","Jum","Sab"],t.s)
-B.ae4=s(["Para Microempreendedor Individual (MEI)","Honor\xe1rios em 12 parcelas de R$ 40,00","Autocontabilidade no aplicativo","Livro Caixa","Contas a receber e a pagar","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,"At\xe9 5 notas fiscais (NFs) por m\xeas",u.x,u.k,u.aM],t.s)
+B.ae3=s(["Para Microempreendedor Individual (MEI)","Honor\xe1rios em 12 parcelas de R$ 40,00","Autocontabilidade no aplicativo","Livro Caixa","Contas a receber e a pagar","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,"At\xe9 5 notas fiscais (NFs) por m\xeas",u.x,u.k,u.aM],t.s)
 B.BV=s(["\u091c\u093e\u0928\u0947\u0935\u093e\u0930\u0940","\u092b\u0947\u092c\u094d\u0930\u0941\u0935\u093e\u0930\u0940","\u092e\u093e\u0930\u094d\u091a","\u090f\u092a\u094d\u0930\u093f\u0932","\u092e\u0947","\u091c\u0942\u0928","\u091c\u0941\u0932\u0948","\u0911\u0917\u0938\u094d\u091f","\u0938\u092a\u094d\u091f\u0947\u0902\u092c\u0930","\u0911\u0915\u094d\u091f\u094b\u092c\u0930","\u0928\u094b\u0935\u094d\u0939\u0947\u0902\u092c\u0930","\u0921\u093f\u0938\u0947\u0902\u092c\u0930"],t.s)
 B.pY=s(["\u4e0a\u5348","\u4e0b\u5348"],t.s)
 B.BW=s(["\u09a4\u09cd\u09b0\u09c8\u09ae\u09be\u09b8\u09bf\u0995","\u09a6\u09cd\u09ac\u09bf\u09a4\u09c0\u09af\u09bc \u09a4\u09cd\u09b0\u09c8\u09ae\u09be\u09b8\u09bf\u0995","\u09a4\u09c3\u09a4\u09c0\u09af\u09bc \u09a4\u09cd\u09b0\u09c8\u09ae\u09be\u09b8\u09bf\u0995","\u099a\u09a4\u09c1\u09b0\u09cd\u09a5 \u09a4\u09cd\u09b0\u09c8\u09ae\u09be\u09b8\u09bf\u0995"],t.s)
-B.ae7=s(["\u0908\u0938\u0935\u0940\u0938\u0928\u092a\u0942\u0930\u094d\u0935","\u0908\u0938\u0935\u0940\u0938\u0928"],t.s)
-B.ae8=s(["\u03a41","\u03a42","\u03a43","\u03a44"],t.s)
-B.ae9=s(["Para Microempreendedor Individual (MEI)","Autocontabilidade no aplicativo","Livro Caixa","Contas a receber e a pagar","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,"At\xe9 5 notas fiscais (NFs) por m\xeas",u.x,u.k,u.aM],t.s)
-B.aea=s(["EEEE, d MMMM y\u202f'\u0440'.","d MMMM y\u202f'\u0440'.","d MMM y\u202f'\u0440'.","dd.MM.yy"],t.s)
+B.ae6=s(["\u0908\u0938\u0935\u0940\u0938\u0928\u092a\u0942\u0930\u094d\u0935","\u0908\u0938\u0935\u0940\u0938\u0928"],t.s)
+B.ae7=s(["\u03a41","\u03a42","\u03a43","\u03a44"],t.s)
+B.ae8=s(["Para Microempreendedor Individual (MEI)","Autocontabilidade no aplicativo","Livro Caixa","Contas a receber e a pagar","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,"At\xe9 5 notas fiscais (NFs) por m\xeas",u.x,u.k,u.aM],t.s)
+B.ae9=s(["EEEE, d MMMM y\u202f'\u0440'.","d MMMM y\u202f'\u0440'.","d MMM y\u202f'\u0440'.","dd.MM.yy"],t.s)
 B.amV=new A.mZ(!1,"emissor_nf",480)
 B.amW=new A.mZ(!1,"cnpj_tecnico",0)
 B.amZ=new A.mZ(!1,"mei",40)
@@ -129816,37 +129815,38 @@ B.an_=new A.mZ(!1,"avancado",380)
 B.dK=s([B.amV,B.amW,B.amZ,B.amY,B.amX,B.amU,B.an_],A.ac("A<+highlight,id,monthly(F,m,L)>"))
 B.BX=s(["yakshanba","dushanba","seshanba","chorshanba","payshanba","juma","shanba"],t.s)
 B.pZ=s(["H:mm:ss zzzz","H:mm:ss z","H:mm:ss","H:mm"],t.s)
-B.aec=s(["n","p","w","\u015b","c","p","s"],t.s)
+B.aeb=s(["n","p","w","\u015b","c","p","s"],t.s)
 B.BY=s(["1\xba trimestre","2\xba trimestre","3\xba trimestre","4\xba trimestre"],t.s)
 B.BZ=s(["A","I","S","R","K","J","S"],t.s)
 B.C_=s(["vas\xe1rnap","h\xe9tf\u0151","kedd","szerda","cs\xfct\xf6rt\xf6k","p\xe9ntek","szombat"],t.s)
 B.C0=s(["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"],t.s)
 B.fo=s(["EEEE, MMMM d, y","MMMM d, y","MMM d, y","M/d/yy"],t.s)
-B.aed=s(["\u0633\u200c\u0645\u06f1","\u0633\u200c\u0645\u06f2","\u0633\u200c\u0645\u06f3","\u0633\u200c\u0645\u06f4"],t.s)
+B.aec=s(["\u0633\u200c\u0645\u06f1","\u0633\u200c\u0645\u06f2","\u0633\u200c\u0645\u06f3","\u0633\u200c\u0645\u06f4"],t.s)
 B.m4=s(["\u064a\u0646\u0627\u064a\u0631","\u0641\u0628\u0631\u0627\u064a\u0631","\u0645\u0627\u0631\u0633","\u0623\u0628\u0631\u064a\u0644","\u0645\u0627\u064a\u0648","\u064a\u0648\u0646\u064a\u0648","\u064a\u0648\u0644\u064a\u0648","\u0623\u063a\u0633\u0637\u0633","\u0633\u0628\u062a\u0645\u0628\u0631","\u0623\u0643\u062a\u0648\u0628\u0631","\u0646\u0648\u0641\u0645\u0628\u0631","\u062f\u064a\u0633\u0645\u0628\u0631"],t.s)
-B.aee=s(["1\ubd84\uae30","2\ubd84\uae30","3\ubd84\uae30","4\ubd84\uae30"],t.s)
+B.aed=s(["1\ubd84\uae30","2\ubd84\uae30","3\ubd84\uae30","4\ubd84\uae30"],t.s)
 B.eI=s(["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"],t.s)
-B.aeg=s(["\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 1","\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 2","\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 3","\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 4"],t.s)
-B.aei=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
+B.aef=s(["\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 1","\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 2","\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 3","\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 4"],t.s)
+B.aeh=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
 B.C1=s(["\u0436\u0435\u043a.","\u0434\u04af\u0439.","\u0448\u0435\u0439\u0448.","\u0448\u0430\u0440\u0448.","\u0431\u0435\u0439\u0448.","\u0436\u0443\u043c\u0430","\u0438\u0448\u043c."],t.s)
-B.aej=s(["1.\xa0cet.","2.\xa0cet.","3.\xa0cet.","4.\xa0cet."],t.s)
+B.aei=s(["1.\xa0cet.","2.\xa0cet.","3.\xa0cet.","4.\xa0cet."],t.s)
 B.C2=s(["S.M.","TM"],t.s)
-B.aem=s(["\u0434\u043e \u0420\u043e\u0436\u0434\u0435\u0441\u0442\u0432\u0430 \u0425\u0440\u0438\u0441\u0442\u043e\u0432\u0430","\u043e\u0442 \u0420\u043e\u0436\u0434\u0435\u0441\u0442\u0432\u0430 \u0425\u0440\u0438\u0441\u0442\u043e\u0432\u0430"],t.s)
+B.ael=s(["\u0434\u043e \u0420\u043e\u0436\u0434\u0435\u0441\u0442\u0432\u0430 \u0425\u0440\u0438\u0441\u0442\u043e\u0432\u0430","\u043e\u0442 \u0420\u043e\u0436\u0434\u0435\u0441\u0442\u0432\u0430 \u0425\u0440\u0438\u0441\u0442\u043e\u0432\u0430"],t.s)
 B.C3=s(["\u0906","\u0938\u094b","\u092e","\u092c\u0941","\u092c\u093f","\u0936\u0941","\u0936"],t.s)
-B.aeo=s(["Sebelum Masehi","Masehi"],t.s)
+B.aen=s(["Sebelum Masehi","Masehi"],t.s)
 B.m5=s(["\u091c\u0928\u0935\u0930\u0940","\u092b\u0947\u092c\u094d\u0930\u0941\u0905\u0930\u0940","\u092e\u093e\u0930\u094d\u091a","\u0905\u092a\u094d\u0930\u093f\u0932","\u092e\u0947","\u091c\u0941\u0928","\u091c\u0941\u0932\u093e\u0908","\u0905\u0917\u0938\u094d\u091f","\u0938\u0947\u092a\u094d\u091f\u0947\u092e\u094d\u092c\u0930","\u0905\u0915\u094d\u091f\u094b\u092c\u0930","\u0928\u094b\u092d\u0947\u092e\u094d\u092c\u0930","\u0921\u093f\u0938\u0947\u092e\u094d\u092c\u0930"],t.s)
-B.aep=s(["\u0441\u0442\u0443\u0434\u0437\u0435\u043d\u044f","\u043b\u044e\u0442\u0430\u0433\u0430","\u0441\u0430\u043a\u0430\u0432\u0456\u043a\u0430","\u043a\u0440\u0430\u0441\u0430\u0432\u0456\u043a\u0430","\u043c\u0430\u044f","\u0447\u044d\u0440\u0432\u0435\u043d\u044f","\u043b\u0456\u043f\u0435\u043d\u044f","\u0436\u043d\u0456\u045e\u043d\u044f","\u0432\u0435\u0440\u0430\u0441\u043d\u044f","\u043a\u0430\u0441\u0442\u0440\u044b\u0447\u043d\u0456\u043a\u0430","\u043b\u0456\u0441\u0442\u0430\u043f\u0430\u0434\u0430","\u0441\u043d\u0435\u0436\u043d\u044f"],t.s)
-B.aeq=s(["e.\u0259.","y.e."],t.s)
+B.aeo=s(["\u0441\u0442\u0443\u0434\u0437\u0435\u043d\u044f","\u043b\u044e\u0442\u0430\u0433\u0430","\u0441\u0430\u043a\u0430\u0432\u0456\u043a\u0430","\u043a\u0440\u0430\u0441\u0430\u0432\u0456\u043a\u0430","\u043c\u0430\u044f","\u0447\u044d\u0440\u0432\u0435\u043d\u044f","\u043b\u0456\u043f\u0435\u043d\u044f","\u0436\u043d\u0456\u045e\u043d\u044f","\u0432\u0435\u0440\u0430\u0441\u043d\u044f","\u043a\u0430\u0441\u0442\u0440\u044b\u0447\u043d\u0456\u043a\u0430","\u043b\u0456\u0441\u0442\u0430\u043f\u0430\u0434\u0430","\u0441\u043d\u0435\u0436\u043d\u044f"],t.s)
+B.aep=s(["e.\u0259.","y.e."],t.s)
 B.m6=s(["P","E","T","K","N","R","L"],t.s)
-B.aer=s(["yan","fev","mar","apr","may","iyn","iyl","avg","sen","okt","noy","dek"],t.s)
-B.aes=s(["EEEE, d 'de' MMMM 'de' y","d 'de' MMMM 'de' y","dd/MM/y","dd/MM/yy"],t.s)
+B.aeq=s(["yan","fev","mar","apr","may","iyn","iyl","avg","sen","okt","noy","dek"],t.s)
+B.aer=s(["EEEE, d 'de' MMMM 'de' y","d 'de' MMMM 'de' y","dd/MM/y","dd/MM/yy"],t.s)
 B.C4=s(["D","L","M","C","D","A","S"],t.s)
 B.C5=s(["januar","februar","mart","april","maj","juni","juli","august","septembar","oktobar","novembar","decembar"],t.s)
-B.aet=s(["1-ch","2-ch","3-ch","4-ch"],t.s)
-B.aev=s(["\u044f\u043d\u0432.","\u0444\u0435\u0432\u0440.","\u043c\u0430\u0440\u0442","\u0430\u043f\u0440.","\u043c\u0430\u0439","\u0438\u044e\u043d\u044c","\u0438\u044e\u043b\u044c","\u0430\u0432\u0433.","\u0441\u0435\u043d\u0442.","\u043e\u043a\u0442.","\u043d\u043e\u044f\u0431.","\u0434\u0435\u043a."],t.s)
+B.aes=s(["1-ch","2-ch","3-ch","4-ch"],t.s)
+B.aeu=s(["\u044f\u043d\u0432.","\u0444\u0435\u0432\u0440.","\u043c\u0430\u0440\u0442","\u0430\u043f\u0440.","\u043c\u0430\u0439","\u0438\u044e\u043d\u044c","\u0438\u044e\u043b\u044c","\u0430\u0432\u0433.","\u0441\u0435\u043d\u0442.","\u043e\u043a\u0442.","\u043d\u043e\u044f\u0431.","\u0434\u0435\u043a."],t.s)
 B.C6=s(["\u0da2\u0db1\u0dc0\u0dcf\u0dbb\u0dd2","\u0db4\u0dd9\u0db6\u0dbb\u0dc0\u0dcf\u0dbb\u0dd2","\u0db8\u0dcf\u0dbb\u0dca\u0dad\u0dd4","\u0d85\u0db4\u0dca\u200d\u0dbb\u0dda\u0dbd\u0dca","\u0db8\u0dd0\u0dba\u0dd2","\u0da2\u0dd6\u0db1\u0dd2","\u0da2\u0dd6\u0dbd\u0dd2","\u0d85\u0d9c\u0ddd\u0dc3\u0dca\u0dad\u0dd4","\u0dc3\u0dd0\u0db4\u0dca\u0dad\u0dd0\u0db8\u0dca\u0db6\u0dbb\u0dca","\u0d94\u0d9a\u0dca\u0dad\u0ddd\u0db6\u0dbb\u0dca","\u0db1\u0ddc\u0dc0\u0dd0\u0db8\u0dca\u0db6\u0dbb\u0dca","\u0daf\u0dd9\u0dc3\u0dd0\u0db8\u0dca\u0db6\u0dbb\u0dca"],t.s)
 B.m7=s(["Enero","Pebrero","Marso","Abril","Mayo","Hunyo","Hulyo","Agosto","Setyembre","Oktubre","Nobyembre","Disyembre"],t.s)
 B.cO=s(["Before Christ","Anno Domini"],t.s)
+B.aev=s([u.N,"Libro de caja","Cuentas por cobrar y por pagar","Pro-labore","Retiro de utilidades","Obligaciones del mes","Asistente de inteligencia artificial",u.f,u.C,"Hasta 30 notas fiscales por mes",u.M,u.b,"Solicitudes por el Soporte"],t.s)
 B.aew=s(["B.","B.E.","\xc7.A.","\xc7.","C.A.","C.","\u015e."],t.s)
 B.C7=s(["\u10d9\u10d5\u10d8\u10e0\u10d0","\u10dd\u10e0\u10e8\u10d0\u10d1\u10d0\u10d7\u10d8","\u10e1\u10d0\u10db\u10e8\u10d0\u10d1\u10d0\u10d7\u10d8","\u10dd\u10d7\u10ee\u10e8\u10d0\u10d1\u10d0\u10d7\u10d8","\u10ee\u10e3\u10d7\u10e8\u10d0\u10d1\u10d0\u10d7\u10d8","\u10de\u10d0\u10e0\u10d0\u10e1\u10d9\u10d4\u10d5\u10d8","\u10e8\u10d0\u10d1\u10d0\u10d7\u10d8"],t.s)
 B.C8=s(["I","A","A","A","O","O","L"],t.s)
@@ -129865,12 +129865,12 @@ B.Cc=s(["\u0399","\u03a6","\u039c","\u0391","\u039c","\u0399","\u0399","\u0391",
 B.m8=s(["EEEE, d MMMM y","d MMMM y","d MMM y","d/M/yy"],t.s)
 B.Cd=s(["Th\xe1ng 1","Th\xe1ng 2","Th\xe1ng 3","Th\xe1ng 4","Th\xe1ng 5","Th\xe1ng 6","Th\xe1ng 7","Th\xe1ng 8","Th\xe1ng 9","Th\xe1ng 10","Th\xe1ng 11","Th\xe1ng 12"],t.s)
 B.Ce=s(["E","F","M","A","B","M","I","L","M","D","S","N"],t.s)
-B.aeH=s(["Para Microempresa (ME)","Livro Caixa","Contas a receber e a pagar","Pr\xf3-labore","Retirada de lucros","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,u.h,"At\xe9 10 notas fiscais por m\xeas",'0 empregados com carteira assinada neste plano\n( Contratar / Incluir o servi\xe7o de "Contador Faz a Folha" junto com o plano.)',u.k,"Suporte do escrit\xf3rio"],t.s)
-B.aeI=s(["\u0da2\u0db1","\u0db4\u0dd9\u0db6","\u0db8\u0dcf\u0dbb\u0dca\u0dad\u0dd4","\u0d85\u0db4\u0dca\u200d\u0dbb\u0dda\u0dbd\u0dca","\u0db8\u0dd0\u0dba\u0dd2","\u0da2\u0dd6\u0db1\u0dd2","\u0da2\u0dd6\u0dbd\u0dd2","\u0d85\u0d9c\u0ddd","\u0dc3\u0dd0\u0db4\u0dca","\u0d94\u0d9a\u0dca","\u0db1\u0ddc\u0dc0\u0dd0","\u0daf\u0dd9\u0dc3\u0dd0"],t.s)
-B.aeK=s(["\u0bae\u0bc1\u0ba4\u0bb2\u0bcd \u0b95\u0bbe\u0bb2\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1","\u0b87\u0bb0\u0ba3\u0bcd\u0b9f\u0bbe\u0bae\u0bcd \u0b95\u0bbe\u0bb2\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1","\u0bae\u0bc2\u0ba9\u0bcd\u0bb1\u0bbe\u0bae\u0bcd \u0b95\u0bbe\u0bb2\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1","\u0ba8\u0bbe\u0ba9\u0bcd\u0b95\u0bbe\u0bae\u0bcd \u0b95\u0bbe\u0bb2\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1"],t.s)
-B.aeL=s(["\u0d1e\u0d3e\u0d2f\u0d31\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d24\u0d3f\u0d19\u0d4d\u0d15\u0d33\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d1a\u0d4a\u0d35\u0d4d\u0d35\u0d3e\u0d34\u0d4d\u0d1a","\u0d2c\u0d41\u0d27\u0d28\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d35\u0d4d\u0d2f\u0d3e\u0d34\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d35\u0d46\u0d33\u0d4d\u0d33\u0d3f\u0d2f\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d36\u0d28\u0d3f\u0d2f\u0d3e\u0d34\u0d4d\u200c\u0d1a"],t.s)
+B.aeH=s(["\u0da2\u0db1","\u0db4\u0dd9\u0db6","\u0db8\u0dcf\u0dbb\u0dca\u0dad\u0dd4","\u0d85\u0db4\u0dca\u200d\u0dbb\u0dda\u0dbd\u0dca","\u0db8\u0dd0\u0dba\u0dd2","\u0da2\u0dd6\u0db1\u0dd2","\u0da2\u0dd6\u0dbd\u0dd2","\u0d85\u0d9c\u0ddd","\u0dc3\u0dd0\u0db4\u0dca","\u0d94\u0d9a\u0dca","\u0db1\u0ddc\u0dc0\u0dd0","\u0daf\u0dd9\u0dc3\u0dd0"],t.s)
+B.aeJ=s(["\u0bae\u0bc1\u0ba4\u0bb2\u0bcd \u0b95\u0bbe\u0bb2\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1","\u0b87\u0bb0\u0ba3\u0bcd\u0b9f\u0bbe\u0bae\u0bcd \u0b95\u0bbe\u0bb2\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1","\u0bae\u0bc2\u0ba9\u0bcd\u0bb1\u0bbe\u0bae\u0bcd \u0b95\u0bbe\u0bb2\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1","\u0ba8\u0bbe\u0ba9\u0bcd\u0b95\u0bbe\u0bae\u0bcd \u0b95\u0bbe\u0bb2\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1"],t.s)
+B.aeK=s(["\u0d1e\u0d3e\u0d2f\u0d31\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d24\u0d3f\u0d19\u0d4d\u0d15\u0d33\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d1a\u0d4a\u0d35\u0d4d\u0d35\u0d3e\u0d34\u0d4d\u0d1a","\u0d2c\u0d41\u0d27\u0d28\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d35\u0d4d\u0d2f\u0d3e\u0d34\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d35\u0d46\u0d33\u0d4d\u0d33\u0d3f\u0d2f\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d36\u0d28\u0d3f\u0d2f\u0d3e\u0d34\u0d4d\u200c\u0d1a"],t.s)
 B.Cf=s(["\u1798","\u1780","\u1798","\u1798","\u17a7","\u1798","\u1780","\u179f","\u1780","\u178f","\u179c","\u1792"],t.s)
 B.Cg=s(["jaan","veebr","m\xe4rts","apr","mai","juuni","juuli","aug","sept","okt","nov","dets"],t.s)
+B.aeL=s(["Para Microempresa (ME)","Livro Caixa","Contas a receber e a pagar","Pr\xf3-labore","Retirada de lucros","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,u.h,"At\xe9 10 notas fiscais por m\xeas",u.F,u.k,"Suporte do escrit\xf3rio"],t.s)
 B.aeN=s(["\u043f\u0440\u0435 \u043d\u043e\u0432\u0435 \u0435\u0440\u0435","\u043d\u043e\u0432\u0435 \u0435\u0440\u0435"],t.s)
 B.aeO=s(["\u043f\u0440. \u043d. \u0435.","\u043d. \u0435."],t.s)
 B.aeP=s([0.015176349177441876,0.045529047532325624,0.07588174588720938,0.10623444424209313,0.13658714259697685,0.16693984095186062,0.19729253930674434,0.2276452376616281,0.2579979360165119,0.28835063437139563,0.3188300904430532,0.350925934958123,0.3848314933096426,0.42057480301049466,0.458183274052838,0.4976837250274023,0.5391024159806381,0.5824650784040898,0.6277969426914107,0.6751227633498623,0.7244668422128921,0.775853049866786,0.829304845476233,0.8848452951698498,0.942497089126609,1.0022825574869039,1.0642236851973577,1.1283421258858297,1.1946592148522128,1.2631959812511864,1.3339731595349034,1.407011200216447,1.4823302800086415,1.5599503113873272,1.6398909516233677,1.7221716113234105,1.8068114625156377,1.8938294463134073,1.9832442801866852,2.075074464868551,2.1693382909216234,2.2660538449872063,2.36523901573795,2.4669114995532007,2.5710888059345764,2.6777882626779785,2.7870270208169257,2.898822059350997,3.0131901897720907,3.1301480604002863,3.2497121605402226,3.3718988244681087,3.4967242352587946,3.624204428461639,3.754355295633311,3.887192587735158,4.022731918402185,4.160988767090289,4.301978482107941,4.445716283538092,4.592217266055746,4.741496401646282,4.893568542229298,5.048448422192488,5.20615066083972,5.3666897647573375,5.5300801301023865,5.696336044816294,5.865471690767354,6.037501145825082,6.212438385869475,6.390297286737924,6.571091626112461,6.7548350853498045,6.941541251256611,7.131223617812143,7.323895587840543,7.5195704746346665,7.7182615035334345,7.919981813454504,8.124744458384042,8.332562408825165,8.543448553206703,8.757415699253682,8.974476575321063,9.194643831691977,9.417930041841839,9.644347703669503,9.873909240696694,10.106627003236781,10.342513269534024,10.58158024687427,10.8238400726681,11.069304815507364,11.317986476196008,11.569896988756009,11.825048221409341,12.083451977536606,12.345119996613247,12.610063955123938,12.878295467455942,13.149826086772048,13.42466730586372,13.702830557985108,13.984327217668513,14.269168601521828,14.55736596900856,14.848930523210871,15.143873411576273,15.44220572664832,15.743938506781891,16.04908273684337,16.35764934889634,16.66964922287304,16.985093187232053,17.30399201960269,17.62635644741625,17.95219714852476,18.281524751807332,18.614349837764564,18.95068293910138,19.290534541298456,19.633915083172692,19.98083495742689,20.331304511189067,20.685334046541502,21.042933821039977,21.404114048223256,21.76888489811322,22.137256497705877,22.50923893145328,22.884842241736916,23.264076429332462,23.6469514538663,24.033477234264016,24.42366364919083,24.817520537484558,25.21505769858089,25.61628489293138,26.021211842414342,26.429848230738664,26.842203703840827,27.258287870275353,27.678110301598522,28.10168053274597,28.529008062403893,28.96010235337422,29.39497283293396,29.83362889318845,30.276079891419332,30.722335150426627,31.172403958865512,31.62629557157785,32.08401920991837,32.54558406207592,33.010999283389665,33.4802739966603,33.953417292456834,34.430438229418264,34.911345834551085,35.39614910352207,35.88485700094671,36.37747846067349,36.87402238606382,37.37449765026789,37.87891309649659,38.38727753828926,38.89959975977785,39.41588851594697,39.93615253289054,40.460400508064545,40.98864111053629,41.520882981230194,42.05713473317016,42.597404951718396,43.141702194811224,43.6900349931913,44.24241185063697,44.798841244188324,45.35933162437017,45.92389141541209,46.49252901546552,47.065252796817916,47.64207110610409,48.22299226451468,48.808024568002054,49.3971762874833,49.9904556690408,50.587870934119984,51.189430279724725,51.79514187861014,52.40501387947288,53.0190544071392,53.637271562750364,54.259673423945976,54.88626804504493,55.517063457223934,56.15206766869424,56.79128866487574,57.43473440856916,58.08241284012621,58.734331877617365,59.39049941699807,60.05092333227251,60.715611475655585,61.38457167773311,62.057811747619894,62.7353394731159,63.417162620860914,64.10328893648692,64.79372614476921,65.48848194977529,66.18756403501224,66.89098006357258,67.59873767827808,68.31084450182222,69.02730813691093,69.74813616640164,70.47333615344107,71.20291564160104,71.93688215501312,72.67524319850172,73.41800625771542,74.16517879925733,74.9167682708136,75.67278210128072,76.43322770089146,77.1981124613393,77.96744375590167,78.74122893956174,79.51947534912904,80.30219030335869,81.08938110306934,81.88105503125999,82.67721935322541,83.4778813166706,84.28304815182372,85.09272707154808,85.90692527145302,86.72564993000343,87.54890820862819,88.3767072518277,89.2090541872801,90.04595612594655,90.88742016217518,91.73345337380438,92.58406282226491,93.43925555268066,94.29903859396902,95.16341895893969,96.03240364439274,96.9059996312159,97.78421388448044,98.6670533535366,99.55452497210776],t.n)
@@ -129927,23 +129927,23 @@ B.n=new A.Vj(1,"max")
 B.agv=new A.nR(B.kj,B.kj,A.ac("nR<m,m>"))
 B.aiZ={in:0,iw:1,ji:2,jw:3,mo:4,aam:5,adp:6,aue:7,ayx:8,bgm:9,bjd:10,ccq:11,cjr:12,cka:13,cmk:14,coy:15,cqu:16,drh:17,drw:18,gav:19,gfx:20,ggn:21,gti:22,guv:23,hrr:24,ibi:25,ilw:26,jeg:27,kgc:28,kgh:29,koj:30,krm:31,ktr:32,kvs:33,kwq:34,kxe:35,kzj:36,kzt:37,lii:38,lmm:39,meg:40,mst:41,mwj:42,myt:43,nad:44,ncp:45,nnx:46,nts:47,oun:48,pcr:49,pmc:50,pmu:51,ppa:52,ppr:53,pry:54,puz:55,sca:56,skk:57,tdu:58,thc:59,thx:60,tie:61,tkk:62,tlw:63,tmp:64,tne:65,tnf:66,tsf:67,uok:68,xba:69,xia:70,xkh:71,xsj:72,ybd:73,yma:74,ymt:75,yos:76,yuu:77}
 B.cP=new A.aa(B.aiZ,["id","he","yi","jv","ro","aas","dz","ktz","nun","bcg","drl","rki","mom","cmr","xch","pij","quh","khk","prs","dev","vaj","gvr","nyc","duz","jal","opa","gal","oyb","tdf","kml","kwv","bmf","dtp","gdj","yam","tvd","dtp","dtp","raq","rmx","cir","mry","vaj","mry","xny","kdz","ngv","pij","vaj","adx","huw","phr","bfy","lcq","prt","pub","hle","oyb","dtp","tpo","oyb","ras","twm","weo","tyj","kak","prs","taj","ema","cax","acn","waw","suj","rki","lrr","mtm","zom","yug"],t.w)
-B.ab8=s([],t.V)
+B.ab5=s([],t.V)
 B.dy=new A.q(0.2,0,0,0,B.i)
 B.Q7=new A.bu(-1,B.a_,B.dy,B.mr,1)
 B.dz=new A.q(0.1411764705882353,0,0,0,B.i)
 B.dN=new A.f(0,1)
 B.PZ=new A.bu(0,B.a_,B.dz,B.dN,1)
 B.Q6=new A.bu(0,B.a_,B.df,B.dN,3)
-B.acZ=s([B.Q7,B.PZ,B.Q6],t.V)
+B.acW=s([B.Q7,B.PZ,B.Q6],t.V)
 B.hF=new A.f(0,3)
 B.Q5=new A.bu(-2,B.a_,B.dy,B.hF,1)
 B.Qi=new A.bu(0,B.a_,B.dz,B.mr,2)
 B.Q0=new A.bu(0,B.a_,B.df,B.dN,5)
-B.a4y=s([B.Q5,B.Qi,B.Q0],t.V)
+B.a4B=s([B.Q5,B.Qi,B.Q0],t.V)
 B.Q_=new A.bu(-2,B.a_,B.dy,B.hF,3)
 B.Q2=new A.bu(0,B.a_,B.dz,B.hF,4)
 B.Qr=new A.bu(0,B.a_,B.df,B.dN,8)
-B.acf=s([B.Q_,B.Q2,B.Qr],t.V)
+B.acd=s([B.Q_,B.Q2,B.Qr],t.V)
 B.Q4=new A.bu(-1,B.a_,B.dy,B.mr,4)
 B.Qe=new A.bu(0,B.a_,B.dz,B.ji,5)
 B.Q9=new A.bu(0,B.a_,B.df,B.dN,10)
@@ -129952,36 +129952,36 @@ B.PX=new A.bu(-1,B.a_,B.dy,B.hF,5)
 B.ms=new A.f(0,6)
 B.Qj=new A.bu(0,B.a_,B.dz,B.ms,10)
 B.Qq=new A.bu(0,B.a_,B.df,B.dN,18)
-B.a5t=s([B.PX,B.Qj,B.Qq],t.V)
+B.a5v=s([B.PX,B.Qj,B.Qq],t.V)
 B.ql=new A.f(0,5)
 B.Q1=new A.bu(-3,B.a_,B.dy,B.ql,5)
 B.jj=new A.f(0,8)
 B.Qc=new A.bu(1,B.a_,B.dz,B.jj,10)
 B.Qp=new A.bu(2,B.a_,B.df,B.hF,14)
-B.a2M=s([B.Q1,B.Qc,B.Qp],t.V)
+B.a2N=s([B.Q1,B.Qc,B.Qp],t.V)
 B.PY=new A.bu(-3,B.a_,B.dy,B.ql,6)
 B.HF=new A.f(0,9)
 B.Ql=new A.bu(1,B.a_,B.dz,B.HF,12)
 B.Qk=new A.bu(2,B.a_,B.df,B.hF,16)
-B.a3p=s([B.PY,B.Ql,B.Qk],t.V)
+B.a3q=s([B.PY,B.Ql,B.Qk],t.V)
 B.ajq=new A.f(0,7)
 B.Qf=new A.bu(-4,B.a_,B.dy,B.ajq,8)
 B.ajl=new A.f(0,12)
 B.Qb=new A.bu(2,B.a_,B.dz,B.ajl,17)
 B.Qo=new A.bu(4,B.a_,B.df,B.ql,22)
-B.a6B=s([B.Qf,B.Qb,B.Qo],t.V)
+B.a6C=s([B.Qf,B.Qb,B.Qo],t.V)
 B.Qn=new A.bu(-5,B.a_,B.dy,B.jj,10)
 B.HE=new A.f(0,16)
 B.Qh=new A.bu(2,B.a_,B.dz,B.HE,24)
 B.Qt=new A.bu(5,B.a_,B.df,B.ms,30)
-B.a6x=s([B.Qn,B.Qh,B.Qt],t.V)
+B.a6y=s([B.Qn,B.Qh,B.Qt],t.V)
 B.ajk=new A.f(0,11)
 B.Q3=new A.bu(-7,B.a_,B.dy,B.ajk,15)
 B.ajo=new A.f(0,24)
 B.Qm=new A.bu(3,B.a_,B.dz,B.ajo,38)
 B.Qg=new A.bu(8,B.a_,B.df,B.HF,46)
-B.a8e=s([B.Q3,B.Qm,B.Qg],t.V)
-B.agw=new A.de([0,B.ab8,1,B.acZ,2,B.a4y,3,B.acf,4,B.a28,6,B.a5t,8,B.a2M,9,B.a3p,12,B.a6B,16,B.a6x,24,B.a8e],A.ac("de<r,V<bu>>"))
+B.a8f=s([B.Q3,B.Qm,B.Qg],t.V)
+B.agw=new A.de([0,B.ab5,1,B.acW,2,B.a4B,3,B.acd,4,B.a28,6,B.a5v,8,B.a2N,9,B.a3q,12,B.a6C,16,B.a6y,24,B.a8f],A.ac("de<r,V<bu>>"))
 B.dL=new A.j(4294968065)
 B.qW=new A.aw(B.dL,!1,!1,!0,!1,B.B)
 B.dm=new A.j(4294968066)
@@ -130619,84 +130619,84 @@ B.qd=new A.aa(B.c_,[],A.ac("aa<m,@>"))
 B.Hn=new A.aa(B.c_,[],A.ac("aa<Ix,@>"))
 B.aib=new A.aa(B.c_,[],A.ac("aa<i4,dv>"))
 B.Ho=new A.aa(B.c_,[],A.ac("aa<i4,tR<dv>>"))
-B.a2y=s([42,null,null,8589935146],t.Z)
-B.a2z=s([43,null,null,8589935147],t.Z)
-B.a2A=s([45,null,null,8589935149],t.Z)
-B.a2B=s([46,null,null,8589935150],t.Z)
-B.a2C=s([47,null,null,8589935151],t.Z)
-B.a2D=s([48,null,null,8589935152],t.Z)
-B.a2E=s([49,null,null,8589935153],t.Z)
-B.a2Y=s([50,null,null,8589935154],t.Z)
-B.a3_=s([51,null,null,8589935155],t.Z)
-B.a31=s([52,null,null,8589935156],t.Z)
-B.a32=s([53,null,null,8589935157],t.Z)
-B.a33=s([54,null,null,8589935158],t.Z)
-B.a34=s([55,null,null,8589935159],t.Z)
-B.a35=s([56,null,null,8589935160],t.Z)
-B.a37=s([57,null,null,8589935161],t.Z)
-B.a8U=s([8589934852,8589934852,8589934853,null],t.Z)
-B.a2n=s([4294967555,null,4294967555,null],t.Z)
-B.a2o=s([4294968065,null,null,8589935154],t.Z)
-B.a2p=s([4294968066,null,null,8589935156],t.Z)
-B.a2q=s([4294968067,null,null,8589935158],t.Z)
-B.a2r=s([4294968068,null,null,8589935160],t.Z)
-B.a2w=s([4294968321,null,null,8589935157],t.Z)
-B.a8V=s([8589934848,8589934848,8589934849,null],t.Z)
-B.a2m=s([4294967423,null,null,8589935150],t.Z)
-B.a2s=s([4294968069,null,null,8589935153],t.Z)
-B.a2l=s([4294967309,null,null,8589935117],t.Z)
-B.a2t=s([4294968070,null,null,8589935159],t.Z)
-B.a2x=s([4294968327,null,null,8589935152],t.Z)
-B.a8W=s([8589934854,8589934854,8589934855,null],t.Z)
-B.a2u=s([4294968071,null,null,8589935155],t.Z)
-B.a2v=s([4294968072,null,null,8589935161],t.Z)
-B.a8X=s([8589934850,8589934850,8589934851,null],t.Z)
-B.Hp=new A.de(["*",B.a2y,"+",B.a2z,"-",B.a2A,".",B.a2B,"/",B.a2C,"0",B.a2D,"1",B.a2E,"2",B.a2Y,"3",B.a3_,"4",B.a31,"5",B.a32,"6",B.a33,"7",B.a34,"8",B.a35,"9",B.a37,"Alt",B.a8U,"AltGraph",B.a2n,"ArrowDown",B.a2o,"ArrowLeft",B.a2p,"ArrowRight",B.a2q,"ArrowUp",B.a2r,"Clear",B.a2w,"Control",B.a8V,"Delete",B.a2m,"End",B.a2s,"Enter",B.a2l,"Home",B.a2t,"Insert",B.a2x,"Meta",B.a8W,"PageDown",B.a2u,"PageUp",B.a2v,"Shift",B.a8X],A.ac("de<m,V<r?>>"))
-B.a36=s([B.Cs,null,null,B.H8],t.L)
-B.abs=s([B.GV,null,null,B.H9],t.L)
-B.a6c=s([B.GW,null,null,B.Ha],t.L)
-B.a97=s([B.GX,null,null,B.fs],t.L)
+B.a2z=s([42,null,null,8589935146],t.Z)
+B.a2A=s([43,null,null,8589935147],t.Z)
+B.a2B=s([45,null,null,8589935149],t.Z)
+B.a2C=s([46,null,null,8589935150],t.Z)
+B.a2D=s([47,null,null,8589935151],t.Z)
+B.a2E=s([48,null,null,8589935152],t.Z)
+B.a2F=s([49,null,null,8589935153],t.Z)
+B.a2Z=s([50,null,null,8589935154],t.Z)
+B.a30=s([51,null,null,8589935155],t.Z)
+B.a32=s([52,null,null,8589935156],t.Z)
+B.a33=s([53,null,null,8589935157],t.Z)
+B.a34=s([54,null,null,8589935158],t.Z)
+B.a35=s([55,null,null,8589935159],t.Z)
+B.a36=s([56,null,null,8589935160],t.Z)
+B.a38=s([57,null,null,8589935161],t.Z)
+B.a8T=s([8589934852,8589934852,8589934853,null],t.Z)
+B.a2o=s([4294967555,null,4294967555,null],t.Z)
+B.a2p=s([4294968065,null,null,8589935154],t.Z)
+B.a2q=s([4294968066,null,null,8589935156],t.Z)
+B.a2r=s([4294968067,null,null,8589935158],t.Z)
+B.a2s=s([4294968068,null,null,8589935160],t.Z)
+B.a2x=s([4294968321,null,null,8589935157],t.Z)
+B.a8U=s([8589934848,8589934848,8589934849,null],t.Z)
+B.a2n=s([4294967423,null,null,8589935150],t.Z)
+B.a2t=s([4294968069,null,null,8589935153],t.Z)
+B.a2m=s([4294967309,null,null,8589935117],t.Z)
+B.a2u=s([4294968070,null,null,8589935159],t.Z)
+B.a2y=s([4294968327,null,null,8589935152],t.Z)
+B.a8V=s([8589934854,8589934854,8589934855,null],t.Z)
+B.a2v=s([4294968071,null,null,8589935155],t.Z)
+B.a2w=s([4294968072,null,null,8589935161],t.Z)
+B.a8W=s([8589934850,8589934850,8589934851,null],t.Z)
+B.Hp=new A.de(["*",B.a2z,"+",B.a2A,"-",B.a2B,".",B.a2C,"/",B.a2D,"0",B.a2E,"1",B.a2F,"2",B.a2Z,"3",B.a30,"4",B.a32,"5",B.a33,"6",B.a34,"7",B.a35,"8",B.a36,"9",B.a38,"Alt",B.a8T,"AltGraph",B.a2o,"ArrowDown",B.a2p,"ArrowLeft",B.a2q,"ArrowRight",B.a2r,"ArrowUp",B.a2s,"Clear",B.a2x,"Control",B.a8U,"Delete",B.a2n,"End",B.a2t,"Enter",B.a2m,"Home",B.a2u,"Insert",B.a2y,"Meta",B.a8V,"PageDown",B.a2v,"PageUp",B.a2w,"Shift",B.a8W],A.ac("de<m,V<r?>>"))
+B.a37=s([B.Cs,null,null,B.H8],t.L)
+B.abp=s([B.GV,null,null,B.H9],t.L)
+B.a6d=s([B.GW,null,null,B.Ha],t.L)
+B.a96=s([B.GX,null,null,B.fs],t.L)
 B.a17=s([B.GY,null,null,B.Hb],t.L)
-B.ado=s([B.GZ,null,null,B.q8],t.L)
-B.acs=s([B.H_,null,null,B.jc],t.L)
-B.a3u=s([B.H0,null,null,B.ft],t.L)
-B.adW=s([B.H1,null,null,B.jd],t.L)
-B.acq=s([B.H2,null,null,B.fu],t.L)
-B.a3o=s([B.H3,null,null,B.q9],t.L)
+B.adm=s([B.GZ,null,null,B.q8],t.L)
+B.acr=s([B.H_,null,null,B.jc],t.L)
+B.a3v=s([B.H0,null,null,B.ft],t.L)
+B.adU=s([B.H1,null,null,B.jd],t.L)
+B.acp=s([B.H2,null,null,B.fu],t.L)
+B.a3p=s([B.H3,null,null,B.q9],t.L)
 B.a1R=s([B.H4,null,null,B.fv],t.L)
-B.a4E=s([B.H5,null,null,B.je],t.L)
-B.abB=s([B.H6,null,null,B.fw],t.L)
-B.abT=s([B.H7,null,null,B.jf],t.L)
-B.a43=s([B.ja,B.ja,B.mf,null],t.L)
-B.adq=s([B.mb,null,B.mb,null],t.L)
-B.a7r=s([B.dL,null,null,B.ft],t.L)
-B.a7s=s([B.dm,null,null,B.fu],t.L)
-B.a7t=s([B.dn,null,null,B.fv],t.L)
-B.adF=s([B.dM,null,null,B.fw],t.L)
-B.acl=s([B.q2,null,null,B.q9],t.L)
-B.a44=s([B.j9,B.j9,B.me,null],t.L)
-B.aak=s([B.c9,null,null,B.fs],t.L)
-B.a7u=s([B.fq,null,null,B.jc],t.L)
-B.a3h=s([B.ma,null,null,B.q7],t.L)
-B.a7v=s([B.fr,null,null,B.je],t.L)
-B.acm=s([B.j8,null,null,B.q8],t.L)
-B.a45=s([B.jb,B.jb,B.mg,null],t.L)
-B.a7w=s([B.j6,null,null,B.jd],t.L)
-B.aaT=s([B.j7,null,null,B.jf],t.L)
-B.a46=s([B.e8,B.e8,B.eJ,null],t.L)
-B.aid=new A.de(["*",B.a36,"+",B.abs,"-",B.a6c,".",B.a97,"/",B.a17,"0",B.ado,"1",B.acs,"2",B.a3u,"3",B.adW,"4",B.acq,"5",B.a3o,"6",B.a1R,"7",B.a4E,"8",B.abB,"9",B.abT,"Alt",B.a43,"AltGraph",B.adq,"ArrowDown",B.a7r,"ArrowLeft",B.a7s,"ArrowRight",B.a7t,"ArrowUp",B.adF,"Clear",B.acl,"Control",B.a44,"Delete",B.aak,"End",B.a7u,"Enter",B.a3h,"Home",B.a7v,"Insert",B.acm,"Meta",B.a45,"PageDown",B.a7w,"PageUp",B.aaT,"Shift",B.a46],A.ac("de<m,V<j?>>"))
+B.a4H=s([B.H5,null,null,B.je],t.L)
+B.abz=s([B.H6,null,null,B.fw],t.L)
+B.abR=s([B.H7,null,null,B.jf],t.L)
+B.a46=s([B.ja,B.ja,B.mf,null],t.L)
+B.ado=s([B.mb,null,B.mb,null],t.L)
+B.a7t=s([B.dL,null,null,B.ft],t.L)
+B.a7u=s([B.dm,null,null,B.fu],t.L)
+B.a7v=s([B.dn,null,null,B.fv],t.L)
+B.adD=s([B.dM,null,null,B.fw],t.L)
+B.ack=s([B.q2,null,null,B.q9],t.L)
+B.a47=s([B.j9,B.j9,B.me,null],t.L)
+B.aah=s([B.c9,null,null,B.fs],t.L)
+B.a7w=s([B.fq,null,null,B.jc],t.L)
+B.a3i=s([B.ma,null,null,B.q7],t.L)
+B.a7x=s([B.fr,null,null,B.je],t.L)
+B.acl=s([B.j8,null,null,B.q8],t.L)
+B.a48=s([B.jb,B.jb,B.mg,null],t.L)
+B.a7y=s([B.j6,null,null,B.jd],t.L)
+B.aaQ=s([B.j7,null,null,B.jf],t.L)
+B.a49=s([B.e8,B.e8,B.eJ,null],t.L)
+B.aid=new A.de(["*",B.a37,"+",B.abp,"-",B.a6d,".",B.a96,"/",B.a17,"0",B.adm,"1",B.acr,"2",B.a3v,"3",B.adU,"4",B.acp,"5",B.a3p,"6",B.a1R,"7",B.a4H,"8",B.abz,"9",B.abR,"Alt",B.a46,"AltGraph",B.ado,"ArrowDown",B.a7t,"ArrowLeft",B.a7u,"ArrowRight",B.a7v,"ArrowUp",B.adD,"Clear",B.ack,"Control",B.a47,"Delete",B.aah,"End",B.a7w,"Enter",B.a3i,"Home",B.a7x,"Insert",B.acl,"Meta",B.a48,"PageDown",B.a7y,"PageUp",B.aaQ,"Shift",B.a49],A.ac("de<m,V<j?>>"))
 B.aj3={KeyA:0,KeyB:1,KeyC:2,KeyD:3,KeyE:4,KeyF:5,KeyG:6,KeyH:7,KeyI:8,KeyJ:9,KeyK:10,KeyL:11,KeyM:12,KeyN:13,KeyO:14,KeyP:15,KeyQ:16,KeyR:17,KeyS:18,KeyT:19,KeyU:20,KeyV:21,KeyW:22,KeyX:23,KeyY:24,KeyZ:25,Digit1:26,Digit2:27,Digit3:28,Digit4:29,Digit5:30,Digit6:31,Digit7:32,Digit8:33,Digit9:34,Digit0:35,Minus:36,Equal:37,BracketLeft:38,BracketRight:39,Backslash:40,Semicolon:41,Quote:42,Backquote:43,Comma:44,Period:45,Slash:46}
 B.Hq=new A.aa(B.aj3,["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z","1","2","3","4","5","6","7","8","9","0","-","=","[","]","\\",";","'","`",",",".","/"],t.w)
 B.aj5={v4_incolor:0,v4_fume:1,v6_incolor:2,v6_fume:3,v35_miniboreal:4,v4_jateado:5,v6_jateado:6,vt4_incolor:7,vt4_fume:8,vt6_incolor:9,vt6_fume:10,vt8_incolor:11,vt8_fume:12,vt10_incolor:13,vt10_fume:14}
 B.qe=new A.aa(B.aj5,[90,90,40,90,60,30,60,50,100,40,125,100,140,150,200],t.dW)
 B.aj1={"zh-Hant":0,"zh-TW":1,"zh-MO":2,"zh-HK":3,ja:4,ko:5,zh:6,"zh-Hans":7,"zh-CN":8}
 B.pN=s(["Noto Sans TC"],t.s)
-B.a9k=s(["Noto Sans HK","Noto Sans TC"],t.s)
-B.a3d=s(["Noto Sans JP"],t.s)
+B.a9j=s(["Noto Sans HK","Noto Sans TC"],t.s)
+B.a3e=s(["Noto Sans JP"],t.s)
 B.a25=s(["Noto Sans KR"],t.s)
 B.yZ=s(["Noto Sans SC"],t.s)
-B.ael=s(["Noto Sans SC","Noto Sans TC"],t.s)
-B.mm=new A.aa(B.aj1,[B.pN,B.pN,B.pN,B.a9k,B.a3d,B.a25,B.yZ,B.yZ,B.ael],t.VJ)
+B.aek=s(["Noto Sans SC","Noto Sans TC"],t.s)
+B.mm=new A.aa(B.aj1,[B.pN,B.pN,B.pN,B.a9j,B.a3e,B.a25,B.yZ,B.yZ,B.aek],t.VJ)
 B.aif=new A.de([B.jY,-7,B.i0,1,B.n6,7,B.fO,-1],A.ac("de<oC,r>"))
 B.aiW={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Escape:49,Esc:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
 B.KA=new A.D(458907)
@@ -131387,9 +131387,9 @@ B.aiV={"Noto Sans TC 0":0,"Noto Sans TC 1":1,"Noto Sans TC 2":2,"Noto Sans TC 3"
 B.aou=new A.dr(B.aiV,105,t.g)
 B.TJ=new A.q(0.23529411764705882,0,0,0,B.i)
 B.Qs=new A.bu(0.5,B.a_,B.TJ,B.ji,10)
-B.aap=s([B.Qs],t.V)
+B.aam=s([B.Qs],t.V)
 B.an7=new A.mz(B.nM,B.y)
-B.aov=new A.hj(null,null,null,B.aap,B.an7)
+B.aov=new A.hj(null,null,null,B.aam,B.an7)
 B.aow=new A.aw(B.j8,!1,!0,!1,!1,B.B)
 B.Mo=new A.aw(B.q0,!1,!1,!1,!0,B.B)
 B.aox=new A.aw(B.Cn,!0,!1,!1,!1,B.B)
@@ -131775,8 +131775,8 @@ B.NJ=new A.l(!0,null,null,null,null,null,14,null,null,null,null,null,1.4,null,nu
 B.cq=new A.l(!0,B.a6,null,null,null,null,12,null,null,null,null,null,1.4,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.awr=new A.l(!0,B.a6,null,null,null,null,11,B.Z,null,null,null,null,1.25,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.awz=new A.l(!0,B.h4,null,null,null,null,13,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.a4t=s(["Times New Roman","Times","serif","Inter","Arial","sans-serif"],t.s)
-B.NK=new A.l(!0,B.o1,null,"Georgia",B.a4t,null,30,B.G,null,0.5,null,null,1.25,null,null,null,null,B.l,null,null,null,null,null,null,null,null)
+B.a4w=s(["Times New Roman","Times","serif","Inter","Arial","sans-serif"],t.s)
+B.NK=new A.l(!0,B.o1,null,"Georgia",B.a4w,null,30,B.G,null,0.5,null,null,1.25,null,null,null,null,B.l,null,null,null,null,null,null,null,null)
 B.awH=new A.l(!0,null,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.awI=new A.l(!0,B.h,null,null,null,null,16,B.a8,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.awO=new A.l(!0,null,null,null,null,null,14,B.G,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -133187,9 +133187,9 @@ s($,"by1","bdq",()=>A.aoa(A.cU([B.q3],t.bd)))
 s($,"bz0","bdZ",()=>A.aoa(A.cU([B.q4],t.bd)))
 s($,"bxS","bdh",()=>A.aoa(A.cU([B.q5],t.bd)))
 s($,"byQ","bdU",()=>A.aoa(A.cU([B.q6],t.bd)))
-s($,"bzL","b2i",()=>A.aZO(B.a5l,t.N))
+s($,"bzL","b2i",()=>A.aZO(B.a5n,t.N))
 s($,"bzC","bei",()=>{var q=null
-return A.O(["af",A.aM(B.a7D,B.aaB,B.ao,B.a48,B.a84,6,5,B.BE,"af",B.Q,B.yH,B.a81,B.x4,B.fm,B.Bn,B.BE,B.Q,B.yH,B.x4,B.Bn,B.zq,B.ah,B.zq,B.x,q),"am",A.aM(B.a88,B.lM,B.ao,B.a1L,B.abw,6,5,B.AA,"am",B.AN,B.wL,B.a4f,B.y3,B.a6W,B.AR,B.AA,B.AN,B.wL,B.y3,B.AR,B.wH,B.d2,B.wH,B.x,q),"ar",A.aM(B.a7R,B.aay,B.a7n,B.a73,B.a9x,5,4,B.m4,"ar",B.At,B.xc,B.ww,B.m4,B.ww,B.lG,B.m4,B.At,B.xc,B.m4,B.lG,B.lG,B.d2,B.lG,B.wT,"\u0660"),"as",A.aM(B.cN,B.abM,B.ao,B.aao,B.abU,6,5,B.xu,"as",B.wt,B.zA,B.aeW,B.A7,B.adR,B.z7,B.xu,B.wt,B.zA,B.A7,B.z7,B.zU,B.a2I,B.zU,B.dj,"\u09e6"),"az",A.aM(B.dJ,B.act,B.ao,B.adM,B.aeq,0,6,B.yr,"az",B.bJ,B.AK,B.a9M,B.B1,B.a7G,B.a4P,B.yr,B.bJ,B.AK,B.B1,B.aew,B.AO,B.ah,B.AO,B.x,q),"be",A.aM(B.cN,B.acC,B.ad,B.a6o,B.a6N,0,6,B.aep,"be",B.BJ,B.x3,B.a7O,B.a93,B.acv,B.xC,B.a9C,B.BJ,B.x3,B.a3V,B.xC,B.zG,B.a78,B.zG,B.x,q),"bg",A.aM(B.cN,B.a3T,B.ad,B.adH,B.aah,0,3,B.xV,"bg",B.AH,B.lW,B.acy,B.zY,B.a6S,B.m0,B.xV,B.AH,B.lW,B.zY,B.m0,B.zT,B.a9U,B.zT,B.x,q),"bn",A.aM(B.by,B.j2,B.ao,B.a1b,B.a2d,6,5,B.Br,"bn",B.AJ,B.xS,B.BW,B.adv,B.BW,B.xK,B.Br,B.AJ,B.xS,B.aau,B.xK,B.AI,B.d2,B.AI,B.x,"\u09e6"),"bs",A.aM(B.ls,B.aaz,B.B5,B.a4o,B.xr,0,6,B.C5,"bs",B.eA,B.wr,B.aeF,B.AV,B.a6L,B.ln,B.C5,B.eA,B.lB,B.AV,B.ln,B.lC,B.ah,B.lC,B.x,q),"ca",A.aM(B.ls,B.a52,B.lu,B.acu,B.aa5,0,3,B.a3S,"ca",B.zQ,B.ly,B.ac_,B.a16,B.abq,B.ly,B.ach,B.zQ,B.ly,B.a5c,B.ly,B.Aq,B.Ay,B.Aq,B.x,q),"cs",A.aM(B.abx,B.a7Z,B.ao,B.a6k,B.acr,0,3,B.adn,"cs",B.bJ,B.Bj,B.a5W,B.BF,B.b9,B.wA,B.a4r,B.bJ,B.Bj,B.BF,B.wA,B.Ag,B.a3q,B.Ag,B.x,q),"cy",A.aM(B.aal,B.zn,B.B5,B.acg,B.a54,0,3,B.yB,"cy",B.AG,B.B8,B.abA,B.a3c,B.a5b,B.a9I,B.yB,B.AG,B.B8,B.a5U,B.aaI,B.wV,B.ah,B.wV,B.x,q),"da",A.aM(B.dJ,B.a5g,B.ao,B.a4v,B.j_,0,3,B.x2,"da",B.Q,B.eB,B.j0,B.zo,B.a9V,B.yf,B.x2,B.Q,B.eB,B.zo,B.yf,B.ho,B.pV,B.ho,B.x,q),"de",A.aM(B.by,B.pR,B.ad,B.ht,B.ht,0,3,B.lq,"de",B.Q,B.hs,B.pW,B.AY,B.b9,B.wE,B.lq,B.Q,B.hs,B.lt,B.Az,B.m_,B.ah,B.m_,B.x,q),"de_CH",A.aM(B.by,B.pR,B.ad,B.ht,B.ht,0,3,B.lq,"de_CH",B.Q,B.hs,B.pW,B.AY,B.b9,B.wE,B.lq,B.Q,B.hs,B.lt,B.Az,B.m_,B.ah,B.m_,B.x,q),"el",A.aM(B.aa4,B.yL,B.abj,B.adf,B.a8Z,0,3,B.a9X,"el",B.Cc,B.Ac,B.abD,B.a24,B.ae8,B.xg,B.acW,B.Cc,B.Ac,B.a9d,B.xg,B.wO,B.cj,B.wO,B.x,q),"en",A.aM(B.by,B.fo,B.ad,B.cO,B.bZ,6,5,B.bf,"en",B.Q,B.aZ,B.dl,B.e7,B.b9,B.br,B.bf,B.Q,B.aZ,B.e7,B.br,B.bq,B.cj,B.bq,B.x,q),"en_AU",A.aM(B.cN,B.m8,B.ad,B.cO,B.bZ,0,6,B.bf,"en_AU",B.Q,B.a9B,B.dl,B.yu,B.b9,B.br,B.bf,B.Q,B.aZ,B.yu,B.br,B.bq,B.cj,B.bq,B.x,q),"en_CA",A.aM(B.dk,B.a83,B.ad,B.cO,B.bZ,6,5,B.bf,"en_CA",B.Q,B.aZ,B.dl,B.e7,B.b9,B.br,B.bf,B.Q,B.aZ,B.e7,B.br,B.bq,B.cj,B.bq,B.x,q),"en_GB",A.aM(B.cN,B.pO,B.ad,B.cO,B.bZ,0,3,B.bf,"en_GB",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.ah,B.bq,B.x,q),"en_IE",A.aM(B.dk,B.lM,B.ad,B.cO,B.bZ,0,3,B.bf,"en_IE",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.ah,B.bq,B.x,q),"en_IN",A.aM(B.cN,B.zn,B.ad,B.cO,B.bZ,6,5,B.bf,"en_IN",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.cj,B.bq,B.dj,q),"en_NZ",A.aM(B.cN,B.pO,B.ad,B.cO,B.bZ,0,6,B.bf,"en_NZ",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.cj,B.bq,B.x,q),"en_SG",A.aM(B.cN,B.m8,B.ad,B.cO,B.bZ,6,5,B.bf,"en_SG",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.cj,B.bq,B.x,q),"en_US",A.aM(B.by,B.fo,B.ad,B.cO,B.bZ,6,5,B.bf,"en_US",B.Q,B.aZ,B.dl,B.e7,B.b9,B.br,B.bf,B.Q,B.aZ,B.e7,B.br,B.bq,B.cj,B.bq,B.x,q),"en_ZA",A.aM(B.cN,B.a5Z,B.ad,B.cO,B.bZ,6,5,B.bf,"en_ZA",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.ah,B.bq,B.x,q),"es",A.aM(B.ls,B.zy,B.ad,B.m1,B.a9K,0,3,B.eI,"es",B.eD,B.B9,B.a68,B.hv,B.dI,B.eG,B.eI,B.eD,B.B9,B.hv,B.eG,B.eH,B.Ay,B.eH,B.x,q),"es_419",A.aM(B.dk,B.zy,B.ad,B.m1,B.fn,0,3,B.eI,"es_419",B.eD,B.d1,B.lx,B.hv,B.dI,B.eG,B.eI,B.eD,B.d1,B.hv,B.eG,B.eH,B.cj,B.eH,B.x,q),"es_MX",A.aM(B.ls,B.a5w,B.ad,B.m1,B.fn,6,5,B.eI,"es_MX",B.eD,B.d1,B.lx,B.yw,B.dI,B.eG,B.eI,B.eD,B.d1,B.yw,B.eG,B.eH,B.cj,B.eH,B.x,q),"es_US",A.aM(B.dk,B.aaN,B.ad,B.m1,B.fn,6,5,B.eI,"es_US",B.eD,B.d1,B.a9G,B.hv,B.dI,B.eG,B.eI,B.eD,B.d1,B.hv,B.eG,B.eH,B.cj,B.eH,B.x,q),"et",A.aM(B.by,B.aaR,B.ao,B.aar,B.aaM,0,3,B.xF,"et",B.za,B.m6,B.j0,B.Cg,B.fm,B.m6,B.xF,B.za,B.m6,B.Cg,B.m6,B.wv,B.ah,B.wv,B.x,q),"eu",A.aM(B.abr,B.a1s,B.a4a,B.adZ,B.a6v,0,3,B.xB,"eu",B.z_,B.C8,B.a5n,B.xX,B.a6M,B.yd,B.xB,B.z_,B.C8,B.xX,B.yd,B.zt,B.zi,B.zt,B.x,q),"fa",A.aM(B.abm,B.ad5,B.a6i,B.a4h,B.a9_,5,4,B.a7Q,"fa",B.zP,B.wq,B.abQ,B.pL,B.aed,B.lO,B.pL,B.zP,B.wq,B.pL,B.lO,B.lO,B.Bs,B.lO,B.a2R,"\u06f0"),"fi",A.aM(B.a5i,B.adQ,B.ao,B.aey,B.aav,0,3,B.a6p,"fi",B.wG,B.Bm,B.a82,B.wQ,B.a92,B.wN,B.a4Z,B.wG,B.Bm,B.wQ,B.wN,B.aaQ,B.a62,B.a2h,B.x,q),"fil",A.aM(B.cN,B.fo,B.ad,B.cO,B.bZ,6,5,B.m7,"fil",B.hp,B.eF,B.y1,B.hp,B.b9,B.eF,B.m7,B.BL,B.eF,B.hp,B.eF,B.lF,B.cj,B.lF,B.x,q),"fr",A.aM(B.by,B.lM,B.lu,B.Aw,B.yC,0,3,B.lr,"fr",B.Q,B.d1,B.Bu,B.y0,B.dI,B.lU,B.lr,B.Q,B.d1,B.y0,B.lU,B.lw,B.ah,B.lw,B.x,q),"fr_CA",A.aM(B.dk,B.AC,B.lu,B.Aw,B.yC,6,5,B.lr,"fr_CA",B.Q,B.d1,B.Bu,B.xE,B.dI,B.lU,B.lr,B.Q,B.d1,B.xE,B.lU,B.lw,B.a2N,B.lw,B.x,q),"ga",A.aM(B.a7P,B.lM,B.ao,B.ad1,B.a8m,0,3,B.y6,"ga",B.Ce,B.C4,B.a2H,B.xo,B.a8h,B.Ch,B.y6,B.Ce,B.C4,B.xo,B.Ch,B.Bh,B.ah,B.Bh,B.x,q),"gl",A.aM(B.dk,B.a3P,B.ad,B.a7J,B.fn,0,3,B.wR,"gl",B.a9y,B.ae_,B.lx,B.yE,B.dI,B.zE,B.wR,B.a6l,B.a7V,B.yE,B.zE,B.BB,B.ah,B.BB,B.x,q),"gsw",A.aM(B.a41,B.pR,B.ao,B.ht,B.ht,0,3,B.Ax,"gsw",B.Q,B.hs,B.pW,B.lt,B.b9,B.x5,B.Ax,B.Q,B.hs,B.lt,B.x5,B.B_,B.ah,B.B_,B.x,q),"gu",A.aM(B.by,B.j2,B.ao,B.a8C,B.a9S,6,5,B.y2,"gu",B.yh,B.Bp,B.a6w,B.Bc,B.b9,B.AM,B.y2,B.yh,B.Bp,B.Bc,B.AM,B.xA,B.zV,B.xA,B.dj,q),"he",A.aM(B.by,B.acj,B.ad,B.a5R,B.a8_,6,5,B.Aa,"he",B.bJ,B.xx,B.a3v,B.yt,B.b9,B.AX,B.Aa,B.bJ,B.xx,B.yt,B.AX,B.A0,B.pZ,B.A0,B.wT,q),"hi",A.aM(B.cN,B.m8,B.ad,B.ad6,B.a3k,6,5,B.xe,"hi",B.z4,B.lN,B.aci,B.BS,B.ac6,B.xI,B.xe,B.z4,B.lN,B.BS,B.xI,B.ye,B.d2,B.ye,B.dj,q),"hr",A.aM(B.by,B.a4R,B.ao,B.a2X,B.a9H,0,6,B.acL,"hr",B.x8,B.wr,B.j0,B.BA,B.ae1,B.ln,B.ac7,B.x8,B.lB,B.BA,B.ln,B.lC,B.aam,B.lC,B.x,q),"hu",A.aM(B.a6z,B.a8r,B.ao,B.ad_,B.a6A,0,3,B.wC,"hu",B.zS,B.wF,B.a2k,B.yq,B.a38,B.zc,B.wC,B.zS,B.wF,B.yq,B.zc,B.C_,B.pZ,B.C_,B.x,q),"hy",A.aM(B.a4k,B.acb,B.ad,B.a7M,B.a7y,0,6,B.a58,"hy",B.yU,B.xO,B.a3Y,B.zm,B.a7X,B.zz,B.abN,B.yU,B.xO,B.zm,B.zz,B.xR,B.ah,B.xR,B.x,q),"id",A.aM(B.by,B.ad2,B.ao,B.aeo,B.a8w,6,5,B.B3,"id",B.Q,B.y9,B.a9n,B.xf,B.fm,B.BU,B.B3,B.Q,B.y9,B.xf,B.BU,B.zC,B.pV,B.zC,B.x,q),"is",A.aM(B.a6d,B.ack,B.ad,B.a86,B.j_,0,3,B.B6,"is",B.zh,B.Ah,B.aeA,B.Cl,B.a5y,B.AB,B.B6,B.zh,B.Ah,B.Cl,B.AB,B.yj,B.ah,B.yj,B.x,q),"it",A.aM(B.a6K,B.a7x,B.hw,B.a5e,B.fn,0,3,B.C0,"it",B.yl,B.Bi,B.BY,B.xs,B.dI,B.x7,B.C0,B.yl,B.Bi,B.xs,B.x7,B.zI,B.ah,B.zI,B.x,q),"ja",A.aM(B.a1m,B.abL,B.ao,B.yg,B.yg,6,5,B.cy,"ja",B.bJ,B.lQ,B.a9e,B.cy,B.b9,B.lQ,B.cy,B.bJ,B.lQ,B.cy,B.lQ,B.y7,B.aan,B.y7,B.x,q),"ka",A.aM(B.dJ,B.a8o,B.ad,B.acH,B.abJ,0,6,B.xp,"ka",B.A2,B.wP,B.a4n,B.z2,B.a5S,B.Bb,B.xp,B.A2,B.wP,B.z2,B.Bb,B.C7,B.ah,B.C7,B.x,q),"kk",A.aM(B.by,B.a2a,B.ad,B.a4L,B.a2j,0,6,B.a6Z,"kk",B.Bq,B.wp,B.acx,B.wD,B.abd,B.xQ,B.a1K,B.Bq,B.wp,B.wD,B.xQ,B.yb,B.ah,B.yb,B.x,q),"km",A.aM(B.dJ,B.yL,B.ad,B.a4A,B.a96,6,5,B.lv,"km",B.Cf,B.xM,B.wJ,B.lv,B.wJ,B.ym,B.lv,B.Cf,B.xM,B.lv,B.ym,B.a6f,B.d2,B.abY,B.x,q),"kn",A.aM(B.dJ,B.acN,B.ao,B.adT,B.a6s,6,5,B.zK,"kn",B.xb,B.xm,B.a5T,B.As,B.a6j,B.AL,B.zK,B.xb,B.xm,B.As,B.AL,B.yG,B.zV,B.yG,B.dj,q),"ko",A.aM(B.a4p,B.adP,B.ao,B.aca,B.bZ,6,5,B.hu,"ko",B.hu,B.m2,B.a3l,B.hu,B.aee,B.m2,B.hu,B.hu,B.m2,B.hu,B.m2,B.yS,B.a9w,B.yS,B.x,q),"ky",A.aM(B.a8a,B.abz,B.ao,B.ac3,B.a7f,0,6,B.y8,"ky",B.lJ,B.xd,B.acd,B.a5v,B.a8R,B.C1,B.acY,B.lJ,B.xd,B.a6Q,B.C1,B.zf,B.ah,B.zf,B.x,q),"lo",A.aM(B.a6Y,B.aa3,B.ad,B.abI,B.a5s,6,5,B.wW,"lo",B.bJ,B.xy,B.aeg,B.wu,B.a8q,B.yc,B.wW,B.bJ,B.xy,B.wu,B.yc,B.wZ,B.abZ,B.wZ,B.x,q),"lt",A.aM(B.a6u,B.a22,B.ao,B.a4U,B.xk,0,3,B.adk,"lt",B.BD,B.x_,B.a5C,B.B4,B.abF,B.Cj,B.a7U,B.BD,B.x_,B.B4,B.Cj,B.AD,B.ah,B.AD,B.x,q),"lv",A.aM(B.a8n,B.a79,B.ao,B.abg,B.acM,0,6,B.wS,"lv",B.Q,B.z8,B.a50,B.Bg,B.aej,B.a7d,B.wS,B.Q,B.z8,B.Bg,B.a5H,B.ac8,B.ah,B.a4N,B.x,q),"mk",A.aM(B.ac4,B.a1u,B.ad,B.a4I,B.aeO,0,6,B.zv,"mk",B.lK,B.lW,B.a2i,B.wo,B.a1M,B.ya,B.zv,B.lK,B.lW,B.wo,B.ya,B.zg,B.ah,B.zg,B.x,q),"ml",A.aM(B.by,B.acA,B.ao,B.aaq,B.adg,6,5,B.BC,"ml",B.A6,B.a6U,B.B7,B.yX,B.B7,B.yy,B.BC,B.A6,B.a5p,B.yX,B.yy,B.aab,B.d2,B.aeL,B.dj,q),"mn",A.aM(B.acQ,B.a8D,B.ao,B.aa7,B.a3Z,0,6,B.a63,"mn",B.xj,B.lE,B.a65,B.xY,B.a4S,B.lE,B.acD,B.xj,B.lE,B.xY,B.lE,B.aeG,B.zi,B.ade,B.x,q),"mr",A.aM(B.dJ,B.j2,B.ad,B.ae7,B.a5O,6,5,B.BV,"mr",B.zd,B.lN,B.abG,B.AW,B.a1S,B.Av,B.BV,B.zd,B.lN,B.AW,B.Av,B.zp,B.d2,B.zp,B.dj,"\u0966"),"ms",A.aM(B.a7T,B.a9O,B.hw,B.C2,B.C2,0,6,B.zJ,"ms",B.xv,B.BZ,B.a5V,B.xL,B.a8u,B.Af,B.zJ,B.xv,B.BZ,B.xL,B.Af,B.yi,B.cj,B.yi,B.x,q),"my",A.aM(B.a8L,B.abP,B.ao,B.a40,B.acG,6,5,B.yk,"my",B.zx,B.z3,B.a8g,B.xh,B.b9,B.lX,B.yk,B.zx,B.z3,B.xh,B.lX,B.lX,B.a30,B.lX,B.x,"\u1040"),"nb",A.aM(B.dk,B.wz,B.ad,B.yT,B.j_,0,3,B.lH,"nb",B.Q,B.eB,B.j0,B.Au,B.fm,B.lA,B.lH,B.Q,B.eB,B.wY,B.lA,B.ho,B.ah,B.ho,B.x,q),"ne",A.aM(B.aeY,B.a2K,B.hw,B.A1,B.A1,6,5,B.m5,"ne",B.a9i,B.C3,B.zN,B.m5,B.zN,B.ws,B.m5,B.a3n,B.C3,B.m5,B.ws,B.wM,B.ah,B.wM,B.x,"\u0966"),"nl",A.aM(B.dk,B.a80,B.ad,B.acP,B.a4x,0,3,B.BO,"nl",B.Q,B.zR,B.a6y,B.zl,B.fm,B.xP,B.BO,B.Q,B.zR,B.zl,B.xP,B.zF,B.ah,B.zF,B.x,q),"no",A.aM(B.dk,B.wz,B.ad,B.yT,B.j_,0,3,B.lH,"no",B.Q,B.eB,B.j0,B.Au,B.fm,B.lA,B.lH,B.Q,B.eB,B.wY,B.lA,B.ho,B.ah,B.ho,B.x,q),"or",A.aM(B.a6D,B.fo,B.ad,B.aaJ,B.bZ,6,5,B.lT,"or",B.y5,B.x9,B.a71,B.lT,B.a9q,B.A8,B.lT,B.y5,B.x9,B.lT,B.A8,B.Bt,B.d2,B.Bt,B.dj,q),"pa",A.aM(B.acX,B.m8,B.hw,B.a4e,B.aag,6,5,B.zB,"pa",B.AT,B.yJ,B.a7A,B.zD,B.ae3,B.yz,B.zB,B.AT,B.yJ,B.zD,B.yz,B.wB,B.d2,B.wB,B.dj,q),"pl",A.aM(B.dJ,B.aaA,B.hw,B.abc,B.abH,0,3,B.a4s,"pl",B.ac9,B.aec,B.ac1,B.z6,B.a9c,B.Bf,B.a9r,B.a55,B.a7W,B.z6,B.Bf,B.xD,B.ah,B.xD,B.x,q),"ps",A.aM(B.ada,B.a7N,B.ao,B.a9N,B.a9b,5,4,B.x0,"ps",B.a4q,B.aZ,B.A_,B.x0,B.A_,B.lm,B.a8s,B.bJ,B.aZ,B.a4i,B.lm,B.lm,B.Bs,B.lm,B.a2c,"\u06f0"),"pt",A.aM(B.by,B.a3b,B.ao,B.BG,B.fn,6,5,B.lI,"pt",B.Q,B.lL,B.BY,B.lZ,B.dI,B.Bk,B.lI,B.Q,B.lL,B.lZ,B.Bk,B.m3,B.ah,B.m3,B.x,q),"pt_PT",A.aM(B.dk,B.aes,B.ad,B.BG,B.fn,6,2,B.lI,"pt_PT",B.Q,B.lL,B.lx,B.lZ,B.dI,B.zO,B.lI,B.Q,B.lL,B.lZ,B.zO,B.m3,B.ah,B.m3,B.x,q),"ro",A.aM(B.dk,B.a8O,B.ad,B.a6O,B.a4F,0,6,B.B0,"ro",B.yO,B.d1,B.acw,B.xn,B.adz,B.z1,B.B0,B.yO,B.d1,B.xn,B.z1,B.zW,B.ah,B.zW,B.x,q),"ru",A.aM(B.by,B.a8F,B.ad,B.aem,B.a1d,0,3,B.aeB,"ru",B.lJ,B.A5,B.yD,B.ae2,B.BQ,B.zH,B.y8,B.lJ,B.A5,B.aev,B.zH,B.Bo,B.ah,B.Bo,B.x,q),"si",A.aM(B.adL,B.adx,B.ao,B.a1h,B.ad4,0,6,B.C6,"si",B.yI,B.BM,B.acB,B.aeI,B.a8T,B.xT,B.C6,B.yI,B.BM,B.acp,B.xT,B.zs,B.pV,B.zs,B.x,q),"sk",A.aM(B.by,B.aa2,B.lu,B.a5q,B.a4X,0,3,B.adc,"sk",B.eA,B.xq,B.ae0,B.C9,B.b9,B.Bv,B.a4O,B.eA,B.xq,B.C9,B.Bv,B.Ae,B.pZ,B.Ae,B.x,q),"sl",A.aM(B.a91,B.a9Q,B.hw,B.abX,B.xk,0,6,B.Ck,"sl",B.eA,B.Bl,B.a5A,B.y4,B.a7l,B.Bd,B.Ck,B.eA,B.Bl,B.y4,B.Bd,B.zM,B.ah,B.zM,B.x,q),"sq",A.aM(B.a6m,B.abV,B.ad,B.a7S,B.a7q,0,6,B.BT,"sq",B.AQ,B.wI,B.a7z,B.BN,B.a9z,B.Ar,B.BT,B.AQ,B.wI,B.BN,B.Ar,B.xW,B.abo,B.xW,B.x,q),"sr",A.aM(B.by,B.yN,B.ao,B.aeN,B.abh,0,6,B.AE,"sr",B.lK,B.Bz,B.a5m,B.Bw,B.a4c,B.BR,B.AE,B.lK,B.Bz,B.Bw,B.BR,B.AF,B.ah,B.AF,B.x,q),"sr_Latn",A.aM(B.by,B.yN,B.ao,B.a7i,B.xr,0,6,B.xN,"sr_Latn",B.eA,B.lB,B.ac0,B.xl,B.a8N,B.x6,B.xN,B.eA,B.lB,B.xl,B.x6,B.zu,B.ah,B.zu,B.x,q),"sv",A.aM(B.abl,B.AC,B.ao,B.add,B.j_,0,3,B.A3,"sv",B.Q,B.eB,B.a5D,B.Be,B.fm,B.yp,B.A3,B.Q,B.eB,B.Be,B.yp,B.Ca,B.ah,B.Ca,B.x,q),"sw",A.aM(B.cN,B.pO,B.ao,B.adK,B.a6J,0,6,B.yA,"sw",B.Q,B.aZ,B.yQ,B.yM,B.yQ,B.lo,B.yA,B.Q,B.aZ,B.yM,B.lo,B.lo,B.ah,B.lo,B.x,q),"ta",A.aM(B.by,B.j2,B.ad,B.a1w,B.a4z,6,5,B.yn,"ta",B.zr,B.xa,B.aeK,B.xJ,B.a2e,B.B2,B.yn,B.zr,B.xa,B.xJ,B.B2,B.yP,B.d2,B.yP,B.dj,q),"te",A.aM(B.acS,B.a1r,B.ao,B.a4G,B.a1t,6,5,B.AP,"te",B.zj,B.By,B.a70,B.BI,B.a7F,B.yV,B.AP,B.zj,B.By,B.BI,B.yV,B.zb,B.d2,B.zb,B.dj,q),"th",A.aM(B.dJ,B.a6t,B.ao,B.a6a,B.adN,6,5,B.y_,"th",B.lY,B.yY,B.xz,B.lY,B.xz,B.yW,B.y_,B.lY,B.yY,B.lY,B.yW,B.xH,B.abb,B.xH,B.x,q),"tl",A.aM(B.cN,B.fo,B.ad,B.cO,B.bZ,6,5,B.m7,"tl",B.hp,B.eF,B.y1,B.hp,B.b9,B.eF,B.m7,B.BL,B.eF,B.hp,B.eF,B.lF,B.cj,B.lF,B.x,q),"tr",A.aM(B.a6r,B.a7Y,B.ao,B.a23,B.a99,0,6,B.BH,"tr",B.zX,B.z5,B.a3j,B.xZ,B.a5a,B.wX,B.BH,B.zX,B.z5,B.xZ,B.wX,B.A4,B.ah,B.A4,B.x,q),"uk",A.aM(B.aaj,B.aea,B.ad,B.acF,B.a51,0,6,B.a5G,"uk",B.a9J,B.Ba,B.yD,B.yo,B.BQ,B.m0,B.a3i,B.a7o,B.Ba,B.yo,B.m0,B.AS,B.ah,B.AS,B.x,q),"ur",A.aM(B.dJ,B.a4w,B.ao,B.z9,B.z9,6,5,B.lp,"ur",B.Q,B.aZ,B.zL,B.lp,B.zL,B.lD,B.lp,B.Q,B.aZ,B.lp,B.lD,B.lD,B.d2,B.lD,B.x,q),"uz",A.aM(B.a8E,B.a9j,B.ad,B.adl,B.a6P,0,6,B.abO,"uz",B.yR,B.A9,B.a69,B.aer,B.aet,B.yF,B.adB,B.yR,B.A9,B.a9p,B.yF,B.BX,B.aaL,B.BX,B.x,q),"vi",A.aM(B.a8v,B.j2,B.a1a,B.abC,B.a8A,0,6,B.a7K,"vi",B.bJ,B.z0,B.aeE,B.a7g,B.b9,B.xw,B.Cd,B.bJ,B.z0,B.Cd,B.xw,B.xi,B.ah,B.xi,B.x,q),"zh",A.aM(B.pY,B.a1k,B.ao,B.lV,B.lV,0,6,B.Bx,"zh",B.bJ,B.hx,B.aaG,B.cy,B.a26,B.zk,B.Bx,B.bJ,B.hx,B.cy,B.zk,B.hr,B.a7m,B.hr,B.x,q),"zh_HK",A.aM(B.pY,B.a7H,B.ao,B.lV,B.lV,6,5,B.cy,"zh_HK",B.bJ,B.hx,B.pM,B.cy,B.b9,B.lz,B.cy,B.bJ,B.hx,B.cy,B.lz,B.hr,B.aeC,B.hr,B.x,q),"zh_TW",A.aM(B.pY,B.ad7,B.ao,B.ze,B.ze,6,5,B.cy,"zh_TW",B.bJ,B.hx,B.pM,B.cy,B.pM,B.lz,B.cy,B.bJ,B.hx,B.cy,B.lz,B.hr,B.a9v,B.hr,B.x,q),"zu",A.aM(B.dJ,B.fo,B.ao,B.bZ,B.bZ,6,5,B.wU,"zu",B.a7L,B.BP,B.a6n,B.wK,B.b9,B.AU,B.wU,B.Q,B.BP,B.wK,B.AU,B.zw,B.ah,B.zw,B.x,q)],t.N,t.fs)})
+return A.O(["af",A.aM(B.a7F,B.aay,B.ao,B.a4b,B.a86,6,5,B.BE,"af",B.Q,B.yH,B.a83,B.x4,B.fm,B.Bn,B.BE,B.Q,B.yH,B.x4,B.Bn,B.zq,B.ah,B.zq,B.x,q),"am",A.aM(B.a8a,B.lM,B.ao,B.a1L,B.abt,6,5,B.AA,"am",B.AN,B.wL,B.a4i,B.y3,B.a6Y,B.AR,B.AA,B.AN,B.wL,B.y3,B.AR,B.wH,B.d2,B.wH,B.x,q),"ar",A.aM(B.a7T,B.aav,B.a7p,B.a75,B.a9v,5,4,B.m4,"ar",B.At,B.xc,B.ww,B.m4,B.ww,B.lG,B.m4,B.At,B.xc,B.m4,B.lG,B.lG,B.d2,B.lG,B.wT,"\u0660"),"as",A.aM(B.cN,B.abK,B.ao,B.aal,B.abS,6,5,B.xu,"as",B.wt,B.zA,B.aeW,B.A7,B.adP,B.z7,B.xu,B.wt,B.zA,B.A7,B.z7,B.zU,B.a2J,B.zU,B.dj,"\u09e6"),"az",A.aM(B.dJ,B.acs,B.ao,B.adK,B.aep,0,6,B.yr,"az",B.bJ,B.AK,B.a9K,B.B1,B.a7I,B.a4S,B.yr,B.bJ,B.AK,B.B1,B.aew,B.AO,B.ah,B.AO,B.x,q),"be",A.aM(B.cN,B.acA,B.ad,B.a6p,B.a6P,0,6,B.aeo,"be",B.BJ,B.x3,B.a7Q,B.a92,B.acu,B.xC,B.a9A,B.BJ,B.x3,B.a3X,B.xC,B.zG,B.a7a,B.zG,B.x,q),"bg",A.aM(B.cN,B.a3U,B.ad,B.adF,B.aae,0,3,B.xV,"bg",B.AH,B.lW,B.acx,B.zY,B.a6U,B.m0,B.xV,B.AH,B.lW,B.zY,B.m0,B.zT,B.a9S,B.zT,B.x,q),"bn",A.aM(B.by,B.j2,B.ao,B.a1b,B.a2e,6,5,B.Br,"bn",B.AJ,B.xS,B.BW,B.adt,B.BW,B.xK,B.Br,B.AJ,B.xS,B.aar,B.xK,B.AI,B.d2,B.AI,B.x,"\u09e6"),"bs",A.aM(B.ls,B.aaw,B.B5,B.a4r,B.xr,0,6,B.C5,"bs",B.eA,B.wr,B.aeF,B.AV,B.a6M,B.ln,B.C5,B.eA,B.lB,B.AV,B.ln,B.lC,B.ah,B.lC,B.x,q),"ca",A.aM(B.ls,B.a56,B.lu,B.act,B.aa3,0,3,B.a3T,"ca",B.zQ,B.ly,B.abY,B.a16,B.abn,B.ly,B.acf,B.zQ,B.ly,B.a5f,B.ly,B.Aq,B.Ay,B.Aq,B.x,q),"cs",A.aM(B.abu,B.a80,B.ao,B.a6l,B.acq,0,3,B.adl,"cs",B.bJ,B.Bj,B.a5X,B.BF,B.b9,B.wA,B.a4u,B.bJ,B.Bj,B.BF,B.wA,B.Ag,B.a3r,B.Ag,B.x,q),"cy",A.aM(B.aai,B.zn,B.B5,B.ace,B.a58,0,3,B.yB,"cy",B.AG,B.B8,B.aby,B.a3d,B.a5e,B.a9G,B.yB,B.AG,B.B8,B.a5V,B.aaF,B.wV,B.ah,B.wV,B.x,q),"da",A.aM(B.dJ,B.a5i,B.ao,B.a4y,B.j_,0,3,B.x2,"da",B.Q,B.eB,B.j0,B.zo,B.a9T,B.yf,B.x2,B.Q,B.eB,B.zo,B.yf,B.ho,B.pV,B.ho,B.x,q),"de",A.aM(B.by,B.pR,B.ad,B.ht,B.ht,0,3,B.lq,"de",B.Q,B.hs,B.pW,B.AY,B.b9,B.wE,B.lq,B.Q,B.hs,B.lt,B.Az,B.m_,B.ah,B.m_,B.x,q),"de_CH",A.aM(B.by,B.pR,B.ad,B.ht,B.ht,0,3,B.lq,"de_CH",B.Q,B.hs,B.pW,B.AY,B.b9,B.wE,B.lq,B.Q,B.hs,B.lt,B.Az,B.m_,B.ah,B.m_,B.x,q),"el",A.aM(B.aa2,B.yL,B.abg,B.add,B.a8Y,0,3,B.a9V,"el",B.Cc,B.Ac,B.abB,B.a24,B.ae7,B.xg,B.acT,B.Cc,B.Ac,B.a9c,B.xg,B.wO,B.cj,B.wO,B.x,q),"en",A.aM(B.by,B.fo,B.ad,B.cO,B.bZ,6,5,B.bf,"en",B.Q,B.aZ,B.dl,B.e7,B.b9,B.br,B.bf,B.Q,B.aZ,B.e7,B.br,B.bq,B.cj,B.bq,B.x,q),"en_AU",A.aM(B.cN,B.m8,B.ad,B.cO,B.bZ,0,6,B.bf,"en_AU",B.Q,B.a9z,B.dl,B.yu,B.b9,B.br,B.bf,B.Q,B.aZ,B.yu,B.br,B.bq,B.cj,B.bq,B.x,q),"en_CA",A.aM(B.dk,B.a85,B.ad,B.cO,B.bZ,6,5,B.bf,"en_CA",B.Q,B.aZ,B.dl,B.e7,B.b9,B.br,B.bf,B.Q,B.aZ,B.e7,B.br,B.bq,B.cj,B.bq,B.x,q),"en_GB",A.aM(B.cN,B.pO,B.ad,B.cO,B.bZ,0,3,B.bf,"en_GB",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.ah,B.bq,B.x,q),"en_IE",A.aM(B.dk,B.lM,B.ad,B.cO,B.bZ,0,3,B.bf,"en_IE",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.ah,B.bq,B.x,q),"en_IN",A.aM(B.cN,B.zn,B.ad,B.cO,B.bZ,6,5,B.bf,"en_IN",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.cj,B.bq,B.dj,q),"en_NZ",A.aM(B.cN,B.pO,B.ad,B.cO,B.bZ,0,6,B.bf,"en_NZ",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.cj,B.bq,B.x,q),"en_SG",A.aM(B.cN,B.m8,B.ad,B.cO,B.bZ,6,5,B.bf,"en_SG",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.cj,B.bq,B.x,q),"en_US",A.aM(B.by,B.fo,B.ad,B.cO,B.bZ,6,5,B.bf,"en_US",B.Q,B.aZ,B.dl,B.e7,B.b9,B.br,B.bf,B.Q,B.aZ,B.e7,B.br,B.bq,B.cj,B.bq,B.x,q),"en_ZA",A.aM(B.cN,B.a6_,B.ad,B.cO,B.bZ,6,5,B.bf,"en_ZA",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.ah,B.bq,B.x,q),"es",A.aM(B.ls,B.zy,B.ad,B.m1,B.a9I,0,3,B.eI,"es",B.eD,B.B9,B.a69,B.hv,B.dI,B.eG,B.eI,B.eD,B.B9,B.hv,B.eG,B.eH,B.Ay,B.eH,B.x,q),"es_419",A.aM(B.dk,B.zy,B.ad,B.m1,B.fn,0,3,B.eI,"es_419",B.eD,B.d1,B.lx,B.hv,B.dI,B.eG,B.eI,B.eD,B.d1,B.hv,B.eG,B.eH,B.cj,B.eH,B.x,q),"es_MX",A.aM(B.ls,B.a5y,B.ad,B.m1,B.fn,6,5,B.eI,"es_MX",B.eD,B.d1,B.lx,B.yw,B.dI,B.eG,B.eI,B.eD,B.d1,B.yw,B.eG,B.eH,B.cj,B.eH,B.x,q),"es_US",A.aM(B.dk,B.aaK,B.ad,B.m1,B.fn,6,5,B.eI,"es_US",B.eD,B.d1,B.a9E,B.hv,B.dI,B.eG,B.eI,B.eD,B.d1,B.hv,B.eG,B.eH,B.cj,B.eH,B.x,q),"et",A.aM(B.by,B.aaO,B.ao,B.aao,B.aaJ,0,3,B.xF,"et",B.za,B.m6,B.j0,B.Cg,B.fm,B.m6,B.xF,B.za,B.m6,B.Cg,B.m6,B.wv,B.ah,B.wv,B.x,q),"eu",A.aM(B.abo,B.a1s,B.a4d,B.adY,B.a6w,0,3,B.xB,"eu",B.z_,B.C8,B.a5p,B.xX,B.a6O,B.yd,B.xB,B.z_,B.C8,B.xX,B.yd,B.zt,B.zi,B.zt,B.x,q),"fa",A.aM(B.abj,B.ad2,B.a6j,B.a4k,B.a8Z,5,4,B.a7S,"fa",B.zP,B.wq,B.abO,B.pL,B.aec,B.lO,B.pL,B.zP,B.wq,B.pL,B.lO,B.lO,B.Bs,B.lO,B.a2S,"\u06f0"),"fi",A.aM(B.a5k,B.adO,B.ao,B.aey,B.aas,0,3,B.a6q,"fi",B.wG,B.Bm,B.a84,B.wQ,B.a91,B.wN,B.a52,B.wG,B.Bm,B.wQ,B.wN,B.aaN,B.a63,B.a2i,B.x,q),"fil",A.aM(B.cN,B.fo,B.ad,B.cO,B.bZ,6,5,B.m7,"fil",B.hp,B.eF,B.y1,B.hp,B.b9,B.eF,B.m7,B.BL,B.eF,B.hp,B.eF,B.lF,B.cj,B.lF,B.x,q),"fr",A.aM(B.by,B.lM,B.lu,B.Aw,B.yC,0,3,B.lr,"fr",B.Q,B.d1,B.Bu,B.y0,B.dI,B.lU,B.lr,B.Q,B.d1,B.y0,B.lU,B.lw,B.ah,B.lw,B.x,q),"fr_CA",A.aM(B.dk,B.AC,B.lu,B.Aw,B.yC,6,5,B.lr,"fr_CA",B.Q,B.d1,B.Bu,B.xE,B.dI,B.lU,B.lr,B.Q,B.d1,B.xE,B.lU,B.lw,B.a2O,B.lw,B.x,q),"ga",A.aM(B.a7R,B.lM,B.ao,B.acZ,B.a8n,0,3,B.y6,"ga",B.Ce,B.C4,B.a2I,B.xo,B.a8i,B.Ch,B.y6,B.Ce,B.C4,B.xo,B.Ch,B.Bh,B.ah,B.Bh,B.x,q),"gl",A.aM(B.dk,B.a3Q,B.ad,B.a7L,B.fn,0,3,B.wR,"gl",B.a9w,B.adZ,B.lx,B.yE,B.dI,B.zE,B.wR,B.a6m,B.a7X,B.yE,B.zE,B.BB,B.ah,B.BB,B.x,q),"gsw",A.aM(B.a44,B.pR,B.ao,B.ht,B.ht,0,3,B.Ax,"gsw",B.Q,B.hs,B.pW,B.lt,B.b9,B.x5,B.Ax,B.Q,B.hs,B.lt,B.x5,B.B_,B.ah,B.B_,B.x,q),"gu",A.aM(B.by,B.j2,B.ao,B.a8C,B.a9Q,6,5,B.y2,"gu",B.yh,B.Bp,B.a6x,B.Bc,B.b9,B.AM,B.y2,B.yh,B.Bp,B.Bc,B.AM,B.xA,B.zV,B.xA,B.dj,q),"he",A.aM(B.by,B.aci,B.ad,B.a5S,B.a81,6,5,B.Aa,"he",B.bJ,B.xx,B.a3w,B.yt,B.b9,B.AX,B.Aa,B.bJ,B.xx,B.yt,B.AX,B.A0,B.pZ,B.A0,B.wT,q),"hi",A.aM(B.cN,B.m8,B.ad,B.ad3,B.a3l,6,5,B.xe,"hi",B.z4,B.lN,B.ach,B.BS,B.ac4,B.xI,B.xe,B.z4,B.lN,B.BS,B.xI,B.ye,B.d2,B.ye,B.dj,q),"hr",A.aM(B.by,B.a4U,B.ao,B.a2Y,B.a9F,0,6,B.acI,"hr",B.x8,B.wr,B.j0,B.BA,B.ae0,B.ln,B.ac5,B.x8,B.lB,B.BA,B.ln,B.lC,B.aaj,B.lC,B.x,q),"hu",A.aM(B.a6A,B.a8s,B.ao,B.acX,B.a6B,0,3,B.wC,"hu",B.zS,B.wF,B.a2l,B.yq,B.a39,B.zc,B.wC,B.zS,B.wF,B.yq,B.zc,B.C_,B.pZ,B.C_,B.x,q),"hy",A.aM(B.a4n,B.ac9,B.ad,B.a7O,B.a7A,0,6,B.a5b,"hy",B.yU,B.xO,B.a4_,B.zm,B.a7Z,B.zz,B.abL,B.yU,B.xO,B.zm,B.zz,B.xR,B.ah,B.xR,B.x,q),"id",A.aM(B.by,B.ad_,B.ao,B.aen,B.a8w,6,5,B.B3,"id",B.Q,B.y9,B.a9l,B.xf,B.fm,B.BU,B.B3,B.Q,B.y9,B.xf,B.BU,B.zC,B.pV,B.zC,B.x,q),"is",A.aM(B.a6e,B.acj,B.ad,B.a88,B.j_,0,3,B.B6,"is",B.zh,B.Ah,B.aeA,B.Cl,B.a5A,B.AB,B.B6,B.zh,B.Ah,B.Cl,B.AB,B.yj,B.ah,B.yj,B.x,q),"it",A.aM(B.a6L,B.a7z,B.hw,B.a5g,B.fn,0,3,B.C0,"it",B.yl,B.Bi,B.BY,B.xs,B.dI,B.x7,B.C0,B.yl,B.Bi,B.xs,B.x7,B.zI,B.ah,B.zI,B.x,q),"ja",A.aM(B.a1m,B.abJ,B.ao,B.yg,B.yg,6,5,B.cy,"ja",B.bJ,B.lQ,B.a9d,B.cy,B.b9,B.lQ,B.cy,B.bJ,B.lQ,B.cy,B.lQ,B.y7,B.aak,B.y7,B.x,q),"ka",A.aM(B.dJ,B.a8p,B.ad,B.acE,B.abH,0,6,B.xp,"ka",B.A2,B.wP,B.a4q,B.z2,B.a5T,B.Bb,B.xp,B.A2,B.wP,B.z2,B.Bb,B.C7,B.ah,B.C7,B.x,q),"kk",A.aM(B.by,B.a2b,B.ad,B.a4O,B.a2k,0,6,B.a70,"kk",B.Bq,B.wp,B.acw,B.wD,B.aba,B.xQ,B.a1K,B.Bq,B.wp,B.wD,B.xQ,B.yb,B.ah,B.yb,B.x,q),"km",A.aM(B.dJ,B.yL,B.ad,B.a4D,B.a95,6,5,B.lv,"km",B.Cf,B.xM,B.wJ,B.lv,B.wJ,B.ym,B.lv,B.Cf,B.xM,B.lv,B.ym,B.a6g,B.d2,B.abW,B.x,q),"kn",A.aM(B.dJ,B.acK,B.ao,B.adR,B.a6t,6,5,B.zK,"kn",B.xb,B.xm,B.a5U,B.As,B.a6k,B.AL,B.zK,B.xb,B.xm,B.As,B.AL,B.yG,B.zV,B.yG,B.dj,q),"ko",A.aM(B.a4s,B.adN,B.ao,B.ac8,B.bZ,6,5,B.hu,"ko",B.hu,B.m2,B.a3m,B.hu,B.aed,B.m2,B.hu,B.hu,B.m2,B.hu,B.m2,B.yS,B.a9u,B.yS,B.x,q),"ky",A.aM(B.a8c,B.abw,B.ao,B.ac1,B.a7h,0,6,B.y8,"ky",B.lJ,B.xd,B.acb,B.a5x,B.a8Q,B.C1,B.acV,B.lJ,B.xd,B.a6S,B.C1,B.zf,B.ah,B.zf,B.x,q),"lo",A.aM(B.a7_,B.aa1,B.ad,B.abG,B.a5u,6,5,B.wW,"lo",B.bJ,B.xy,B.aef,B.wu,B.a8r,B.yc,B.wW,B.bJ,B.xy,B.wu,B.yc,B.wZ,B.abX,B.wZ,B.x,q),"lt",A.aM(B.a6v,B.a22,B.ao,B.a4Y,B.xk,0,3,B.adh,"lt",B.BD,B.x_,B.a5E,B.B4,B.abD,B.Cj,B.a7W,B.BD,B.x_,B.B4,B.Cj,B.AD,B.ah,B.AD,B.x,q),"lv",A.aM(B.a8o,B.a7b,B.ao,B.abd,B.acJ,0,6,B.wS,"lv",B.Q,B.z8,B.a54,B.Bg,B.aei,B.a7f,B.wS,B.Q,B.z8,B.Bg,B.a5I,B.ac6,B.ah,B.a4Q,B.x,q),"mk",A.aM(B.ac2,B.a1u,B.ad,B.a4L,B.aeO,0,6,B.zv,"mk",B.lK,B.lW,B.a2j,B.wo,B.a1M,B.ya,B.zv,B.lK,B.lW,B.wo,B.ya,B.zg,B.ah,B.zg,B.x,q),"ml",A.aM(B.by,B.acy,B.ao,B.aan,B.ade,6,5,B.BC,"ml",B.A6,B.a6W,B.B7,B.yX,B.B7,B.yy,B.BC,B.A6,B.a5r,B.yX,B.yy,B.aa9,B.d2,B.aeK,B.dj,q),"mn",A.aM(B.acN,B.a8D,B.ao,B.aa5,B.a41,0,6,B.a64,"mn",B.xj,B.lE,B.a66,B.xY,B.a4V,B.lE,B.acB,B.xj,B.lE,B.xY,B.lE,B.aeG,B.zi,B.adc,B.x,q),"mr",A.aM(B.dJ,B.j2,B.ad,B.ae6,B.a5P,6,5,B.BV,"mr",B.zd,B.lN,B.abE,B.AW,B.a1S,B.Av,B.BV,B.zd,B.lN,B.AW,B.Av,B.zp,B.d2,B.zp,B.dj,"\u0966"),"ms",A.aM(B.a7V,B.a9M,B.hw,B.C2,B.C2,0,6,B.zJ,"ms",B.xv,B.BZ,B.a5W,B.xL,B.a8u,B.Af,B.zJ,B.xv,B.BZ,B.xL,B.Af,B.yi,B.cj,B.yi,B.x,q),"my",A.aM(B.a8K,B.abN,B.ao,B.a43,B.acD,6,5,B.yk,"my",B.zx,B.z3,B.a8h,B.xh,B.b9,B.lX,B.yk,B.zx,B.z3,B.xh,B.lX,B.lX,B.a31,B.lX,B.x,"\u1040"),"nb",A.aM(B.dk,B.wz,B.ad,B.yT,B.j_,0,3,B.lH,"nb",B.Q,B.eB,B.j0,B.Au,B.fm,B.lA,B.lH,B.Q,B.eB,B.wY,B.lA,B.ho,B.ah,B.ho,B.x,q),"ne",A.aM(B.aeY,B.a2L,B.hw,B.A1,B.A1,6,5,B.m5,"ne",B.a9h,B.C3,B.zN,B.m5,B.zN,B.ws,B.m5,B.a3o,B.C3,B.m5,B.ws,B.wM,B.ah,B.wM,B.x,"\u0966"),"nl",A.aM(B.dk,B.a82,B.ad,B.acM,B.a4A,0,3,B.BO,"nl",B.Q,B.zR,B.a6z,B.zl,B.fm,B.xP,B.BO,B.Q,B.zR,B.zl,B.xP,B.zF,B.ah,B.zF,B.x,q),"no",A.aM(B.dk,B.wz,B.ad,B.yT,B.j_,0,3,B.lH,"no",B.Q,B.eB,B.j0,B.Au,B.fm,B.lA,B.lH,B.Q,B.eB,B.wY,B.lA,B.ho,B.ah,B.ho,B.x,q),"or",A.aM(B.a6E,B.fo,B.ad,B.aaG,B.bZ,6,5,B.lT,"or",B.y5,B.x9,B.a73,B.lT,B.a9o,B.A8,B.lT,B.y5,B.x9,B.lT,B.A8,B.Bt,B.d2,B.Bt,B.dj,q),"pa",A.aM(B.acU,B.m8,B.hw,B.a4h,B.aad,6,5,B.zB,"pa",B.AT,B.yJ,B.a7C,B.zD,B.ae2,B.yz,B.zB,B.AT,B.yJ,B.zD,B.yz,B.wB,B.d2,B.wB,B.dj,q),"pl",A.aM(B.dJ,B.aax,B.hw,B.ab9,B.abF,0,3,B.a4v,"pl",B.ac7,B.aeb,B.ac_,B.z6,B.a9b,B.Bf,B.a9p,B.a59,B.a7Y,B.z6,B.Bf,B.xD,B.ah,B.xD,B.x,q),"ps",A.aM(B.ad7,B.a7P,B.ao,B.a9L,B.a9a,5,4,B.x0,"ps",B.a4t,B.aZ,B.A_,B.x0,B.A_,B.lm,B.a8t,B.bJ,B.aZ,B.a4l,B.lm,B.lm,B.Bs,B.lm,B.a2d,"\u06f0"),"pt",A.aM(B.by,B.a3c,B.ao,B.BG,B.fn,6,5,B.lI,"pt",B.Q,B.lL,B.BY,B.lZ,B.dI,B.Bk,B.lI,B.Q,B.lL,B.lZ,B.Bk,B.m3,B.ah,B.m3,B.x,q),"pt_PT",A.aM(B.dk,B.aer,B.ad,B.BG,B.fn,6,2,B.lI,"pt_PT",B.Q,B.lL,B.lx,B.lZ,B.dI,B.zO,B.lI,B.Q,B.lL,B.lZ,B.zO,B.m3,B.ah,B.m3,B.x,q),"ro",A.aM(B.dk,B.a8N,B.ad,B.a6Q,B.a4I,0,6,B.B0,"ro",B.yO,B.d1,B.acv,B.xn,B.adx,B.z1,B.B0,B.yO,B.d1,B.xn,B.z1,B.zW,B.ah,B.zW,B.x,q),"ru",A.aM(B.by,B.a8F,B.ad,B.ael,B.a1d,0,3,B.aeB,"ru",B.lJ,B.A5,B.yD,B.ae1,B.BQ,B.zH,B.y8,B.lJ,B.A5,B.aeu,B.zH,B.Bo,B.ah,B.Bo,B.x,q),"si",A.aM(B.adJ,B.adv,B.ao,B.a1h,B.ad1,0,6,B.C6,"si",B.yI,B.BM,B.acz,B.aeH,B.a8S,B.xT,B.C6,B.yI,B.BM,B.aco,B.xT,B.zs,B.pV,B.zs,B.x,q),"sk",A.aM(B.by,B.aa0,B.lu,B.a5s,B.a50,0,3,B.ada,"sk",B.eA,B.xq,B.ae_,B.C9,B.b9,B.Bv,B.a4R,B.eA,B.xq,B.C9,B.Bv,B.Ae,B.pZ,B.Ae,B.x,q),"sl",A.aM(B.a90,B.a9O,B.hw,B.abV,B.xk,0,6,B.Ck,"sl",B.eA,B.Bl,B.a5C,B.y4,B.a7n,B.Bd,B.Ck,B.eA,B.Bl,B.y4,B.Bd,B.zM,B.ah,B.zM,B.x,q),"sq",A.aM(B.a6n,B.abT,B.ad,B.a7U,B.a7s,0,6,B.BT,"sq",B.AQ,B.wI,B.a7B,B.BN,B.a9x,B.Ar,B.BT,B.AQ,B.wI,B.BN,B.Ar,B.xW,B.abl,B.xW,B.x,q),"sr",A.aM(B.by,B.yN,B.ao,B.aeN,B.abe,0,6,B.AE,"sr",B.lK,B.Bz,B.a5o,B.Bw,B.a4f,B.BR,B.AE,B.lK,B.Bz,B.Bw,B.BR,B.AF,B.ah,B.AF,B.x,q),"sr_Latn",A.aM(B.by,B.yN,B.ao,B.a7k,B.xr,0,6,B.xN,"sr_Latn",B.eA,B.lB,B.abZ,B.xl,B.a8M,B.x6,B.xN,B.eA,B.lB,B.xl,B.x6,B.zu,B.ah,B.zu,B.x,q),"sv",A.aM(B.abi,B.AC,B.ao,B.adb,B.j_,0,3,B.A3,"sv",B.Q,B.eB,B.a5F,B.Be,B.fm,B.yp,B.A3,B.Q,B.eB,B.Be,B.yp,B.Ca,B.ah,B.Ca,B.x,q),"sw",A.aM(B.cN,B.pO,B.ao,B.adI,B.a6K,0,6,B.yA,"sw",B.Q,B.aZ,B.yQ,B.yM,B.yQ,B.lo,B.yA,B.Q,B.aZ,B.yM,B.lo,B.lo,B.ah,B.lo,B.x,q),"ta",A.aM(B.by,B.j2,B.ad,B.a1w,B.a4C,6,5,B.yn,"ta",B.zr,B.xa,B.aeJ,B.xJ,B.a2f,B.B2,B.yn,B.zr,B.xa,B.xJ,B.B2,B.yP,B.d2,B.yP,B.dj,q),"te",A.aM(B.acP,B.a1r,B.ao,B.a4J,B.a1t,6,5,B.AP,"te",B.zj,B.By,B.a72,B.BI,B.a7H,B.yV,B.AP,B.zj,B.By,B.BI,B.yV,B.zb,B.d2,B.zb,B.dj,q),"th",A.aM(B.dJ,B.a6u,B.ao,B.a6b,B.adL,6,5,B.y_,"th",B.lY,B.yY,B.xz,B.lY,B.xz,B.yW,B.y_,B.lY,B.yY,B.lY,B.yW,B.xH,B.ab8,B.xH,B.x,q),"tl",A.aM(B.cN,B.fo,B.ad,B.cO,B.bZ,6,5,B.m7,"tl",B.hp,B.eF,B.y1,B.hp,B.b9,B.eF,B.m7,B.BL,B.eF,B.hp,B.eF,B.lF,B.cj,B.lF,B.x,q),"tr",A.aM(B.a6s,B.a8_,B.ao,B.a23,B.a98,0,6,B.BH,"tr",B.zX,B.z5,B.a3k,B.xZ,B.a5d,B.wX,B.BH,B.zX,B.z5,B.xZ,B.wX,B.A4,B.ah,B.A4,B.x,q),"uk",A.aM(B.aag,B.ae9,B.ad,B.acC,B.a55,0,6,B.a5H,"uk",B.a9H,B.Ba,B.yD,B.yo,B.BQ,B.m0,B.a3j,B.a7q,B.Ba,B.yo,B.m0,B.AS,B.ah,B.AS,B.x,q),"ur",A.aM(B.dJ,B.a4z,B.ao,B.z9,B.z9,6,5,B.lp,"ur",B.Q,B.aZ,B.zL,B.lp,B.zL,B.lD,B.lp,B.Q,B.aZ,B.lp,B.lD,B.lD,B.d2,B.lD,B.x,q),"uz",A.aM(B.a8E,B.a9i,B.ad,B.adj,B.a6R,0,6,B.abM,"uz",B.yR,B.A9,B.a6a,B.aeq,B.aes,B.yF,B.adz,B.yR,B.A9,B.a9n,B.yF,B.BX,B.aaI,B.BX,B.x,q),"vi",A.aM(B.a8v,B.j2,B.a1a,B.abA,B.a8A,0,6,B.a7M,"vi",B.bJ,B.z0,B.aeE,B.a7i,B.b9,B.xw,B.Cd,B.bJ,B.z0,B.Cd,B.xw,B.xi,B.ah,B.xi,B.x,q),"zh",A.aM(B.pY,B.a1k,B.ao,B.lV,B.lV,0,6,B.Bx,"zh",B.bJ,B.hx,B.aaD,B.cy,B.a26,B.zk,B.Bx,B.bJ,B.hx,B.cy,B.zk,B.hr,B.a7o,B.hr,B.x,q),"zh_HK",A.aM(B.pY,B.a7J,B.ao,B.lV,B.lV,6,5,B.cy,"zh_HK",B.bJ,B.hx,B.pM,B.cy,B.b9,B.lz,B.cy,B.bJ,B.hx,B.cy,B.lz,B.hr,B.aeC,B.hr,B.x,q),"zh_TW",A.aM(B.pY,B.ad4,B.ao,B.ze,B.ze,6,5,B.cy,"zh_TW",B.bJ,B.hx,B.pM,B.cy,B.pM,B.lz,B.cy,B.bJ,B.hx,B.cy,B.lz,B.hr,B.a9t,B.hr,B.x,q),"zu",A.aM(B.dJ,B.fo,B.ao,B.bZ,B.bZ,6,5,B.wU,"zu",B.a7N,B.BP,B.a6o,B.wK,B.b9,B.AU,B.wU,B.Q,B.BP,B.wK,B.AU,B.zw,B.ah,B.zw,B.x,q)],t.N,t.fs)})
 s($,"bzO","b2l",()=>A.aZO(B.Ab,t.N))
 s($,"bzR","b2o",()=>A.aZO(B.Ab,t.N))
 s($,"bA9","bet",()=>new A.at1(A.p(t.N,A.ac("aC<dP?>?(dP?)"))))
