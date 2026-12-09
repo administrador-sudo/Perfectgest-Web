@@ -440,7 +440,7 @@
           <label>WhatsApp<input name="whatsapp" required inputmode="tel" autocomplete="tel" placeholder="54 99973-0205"></label>
           <label>Cidade<input name="cidade" required autocomplete="address-level2" placeholder="Caxias do Sul ou Serra Gaúcha"></label>
           <label class="consent"><input name="consent" type="checkbox" required> Autorizo o escritório a entrar em contato com estes dados.</label>
-          <input class="hp" name="hp_empresa" tabindex="-1" autocomplete="new-password" aria-hidden="true">
+          <input class="hp" name="hp_empresa" tabindex="-1" autocomplete="off" readonly aria-hidden="true">
           <p class="form-msg" id="contato-msg" role="status"></p>
           <div class="actions">
             <button class="btn btn-green" type="submit" name="intencao" value="proposta">Quero uma proposta</button>
@@ -522,6 +522,15 @@
       var form = document.getElementById('contato-form');
       if (!form) return;
       var msgEl = document.getElementById('contato-msg');
+      if (form.hp_empresa) {
+        form.hp_empresa.readOnly = true;
+        form.hp_empresa.value = '';
+        var soltarHp = function () { form.hp_empresa.readOnly = false; };
+        ['nome', 'email', 'whatsapp', 'cidade'].forEach(function (campo) {
+          if (!form[campo]) return;
+          form[campo].addEventListener('input', soltarHp);
+        });
+      }
       form.addEventListener('submit', function (ev) {
         ev.preventDefault();
         var nome = String(form.nome.value || '').trim();
