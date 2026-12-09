@@ -68,6 +68,7 @@ class FunilAwsService {
       'standard',
       'avancado',
       'cnpj_tecnico',
+      'emissor_nf',
     };
     if (!avulso && !okFaixa.contains(faixaNorm)) {
       return const LeadCaptureResult(ok: false, errorMessage: 'faixa_required');

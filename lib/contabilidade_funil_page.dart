@@ -161,6 +161,7 @@ class FunilEscritorioPerfil {
 
 const List<({String id, double monthly, bool highlight})> kFunilTiers =
     <({String id, double monthly, bool highlight})>[
+  (id: 'emissor_nf', monthly: 480, highlight: false),
   (id: 'cnpj_tecnico', monthly: 0, highlight: false),
   (id: 'mei', monthly: 40.00, highlight: false),
   (id: 'fidelizado', monthly: 40.00, highlight: false),
@@ -189,6 +190,7 @@ const Set<String> kEnquadramentoAvulso = {
 
 bool _tierIsFidelizado(String id) => id == 'fidelizado';
 bool _tierIsCnpjTecnico(String id) => id == 'cnpj_tecnico';
+bool _tierIsEmissorNf(String id) => id == 'emissor_nf';
 bool _tierIsMei(String id) => id == 'mei' || _tierIsFidelizado(id);
 
 double _cobradoFaixa(({String id, double monthly, bool highlight}) t) =>
@@ -202,6 +204,7 @@ double _precoTabelaDe(double cobrado) {
 }
 
 double _precoRiscadoFaixa(({String id, double monthly, bool highlight}) t) {
+  if (_tierIsEmissorNf(t.id)) return 673;
   if (_tierIsFidelizado(t.id)) {
     return double.parse(
       (kFunilMeiAnual / (1 - kFunilMeiFidelizadoPct / 100)).toStringAsFixed(2),
@@ -225,6 +228,9 @@ String _precoFaixa(
 }
 
 List<({String id, double monthly, bool highlight})> _tiersOf(String? tipo) {
+  if (tipo == 'Emissor de NF') {
+    return kFunilTiers.where((t) => _tierIsEmissorNf(t.id)).toList();
+  }
   if (tipo == 'CNPJ Técnico') {
     return kFunilTiers.where((t) => _tierIsCnpjTecnico(t.id)).toList();
   }
@@ -233,7 +239,7 @@ List<({String id, double monthly, bool highlight})> _tiersOf(String? tipo) {
   }
   if (tipo == 'ME') {
     return kFunilTiers
-        .where((t) => !_tierIsMei(t.id) && !_tierIsCnpjTecnico(t.id))
+        .where((t) => !_tierIsMei(t.id) && !_tierIsCnpjTecnico(t.id) && !_tierIsEmissorNf(t.id))
         .toList();
   }
   return List<({String id, double monthly, bool highlight})>.of(kFunilTiers);
@@ -326,6 +332,8 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
   bool get _meiFidelizado => _tierIsFidelizado(_faixaId ?? '');
   bool get _pedidoCnpjTecnico =>
       _enquadramento == 'cnpj_tecnico' || _tierIsCnpjTecnico(_faixaId ?? '');
+  bool get _pedidoEmissorNf =>
+      _enquadramento == 'emissor_nf' || _tierIsEmissorNf(_faixaId ?? '');
 
   double get _faixaMensal {
     for (final t in kFunilTiers) {
@@ -380,6 +388,15 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
         _ir = false;
         _a1 = false;
       });
+    } else if (id == 'emissor_nf') {
+      setState(() {
+        _tipo = 'Emissor de NF';
+        _crc = 'com';
+        _faixaId = 'emissor_nf';
+        _folha = false;
+        _ir = false;
+        _a1 = false;
+      });
     } else {
       setState(() {
         _tipo = null;
@@ -416,7 +433,7 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
     }
     final linhas = <FunilPixLinha>[
       FunilPixLinha(
-        descricao: st.planName(_faixaId!),
+        descricao: _tierIsEmissorNf(_faixaId!) ? 'Emissor de NF' : st.planName(_faixaId!),
         valor: _meiFidelizado ? kFunilMeiAnual : _faixaMensal,
       ),
 
@@ -443,6 +460,13 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
       final line =
           '[CONTABILIDADE] ${st.enquadramentoNome(_enquadramento!)}; '
           '${_brl(_precoAvulso)}; '
+          'WhatsApp ${_digits(_whatsAppCtrl.text)}; CNPJ ${_digits(_cnpjCtrl.text)}; '
+          'razão social ${_razaoCtrl.text.trim()}';
+      return line.length <= 4000 ? line : line.substring(0, 4000);
+    }
+    if (_tierIsEmissorNf(_faixaId ?? '')) {
+      final line =
+          '[CONTABILIDADE] Emissor de NF; honorário de R\$ 673,00 por R\$ 480,00; app R\$ 19,99; total R\$ 499,99; 5 por dia e 150 no mês; '
           'WhatsApp ${_digits(_whatsAppCtrl.text)}; CNPJ ${_digits(_cnpjCtrl.text)}; '
           'razão social ${_razaoCtrl.text.trim()}';
       return line.length <= 4000 ? line : line.substring(0, 4000);
@@ -488,10 +512,10 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
       '${st.fieldWhatsApp}: ${_whatsAppCtrl.text.trim()}',
       '${st.fieldRazao}: ${_razaoCtrl.text.trim()}',
       '${st.fieldCnpj}: ${_cnpjCtrl.text.trim()}',
-      '${st.tipoLabel}: ${_enquadramento == null ? '-' : st.enquadramentoNome(_enquadramento!)}',
+      '${st.tipoLabel}: ${_enquadramento == null ? '-' : (_enquadramento == 'emissor_nf' ? 'Emissor de NF' : st.enquadramentoNome(_enquadramento!))}',
       if (_servicoAvulso) '${st.proposalHonorariosLabel}: ${_brl(_precoAvulso)}',
       if (!_servicoAvulso)
-        '${st.faixaLabel}: ${_faixaId == null ? '-' : st.planName(_faixaId!)}',
+        '${st.faixaLabel}: ${_faixaId == null ? '-' : (_tierIsEmissorNf(_faixaId!) ? 'Emissor de NF' : st.planName(_faixaId!))}',
       if (!_servicoAvulso)
         '${st.proposalHonorariosLabel}: ${_meiFidelizado ? '${_brl(kFunilMeiFidelizadoMes)}/${st.perMonth}' : '${_brl(_faixaMensal)}/${st.perMonth}'}',
       if (!_servicoAvulso && _folha) st.extraFolha,
@@ -870,7 +894,7 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
         whatsapp: _digits(_whatsAppCtrl.text),
         cnpj: _digits(_cnpjCtrl.text),
         razaoSocial: _razaoCtrl.text,
-        regime: _pedidoCnpjTecnico ? 'TECNICO' : (_tipo ?? (_enquadramento ?? '')),
+        regime: _pedidoCnpjTecnico ? 'TECNICO' : (_pedidoEmissorNf ? 'EMISSOR' : (_tipo ?? (_enquadramento ?? ''))),
         faixa: _servicoAvulso ? (_enquadramento ?? '') : (_faixaId ?? ''),
         boletoHonorarios: _pedidoCnpjTecnico
             ? 0
@@ -904,7 +928,7 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
         whatsapp: _digits(_whatsAppCtrl.text),
         cnpj: _digits(_cnpjCtrl.text),
         razaoSocial: _razaoCtrl.text,
-        regime: _pedidoCnpjTecnico ? 'TECNICO' : (_tipo ?? (_enquadramento ?? '')),
+        regime: _pedidoCnpjTecnico ? 'TECNICO' : (_pedidoEmissorNf ? 'EMISSOR' : (_tipo ?? (_enquadramento ?? ''))),
         faixa: _servicoAvulso ? (_enquadramento ?? '') : (_faixaId ?? ''),
         boletoHonorarios: _pedidoCnpjTecnico
             ? 0
@@ -1135,7 +1159,10 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                               onChoose: (id) {
                                 setState(() {
                                   _faixaId = id;
-                                  if (_tierIsCnpjTecnico(id)) {
+                                  if (_tierIsEmissorNf(id)) {
+                                    _tipo = 'Emissor de NF';
+                                    _crc = 'com';
+                                  } else if (_tierIsCnpjTecnico(id)) {
                                     _tipo = 'CNPJ Técnico';
                                     _crc = 'sem';
                                   } else if (_tierIsMei(id)) {
@@ -1282,6 +1309,7 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
               onSelected: _setEnquadramento,
               itemBuilder: (ctx) => [
                 for (final id in const [
+                  'emissor_nf',
                   'cnpj_tecnico',
                   'mei',
                   'me',
@@ -1292,7 +1320,7 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                   PopupMenuItem(
                     value: id,
                     child: Text(
-                      st.enquadramentoQuadro(id),
+                      id == 'emissor_nf' ? 'Emissor de NF' : st.enquadramentoQuadro(id),
                       maxLines: 2,
                       overflow: TextOverflow.ellipsis,
                       style: const TextStyle(fontSize: 13, height: 1.3),
@@ -1982,6 +2010,7 @@ class _PlansTable extends StatelessWidget {
           const SizedBox(height: 8),
           Text(st.plansMeasure),
           const SizedBox(height: 12),
+          for (final t in kFunilTiers.where((t) => _tierIsEmissorNf(t.id))) _planCard(context, t),
           for (final t in kFunilTiers.where((t) => _tierIsCnpjTecnico(t.id))) _planCard(context, t),
           const SizedBox(height: 8),
           Text(st.plansGroupMei, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
@@ -1990,7 +2019,7 @@ class _PlansTable extends StatelessWidget {
           const SizedBox(height: 8),
           Text(st.plansGroupMe, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
           const SizedBox(height: 8),
-          for (final t in kFunilTiers.where((t) => !_tierIsMei(t.id) && !_tierIsCnpjTecnico(t.id))) _planCard(context, t),
+          for (final t in kFunilTiers.where((t) => !_tierIsMei(t.id) && !_tierIsCnpjTecnico(t.id) && !_tierIsEmissorNf(t.id))) _planCard(context, t),
           A1QualityCertCard(
             prefillOf: a1PrefillOf,
             onPixA1Pago: onPixA1Pago,
@@ -2027,7 +2056,7 @@ class _PlansTable extends StatelessWidget {
               Row(
                 children: [
                   Expanded(
-                    child: Text(st.planName(t.id), style: const TextStyle(fontWeight: FontWeight.w800)),
+                    child: Text(_tierIsEmissorNf(t.id) ? 'Emissor de NF' : st.planName(t.id), style: const TextStyle(fontWeight: FontWeight.w800)),
                   ),
                   Column(
                     crossAxisAlignment: CrossAxisAlignment.end,
@@ -2082,9 +2111,11 @@ class _PlansTable extends StatelessWidget {
                       if (!_tierIsCnpjTecnico(t.id)) ...[
                       const SizedBox(height: 6),
                       FunilSeloDescontoVerde(
-                        texto: _tierIsFidelizado(t.id)
+                        texto: _tierIsEmissorNf(t.id)
+                            ? '28,7% OFF'
+                            : (_tierIsFidelizado(t.id)
                             ? st.seloFidelizadoAvista
-                            : st.seloJaComDesconto(kFunilPromoDescontoPct),
+                            : st.seloJaComDesconto(kFunilPromoDescontoPct)),
                       ),
                       ],
                     ],

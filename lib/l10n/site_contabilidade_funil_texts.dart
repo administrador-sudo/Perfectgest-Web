@@ -620,6 +620,8 @@ class _SiteContabilidadeFunilTextsPt extends SiteContabilidadeFunilTexts {
   @override
   String enquadramentoNome(String id) {
     switch (id) {
+      case 'emissor_nf':
+        return 'Emissor de NF';
       case 'cnpj_tecnico':
         return 'CNPJ Técnico';
       case 'mei':
@@ -807,6 +809,11 @@ class _SiteContabilidadeFunilTextsPt extends SiteContabilidadeFunilTexts {
   @override
   List<FunilFaqItem> get faq => const <FunilFaqItem>[
         FunilFaqItem(
+          question: 'O que é o Emissor de NF?',
+          body:
+              'Honorário de R\$ 673,00 por R\$ 480,00, mais o app R\$ 19,99. Total R\$ 499,99/mês. Pelo aplicativo: 5 notas por dia e 150 no mês. Nota feita fora do app não entra nessa conta. A 151ª nota do mês custa R\$ 4,99. A 6ª do mesmo dia não é excedente.',
+        ),
+        FunilFaqItem(
           question: 'O que é o CNPJ Técnico?',
           body:
               'Assinatura do App na Google Play: R\$ 19,99/mês. Total mensal: R\$ 19,99. À vista no ano: R\$ 239,88. No aparelho: livro caixa, contas, pró-labore, lucros, IR, Carnê-Leão, relatórios e backup no Google Drive. O pedido deste card chega ao escritório para solicitar os serviços.',
@@ -919,6 +926,7 @@ class _SiteContabilidadeFunilTextsPt extends SiteContabilidadeFunilTexts {
 
   @override
   String planName(String id) => switch (id) {
+        'emissor_nf' => 'Emissor de NF',
         'cnpj_tecnico' => 'CNPJ Técnico',
         'mei' => 'Básico Microempreendedor Individual (MEI)',
         'fidelizado' => 'Básico Fidelizado (MEI)',
@@ -942,6 +950,15 @@ class _SiteContabilidadeFunilTextsPt extends SiteContabilidadeFunilTexts {
 
   @override
   List<String> planItems(String id) => switch (id) {
+        'emissor_nf' => const <String>[
+            'Honorários promocionais R\$ 480,00',
+            'Assinatura do App R\$ 19,99',
+            'Total mensal R\$ 499,99',
+            'Pelo aplicativo: 5 notas por dia e 150 no mês',
+            'Nota emitida fora do app não entra nessa conta',
+            'A partir da 151ª nota do mês, R\$ 4,99',
+            'A 6ª nota do mesmo dia não é excedente',
+          ],
         'cnpj_tecnico' => const <String>[
             'Assinatura do App (Google Play): R\$ 19,99/mês',
             'Total mensal: R\$ 19,99',
@@ -1491,6 +1508,8 @@ class _SiteContabilidadeFunilTextsEn extends SiteContabilidadeFunilTexts {
   @override
   String enquadramentoNome(String id) {
     switch (id) {
+      case 'emissor_nf':
+        return 'Emissor de NF';
       case 'cnpj_tecnico':
         return 'CNPJ Técnico';
       case 'mei':
@@ -1678,6 +1697,11 @@ class _SiteContabilidadeFunilTextsEn extends SiteContabilidadeFunilTexts {
   @override
   List<FunilFaqItem> get faq => const <FunilFaqItem>[
         FunilFaqItem(
+          question: 'What is Emissor de NF?',
+          body:
+              'Office fee of R\$ 673.00 for R\$ 480.00, plus the app R\$ 19.99. Total R\$ 499.99/month. In the app: 5 notes per day and 150 per month. A note issued outside the app is not counted. The 151st note of the month costs R\$ 4.99. The 6th note on the same day is not an extra charge.',
+        ),
+        FunilFaqItem(
           question: 'What is CNPJ Técnico?',
           body:
               'App subscription on Google Play: R\$ 19.99/month. Monthly total: R\$ 19.99. Cash for the year: R\$ 239.88. On the phone: cash book, accounts, pro-labore, profits, income tax, Carnê-Leão, reports and Google Drive backup. This card sends a request to the office.',
@@ -1788,6 +1812,7 @@ class _SiteContabilidadeFunilTextsEn extends SiteContabilidadeFunilTexts {
 
   @override
   String planName(String id) => switch (id) {
+        'emissor_nf' => 'Emissor de NF',
         'cnpj_tecnico' => 'CNPJ Técnico',
         'mei' => 'Basic Individual Microentrepreneur (MEI)',
         'fidelizado' => 'Basic Loyalty (MEI)',
@@ -1811,6 +1836,15 @@ class _SiteContabilidadeFunilTextsEn extends SiteContabilidadeFunilTexts {
 
   @override
   List<String> planItems(String id) => switch (id) {
+        'emissor_nf' => const <String>[
+            'Promotional office fee R\$ 480.00',
+            'App subscription R\$ 19.99',
+            'Monthly total R\$ 499.99',
+            'In the app: 5 notes per day and 150 per month',
+            'A note issued outside the app is not counted',
+            'From the 151st note of the month, R\$ 4.99',
+            'The 6th note on the same day is not an extra charge',
+          ],
         'cnpj_tecnico' => const <String>[
             'App subscription (Google Play): R\$ 19.99/month',
             'Monthly total: R\$ 19.99',
@@ -2360,6 +2394,8 @@ class _SiteContabilidadeFunilTextsEs extends SiteContabilidadeFunilTexts {
   @override
   String enquadramentoNome(String id) {
     switch (id) {
+      case 'emissor_nf':
+        return 'Emissor de NF';
       case 'cnpj_tecnico':
         return 'CNPJ Técnico';
       case 'mei':
@@ -2547,6 +2583,11 @@ class _SiteContabilidadeFunilTextsEs extends SiteContabilidadeFunilTexts {
   @override
   List<FunilFaqItem> get faq => const <FunilFaqItem>[
         FunilFaqItem(
+          question: 'Qué es el Emissor de NF?',
+          body:
+              'Honorario de R\$ 673,00 por R\$ 480,00, más la app R\$ 19,99. Total R\$ 499,99/mes. En la app: 5 notas por día y 150 en el mes. La nota hecha fuera de la app no entra en esa cuenta. La nota 151 del mes cuesta R\$ 4,99. La 6ª del mismo día no es excedente.',
+        ),
+        FunilFaqItem(
           question: 'Qué es el CNPJ Técnico?',
           body:
               'Suscripción de la app en Google Play: R\$ 19,99/mes. Total mensual: R\$ 19,99. Al contado en el año: R\$ 239,88. En el aparato: libro de caja, cuentas, pro-labore, lucros, IR, Carnê-Leão, informes y copia en Google Drive. Este card envía el pedido al despacho.',
@@ -2657,6 +2698,7 @@ class _SiteContabilidadeFunilTextsEs extends SiteContabilidadeFunilTexts {
 
   @override
   String planName(String id) => switch (id) {
+        'emissor_nf' => 'Emissor de NF',
         'cnpj_tecnico' => 'CNPJ Técnico',
         'mei' => 'Básico Microemprendedor Individual (MEI)',
         'fidelizado' => 'Básico Fidelizado (MEI)',
@@ -2680,6 +2722,15 @@ class _SiteContabilidadeFunilTextsEs extends SiteContabilidadeFunilTexts {
 
   @override
   List<String> planItems(String id) => switch (id) {
+        'emissor_nf' => const <String>[
+            'Honorarios promocionales R\$ 480,00',
+            'Suscripción de la app R\$ 19,99',
+            'Total mensual R\$ 499,99',
+            'En la app: 5 notas por día y 150 en el mes',
+            'La nota emitida fuera de la app no entra en esa cuenta',
+            'A partir de la nota 151 del mes, R\$ 4,99',
+            'La 6ª nota del mismo día no es excedente',
+          ],
         'cnpj_tecnico' => const <String>[
             'Suscripción de la app (Google Play): R\$ 19,99/mes',
             'Total mensual: R\$ 19,99',
