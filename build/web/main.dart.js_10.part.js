@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var C,D,B={
-bfI(d){return new B.pw(d,null)},
+bfJ(d){return new B.pw(d,null)},
 pw:function pw(d,e){this.c=d
 this.a=e},
 a3U:function a3U(){this.c=this.a=null},
@@ -11,8 +11,8 @@ _.c=f
 _.d=g},
 a5q:function a5q(d,e){this.c=d
 this.a=e},
-aK1:function aK1(d){this.a=d},
-blf(d){switch(C.kb(d).gd4()){case"en":return A.RX
+aK2:function aK2(d){this.a=d},
+blg(d){switch(C.kb(d).gd4()){case"en":return A.RX
 case"es":return A.RY
 case"pt":default:return A.RZ}},
 mF:function mF(d,e){this.a=d
@@ -21,9 +21,9 @@ c5:function c5(d,e,f){this.a=d
 this.b=e
 this.c=f},
 ay7:function ay7(){},
-aSG:function aSG(){},
-aSE:function aSE(){},
-aSF:function aSF(){}},A,E,F,G,H
+aSH:function aSH(){},
+aSF:function aSF(){},
+aSG:function aSG(){}},A,E,F,G,H
 C=c[0]
 D=c[2]
 B=a.updateHolder(c[7],B)
@@ -47,8 +47,8 @@ C.db("og:locale","pt_BR")
 b.G.document.title="Perguntas e respostas | ContabilGest"},
 l(){C.OO()
 this.aB()},
-F(d){var x=null,w=C.N(d),v=C.aS(d,D.az,y.h).w.a.a,u=v<400?16:24,t=B.blf(d),s=t.ghi(),r=C.rQ(d),q=t.gj3()
-return C.aX(x,x,x,C.hZ(F.aY9(d,x,this.a.c,q),r,new C.on(C.k8(new B.aGZ(u,t,w.ax,v)),x),x,x,x),!1,x,x,!1,x,!1,x,x,x,x,x,x,x,x,s,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,D.t,x)}}
+F(d){var x=null,w=C.N(d),v=C.aS(d,D.az,y.h).w.a.a,u=v<400?16:24,t=B.blg(d),s=t.ghi(),r=C.rQ(d),q=t.gj3()
+return C.aX(x,x,x,C.hZ(F.aYa(d,x,this.a.c,q),r,new C.on(C.k8(new B.aGZ(u,t,w.ax,v)),x),x,x,x),!1,x,x,!1,x,!1,x,x,x,x,x,x,x,x,s,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,D.t,x)}}
 B.a5q.prototype={
 F(d){var x,w,v,u,t,s,r,q,p,o,n=null,m=C.N(d).ax,l=C.aS(d,D.az,y.h).w.a.a,k=l<400?12:16,j=this.c,i=j.a,h=m.RG
 h=(h==null?m.k2:h).aY(0.5)
@@ -68,28 +68,28 @@ u=j.length
 if(u!==0){r=C.b([D.aB],r)
 for(q=0;q<u;++q){p=j[q]
 o=C.jz(D.bO,n,n,n,n,n,n,n,n,n,n,D.Y,D.af,n,n,n,n,D.jh,n,n)
-r.push(new C.a9(D.ci,new C.cu(D.bO,n,n,C.cn(C.k(p.a,n,n,n,n,C.cY().$5$color$decoration$fontSize$fontWeight$height(t,D.cS,v?13:14,D.Z,1.45),n,n,n),new B.aK1(p),o),n),n))}D.c.N(s,r)}return new C.a9(H.v3,C.aX(n,n,n,C.cS(new C.a9(new C.X(k,16,k,18),C.ay(s,D.R,D.k,D.n),n),new C.bt(h,n,w,x,n,n,D.K),D.am),!0,n,n,!1,n,!1,n,n,n,n,n,n,n,n,i,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,D.t,n),n)}}
+r.push(new C.a9(D.ci,new C.cu(D.bO,n,n,C.cn(C.k(p.a,n,n,n,n,C.cY().$5$color$decoration$fontSize$fontWeight$height(t,D.cS,v?13:14,D.Z,1.45),n,n,n),new B.aK2(p),o),n),n))}D.c.N(s,r)}return new C.a9(H.v3,C.aX(n,n,n,C.cS(new C.a9(new C.X(k,16,k,18),C.ay(s,D.R,D.k,D.n),n),new C.bt(h,n,w,x,n,n,D.K),D.am),!0,n,n,!1,n,!1,n,n,n,n,n,n,n,n,i,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,D.t,n),n)}}
 B.mF.prototype={}
 B.c5.prototype={}
 B.ay7.prototype={}
-B.aSG.prototype={
+B.aSH.prototype={
 ghi(){return"Perguntas e respostas PerfectGest ContabilGest"},
 gj3(){return"Perguntas e respostas"},
 gj4(){return"PerfectGest ContabilGest"},
 gm_(){return"Perguntas e respostas sobre o Aplicativo"},
-gTS(){return A.aeO}}
-B.aSE.prototype={
+gTT(){return A.aeO}}
+B.aSF.prototype={
 ghi(){return"Questions and answers PerfectGest ContabilGest"},
 gj3(){return"Questions and answers"},
 gj4(){return"PerfectGest ContabilGest"},
 gm_(){return"Questions and answers about the App"},
-gTS(){return A.adt}}
-B.aSF.prototype={
+gTT(){return A.adt}}
+B.aSG.prototype={
 ghi(){return"Preguntas y respuestas PerfectGest ContabilGest"},
 gj3(){return"Preguntas y respuestas"},
 gj4(){return"PerfectGest ContabilGest"},
 gm_(){return"Preguntas y respuestas sobre la Aplicaci\xf3n"},
-gTS(){return A.a7w}}
+gTT(){return A.a7w}}
 var z=a.updateTypes([])
 B.aGZ.prototype={
 $2(d,e){var x,w,v,u,t,s,r,q,p,o=this,n=null,m=e.b
@@ -103,31 +103,31 @@ s=v.gm_()
 r=o.d<400?18:22
 u=u.k3
 r=C.b([t,D.ax,C.k(s,n,n,n,n,C.cY().$4$color$fontSize$fontWeight$height(u,r,D.a8,1.2),n,n,n),G.mT],y.e)
-for(v=v.gTS(),q=0;q<16;++q)r.push(new B.a5q(v[q],n))
+for(v=v.gTT(),q=0;q<16;++q)r.push(new B.a5q(v[q],n))
 r.push(D.cm)
 r.push(E.uD)
 r.push(D.d6)
 p=C.cl(d,D.en,y.p)
 p.toString
-r.push(C.k(p.zP(C.aO(new C.bc(Date.now(),0,!1))),n,n,n,n,C.cY().$3$color$fontSize$fontWeight(u.aY(0.7),12,D.Z),n,n,n))
+r.push(C.k(p.zQ(C.aO(new C.bc(Date.now(),0,!1))),n,n,n,n,C.cY().$3$color$fontSize$fontWeight(u.aY(0.7),12,D.Z),n,n,n))
 r.push(E.MY)
 return C.fF(C.cF(new C.ci(new C.a1(0,x,0,1/0),C.ay(r,D.R,D.k,D.n),n),n,n),new C.X(w,16,w,28))},
 $S:158}
-B.aK1.prototype={
+B.aK2.prototype={
 $0(){return C.lF(C.bN(this.a.b,0,null),D.dG,"_blank")},
 $S:0};(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(B.pw,C.U)
 x(B.a3U,C.W)
 x(B.aGZ,C.th)
 x(B.a5q,C.a_)
-x(B.aK1,C.lR)
+x(B.aK2,C.lR)
 w(C.P,[B.mF,B.c5,B.ay7])
-w(B.ay7,[B.aSG,B.aSE,B.aSF])})()
+w(B.ay7,[B.aSH,B.aSF,B.aSG])})()
 C.wf(b.typeUniverse,JSON.parse('{"pw":{"U":[],"e":[]},"a3U":{"W":["pw"]},"a5q":{"a_":[],"e":[]}}'))
 var y={p:C.ac("hQ"),a:C.ac("A<c5>"),g:C.ac("A<mF>"),e:C.ac("A<e>"),h:C.ac("hA")};(function constants(){var x=a.makeConstList
-A.RX=new B.aSE()
-A.RY=new B.aSF()
-A.RZ=new B.aSG()
+A.RX=new B.aSF()
+A.RY=new B.aSG()
+A.RZ=new B.aSH()
 A.ac=x([],y.g)
 A.apC=new B.c5("\xbfQu\xe9 es la app?","PerfectGest ContabilGest es la herramienta de conexi\xf3n con el usuario: usted sigue en tiempo real la contabilidad de la empresa (Libro de caja, NFS-e, NF-e y obligaciones) y, cuando el despacho habilita las funciones, los datos llegan al CRC. El uso diario en el aparato es offline por defecto. En Google Play: R$ 19,99/mes o pago \xfanico de R$ 239,88. El env\xedo al despacho y las funciones online existen despu\xe9s de la habilitaci\xf3n.",A.ac)
 A.apO=new B.c5("\xbfContabilGest es una app oficial del gobierno?","No. Es un producto privado de Perfect Gest Dev (CNPJ 66.889.409/0001-19). No estamos afiliados ni respaldados por la Receita Federal, eSocial, FGTS Digital o prefecturas. La fuente oficial de obligaciones y gu\xedas es siempre el portal del gobierno.",A.ac)
@@ -188,4 +188,4 @@ A.apX=new B.c5("Como altero meu plano (faixa, downgrade ou extras como folha e I
 A.apu=new B.c5("O app avisa antes da renova\xe7\xe3o?","Quando a Play informar a data do ciclo da assinatura do aplicativo, o app pode avisar at\xe9 30 dias antes. Sem data da Play, n\xe3o h\xe1 prazo inventado \u2014 consulte Play \u2192 Assinaturas. Honor\xe1rios e plano cont\xe1bil: com o escrit\xf3rio.",A.ac)
 A.apk=new B.c5("A assinatura da Play j\xe1 libera tudo?","N\xe3o. A Play libera o acesso ao aplicativo. Para sincroniza\xe7\xe3o, envio de dados ao escrit\xf3rio e fun\xe7\xf5es online, contacte o escrit\xf3rio depois de assinar. Sem habilita\xe7\xe3o, voc\xea entra no app, mas sem envio ao CRC e sem contato com o escrit\xf3rio.",A.ac)
 A.aeO=x([A.apA,A.apI,A.apm,A.apP,A.apj,A.apo,A.apB,A.apF,A.apQ,A.apV,A.apz,A.apv,A.apy,A.apX,A.apu,A.apk],y.a)})()};
-(a=>{a["qLTFC9IPOreVfiB0tKlHJxUXA4k="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["H/QFPkr1fvHzC2pwX3358wU8RD4="]=a.current})($__dart_deferred_initializers__);

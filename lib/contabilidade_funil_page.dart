@@ -324,6 +324,8 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
   bool get _incluiA1NoHonorarios => _a1 && !_a1PagoAvulso;
 
   bool get _meiFidelizado => _tierIsFidelizado(_faixaId ?? '');
+  bool get _pedidoCnpjTecnico =>
+      _enquadramento == 'cnpj_tecnico' || _tierIsCnpjTecnico(_faixaId ?? '');
 
   double get _faixaMensal {
     for (final t in kFunilTiers) {
@@ -369,6 +371,15 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
       _setTipo('MEI');
     } else if (id == 'me') {
       _setTipo('ME');
+    } else if (id == 'cnpj_tecnico') {
+      setState(() {
+        _tipo = 'CNPJ Técnico';
+        _crc = 'sem';
+        _faixaId = 'cnpj_tecnico';
+        _folha = false;
+        _ir = false;
+        _a1 = false;
+      });
     } else {
       setState(() {
         _tipo = null;
@@ -859,15 +870,19 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
         whatsapp: _digits(_whatsAppCtrl.text),
         cnpj: _digits(_cnpjCtrl.text),
         razaoSocial: _razaoCtrl.text,
-        regime: _tipo ?? (_enquadramento ?? ''),
+        regime: _pedidoCnpjTecnico ? 'TECNICO' : (_tipo ?? (_enquadramento ?? '')),
         faixa: _servicoAvulso ? (_enquadramento ?? '') : (_faixaId ?? ''),
-        boletoHonorarios: _servicoAvulso
-            ? _precoAvulso
-            : (_meiFidelizado ? kFunilMeiAnual : _boletoMensal),
-        primeiroBoleto: _servicoAvulso ? _precoAvulso : _primeiroBoleto,
+        boletoHonorarios: _pedidoCnpjTecnico
+            ? 0
+            : (_servicoAvulso
+                ? _precoAvulso
+                : (_meiFidelizado ? kFunilMeiAnual : _boletoMensal)),
+        primeiroBoleto: _pedidoCnpjTecnico
+            ? 0
+            : (_servicoAvulso ? _precoAvulso : _primeiroBoleto),
         enquadramento: _enquadramento ?? '',
         fichaProposta: ficha,
-        aceiteCobranca: true,
+        aceiteCobranca: !_pedidoCnpjTecnico,
         folha: _folha,
         ir: _ir,
         a1: _a1 || _a1PagoAvulso,
@@ -889,15 +904,19 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
         whatsapp: _digits(_whatsAppCtrl.text),
         cnpj: _digits(_cnpjCtrl.text),
         razaoSocial: _razaoCtrl.text,
-        regime: _tipo ?? (_enquadramento ?? ''),
+        regime: _pedidoCnpjTecnico ? 'TECNICO' : (_tipo ?? (_enquadramento ?? '')),
         faixa: _servicoAvulso ? (_enquadramento ?? '') : (_faixaId ?? ''),
-        boletoHonorarios: _servicoAvulso
-            ? _precoAvulso
-            : (_meiFidelizado ? kFunilMeiAnual : _boletoMensal),
-        primeiroBoleto: _servicoAvulso ? _precoAvulso : _primeiroBoleto,
+        boletoHonorarios: _pedidoCnpjTecnico
+            ? 0
+            : (_servicoAvulso
+                ? _precoAvulso
+                : (_meiFidelizado ? kFunilMeiAnual : _boletoMensal)),
+        primeiroBoleto: _pedidoCnpjTecnico
+            ? 0
+            : (_servicoAvulso ? _precoAvulso : _primeiroBoleto),
         enquadramento: _enquadramento ?? '',
         fichaProposta: ficha,
-        aceiteCobranca: true,
+        aceiteCobranca: !_pedidoCnpjTecnico,
         folha: _folha,
         ir: _ir,
         a1: _a1 || _a1PagoAvulso,
@@ -1263,6 +1282,7 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
               onSelected: _setEnquadramento,
               itemBuilder: (ctx) => [
                 for (final id in const [
+                  'cnpj_tecnico',
                   'mei',
                   'me',
                   'abertura',

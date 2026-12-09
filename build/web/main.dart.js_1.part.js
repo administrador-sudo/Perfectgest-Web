@@ -1,15 +1,15 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
-bjZ(){return new C.qq(null)},
+bk_(){return new C.qq(null)},
 qq:function qq(d){this.a=d},
 a8g:function a8g(){this.c=this.a=null},
-aQ4:function aQ4(d,e,f,g,h){var _=this
+aQ5:function aQ5(d,e,f,g,h){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g
 _.e=h},
-aQ3:function aQ3(){},
+aQ4:function aQ4(){},
 w8:function w8(d,e,f,g){var _=this
 _.c=d
 _.d=e
@@ -30,17 +30,17 @@ C.qq.prototype={
 ab(){return new C.a8g()}}
 C.a8g.prototype={
 aq(){this.aK()
-E.b9H()},
+E.b9I()},
 l(){A.OO()
 this.aB()},
 F(d){var x,w,v,u,t=null,s=A.N(d),r=A.aS(d,B.az,y.h).w.a.a,q=r<400?16:24,p=A.cl(d,B.en,y.p)
 p.toString
-x=F.b6t(d)
+x=F.b6u(d)
 w=x.ghi()
 v=A.rQ(d)
 u=x.gj3()
 this.a.toString
-return A.aX(t,t,t,A.hZ(G.aY9(d,t,t,u),v,new A.on(A.k8(new C.aQ4(q,x,s.ax,r,p)),t),t,t,t),!1,t,t,!1,t,!1,t,t,t,t,t,t,t,t,w,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,B.t,t)}}
+return A.aX(t,t,t,A.hZ(G.aYa(d,t,t,u),v,new A.on(A.k8(new C.aQ5(q,x,s.ax,r,p)),t),t,t,t),!1,t,t,!1,t,!1,t,t,t,t,t,t,t,t,w,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,B.t,t)}}
 C.w8.prototype={
 F(d){var x,w,v,u,t,s=null,r=A.N(d).ax,q=A.aS(d,B.az,y.h).w,p=r.RG
 p=(p==null?r.k2:p).aY(0.55)
@@ -59,7 +59,7 @@ C.M3.prototype={
 F(d){var x=null
 return A.cn(A.k(this.c,x,x,x,x,A.cY().$1$fontWeight(B.Z),x,x,x),this.d,x)}}
 var z=a.updateTypes([])
-C.aQ4.prototype={
+C.aQ5.prototype={
 $2(d,e){var x,w,v,u,t,s,r,q=this,p=null,o="suporte@perfectgestdev.com",n=e.b
 n=n<1/0&&isFinite(n)?n:A.aS(d,B.az,y.h).w.a.a
 x=B.e.dV(n<720?n:720,200,720)
@@ -70,18 +70,18 @@ t=A.k(v.gj4(),p,p,p,p,A.cY().$4$color$fontSize$fontWeight$letterSpacing(u.b,15,B
 s=v.gm_()
 r=q.d<400?18:22
 u=u.k3
-u=A.b([t,B.ax,A.k(s,p,p,p,p,A.cY().$4$color$fontSize$fontWeight$height(u,r,B.a8,1.2),p,p,p),B.aB,A.k(v.tC(o),p,p,p,p,A.cY().$3$color$fontSize$height(u.aY(0.72),13,1.45),p,p,p),H.mT,new C.w8(v.gqF(),v.gqE(),p,p),new C.w8(v.gqH(),v.gqG(),p,p),new C.w8(v.gqJ(),v.gqI(),p,p),new C.w8(v.gqL(),v.gqK(),A.b([new C.M3(o,new C.aQ3(),p)],y.n),p),B.cm,D.uD,B.d6,A.k(q.e.zP(A.aO(new A.bc(Date.now(),0,!1))),p,p,p,p,A.cY().$3$color$fontSize$fontWeight(u.aY(0.7),12,B.Z),p,p,p)],y.e)
+u=A.b([t,B.ax,A.k(s,p,p,p,p,A.cY().$4$color$fontSize$fontWeight$height(u,r,B.a8,1.2),p,p,p),B.aB,A.k(v.tD(o),p,p,p,p,A.cY().$3$color$fontSize$height(u.aY(0.72),13,1.45),p,p,p),H.mT,new C.w8(v.gqG(),v.gqF(),p,p),new C.w8(v.gqI(),v.gqH(),p,p),new C.w8(v.gqK(),v.gqJ(),p,p),new C.w8(v.gqM(),v.gqL(),A.b([new C.M3(o,new C.aQ4(),p)],y.n),p),B.cm,D.uD,B.d6,A.k(q.e.zQ(A.aO(new A.bc(Date.now(),0,!1))),p,p,p,p,A.cY().$3$color$fontSize$fontWeight(u.aY(0.7),12,B.Z),p,p,p)],y.e)
 u.push(D.MY)
 return A.fF(A.cF(new A.ci(new A.a1(0,x,0,1/0),A.ay(u,B.R,B.k,B.n),p),p,p),new A.X(w,16,w,28))},
 $S:158}
-C.aQ3.prototype={
+C.aQ4.prototype={
 $0(){return A.lF(A.bN("mailto:suporte@perfectgestdev.com",0,null),B.dG,null)},
 $S:0};(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(C.qq,A.U)
 x(C.a8g,A.W)
-x(C.aQ4,A.th)
-x(C.aQ3,A.lR)
+x(C.aQ5,A.th)
+x(C.aQ4,A.lR)
 w(A.a_,[C.w8,C.M3])})()
 A.wf(b.typeUniverse,JSON.parse('{"M3":{"a_":[],"e":[]},"qq":{"U":[],"e":[]},"a8g":{"W":["qq"]},"w8":{"a_":[],"e":[]}}'))
 var y={p:A.ac("hQ"),e:A.ac("A<e>"),n:A.ac("A<M3>"),h:A.ac("hA")}};
-(a=>{a["pT1zv+m3Ks3eFJHrLyidlUItUmo="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["dowCEmKFnrJNLQ6xL3LFNcvDHlc="]=a.current})($__dart_deferred_initializers__);

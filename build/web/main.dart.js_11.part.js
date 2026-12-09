@@ -19,11 +19,11 @@ _.w=i
 _.x=j
 _.y=null
 _.a=!1},
-b6_(d,e,f){var x,w,v,u,t,s,r
+b60(d,e,f){var x,w,v,u,t,s,r
 if(d==e)return d
 if(d==null)return e.b1(f)
 if(e==null)return d.b1(1-f)
-x=A.b0J(d.a,d.nI(),e.a,e.nI(),f)
+x=A.b0K(d.a,d.nI(),e.a,e.nI(),f)
 w=A.lK(d.d,e.d,f)
 w.toString
 v=A.a3(d.e,e.e,f)
@@ -37,11 +37,11 @@ r.toString
 r=Math.max(0,r)
 u=u?d.c:e.c
 return new C.jn(w,v,t,s,r,x.a,x.b,u)},
-b6I(d,e,f){var x,w,v,u,t,s
+b6J(d,e,f){var x,w,v,u,t,s
 if(d==e)return d
 if(d==null)return e.b1(f)
 if(e==null)return d.b1(1-f)
-x=A.b0J(d.a,d.nI(),e.a,e.nI(),f)
+x=A.b0K(d.a,d.nI(),e.a,e.nI(),f)
 w=A.lK(d.d,e.d,f)
 w.toString
 v=A.a3(d.e,e.e,f)
@@ -100,11 +100,11 @@ _.e=d
 _.f=e
 _.c=f
 _.a=g},
-bj9(){return new C.un(null)},
+bja(){return new C.un(null)},
 un:function un(d){this.a=d},
 aqT:function aqT(){},
 aqU:function aqU(){},
-baw(d){var x=null,w=A.b([new A.bu(0,B.a_,B.h.aY(0.5),B.j,6)],y.V)
+bax(d){var x=null,w=A.b([new A.bu(0,B.a_,B.h.aY(0.5),B.j,6)],y.V)
 return A.ds(x,A.ea(D.XR,B.h,x,d*0.72),B.w,x,x,new A.bt(x,x,x,x,w,D.ar0,B.ik),x,d,x,x,x,x,d)},
 Xg:function Xg(d){this.a=d},
 Xf:function Xf(d,e){this.c=d
@@ -123,8 +123,8 @@ D=c[16]
 E=c[11]
 F=c[14]
 C.akc.prototype={
-gR2(){var x,w,v,u,t,s,r,q,p,o,n=this,m=null,l=n.z
-if(l==null){x=A.b0B(n.e)
+gR3(){var x,w,v,u,t,s,r,q,p,o,n=this,m=null,l=n.z
+if(l==null){x=A.b0C(n.e)
 w=new Float32Array(A.h_(n.f))
 l=n.x
 if(l!=null)v=l.j(0,n.c)&&n.y===0
@@ -139,7 +139,7 @@ if(v){$.a0()
 l=new A.tc()
 v=$.bs.cd().Shader
 u=A.adz(q,u)
-q=A.aYh(w)
+q=A.aYi(w)
 s=A.adX(s)
 r=r!=null?A.adW(r):m
 l.a=A.f8(v,"MakeRadialGradient",[u,t,x,q,s,r==null?m:r,0])
@@ -151,7 +151,7 @@ p=new A.tc()
 o=$.bs.cd().Shader
 l=A.adz(v,l)
 u=A.adz(q,u)
-q=A.aYh(w)
+q=A.aYi(w)
 s=A.adX(s)
 v=r!=null?A.adW(r):m
 if(v==null)v=m
@@ -160,15 +160,15 @@ $.aed().jG(n,p,p)
 n.z=p
 l=p}}return l}}
 C.akj.prototype={
-gR2(){var x,w,v,u,t,s,r,q=this,p=q.y
-if(p==null){x=A.b0B(q.d)
+gR3(){var x,w,v,u,t,s,r,q=this,p=q.y
+if(p==null){x=A.b0C(q.d)
 w=new Float32Array(A.h_(q.e))
 $.a0()
 p=q.c
 v=q.x
 u=new A.tc()
 t=$.bs.cd().Shader
-s=A.aYh(w)
+s=A.aYi(w)
 r=A.adX(q.f)
 v=v!=null?A.adW(v):null
 if(v==null)v=null
@@ -177,23 +177,23 @@ $.aed().jG(q,u,u)
 q.y=u
 p=u}return p}}
 C.jn.prototype={
-w_(d,e){var x,w,v=this,u=v.d.a8(e).Ct(d),t=d.geN(),s=v.a,r=v.nI()
-v.P4(d,e)
+w0(d,e){var x,w,v=this,u=v.d.a8(e).Cu(d),t=d.geN(),s=v.a,r=v.nI()
+v.P5(d,e)
 x=v.r
-x=x==null?null:x.a8(e).Ct(d)
+x=x==null?null:x.a8(e).Cu(d)
 w=d.geN()
-A.b0Y(s,r)
+A.b0Z(s,r)
 return new C.akc(u,v.e*t,s,r,v.f,null,x,v.w*w)},
-t1(d){return this.w_(d,null)},
+t2(d){return this.w0(d,null)},
 b1(d){var x=this,w=x.a,v=A.a8(w).i("am<1,q>")
 w=A.Z(new A.am(w,new C.ats(d),v),v.i("aB.E"))
 return new C.jn(x.d,x.e,x.f,x.r,x.w,w,x.b,x.c)},
-HU(d){var x=this
+HV(d){var x=this
 return new C.jn(x.d,x.e,x.f,x.r,x.w,A.bF(x.a.length,d,!1,y.G),x.b,x.c)},
-dP(d,e){if(y.q.b(d))return C.b6_(d,this,e)
-return this.Lr(d,e)},
-dQ(d,e){if(y.q.b(d))return C.b6_(this,d,e)
+dP(d,e){if(y.q.b(d))return C.b60(d,this,e)
 return this.Ls(d,e)},
+dQ(d,e){if(y.q.b(d))return C.b60(this,d,e)
+return this.Lt(d,e)},
 j(d,e){var x=this
 if(e==null)return!1
 if(x===e)return!0
@@ -210,19 +210,19 @@ if(v!=null)w.push("focal: "+v.k(0))
 w.push("focalRadius: "+A.hO(x.w))
 return"RadialGradient("+B.c.bW(w,", ")+")"}}
 C.qW.prototype={
-w_(d,e){var x=this,w=x.d.a8(e).Ct(d),v=x.a,u=x.nI()
-x.P4(d,e)
-A.b0Y(v,u)
+w0(d,e){var x=this,w=x.d.a8(e).Cu(d),v=x.a,u=x.nI()
+x.P5(d,e)
+A.b0Z(v,u)
 return new C.akj(w,v,u,x.r,x.e,x.f,null)},
 b1(d){var x=this,w=x.a,v=A.a8(w).i("am<1,q>")
 w=A.Z(new A.am(w,new C.ayX(d),v),v.i("aB.E"))
 return new C.qW(x.d,x.e,x.f,x.r,w,x.b,x.c)},
-HU(d){var x=this
+HV(d){var x=this
 return new C.qW(x.d,x.e,x.f,x.r,A.bF(x.a.length,d,!1,y.G),x.b,x.c)},
-dP(d,e){if(y.c.b(d))return C.b6I(d,this,e)
-return this.Lr(d,e)},
-dQ(d,e){if(y.c.b(d))return C.b6I(this,d,e)
+dP(d,e){if(y.c.b(d))return C.b6J(d,this,e)
 return this.Ls(d,e)},
+dQ(d,e){if(y.c.b(d))return C.b6J(this,d,e)
+return this.Lt(d,e)},
 j(d,e){var x=this
 if(e==null)return!1
 if(x===e)return!0
@@ -236,61 +236,61 @@ if(v!=null)w.push("stops: "+A.i(v))
 w.push("tileMode: "+x.r.k(0))
 return"SweepGradient("+B.c.bW(w,", ")+")"}}
 C.H3.prototype={
-sW1(d){if(this.cn===d)return
+sW2(d){if(this.cn===d)return
 this.cn=d
 this.a9()},
-sTu(d){if(this.cX===d)return
+sTv(d){if(this.cX===d)return
 this.cX=d
 this.a9()},
-yT(d){var x=d.b*this.cn,w=d.d*this.cX
+yU(d){var x=d.b*this.cn,w=d.d*this.cX
 return new A.a1(x,x,w,w)},
 bU(d){var x,w,v=this,u=v.B$
-if(u==null)x=v.Y_(d)
+if(u==null)x=v.Y0(d)
 else{w=v.cX
 x=u.am(B.b7,d*w,u.gcb())}u=v.cn
 return x/u},
 bS(d){var x,w,v=this,u=v.B$
-if(u==null)x=v.XY(d)
+if(u==null)x=v.XZ(d)
 else{w=v.cX
 x=u.am(B.aJ,d*w,u.gbY())}u=v.cn
 return x/u},
 bT(d){var x,w,v=this,u=v.B$
-if(u==null)x=v.XZ(d)
+if(u==null)x=v.Y_(d)
 else{w=v.cn
 x=u.am(B.bd,d*w,u.gce())}u=v.cX
 return x/u},
 bR(d){var x,w,v=this,u=v.B$
-if(u==null)x=v.XX(d)
+if(u==null)x=v.XY(d)
 else{w=v.cn
 x=u.am(B.bD,d*w,u.gcp())}u=v.cX
 return x/u},
 dc(d){var x=this.B$
-if(x!=null)return d.bK(x.am(B.a0,this.yT(d),x.gcH()))
-return d.bK(this.yT(d).bK(B.Y))},
+if(x!=null)return d.bK(x.am(B.a0,this.yU(d),x.gcH()))
+return d.bK(this.yU(d).bK(B.Y))},
 dW(d,e){var x,w,v,u,t=this,s=t.B$
 if(s==null)return null
-x=t.yT(d)
+x=t.yU(d)
 w=s.f0(x,e)
 if(w==null)return null
 v=s.am(B.a0,x,s.gcH())
 u=t.am(B.a0,d,t.gcH())
-return w+t.gCf().jF(y.H.a(u.a5(0,v))).b},
+return w+t.gCg().jF(y.H.a(u.a5(0,v))).b},
 c8(){var x=this,w=x.B$,v=y.k
-if(w!=null){w.cS(x.yT(v.a(A.t.prototype.ga0.call(x))),!0)
+if(w!=null){w.cS(x.yU(v.a(A.t.prototype.ga0.call(x))),!0)
 x.fy=v.a(A.t.prototype.ga0.call(x)).bK(x.B$.gu())
-x.zW()}else x.fy=v.a(A.t.prototype.ga0.call(x)).bK(x.yT(v.a(A.t.prototype.ga0.call(x))).bK(B.Y))}}
+x.zX()}else x.fy=v.a(A.t.prototype.ga0.call(x)).bK(x.yU(v.a(A.t.prototype.ga0.call(x))).bK(B.Y))}}
 C.TR.prototype={
 ba(d){var x=new C.H3(this.e,this.f,B.P,A.dt(d),null,new A.aW(),A.al())
 x.b9()
 x.sbH(null)
 return x},
 bg(d,e){e.sho(B.P)
-e.sW1(this.e)
-e.sTu(this.f)
+e.sW2(this.e)
+e.sTv(this.f)
 e.scl(A.dt(d))}}
 C.un.prototype={
 F(d){var x=null,w=A.b([new A.bu(4,B.a_,B.bG.aY(0.55),B.j,42),new A.bu(0,B.a_,B.h.aY(0.2),D.ajS,18),new A.bu(0,B.a_,B.p.aY(0.7),D.ajg,28)],y.V),v=y.p
-return A.hZ(x,B.aX,A.fH(B.bX,A.b([D.aiv,A.jr(!0,A.cF(A.fF(new A.ci(B.nS,A.ay(A.b([A.cF(A.ds(x,A.nK("imagens/brasao_perfectgestdev.png",B.P,x,x,x,B.bR,B.cU,x,240),B.w,x,x,new A.bt(x,x,x,x,w,x,B.K),x,x,x,x,x,x,x),x,x),B.r,A.k("Refer\xeancia (render 3D)",x,x,x,x,A.cY().$2$color$fontSize(B.cx,11),x,x,x),B.d6,new C.Xf(A.ay(A.b([A.bQ(A.b([A.ch(A.ay(A.b([A.aXo("Perfect Gest Dev",30,4),A.bQ(A.b([A.bat("DEV",22,3.5),B.fF,C.baw(24)],v),B.e0,x,B.k,B.n,0)],v),B.R,B.k,B.n),1),A.hx(x,x,x,A.ea(B.w_,B.h.aY(0.95),x,x),x,x,new C.aqT(),x,x,x,"Voltar ao site")],v),B.A,x,B.k,B.n,0),B.ax,A.k("Amostra v3 \u2014 UI com o mesmo brilho",x,x,x,x,A.cY().$4$color$fontSize$letterSpacing$shadows(B.bH,12,0.5,A.aXs(1)),x,x,x),B.hX,A.bQ(A.b([A.aXo("PLAY",20,3),B.dN,C.baw(20),B.r7,A.ch(A.aXo("Codificando o Amanh\xe3",20,3),1)],v),B.A,x,B.k,B.n,0),B.N,A.k("Cromado com bandas de luz, cobre polido, ouro ambiente e verniz \u2014 mais perto da vividez do badge acima.",x,x,x,x,A.cY().$5$color$fontSize$fontWeight$height$shadows(B.bH.aY(0.95),14,B.aY,1.55,A.aXs(1.2)),x,x,x),F.mT,A.bav(x,"Bot\xe3o cromado envernizado",new C.aqU()),B.cm,A.k("Teste local (8080). Aprovar antes de aplicar ao site completo.",x,x,x,x,A.cY().$3$color$fontSize$fontStyle(B.cx,11,B.vK),x,x,x)],v),B.a1,B.k,B.n),x)],v),B.A,B.k,B.n),x),B.va),x,x),B.af,!0)],v),B.q,B.mW,x),x,x,x)}}
+return A.hZ(x,B.aX,A.fH(B.bX,A.b([D.aiv,A.jr(!0,A.cF(A.fF(new A.ci(B.nS,A.ay(A.b([A.cF(A.ds(x,A.nK("imagens/brasao_perfectgestdev.png",B.P,x,x,x,B.bR,B.cU,x,240),B.w,x,x,new A.bt(x,x,x,x,w,x,B.K),x,x,x,x,x,x,x),x,x),B.r,A.k("Refer\xeancia (render 3D)",x,x,x,x,A.cY().$2$color$fontSize(B.cx,11),x,x,x),B.d6,new C.Xf(A.ay(A.b([A.bQ(A.b([A.ch(A.ay(A.b([A.aXp("Perfect Gest Dev",30,4),A.bQ(A.b([A.bau("DEV",22,3.5),B.fF,C.bax(24)],v),B.e0,x,B.k,B.n,0)],v),B.R,B.k,B.n),1),A.hx(x,x,x,A.ea(B.w_,B.h.aY(0.95),x,x),x,x,new C.aqT(),x,x,x,"Voltar ao site")],v),B.A,x,B.k,B.n,0),B.ax,A.k("Amostra v3 \u2014 UI com o mesmo brilho",x,x,x,x,A.cY().$4$color$fontSize$letterSpacing$shadows(B.bH,12,0.5,A.aXt(1)),x,x,x),B.hX,A.bQ(A.b([A.aXp("PLAY",20,3),B.dN,C.bax(20),B.r7,A.ch(A.aXp("Codificando o Amanh\xe3",20,3),1)],v),B.A,x,B.k,B.n,0),B.N,A.k("Cromado com bandas de luz, cobre polido, ouro ambiente e verniz \u2014 mais perto da vividez do badge acima.",x,x,x,x,A.cY().$5$color$fontSize$fontWeight$height$shadows(B.bH.aY(0.95),14,B.aY,1.55,A.aXt(1.2)),x,x,x),F.mT,A.baw(x,"Bot\xe3o cromado envernizado",new C.aqU()),B.cm,A.k("Teste local (8080). Aprovar antes de aplicar ao site completo.",x,x,x,x,A.cY().$3$color$fontSize$fontStyle(B.cx,11,B.vK),x,x,x)],v),B.a1,B.k,B.n),x)],v),B.A,B.k,B.n),x),B.va),x,x),B.af,!0)],v),B.q,B.mW,x),x,x,x)}}
 C.Xg.prototype={
 F(d){var x=null,w=y.O
 return A.fH(B.bX,A.b([D.UI,A.cS(x,new A.bt(x,x,x,x,x,new C.jn(D.OU,0.95,B.b5,x,0,A.b([B.bG.aY(0.42),B.an.aY(0.18),B.v],w),D.xU,x),B.K),B.am),A.cS(x,new A.bt(x,x,x,x,x,new C.jn(D.OP,0.7,B.b5,x,0,A.b([B.h.aY(0.06),B.v],w),x,x),B.K),B.am),new A.cu(B.cT,x,x,new C.TR(1,0.38,A.cS(x,new A.bt(x,x,x,x,x,new A.ez(B.cG,B.cT,B.b5,A.b([B.v,B.bG.aY(0.12),B.p.aY(0.75)],w),B.Ad,x),B.K),B.am),x),x),D.ais,D.aCC],y.p),B.q,B.mW,x)}}
@@ -323,7 +323,7 @@ t.aL(new A.cx(x*0.42,0))
 t.aL(new A.cx(0,0))
 t.aL(new A.tg())
 w=A.b5()
-w.sqP(new A.ez(B.bO,B.dS,B.b5,A.b([B.h.aY(0.55),B.h.aY(0.08),B.v],y.O),u,u).t1(new A.z(0,0,0+x*0.5,0+s*0.2)))
+w.sqQ(new A.ez(B.bO,B.dS,B.b5,A.b([B.h.aY(0.55),B.h.aY(0.08),B.v],y.O),u,u).t2(new A.z(0,0,0+x*0.5,0+s*0.2)))
 d.i8(t,w)
 v=A.b5()
 v.r=B.h.aY(0.35).gq()
@@ -336,7 +336,7 @@ b4(d,e){var x,w,v,u=e.a,t=e.b,s=[new A.f(u*0.15,t*0.22),new A.f(u*0.82,t*0.18),n
 for(u=y.O,x=0;x<3;++x){w=s[x]
 $.a0()
 v=new A.j2(B.cg,B.c0,B.dO,B.eh,B.cK)
-v.sqP(new C.jn(B.P,0.5,B.b5,null,0,A.b([B.h.aY(0.12),B.v],u),null,null).t1(A.oc(w,40)))
+v.sqQ(new C.jn(B.P,0.5,B.b5,null,0,A.b([B.h.aY(0.12),B.v],u),null,null).t2(A.oc(w,40)))
 d.m0(w,40,v)}},
 eO(d){return!1}}
 var z=a.updateTypes(["L(L)"])
@@ -351,7 +351,7 @@ x.toString
 return x},
 $S:67}
 C.aqT.prototype={
-$0(){return E.bax()},
+$0(){return E.bay()},
 $S:0}
 C.aqU.prototype={
 $0(){},
@@ -404,4 +404,4 @@ D.am7=new A.jm(0,0,0,0,null,null,D.ait,null)
 D.a6C=x([B.h,B.bG,B.an,B.cx],y.O)
 D.ar0=new C.qW(B.P,0,6.283185307179586,B.b5,D.a6C,null,null)
 D.aCC=new C.a71(null)})()};
-(a=>{a["e+qzBktEnush0AvZXbDIYTzmh3k="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["4ouVngM4AAwTWxQrogWccFPgyCE="]=a.current})($__dart_deferred_initializers__);

@@ -620,6 +620,8 @@ class _SiteContabilidadeFunilTextsPt extends SiteContabilidadeFunilTexts {
   @override
   String enquadramentoNome(String id) {
     switch (id) {
+      case 'cnpj_tecnico':
+        return 'CNPJ Técnico';
       case 'mei':
         return 'Plano MEI';
       case 'me':
@@ -1489,6 +1491,8 @@ class _SiteContabilidadeFunilTextsEn extends SiteContabilidadeFunilTexts {
   @override
   String enquadramentoNome(String id) {
     switch (id) {
+      case 'cnpj_tecnico':
+        return 'CNPJ Técnico';
       case 'mei':
         return 'MEI plan';
       case 'me':
@@ -2356,6 +2360,8 @@ class _SiteContabilidadeFunilTextsEs extends SiteContabilidadeFunilTexts {
   @override
   String enquadramentoNome(String id) {
     switch (id) {
+      case 'cnpj_tecnico':
+        return 'CNPJ Técnico';
       case 'mei':
         return 'Plan MEI';
       case 'me':
