@@ -12876,7 +12876,7 @@ break
 case 4:s=l.a
 s===$&&A.a()
 s=A.c6(s,200)
-r=A.c6(A.aiJ(l,B.yv,B.a4Y),24)
+r=A.c6(A.aiJ(l,B.yv,B.a4X),24)
 q=A.c6(A.aiJ(l,B.yv,B.aac),32)
 p=A.c6(l.a,10)
 o=A.c6(l.a,12)
@@ -12887,8 +12887,8 @@ break
 case 5:s=l.a
 s===$&&A.a()
 s=A.c6(A.FE(s+240),40)
-r=A.c6(A.aiJ(l,B.yK,B.adw),24)
-q=A.c6(A.aiJ(l,B.yK,B.ady),32)
+r=A.c6(A.aiJ(l,B.yK,B.adv),24)
+q=A.c6(A.aiJ(l,B.yK,B.adx),32)
 p=A.c6(l.a+15,8)
 o=A.c6(l.a+15,12)
 l.d===$&&A.a()
@@ -25385,7 +25385,7 @@ if(a.as!==q)return q?-1:1
 return 0},
 bhd(a,b){var s=A.a8(b).i("am<1,eL>")
 s=A.Y(new A.am(b,new A.ajF(),s),s.i("aB.E"))
-return A.bgw(!0,s,a,B.aaX,!0,B.UQ,null)},
+return A.bgw(!0,s,a,B.aaW,!0,B.UQ,null)},
 aZw(a){var s
 try{a.fh()}catch(s){a.a_U()}a.w=B.aCf
 try{a.ct(A.bsl())}catch(s){}},
@@ -26057,7 +26057,7 @@ _.as=!0
 _.at=!1
 _.$ti=d},
 y3(a,b){var s
-if(a.j(0,b))return new A.Qh(B.ab_)
+if(a.j(0,b))return new A.Qh(B.aaZ)
 s=A.b([],t.fJ)
 A.c4()
 a.qv(new A.an8(b,A.aA(t.u),s))
@@ -34206,7 +34206,7 @@ aUn:function aUn(){},
 aYn(a){if(a.af(t.OZ)!=null)return!1
 return A.N(a).ax.a===B.aC},
 aYg(a,b,c,d){var s,r=null
-if(A.aYn(a))switch(B.acR[B.f.ac(Math.abs(B.b.gD(c==null?b:c)),3)].a){case 0:return A.aXs(b,d,2.8)
+if(A.aYn(a))switch(B.acQ[B.f.ac(Math.abs(B.b.gD(c==null?b:c)),3)].a){case 0:return A.aXs(b,d,2.8)
 case 1:return A.bay(b,!1,d,B.fj,1.1,-0.2,2.8)
 case 2:return A.bax(b,d,2.8)}s=A.N(a).ok.f
 return A.k(b,r,r,r,r,s==null?r:s.vY(A.N(a).ax.k3,d,B.a8),r,r,r)},
@@ -34419,7 +34419,7 @@ if(q.length!==2)return a
 s=A.fR(q[0],null)
 r=A.fR(q[1],null)
 if(s==null||r==null||r<1||r>12)return a
-return B.a67[r-1]+"/"+A.i(s)},
+return B.a66[r-1]+"/"+A.i(s)},
 b1i(a){var s,r,q=null,p=a.split("-")
 if(p.length!==2)return q
 s=A.fR(p[0],q)
@@ -34580,7 +34580,7 @@ n=A.ad(n,'"',"&quot;")
 r+="<tr>\n  <td>"+o+"</td>\n  <td>"+A.ad(n,"'","&#39;")+j+("R$ "+A.bd(p.c,2))+j+("R$ "+A.bd(p.d,2))+"</td>\n</tr>\n"
 o=q.b
 m=o==null?null:o.b
-if(m==null)m=B.aaZ
+if(m==null)m=B.aaY
 if(m.length!==0)r+='<tr class="itens"><td></td><td colspan="3">'+new A.am(m,new A.aXQ(),A.a8(m).i("am<1,m>")).bW(0,"<br>")+"</td></tr>\n"}e=r}l=B.c.jK(b,0,new A.aXR())
 k=B.c.jK(b,0,new A.aXS())
 return'<!DOCTYPE html>\n<html lang="pt-BR">\n<head>\n<meta charset="utf-8">\n<title>Or\xe7amentos '+i+'</title>\n<style>\n  @page { size: A4; margin: 8mm; }\n  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; color: #121212; }\n  h1 { font-size: 16px; }\n  .gold { color: #9A7B2F; }\n  table { width: 100%; border-collapse: collapse; }\n  th { text-align: left; background: #121212; color: #F0F0F0; padding: 6px; font-size: 11px; }\n  td { padding: 6px; border-bottom: 0.4pt solid #ddd; }\n  td.num { text-align: right; font-weight: 600; }\n  tr.itens td { font-size: 11px; color: #444; border-bottom: 0.4pt solid #bbb; }\n  .empty { text-align: center; color: #707070; padding: 16px; }\n  .totais { margin-top: 12px; text-align: right; }\n</style>\n</head>\n<body>\n<h1>Or\xe7amentos '+i+'</h1>\n<p class="gold">'+A.kG(f)+"</p>\n<table>\n  <thead><tr><th>Data</th><th>Cliente</th><th>Valor</th><th>Comiss\xe3o</th></tr></thead>\n  <tbody>"+(e.charCodeAt(0)==0?e:e)+'</tbody>\n</table>\n<p class="totais">Total do m\xeas '+("R$ "+A.bd(l,2))+" \xb7 Comiss\xe3o "+("R$ "+A.bd(k,2))+"</p>\n</body>\n</html>\n"},
@@ -35352,7 +35352,7 @@ i=t.f
 if(!i.b(m)){q=null
 s=1
 break}l=m.h(0,"registros")
-if(!t.j.b(l)){q=B.ab0
+if(!t.j.b(l)){q=B.ab_
 s=1
 break}k=A.b([],t.tr)
 for(h=J.bq(l),g=t.N,f=t.z;h.t();){j=h.gU()
@@ -36412,7 +36412,7 @@ ama(a){var s=a/100
 return(s<=0.0031308?s*12.92:1.055*Math.pow(s,0.4166666666666667)-0.055)*255},
 aZP(a){var s=Math.pow(Math.abs(a),0.42)
 return A.ui(a)*400*s/(s+27.13)},
-aZQ(a){var s=A.b_9(a,B.adt),r=A.aZP(s[0]),q=A.aZP(s[1]),p=A.aZP(s[2])
+aZQ(a){var s=A.b_9(a,B.ads),r=A.aZP(s[0]),q=A.aZP(s[1]),p=A.aZP(s[2])
 return Math.atan2((r+q-2*p)/9,(11*r+-12*q+p)/11)},
 bi7(a,b){var s,r,q,p,o,n=B.f.ac(b,4)<=1?0:100,m=(b&1)===0?0:100
 if(b<4){s=(a-n*0.7152-m*0.0722)/0.2126
@@ -37908,7 +37908,7 @@ CA(){var s=this.as
 s===$&&A.a()
 return s},
 CB(a,b,c,d){var s,r,q,p
-if(a<0||b<0)return B.abb
+if(a<0||b<0)return B.aba
 s=this.a
 s===$&&A.a()
 s=s.a
@@ -38716,7 +38716,7 @@ aBu(a,b,c){var s,r,q,p,o,n,m,l=this.ar3(c.c)
 for(s=l.length,r=A.a8(a).i("aI<1>"),q=r.i("E.E"),p=0;p<s;++p){o=A.Y(new A.aI(a,new A.aky(l[p],b),r),q)
 if(o.length!==0)return B.c.gag(this.a09(o,b))}n=this.a09(a,b)
 if(n.length===1)return B.c.gag(n)
-for(p=0;p<7;++p){m=A.bhw(n,new A.akz(B.a5Q[p]))
+for(p=0;p<7;++p){m=A.bhw(n,new A.akz(B.a5P[p]))
 if(m!=null)return m}return B.c.gag(n)},
 ar3(a){var s,r,q
 if(B.mm.av(a)){s=B.mm.h(0,a)
@@ -41783,7 +41783,7 @@ j(a,b){if(b==null)return!1
 if(!(b instanceof A.tB))return!1
 return b.d===this.d&&b.b==this.b&&A.iY(b.c,this.c)},
 gD(a){var s=this,r=s.c
-return A.T(s.d,s.a,s.b,A.bR(r==null?B.aaV:r),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
+return A.T(s.d,s.a,s.b,A.bR(r==null?B.aaU:r),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
 $ik5:1}
 A.pH.prototype={
 akl(a,b,c,d){var s=this,r=A.bfO(a,s,"BackendImage",new A.ajU(),new A.ajV(),t.ay,t.u2)
@@ -43933,7 +43933,7 @@ aqQ(){var s=this,r=s.r
 if(r==null){r=s.r=new A.Pz(s.c)
 r.d=new A.akh(s)}return r},
 V5(a){var s,r=this
-if(B.c.p(B.aei,a.type)){s=r.aqQ()
+if(B.c.p(B.aeh,a.type)){s=r.aqQ()
 s.toString
 s.saIl(r.c.$0().lF(5e5))
 if(r.f!==B.vN){r.f=B.vN
@@ -54360,7 +54360,7 @@ h=r[4]
 g=r[5]
 f=r[6]
 e=r[7]
-for(d=l,q=0;q<64;++q,e=f,f=g,g=h,h=b,i=j,j=k,k=d,d=a){c=(e+(((h>>>6|h<<26)^(h>>>11|h<<21)^(h>>>25|h<<7))>>>0)>>>0)+(((h&g^~h&f)>>>0)+(B.a60[q]+s[q]>>>0)>>>0)>>>0
+for(d=l,q=0;q<64;++q,e=f,f=g,g=h,h=b,i=j,j=k,k=d,d=a){c=(e+(((h>>>6|h<<26)^(h>>>11|h<<21)^(h>>>25|h<<7))>>>0)>>>0)+(((h&g^~h&f)>>>0)+(B.a6_[q]+s[q]>>>0)>>>0)>>>0
 b=i+c>>>0
 a=c+((((d>>>2|d<<30)^(d>>>13|d<<19)^(d>>>22|d<<10))>>>0)+((d&k^d&j^k&j)>>>0)>>>0)>>>0}r.$flags&2&&A.aE(r)
 r[0]=d+l>>>0
@@ -61821,7 +61821,7 @@ A.aQV.prototype={
 $2(a,b){return this.a.B$.d5(a,this.b)},
 $S:18}
 A.a3D.prototype={
-gL2(){return B.a5N},
+gL2(){return B.a5M},
 Rg(a){var s
 switch(a.a){case 0:s=this.d.b
 break
@@ -63059,14 +63059,14 @@ A.a9t.prototype={
 pR(){return this.cy},
 w8(a){this.al()},
 mY(a){a.toString
-return B.a9m[A.et(a)]},
+return B.a9n[A.et(a)]},
 nh(){var s=this.y
 return(s==null?A.n(this).i("bh.T").a(s):s).a}}
 A.a9s.prototype={
 pR(){return this.cy},
 w8(a){this.al()},
 mY(a){a.toString
-return B.ad0[A.et(a)]},
+return B.ad_[A.et(a)]},
 nh(){var s=this.y
 return(s==null?A.n(this).i("bh.T").a(s):s).a}}
 A.a4v.prototype={
@@ -66525,7 +66525,7 @@ A.aR9.prototype={
 $0(){return A.b([],t.q1)},
 $S:700}
 A.a4E.prototype={
-gL2(){return B.a6T},
+gL2(){return B.a6S},
 Rg(a){var s,r=this
 switch(a.a){case 0:s=r.d.ax
 break
@@ -67587,7 +67587,7 @@ r.f=s.d},
 $S:0}
 A.Vi.prototype={
 F(a){var s=this.c.Y(0,new A.f(0,40.95))
-return A.b64(A.j3(null,B.TW,!0),B.q,new A.yk(1,B.ac6,new A.dk(B.Pd,B.y)),s,1.25,B.aqx)}}
+return A.b64(A.j3(null,B.TW,!0),B.q,new A.yk(1,B.ac5,new A.dk(B.Pd,B.y)),s,1.25,B.aqx)}}
 A.uh.prototype={
 O(){return"MaterialType."+this.b}}
 A.ue.prototype={
@@ -67734,7 +67734,7 @@ T1(a){return B.f.k(A.aO(a))},
 aa2(a){return this.a0n(A.aY(a))+"/"+this.a0n(A.bZ(a))+"/"+B.b.cs(B.f.k(A.aO(a)),4,"0")},
 aa3(a){return B.a8Z[A.mv(a)-1]+", "+B.e7[A.aY(a)-1]+" "+A.bZ(a)},
 HU(a){var s=B.bf[A.aY(a)-1]
-return B.a5r[A.mv(a)-1]+", "+s+" "+A.bZ(a)+", "+A.aO(a)},
+return B.a5q[A.mv(a)-1]+", "+s+" "+A.bZ(a)+", "+A.aO(a)},
 HV(a){var s=B.f.k(A.aO(a))
 return B.bf[A.aY(a)-1]+" "+s},
 acf(a){var s,r,q,p,o,n,m=null
@@ -68141,7 +68141,7 @@ $3(a,b,c){return new A.rC(b,this.a,!1,c,null)},
 $S:234}
 A.XL.prototype={
 alE(a){var s=t.Tr
-s=A.Y(new A.am(B.a9J,new A.ask(a),s),s.i("aB.E"))
+s=A.Y(new A.am(B.a9K,new A.ask(a),s),s.i("aB.E"))
 return s},
 j(a,b){if(b==null)return!1
 if(this===b)return!0
@@ -68367,7 +68367,7 @@ A.aGz.prototype={
 $0(){},
 $S:0}
 A.Bf.prototype={
-ab(){return new A.M6(B.ab5,this.$ti.i("M6<1>"))}}
+ab(){return new A.M6(B.ab4,this.$ti.i("M6<1>"))}}
 A.M6.prototype={
 aq(){this.aK()
 this.a4R()},
@@ -74095,7 +74095,7 @@ ga3B(){var s=this.f
 return s==null?this.f=this.a.c.a8e():s},
 gU_(){var s,r,q,p=this,o=p.gkw(),n=p.r
 if(n!=null&&o.j(0,p.w))return n
-if(!isFinite(o.a)||!isFinite(o.b))s=B.aaW
+if(!isFinite(o.a)||!isFinite(o.b))s=B.aaV
 else if(o.j(0,B.j))s=p.ga3B()
 else{r=p.ga3B()
 q=A.a8(r).i("am<1,q5>")
@@ -74543,7 +74543,7 @@ p=e==null?h.grI():e
 o=h.r
 o=o==null?g:o*a2+a1
 n=h.w
-n=n==null?g:B.aez[B.f.dV(n.gtz(),0,8)]
+n=n==null?g:B.aey[B.f.dV(n.gtz(),0,8)]
 m=h.y
 m=m==null?g:m*a6+a5
 l=h.z
@@ -84668,7 +84668,7 @@ break
 case 1:return A.w(q,r)}})
 return A.x($async$NP,r)},
 aqv(a,b){var s,r,q,p
-if(a===b)return B.ab8
+if(a===b)return B.ab7
 s=A.b([],t.QP)
 if(a==null)s.push(b)
 else{r=B.c.eY(B.j3,a)
@@ -86981,7 +86981,7 @@ this.i3()}}
 A.ra.prototype={
 k(a){return"Entry#"+A.bB(this)+"("+this.d.k(0)+")"}}
 A.Ck.prototype={
-ab(){return new A.JO(A.aA(t.me),B.ab3,null,null)},
+ab(){return new A.JO(A.aA(t.me),B.ab2,null,null)},
 aPF(a,b){return this.w.$2(a,b)},
 aM6(a,b){return this.x.$2(a,b)}}
 A.JO.prototype={
@@ -87220,7 +87220,7 @@ q=m.a
 p=q.e==null?A.baC():new A.aUt(m)
 q=q.ch
 q.toString
-o=A.b5s(B.w,r,s,q,p,m.gaxQ(),l,m.gayp(),B.ab7,!0,"nav",B.ayP)
+o=A.b5s(B.w,r,s,q,p,m.gaxQ(),l,m.gayp(),B.ab6,!0,"nav",B.ayP)
 k.a=o
 s=o}else m.a.toString
 if(s!=null)k.a=A.bhH(!0,s,"Navigator Scope",!0,l,l,l,l)
@@ -89933,7 +89933,7 @@ q.cj.a_(r)
 q.cr.a_(r)
 i.PV()
 r=i.garp()
-l=A.b6n(h.x,g,s,n,h.cy,B.d7,j,0,0,p,r,i.gaue(),i.gaug(),m,r,i.gauk(),i.gaum(),o,h,B.ab1,h.cx,B.d7,k,h.CW,q.B1,l)
+l=A.b6n(h.x,g,s,n,h.cy,B.d7,j,0,0,p,r,i.gaue(),i.gaug(),m,r,i.gauk(),i.gaum(),o,h,B.ab0,h.cx,B.d7,k,h.CW,q.B1,l)
 i.e!==$&&A.aH()
 i.e=l
 return i},
@@ -93776,7 +93776,7 @@ j(a,b){var s=this
 if(b==null)return!1
 if(J.Z(b)!==A.G(s))return!1
 return b instanceof A.bz&&b.a===s.a&&b.b==s.b&&b.d===s.d&&A.cR(null,null)},
-gD(a){return A.T(this.a,this.b,null,this.d,A.bR(B.aaY),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
+gD(a){return A.T(this.a,this.b,null,this.d,A.bR(B.aaX),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
 k(a){return"IconData(U+"+B.b.cs(B.f.lz(this.a,16).toUpperCase(),5,"0")+")"}}
 A.tY.prototype={
 dr(a){return!this.w.j(0,a.w)},
@@ -95301,7 +95301,7 @@ a=a8?a2:a4.fx
 if(a==null)a=a3.b.f.z
 a4=a8?a2:a4.fy
 if(a4==null)a4=a3.b.f.Q
-a0=new A.FG(a5,a7,s,r,m,q,p,a6,f===!0,o,n,h,g,l,k,j,i,e,new A.xt(a2),B.ab6,d===!0,c,b,a,a4,A.bj9(a3))
+a0=new A.FG(a5,a7,s,r,m,q,p,a6,f===!0,o,n,h,g,l,k,j,i,e,new A.xt(a2),B.ab5,d===!0,c,b,a,a4,A.bj9(a3))
 if(!a0.j(0,a1.e))a1.C(new A.aMZ(a1,a0))},
 Hi(){if(this.d==null)this.vC()},
 Sb(){this.vC()},
@@ -96164,7 +96164,7 @@ F(a){var s,r,q=this,p=null,o=q.gatL(),n=A.m7(a),m=q.cq$,l=q.d
 l===$&&A.a()
 s=q.a.ay
 if(l.gV()==null){r=q.gYD()
-r=J.mf(r.slice(0),A.a8(r).c)}else r=B.aba
+r=J.mf(r.slice(0),A.a8(r).c)}else r=B.ab9
 return A.b4z(new A.e1(new A.arD(q,a),A.q9(B.cM,new A.Pv(!1,A.aZD(A.l_(!0,p,A.Jn(m,new A.yF(r,s,l)),p,p,p,q.y,!1,p,p,p,p,p,!0),p,n),p),p,o,q.gaxj(),p,p,o),p,t.w3))}}
 A.ary.prototype={
 $1(a){var s,r=this.a
@@ -102551,7 +102551,7 @@ a.at=B.h8},
 $S:238}
 A.awa.prototype={
 $0(){var s=t.mf
-return A.b6Q(this.a,A.dH(new A.aI(B.adD,new A.aw9(),s),s.i("E.E")))},
+return A.b6Q(this.a,A.dH(new A.aI(B.adC,new A.aw9(),s),s.i("E.E")))},
 $S:239}
 A.aw9.prototype={
 $1(a){return a!==B.c1},
@@ -102994,7 +102994,7 @@ r.FT()
 return s.bE()},
 l(){var s,r,q,p,o=this
 for(s=o.b,r=s.length,q=o.gNR(),p=0;p<s.length;s.length===r||(0,A.B)(s),++p)s[p].R(q)
-o.b=B.ab2
+o.b=B.ab1
 o.y=!1
 o.eD()},
 eT(a,b){return a.hp(b)},
@@ -117933,7 +117933,7 @@ $S:679}
 A.ps.prototype={}
 A.ayy.prototype={
 aFR(a,b,c,d){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=A.b_I(c)
-if(e<=0||b.a.length===0)return B.ab4
+if(e<=0||b.a.length===0)return B.ab3
 s=A.b([],t.wO)
 for(r=b.gaPV(),q=r.length,p=J.dy(a),o=d!=null,n=0;n<r.length;r.length===q||(0,A.B)(r),++n){m=r[n]
 for(l=m.a,k=m.b;j=l+e,j<=k;l+=30){i=o&&l<d
@@ -119523,7 +119523,7 @@ gtI(){return"PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA\nNome fantasia: Perfe
 gtr(){return"Pol\xedtica de Privacidade"},
 glf(){return"Termos de Servi\xe7o"},
 gSV(){return"Dados de sa\xfade e LGPD"},
-gtY(){return B.acT},
+gtY(){return B.acS},
 gu5(){return B.a8Q},
 gTu(){return B.a48}}
 A.aGM.prototype={
@@ -119535,9 +119535,9 @@ gtI(){return"PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA\nTrade name: Perfect 
 gtr(){return"Privacy Policy"},
 glf(){return"Terms of Service"},
 gSV(){return"Health data and LGPD"},
-gtY(){return B.abq},
+gtY(){return B.abp},
 gu5(){return B.a3m},
-gTu(){return B.acO}}
+gTu(){return B.acN}}
 A.aGN.prototype={
 goC(){return"Politica de privacidad \u2014 PerfectGest-Clinica III"},
 goK(){return"Terminos de servicio \u2014 PerfectGest-Clinica III"},
@@ -119561,10 +119561,10 @@ gtr(){return"Pol\xedtica de Privacidade"},
 glf(){return"Termos e Condi\xe7\xf5es"},
 gqb(){return"Exclus\xe3o de Dados"},
 gSU(){return"Perguntas frequentes"},
-gtY(){return B.adU},
+gtY(){return B.adT},
 gu5(){return B.a3t},
-gS4(){return B.ad3},
-gSD(){return B.a6X}}
+gS4(){return B.ad2},
+gSD(){return B.a6W}}
 A.aON.prototype={
 goC(){return"Privacy Policy \u2014 Or\xe7amentos e Gest\xe3o"},
 goK(){return"Terms and Conditions \u2014 Or\xe7amentos e Gest\xe3o"},
@@ -119577,8 +119577,8 @@ gqb(){return"Data Deletion"},
 gSU(){return"FAQ"},
 gtY(){return B.a4t},
 gu5(){return B.a4V},
-gS4(){return B.a5u},
-gSD(){return B.abl}}
+gS4(){return B.a5t},
+gSD(){return B.abj}}
 A.aOO.prototype={
 goC(){return"Pol\xedtica de Privacidad \u2014 Or\xe7amentos e Gest\xe3o"},
 goK(){return"T\xe9rminos y Condiciones \u2014 Or\xe7amentos e Gest\xe3o"},
@@ -119591,8 +119591,8 @@ gqb(){return"Eliminaci\xf3n de Datos"},
 gSU(){return"Preguntas frecuentes"},
 gtY(){return B.a8i},
 gu5(){return B.a3e},
-gS4(){return B.a5f},
-gSD(){return B.adC}}
+gS4(){return B.a5e},
+gSD(){return B.adB}}
 A.a5.prototype={}
 A.eZ.prototype={}
 A.ay8.prototype={}
@@ -119614,7 +119614,7 @@ gRW(){return"Escolher este, ir para o cadastro"},
 gUU(){return"Escrit\xf3rio com sistema de gerenciamento digital em Caxias do Sul/RS"},
 gUT(){return"PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA atende Microempreendedor Individual (MEI) e Microempresa (ME). Sistema de gerenciamento digital por IA, com um contador habilitado assinando os livros oficiais (PAdES). Sem 13o do contabilista. N\xe3o \xe9 aplicativo do governo: portais oficiais continuam sendo a fonte das obriga\xe7\xf5es."},
 gSF(){return"O que o app faz"},
-gSE(){return B.a9N},
+gSE(){return B.a9O},
 gLd(){return"Como funciona"},
 gL8(){return"A. Escolha o plano nesta p\xe1gina"},
 gL7(){return"A tabela \xe9 de honor\xe1rios do escrit\xf3rio (boleto/CNPJ)."},
@@ -119799,7 +119799,7 @@ break
 default:s=""
 break}return s},
 gq1(){return"Perguntas frequentes"},
-gSC(){return B.a4X},
+gSC(){return B.aao},
 gHR(){return"Politica do app, termos, exclusao de dados, FAQ do app e privacidade do site."},
 gHS(){return"Politica de privacidade"},
 glf(){return"Termos de uso"},
@@ -119890,17 +119890,17 @@ break
 default:s=a
 break}return s},
 UD(a){var s
-switch(a){case"emissor_nf":s=B.a9Q
+switch(a){case"emissor_nf":s=B.a9i
 break
-case"cnpj_tecnico":s=B.abw
+case"cnpj_tecnico":s=B.abv
 break
-case"mei":s=B.ae4
+case"mei":s=B.ae3
 break
-case"fidelizado":s=B.ae9
+case"fidelizado":s=B.ae8
 break
-case"essencial":s=B.aeH
+case"essencial":s=B.aeG
 break
-case"standard":s=B.acA
+case"standard":s=B.acz
 break
 case"avancado":s=B.aad
 break
@@ -120111,7 +120111,7 @@ break
 default:s=""
 break}return s},
 gq1(){return"Short FAQ"},
-gSC(){return B.abd},
+gSC(){return B.aeI},
 gHR(){return"App policy, terms, data deletion, app FAQ, and site privacy."},
 gHS(){return"Privacy policy"},
 glf(){return"Terms of use"},
@@ -120202,19 +120202,19 @@ break
 default:s=a
 break}return s},
 UD(a){var s
-switch(a){case"emissor_nf":s=B.aah
+switch(a){case"emissor_nf":s=B.a51
 break
 case"cnpj_tecnico":s=B.a39
 break
 case"mei":s=B.a1e
 break
-case"fidelizado":s=B.adG
+case"fidelizado":s=B.adF
 break
 case"essencial":s=B.a8s
 break
-case"standard":s=B.a9j
+case"standard":s=B.a9k
 break
-case"avancado":s=B.adh
+case"avancado":s=B.adg
 break
 default:s=B.ai
 break}return s},
@@ -120238,7 +120238,7 @@ gRW(){return"Quiero este plan"},
 gUU(){return"Estudio con sistema de gesti\xf3n digital en Caxias do Sul/RS"},
 gUT(){return"PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA atiende Microemprendedor Individual (MEI) y Microempresa (ME). Sistema de gesti\xf3n digital con IA, con un contador habilitado que firma los libros oficiales (PAdES). Sin 13er sueldo del contador. No es una aplicaci\xf3n del gobierno: los portales oficiales siguen siendo la fuente de las obligaciones."},
 gSF(){return"Que hace la app"},
-gSE(){return B.a6b},
+gSE(){return B.a6a},
 gLd(){return"Como funciona"},
 gL8(){return"A. Elija el plan en esta p\xe1gina"},
 gL7(){return"La tabla es de honorarios del despacho (boleto/CNPJ)."},
@@ -120423,7 +120423,7 @@ break
 default:s=""
 break}return s},
 gq1(){return"Preguntas frecuentes"},
-gSC(){return B.a56},
+gSC(){return B.a7y},
 gHR(){return"Politica de la app, terminos, eliminacion de datos, FAQ de la app y privacidad del sitio."},
 gHS(){return"Politica de privacidad"},
 glf(){return"Terminos de uso"},
@@ -120514,19 +120514,19 @@ break
 default:s=a
 break}return s},
 UD(a){var s
-switch(a){case"emissor_nf":s=B.aaL
+switch(a){case"emissor_nf":s=B.abo
 break
-case"cnpj_tecnico":s=B.adb
+case"cnpj_tecnico":s=B.ada
 break
-case"mei":s=B.adi
+case"mei":s=B.adh
 break
 case"fidelizado":s=B.a18
 break
 case"essencial":s=B.a8a
 break
-case"standard":s=B.a5d
+case"standard":s=B.a5c
 break
-case"avancado":s=B.a5F
+case"avancado":s=B.a5E
 break
 default:s=B.ai
 break}return s},
@@ -122190,7 +122190,7 @@ o=A.dw(!1,B.J,!0,r,A.bT(s.ZA(!0),q,o),B.w,B.v,0,r,r,r,r,r,B.bn)
 return A.bT(new A.Fr(n,r,p,A.uB(p,0.35),o,B.j,A.bs7(),!0,!0,r,new A.aGm(s),r,r,r,r,!1,B.cM,r,r,t.za),q,r)},
 ZA(a){var s,r,q,p=this,o=null,n=!a&&p.d,m=p.a,l=m.r?44:28,k=a?o:new A.aGi(p),j=a?o:new A.aGj(p),i=a?o:new A.aGk(p),h=a?o:m.d,g=n?B.T0:B.h,f=A.bH(8),e=n||a?B.an:B.cx
 e=A.ej(e,n?2:1)
-s=a?B.adI:o
+s=a?B.adH:o
 m=m.c
 r=t.p
 m=A.b([A.ea(m.d,B.a6,o,22),B.ax,A.ch(A.k(m.b,o,o,o,o,B.awr,B.a9,o,o),1)],r)
@@ -122675,7 +122675,7 @@ if(!g)g=k&&j&&2<=i&&i<=4
 else g=f}else g=f
 if(g)s[p][h]=!0
 else s[p][h]=!1}}},
-aCd(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=B.a7e[this.b-1]
+aCd(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=B.a7d[this.b-1]
 for(s=e.length,r=this.e,q=0;q<s;++q)for(p=0;p<s;++p){o=e[q]
 n=e[p]
 if(r[o][n]!=null)continue
@@ -126821,7 +126821,7 @@ if(s==null){throw"DeferredLoading state error: code with hash '"+a+"' was not lo
 v.deferredInitialized[a]=true},
 deferredLibraryParts:{devolucao:[0,1,2,3,4,5],metallic:[0,2,6],politica:[0,1,2,7,3,8],pre_cadastro:[0,1,9],tecnologias:[],contabilgest_faq:[0,1,2,7,4,10]},
 deferredPartUris:["main.dart.js_5.part.js","main.dart.js_4.part.js","main.dart.js_6.part.js","main.dart.js_2.part.js","main.dart.js_3.part.js","main.dart.js_1.part.js","main.dart.js_11.part.js","main.dart.js_8.part.js","main.dart.js_7.part.js","main.dart.js_9.part.js","main.dart.js_10.part.js"],
-deferredPartHashes:["iUihKutOjRCM7kNc5xd2Tyr7yyY=","po4aagJjaG2UQc0Hd0WcZijfInA=","vhINiId6QQI5tnl7hiNnyNEKjBQ=","xteP8p3ZVh/u42mo3n06/UtZFWQ=","MvlR4TYylkxB+NY+aPBrj09SckQ=","lT9TD1fg5gOQU69cT41E7/++vfg=","Kx+Mwt6/QOQJ/FA10t7kseq5U6Q=","oEiPi/ZOChR8tsv7gnOq7UIAG8c=","s456d+bfye02dt+3qp06iXUCFdw=","7g6sD2so1rNZ2nNVtgdD6Q7RYpU=","/o5ehcifCMoobl9gZYO4SNZyUG8="],
+deferredPartHashes:["iUihKutOjRCM7kNc5xd2Tyr7yyY=","po4aagJjaG2UQc0Hd0WcZijfInA=","vhINiId6QQI5tnl7hiNnyNEKjBQ=","xteP8p3ZVh/u42mo3n06/UtZFWQ=","MvlR4TYylkxB+NY+aPBrj09SckQ=","lT9TD1fg5gOQU69cT41E7/++vfg=","1ik9ZYJI/xxbDOGIFHG4JeJTxAI=","oEiPi/ZOChR8tsv7gnOq7UIAG8c=","s456d+bfye02dt+3qp06iXUCFdw=","7g6sD2so1rNZ2nNVtgdD6Q7RYpU=","MwrduspLEui47EXJS0CfKajafFg="],
 typeUniverse:{eC:new Map(),tR:{},eT:{},tPV:{},sEA:[]},
 mangledGlobalNames:{r:"int",L:"double",eg:"num",m:"String",F:"bool",bE:"Null",V:"List",P:"Object",aF:"Map",b0:"JSObject"},
 mangledNames:{},
@@ -127300,7 +127300,7 @@ B.RA=new A.aAs()
 B.at=new A.a0m()
 B.dW=new A.aAx()
 B.i1=new A.Aa(0,0,0,0)
-B.ab6=s([],A.ac("A<aij>"))
+B.ab5=s([],A.ac("A<aij>"))
 B.aDC=new A.aAC()
 B.c_={}
 B.mk=new A.aa(B.c_,[],t.w)
@@ -127660,13 +127660,13 @@ B.UA=new A.fv(null,null,null,null,null,null,null,null,null,null,null,null,null,n
 B.lR=s([],t.jV)
 B.oB=new A.tr(B.lR,B.lR)
 B.aiF=new A.iD(540,1080)
-B.a7a=s([B.aiF],t.jV)
+B.a79=s([B.aiF],t.jV)
 B.aiH=new A.iD(720,780)
-B.a7c=s([B.aiH],t.jV)
-B.UB=new A.tr(B.a7a,B.a7c)
+B.a7b=s([B.aiH],t.jV)
+B.UB=new A.tr(B.a79,B.a7b)
 B.aiG=new A.iD(540,780)
-B.a7b=s([B.aiG],t.jV)
-B.UC=new A.tr(B.a7b,B.lR)
+B.a7a=s([B.aiG],t.jV)
+B.UC=new A.tr(B.a7a,B.lR)
 B.uJ=new A.ts(0,"uninitialized")
 B.UD=new A.ts(1,"initializingServices")
 B.uK=new A.ts(2,"initializedServices")
@@ -128228,13 +128228,13 @@ B.wk=new A.Fi(3,"endOfText")
 B.TD=new A.q(1,0.41568627450980394,0.41568627450980394,0.41568627450980394,B.i)
 B.T1=new A.q(1,0.7529411764705882,0.7529411764705882,0.7529411764705882,B.i)
 B.Tq=new A.q(1,1,0.8784313725490196,0.5098039215686274,B.i)
-B.acd=s([B.h,B.bH,B.TD,B.h,B.T1,B.Tq],t.t_)
-B.adY=s([0,0.12,0.38,0.52,0.78,1],t.n)
-B.a0V=new A.ez(B.dc,B.ka,B.b5,B.acd,B.adY,null)
+B.acc=s([B.h,B.bH,B.TD,B.h,B.T1,B.Tq],t.t_)
+B.adX=s([0,0.12,0.38,0.52,0.78,1],t.n)
+B.a0V=new A.ez(B.dc,B.ka,B.b5,B.acc,B.adX,null)
 B.TH=new A.q(1,0.1450980392156863,0.1450980392156863,0.1450980392156863,B.i)
 B.a84=s([B.h,B.iw,B.e0,B.TH,B.bH,B.f9],t.t_)
-B.aef=s([0,0.12,0.42,0.62,0.82,1],t.n)
-B.wl=new A.ez(B.dc,B.ka,B.b5,B.a84,B.aef,null)
+B.aee=s([0,0.12,0.42,0.62,0.82,1],t.n)
+B.wl=new A.ez(B.dc,B.ka,B.b5,B.a84,B.aee,null)
 B.U4=new A.q(1,0.19607843137254902,0.19607843137254902,0.19607843137254902,B.i)
 B.a3V=s([B.uA,B.oi,B.U4],t.t_)
 B.Ad=s([0,0.45,1],t.n)
@@ -128242,10 +128242,10 @@ B.a0W=new A.ez(B.cG,B.cT,B.b5,B.a3V,B.Ad,null)
 B.uC=new A.q(1,1,0.9764705882352941,0.7686274509803922,B.i)
 B.u8=new A.q(1,0.2901960784313726,0.2196078431372549,0.03137254901960784,B.i)
 B.a2b=s([B.uC,B.bG,B.an,B.e_,B.u8],t.t_)
-B.adm=s([0,0.25,0.55,0.8,1],t.n)
-B.a0X=new A.ez(B.cG,B.cT,B.b5,B.a2b,B.adm,null)
-B.aeD=s([B.oc,B.iw],t.t_)
-B.a0Y=new A.ez(B.cG,B.cT,B.b5,B.aeD,null,null)
+B.adl=s([0,0.25,0.55,0.8,1],t.n)
+B.a0X=new A.ez(B.cG,B.cT,B.b5,B.a2b,B.adl,null)
+B.aeC=s([B.oc,B.iw],t.t_)
+B.a0Y=new A.ez(B.cG,B.cT,B.b5,B.aeC,null,null)
 B.TL=new A.q(1,1,0.9529411764705882,0.8392156862745098,B.i)
 B.TS=new A.q(1,0.47843137254901963,0.3058823529411765,0.13333333333333333,B.i)
 B.ST=new A.q(1,0.23921568627450981,0.1411764705882353,0.06274509803921569,B.i)
@@ -128371,14 +128371,14 @@ B.wV=s(["Dydd Sul","Dydd Llun","Dydd Mawrth","Dydd Mercher","Dydd Iau","Dydd Gwe
 B.wW=s(["\u0ea1\u0eb1\u0e87\u0e81\u0ead\u0e99","\u0e81\u0eb8\u0ea1\u0e9e\u0eb2","\u0ea1\u0eb5\u0e99\u0eb2","\u0ec0\u0ea1\u0eaa\u0eb2","\u0e9e\u0eb6\u0e94\u0eaa\u0eb0\u0e9e\u0eb2","\u0ea1\u0eb4\u0e96\u0eb8\u0e99\u0eb2","\u0e81\u0ecd\u0ea5\u0eb0\u0e81\u0ebb\u0e94","\u0eaa\u0eb4\u0e87\u0eab\u0eb2","\u0e81\u0eb1\u0e99\u0e8d\u0eb2","\u0e95\u0eb8\u0ea5\u0eb2","\u0e9e\u0eb0\u0e88\u0eb4\u0e81","\u0e97\u0eb1\u0e99\u0ea7\u0eb2"],t.s)
 B.a2X=s(["prije Krista","poslije Krista"],t.s)
 B.wX=s(["Paz","Pzt","Sal","\xc7ar","Per","Cum","Cmt"],t.s)
-B.acU=s([137,80,78,71,13,10,26,10],t.Z)
+B.acT=s([137,80,78,71,13,10,26,10],t.Z)
 B.YA=new A.pT(0,"png")
 B.YI=new A.mb(B.YA,!1,0,"png")
-B.Yy=new A.nM(B.acU,B.YI,0,"png")
-B.ad8=s([71,73,70,56,55,97],t.Z)
-B.Yx=new A.nM(B.ad8,B.le,1,"gif87a")
-B.a9s=s([71,73,70,56,57,97],t.Z)
-B.Yw=new A.nM(B.a9s,B.le,2,"gif89a")
+B.Yy=new A.nM(B.acT,B.YI,0,"png")
+B.ad7=s([71,73,70,56,55,97],t.Z)
+B.Yx=new A.nM(B.ad7,B.le,1,"gif87a")
+B.a9t=s([71,73,70,56,57,97],t.Z)
+B.Yw=new A.nM(B.a9t,B.le,2,"gif89a")
 B.a1O=s([255,216,255],t.Z)
 B.YB=new A.pT(2,"jpeg")
 B.YM=new A.mb(B.YB,!1,3,"jpeg")
@@ -128414,8 +128414,8 @@ B.wi=new A.a5("7. Contacto","suporte@perfectgestdev.com")
 B.a3e=s([B.a0p,B.a0o,B.a_b,B.a_n,B.a_i,B.ZG,B.ZF,B.wi],t.h)
 B.a8h=s([0.41233895,0.35762064,0.18051042],t.n)
 B.a53=s([0.2126,0.7152,0.0722],t.n)
-B.ae5=s([0.01932141,0.11916382,0.95034478],t.n)
-B.a3f=s([B.a8h,B.a53,B.ae5],t.zg)
+B.ae4=s([0.01932141,0.11916382,0.95034478],t.n)
+B.a3f=s([B.a8h,B.a53,B.ae4],t.zg)
 B.x=s([5,6],t.t)
 B.a3i=s(["\u0441\u0456\u0447\u0435\u043d\u044c","\u043b\u044e\u0442\u0438\u0439","\u0431\u0435\u0440\u0435\u0437\u0435\u043d\u044c","\u043a\u0432\u0456\u0442\u0435\u043d\u044c","\u0442\u0440\u0430\u0432\u0435\u043d\u044c","\u0447\u0435\u0440\u0432\u0435\u043d\u044c","\u043b\u0438\u043f\u0435\u043d\u044c","\u0441\u0435\u0440\u043f\u0435\u043d\u044c","\u0432\u0435\u0440\u0435\u0441\u0435\u043d\u044c","\u0436\u043e\u0432\u0442\u0435\u043d\u044c","\u043b\u0438\u0441\u0442\u043e\u043f\u0430\u0434","\u0433\u0440\u0443\u0434\u0435\u043d\u044c"],t.s)
 B.a3j=s(["1. \xe7eyrek","2. \xe7eyrek","3. \xe7eyrek","4. \xe7eyrek"],t.s)
@@ -128545,18 +128545,18 @@ B.xr=s(["p. n. e.","n. e."],t.s)
 B.a4u=s(["f\xf8r Kristus","efter Kristus"],t.s)
 B.xs=s(["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"],t.s)
 B.j0=s(["1. kvartal","2. kvartal","3. kvartal","4. kvartal"],t.s)
-B.a6F=s([2,1.13276676],t.n)
+B.a6E=s([2,1.13276676],t.n)
 B.a2f=s([2.18349805,1.20311921],t.n)
-B.abL=s([2.33888662,1.28698796],t.n)
-B.ac3=s([2.48660575,1.36351941],t.n)
+B.abK=s([2.33888662,1.28698796],t.n)
+B.ac2=s([2.48660575,1.36351941],t.n)
 B.a4L=s([2.62226596,1.44717976],t.n)
-B.a5x=s([2.7514899,1.53385819],t.n)
+B.a5w=s([2.7514899,1.53385819],t.n)
 B.a9d=s([3.36298265,1.98288283],t.n)
-B.a7j=s([4.08649929,2.23811846],t.n)
+B.a7i=s([4.08649929,2.23811846],t.n)
 B.a8G=s([4.85481134,2.47563463],t.n)
-B.a5_=s([5.62945551,2.72948597],t.n)
-B.a6I=s([6.43023796,2.98020421],t.n)
-B.xt=s([B.a6F,B.a2f,B.abL,B.ac3,B.a4L,B.a5x,B.a9d,B.a7j,B.a8G,B.a5_,B.a6I],t.zg)
+B.a4Z=s([5.62945551,2.72948597],t.n)
+B.a6H=s([6.43023796,2.98020421],t.n)
+B.xt=s([B.a6E,B.a2f,B.abK,B.ac2,B.a4L,B.a5w,B.a9d,B.a7i,B.a8G,B.a4Z,B.a6H],t.zg)
 B.a4v=s(["EEEE\u060c d MMMM\u060c y","d MMMM\u060c y","d MMM\u060c y","d/M/yy"],t.s)
 B.a4w=s(["v.Chr.","n.Chr."],t.s)
 B.a4y=s(["\u0b95\u0bbf.\u0bae\u0bc1.","\u0b95\u0bbf.\u0baa\u0bbf."],t.s)
@@ -128610,31 +128610,18 @@ B.a0R=new A.a5("6. Law","Laws of Brazil; venue Caxias do Sul/RS, without prejudi
 B.a_A=new A.a5("7. Contact","suporte@perfectgestdev.com")
 B.a4V=s([B.a01,B.a_h,B.a0Q,B.a_5,B.ZJ,B.a_s,B.a0R,B.a_A],t.h)
 B.a4W=s(["pred Kr.","po Kr."],t.s)
-B.WP=new A.eZ("O que \xe9 o Emissor de NF?","Honor\xe1rio de R$ 673,00 por R$ 480,00, mais o app R$ 19,99. Total R$ 499,99/m\xeas. Pelo aplicativo: 5 notas por dia e 150 no m\xeas. Nota feita fora do app n\xe3o entra nessa conta. A 151\xaa nota do m\xeas custa R$ 4,99. A 6\xaa do mesmo dia n\xe3o \xe9 excedente.")
-B.WN=new A.eZ("O que \xe9 o CNPJ T\xe9cnico?","Assinatura do App na Google Play: R$ 19,99/m\xeas. Total mensal: R$ 19,99. \xc0 vista no ano: R$ 239,88. No aparelho: livro caixa, contas, pr\xf3-labore, lucros, IR, Carn\xea-Le\xe3o, relat\xf3rios e backup no Google Drive. O pedido deste card chega ao escrit\xf3rio para solicitar os servi\xe7os.")
-B.WQ=new A.eZ("Como funciona o contrato de honor\xe1rios?","O pedido \xe9 o contrato de honor\xe1rios do escrit\xf3rio (boleto/CNPJ). Depois do cadastro, voc\xea baixa o aplicativo na Google Play para acompanhar a contabilidade em tempo real.")
-B.WT=new A.eZ("O que o app traz de exclusivo?","NFS-e e NF-e com controle em tempo real, contas a receber e a pagar, pr\xf3-labore, lucros, folha, IR, Livro Caixa, assistente IA e suporte. O app transmite os dados ao escrit\xf3rio (CRC) quando habilitado. Nos planos com acompanhamento, um contador habilitado assina os livros.")
-B.X2=new A.eZ("B\xe1sico ou planos cont\xe1beis com contador ativo?","B\xe1sico Microempreendedor Individual (MEI): 12 parcelas de R$ 40,00. B\xe1sico Fidelizado (MEI): parcela de R$ 38,33/m\xeas, renovada a cada 12 meses; \xe0 vista anual R$ 456,99 (de R$ 711,82, desconto de R$ 254,83). Autocontabilidade no app. Planos com contador ativo: sistema com IA e contador habilitado assinando os livros. Essencial \xe9 o mais escolhido por ME. Mudan\xe7a de plano: suporte@perfectgestdev.com.")
-B.X_=new A.eZ("Quem cuida da contabilidade?","H\xe1 um Programador/Contador certificado que trabalhao com um sistema fechado de IA ativa que auxilia na solu\xe7\xe3o dos problemas e cuida das obrigal\xe7\xf5es.\nVoc\xea acompanha no aplicativo em tempo real, os dados da sua contabilidade s\xe3o processados no seu tele-movel, \n No dia 01 voc\xea envia para confer\xeancia os livros, esses livros s\xe3o checados eletronicamente por meio de inteligencia artifivial em um circuito fechado, em seguida \xe9 devolvido os livros assinados para voc\xea arquivar.")
-B.a4X=s([B.WP,B.WN,B.WQ,B.WT,B.X2,B.X_],t.VL)
-B.a4Y=s([18,15,10,12,15,18,15,12,12],t.n)
-B.a4Z=s(["tammikuu","helmikuu","maaliskuu","huhtikuu","toukokuu","kes\xe4kuu","hein\xe4kuu","elokuu","syyskuu","lokakuu","marraskuu","joulukuu"],t.s)
-B.a50=s(["1. ceturksnis","2. ceturksnis","3. ceturksnis","4. ceturksnis"],t.s)
-B.a51=s(["\u0434\u043e \u043d. \u0435.","\u043d. \u0435."],t.s)
+B.a4X=s([18,15,10,12,15,18,15,12,12],t.n)
+B.a4Y=s(["tammikuu","helmikuu","maaliskuu","huhtikuu","toukokuu","kes\xe4kuu","hein\xe4kuu","elokuu","syyskuu","lokakuu","marraskuu","joulukuu"],t.s)
+B.a5_=s(["1. ceturksnis","2. ceturksnis","3. ceturksnis","4. ceturksnis"],t.s)
+B.a50=s(["\u0434\u043e \u043d. \u0435.","\u043d. \u0435."],t.s)
+B.a51=s(["Promotional office fee R$ 480.00","App subscription R$ 19.99","Monthly total R$ 499.99","In the app: 5 notes per day and 150 per month","A note issued outside the app is not counted","From the 151st note of the month, R$ 4.99"],t.s)
 B.a52=s(["EEEE, d MMMM 'del' y","d MMMM 'del' y","d MMM y","d/M/yy"],t.s)
 B.xH=s(["\u0e27\u0e31\u0e19\u0e2d\u0e32\u0e17\u0e34\u0e15\u0e22\u0e4c","\u0e27\u0e31\u0e19\u0e08\u0e31\u0e19\u0e17\u0e23\u0e4c","\u0e27\u0e31\u0e19\u0e2d\u0e31\u0e07\u0e04\u0e32\u0e23","\u0e27\u0e31\u0e19\u0e1e\u0e38\u0e18","\u0e27\u0e31\u0e19\u0e1e\u0e24\u0e2b\u0e31\u0e2a\u0e1a\u0e14\u0e35","\u0e27\u0e31\u0e19\u0e28\u0e38\u0e01\u0e23\u0e4c","\u0e27\u0e31\u0e19\u0e40\u0e2a\u0e32\u0e23\u0e4c"],t.s)
 B.a54=s(["CC","OC"],t.s)
 B.a55=s(["S","L","M","K","M","C","L","S","W","P","L","G"],t.s)
-B.WR=new A.eZ("Qu\xe9 es el Emissor de NF?","Honorario de R$ 673,00 por R$ 480,00, m\xe1s la app R$ 19,99. Total R$ 499,99/mes. En la app: 5 notas por d\xeda y 150 en el mes. La nota hecha fuera de la app no entra en esa cuenta. La nota 151 del mes cuesta R$ 4,99. La 6\xaa del mismo d\xeda no es excedente.")
-B.WS=new A.eZ("Qu\xe9 es el CNPJ T\xe9cnico?","Suscripci\xf3n de la app en Google Play: R$ 19,99/mes. Total mensual: R$ 19,99. Al contado en el a\xf1o: R$ 239,88. En el aparato: libro de caja, cuentas, pro-labore, lucros, IR, Carn\xea-Le\xe3o, informes y copia en Google Drive. Este card env\xeda el pedido al despacho.")
-B.WU=new A.eZ("C\xf3mo funciona el contrato de honorarios?","El pedido es el contrato de honorarios del despacho (boleto/CNPJ). Despu\xe9s del registro, usted descarga la aplicaci\xf3n en Google Play para seguir la contabilidad en tiempo real.")
-B.WO=new A.eZ("Qu\xe9 trae de exclusivo la app?","NFS-e y NF-e con control en tiempo real, cuentas por cobrar y por pagar, pro-labore, utilidades, n\xf3mina, IR, libro de caja, asistente IA y soporte. La app transmite los datos al despacho (CRC) cuando est\xe1 habilitada. En los planes con seguimiento, un contador habilitado firma los libros.")
-B.WM=new A.eZ("B\xe1sico o planes contables con contador activo?","B\xe1sico Microemprendedor Individual (MEI): 12 cuotas de R$ 40,00. B\xe1sico Fidelizado (MEI): cuota de R$ 38,33/mes, renovada cada 12 meses; al contado anual R$ 456,99 (de R$ 711,82, descuento de R$ 254,83). Autocontabilidad en la app. Planes con contador activo: sistema con IA y contador habilitado que firma los libros. Esencial es el m\xe1s elegido por ME. Cambio de plan: suporte@perfectgestdev.com.")
-B.WZ=new A.eZ("Hay un equipo de contadores?","No. Hay un contador habilitado y un sistema inteligente; usted acompa\xf1a en la aplicaci\xf3n en tiempo real (con la habilitaci\xf3n, los datos llegan al despacho).")
-B.a56=s([B.WR,B.WS,B.WU,B.WO,B.WM,B.WZ],t.VL)
 B.eB=s(["S","M","T","O","T","F","L"],t.s)
-B.a58=s(["\u0570\u0578\u0582\u0576\u057e\u0561\u0580\u056b","\u0583\u0565\u057f\u0580\u057e\u0561\u0580\u056b","\u0574\u0561\u0580\u057f\u056b","\u0561\u057a\u0580\u056b\u056c\u056b","\u0574\u0561\u0575\u056b\u057d\u056b","\u0570\u0578\u0582\u0576\u056b\u057d\u056b","\u0570\u0578\u0582\u056c\u056b\u057d\u056b","\u0585\u0563\u0578\u057d\u057f\u0578\u057d\u056b","\u057d\u0565\u057a\u057f\u0565\u0574\u0562\u0565\u0580\u056b","\u0570\u0578\u056f\u057f\u0565\u0574\u0562\u0565\u0580\u056b","\u0576\u0578\u0575\u0565\u0574\u0562\u0565\u0580\u056b","\u0564\u0565\u056f\u057f\u0565\u0574\u0562\u0565\u0580\u056b"],t.s)
-B.a5a=s(["\xc71","\xc72","\xc73","\xc74"],t.s)
+B.a57=s(["\u0570\u0578\u0582\u0576\u057e\u0561\u0580\u056b","\u0583\u0565\u057f\u0580\u057e\u0561\u0580\u056b","\u0574\u0561\u0580\u057f\u056b","\u0561\u057a\u0580\u056b\u056c\u056b","\u0574\u0561\u0575\u056b\u057d\u056b","\u0570\u0578\u0582\u0576\u056b\u057d\u056b","\u0570\u0578\u0582\u056c\u056b\u057d\u056b","\u0585\u0563\u0578\u057d\u057f\u0578\u057d\u056b","\u057d\u0565\u057a\u057f\u0565\u0574\u0562\u0565\u0580\u056b","\u0570\u0578\u056f\u057f\u0565\u0574\u0562\u0565\u0580\u056b","\u0576\u0578\u0575\u0565\u0574\u0562\u0565\u0580\u056b","\u0564\u0565\u056f\u057f\u0565\u0574\u0562\u0565\u0580\u056b"],t.s)
+B.a59=s(["\xc71","\xc72","\xc73","\xc74"],t.s)
 B.akN=new A.fQ("v4_incolor","Vidro incolor 4 mm (padr\xe3o)")
 B.akP=new A.fQ("v4_fume","Vidro 4 mm fum\xea")
 B.akS=new A.fQ("v6_incolor","Vidro 6 mm incolor")
@@ -128651,59 +128638,59 @@ B.akR=new A.fQ("vt8_fume","Vidro temperado 8 mm fum\xea")
 B.akW=new A.fQ("vt10_incolor","Vidro temperado 10 mm incolor")
 B.al0=new A.fQ("vt10_fume","Vidro temperado 10 mm fum\xea")
 B.eC=s([B.akN,B.akP,B.akS,B.akY,B.akZ,B.akQ,B.al_,B.akX,B.akU,B.akV,B.akT,B.akO,B.akR,B.akW,B.al0],A.ac("A<fQ>"))
-B.a5b=s(["Ch1","Ch2","Ch3","Ch4"],t.s)
-B.a5c=s(["gen.","febr.","mar\xe7","abr.","maig","juny","jul.","ag.","set.","oct.","nov.","des."],t.s)
-B.a5d=s(["Para Microempresa (ME) en crecimiento","Libro de caja","Cuentas por cobrar y por pagar","Pro-labore","Retiro de utilidades","Obligaciones del mes","Asistente de inteligencia artificial",u.f,u.C,"Hasta 20 notas fiscales por mes",'Hasta 2 empleados con contrato formal\n( Contratar / incluir el servicio de "Contador hace la n\xf3mina" junto con el plan.)',u.b,"Soporte del estudio"],t.s)
+B.a5a=s(["Ch1","Ch2","Ch3","Ch4"],t.s)
+B.a5b=s(["gen.","febr.","mar\xe7","abr.","maig","juny","jul.","ag.","set.","oct.","nov.","des."],t.s)
+B.a5c=s(["Para Microempresa (ME) en crecimiento","Libro de caja","Cuentas por cobrar y por pagar","Pro-labore","Retiro de utilidades","Obligaciones del mes","Asistente de inteligencia artificial",u.f,u.C,"Hasta 20 notas fiscales por mes",'Hasta 2 empleados con contrato formal\n( Contratar / incluir el servicio de "Contador hace la n\xf3mina" junto con el plan.)',u.b,"Soporte del estudio"],t.s)
 B.xI=s(["\u0930\u0935\u093f","\u0938\u094b\u092e","\u092e\u0902\u0917\u0932","\u092c\u0941\u0927","\u0917\u0941\u0930\u0941","\u0936\u0941\u0915\u094d\u0930","\u0936\u0928\u093f"],t.s)
 B.d1=s(["D","L","M","M","J","V","S"],t.s)
 B.xJ=s(["\u0b9c\u0ba9.","\u0baa\u0bbf\u0baa\u0bcd.","\u0bae\u0bbe\u0bb0\u0bcd.","\u0b8f\u0baa\u0bcd.","\u0bae\u0bc7","\u0b9c\u0bc2\u0ba9\u0bcd","\u0b9c\u0bc2\u0bb2\u0bc8","\u0b86\u0b95.","\u0b9a\u0bc6\u0baa\u0bcd.","\u0b85\u0b95\u0bcd.","\u0ba8\u0bb5.","\u0b9f\u0bbf\u0b9a."],t.s)
-B.a5e=s(["avanti Cristo","dopo Cristo"],t.s)
+B.a5d=s(["avanti Cristo","dopo Cristo"],t.s)
 B.a_R=new A.a5("Introducci\xf3n","Ultima actualizacion: 11 de noviembre de 2026\nOr\xe7amentos e Gest\xe3o es local-first. Agenda, presupuestos y caja no se envian automaticamente a servidores de la desarrolladora. Sitio: https://perfectgestdev.com.")
 B.a04=new A.a5("Como eliminar","- En la app: Ajustes \u2192 eliminar datos en este aparato\n- Android: Ajustes \u2192 Apps \u2192 Or\xe7amentos e Gest\xe3o \u2192 Almacenamiento \u2192 Borrar datos\n- Desinstalar la aplicacion\n\nSin copia externa no hay recuperacion. Borre copias compartidas donde las guardo.")
 B.a0m=new A.a5("Telemetria","Eventos genericos de Firebase y registro tecnico minimo (Firestore). Correo suporte@perfectgestdev.com. Hasta 15 dias habiles. La eliminacion local no borra por si sola el registro en Google.")
-B.a5f=s([B.a_R,B.a04,B.a0m],t.h)
+B.a5e=s([B.a_R,B.a04,B.a0m],t.h)
 B.xK=s(["\u09b0\u09ac\u09bf","\u09b8\u09cb\u09ae","\u09ae\u0999\u09cd\u0997\u09b2","\u09ac\u09c1\u09a7","\u09ac\u09c3\u09b9\u09b8\u09cd\u09aa\u09a4\u09bf","\u09b6\u09c1\u0995\u09cd\u09b0","\u09b6\u09a8\u09bf"],t.s)
 B.xL=s(["Jan","Feb","Mac","Apr","Mei","Jun","Jul","Ogo","Sep","Okt","Nov","Dis"],t.s)
-B.a5g=s(["EEEE 'den' d. MMMM y","d. MMMM y","d. MMM y","dd.MM.y"],t.s)
-B.a5i=s(["ap.","ip."],t.s)
+B.a5f=s(["EEEE 'den' d. MMMM y","d. MMMM y","d. MMM y","dd.MM.y"],t.s)
+B.a5h=s(["ap.","ip."],t.s)
 B.hp=s(["Ene","Peb","Mar","Abr","May","Hun","Hul","Ago","Set","Okt","Nob","Dis"],t.s)
 B.lt=s(["Jan","Feb","M\xe4r","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"],t.s)
-B.a5l=s(["af","am","ar","as","az","be","bg","bn","bo","bs","ca","cs","cy","da","de","el","en","es","et","eu","fa","fi","fil","fr","ga","gl","gsw","gu","he","hi","hr","hu","hy","id","is","it","ja","ka","kk","km","kn","ko","ky","lo","lt","lv","mk","ml","mn","mr","ms","my","nb","ne","nl","no","or","pa","pl","pt","ro","ru","si","sk","sl","sq","sr","sv","sw","ta","te","th","tl","tr","ug","uk","ur","uz","vi","zh","zu"],t.s)
-B.a5m=s(["\u043f\u0440\u0432\u0438 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","\u0434\u0440\u0443\u0433\u0438 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","\u0442\u0440\u0435\u045b\u0438 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","\u0447\u0435\u0442\u0432\u0440\u0442\u0438 \u043a\u0432\u0430\u0440\u0442\u0430\u043b"],t.s)
+B.a5k=s(["af","am","ar","as","az","be","bg","bn","bo","bs","ca","cs","cy","da","de","el","en","es","et","eu","fa","fi","fil","fr","ga","gl","gsw","gu","he","hi","hr","hu","hy","id","is","it","ja","ka","kk","km","kn","ko","ky","lo","lt","lv","mk","ml","mn","mr","ms","my","nb","ne","nl","no","or","pa","pl","pt","ro","ru","si","sk","sl","sq","sr","sv","sw","ta","te","th","tl","tr","ug","uk","ur","uz","vi","zh","zu"],t.s)
+B.a5l=s(["\u043f\u0440\u0432\u0438 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","\u0434\u0440\u0443\u0433\u0438 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","\u0442\u0440\u0435\u045b\u0438 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","\u0447\u0435\u0442\u0432\u0440\u0442\u0438 \u043a\u0432\u0430\u0440\u0442\u0430\u043b"],t.s)
 B.hq=s(["Segoe UI Web","Helvetica Neue","Arial","sans-serif"],t.s)
-B.a5n=s(["1. hiruhilekoa","2. hiruhilekoa","3. hiruhilekoa","4. hiruhilekoa"],t.s)
+B.a5m=s(["1. hiruhilekoa","2. hiruhilekoa","3. hiruhilekoa","4. hiruhilekoa"],t.s)
 B.lu=s(["{1}, {0}","{1}, {0}","{1}, {0}","{1} {0}"],t.s)
 B.xM=s(["\u17a2","\u1785","\u17a2","\u1796","\u1796","\u179f","\u179f"],t.s)
 B.xN=s(["januar","februar","mart","april","maj","jun","jul","avgust","septembar","oktobar","novembar","decembar"],t.s)
 B.br=s(["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],t.s)
 B.xO=s(["\u053f","\u0535","\u0535","\u0549","\u0540","\u0548","\u0547"],t.s)
 B.hr=s(["\u661f\u671f\u65e5","\u661f\u671f\u4e00","\u661f\u671f\u4e8c","\u661f\u671f\u4e09","\u661f\u671f\u56db","\u661f\u671f\u4e94","\u661f\u671f\u516d"],t.s)
-B.a5p=s(["\u0d1e\u0d3e","\u0d24\u0d3f","\u0d1a\u0d4a","\u0d2c\u0d41","\u0d35\u0d4d\u0d2f\u0d3e","\u0d35\u0d46","\u0d36"],t.s)
+B.a5o=s(["\u0d1e\u0d3e","\u0d24\u0d3f","\u0d1a\u0d4a","\u0d2c\u0d41","\u0d35\u0d4d\u0d2f\u0d3e","\u0d35\u0d46","\u0d36"],t.s)
 B.lv=s(["\u1798\u1780\u179a\u17b6","\u1780\u17bb\u1798\u17d2\u1797\u17c8","\u1798\u17b8\u1793\u17b6","\u1798\u17c1\u179f\u17b6","\u17a7\u179f\u1797\u17b6","\u1798\u17b7\u1790\u17bb\u1793\u17b6","\u1780\u1780\u17d2\u1780\u178a\u17b6","\u179f\u17b8\u17a0\u17b6","\u1780\u1789\u17d2\u1789\u17b6","\u178f\u17bb\u179b\u17b6","\u179c\u17b7\u1785\u17d2\u1786\u17b7\u1780\u17b6","\u1792\u17d2\u1793\u17bc"],t.s)
-B.a5q=s(["pred Kristom","po Kristovi"],t.s)
-B.a5r=s(["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],t.s)
-B.a5s=s(["\u0e81\u0ec8\u0ead\u0e99 \u0e84.\u0eaa.","\u0e84.\u0eaa."],t.s)
+B.a5p=s(["pred Kristom","po Kristovi"],t.s)
+B.a5q=s(["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],t.s)
+B.a5r=s(["\u0e81\u0ec8\u0ead\u0e99 \u0e84.\u0eaa.","\u0e84.\u0eaa."],t.s)
 B.xP=s(["zo","ma","di","wo","do","vr","za"],t.s)
 B.a03=new A.a5("Introduction","Last updated: 11 November 2026\nOr\xe7amentos e Gest\xe3o is local-first. Agenda, quotes and cash are not sent automatically to the developer's servers. Website: https://perfectgestdev.com.")
 B.a0a=new A.a5("How to delete","- In the app: Settings \u2192 delete data on this device\n- Android: Settings \u2192 Apps \u2192 Or\xe7amentos e Gest\xe3o \u2192 Storage \u2192 Clear data\n- Uninstall the app\n\nWithout an external copy there is no recovery. Delete shared backups/PDFs where you saved them.")
 B.a0S=new A.a5("Telemetry","Generic Firebase events and a minimal technical record (Firestore). Email suporte@perfectgestdev.com (subject: Technical data deletion). Up to 15 business days. Local deletion does not by itself erase the Google-side record.")
-B.a5u=s([B.a03,B.a0a,B.a0S],t.h)
-B.a5v=s(["\u044f\u043d\u0432.","\u0444\u0435\u0432.","\u043c\u0430\u0440.","\u0430\u043f\u0440.","\u043c\u0430\u0439","\u0438\u044e\u043d.","\u0438\u044e\u043b.","\u0430\u0432\u0433.","\u0441\u0435\u043d.","\u043e\u043a\u0442.","\u043d\u043e\u044f.","\u0434\u0435\u043a."],t.s)
-B.a5w=s(["EEEE, d 'de' MMMM 'de' y","d 'de' MMMM 'de' y","d MMM y","dd/MM/yy"],t.s)
+B.a5t=s([B.a03,B.a0a,B.a0S],t.h)
+B.a5u=s(["\u044f\u043d\u0432.","\u0444\u0435\u0432.","\u043c\u0430\u0440.","\u0430\u043f\u0440.","\u043c\u0430\u0439","\u0438\u044e\u043d.","\u0438\u044e\u043b.","\u0430\u0432\u0433.","\u0441\u0435\u043d.","\u043e\u043a\u0442.","\u043d\u043e\u044f.","\u0434\u0435\u043a."],t.s)
+B.a5v=s(["EEEE, d 'de' MMMM 'de' y","d 'de' MMMM 'de' y","d MMM y","dd/MM/yy"],t.s)
 B.xQ=s(["\u0436\u0441","\u0434\u0441","\u0441\u0441","\u0441\u0440","\u0431\u0441","\u0436\u043c","\u0441\u0431"],t.s)
 B.xR=s(["\u056f\u056b\u0580\u0561\u056f\u056b","\u0565\u0580\u056f\u0578\u0582\u0577\u0561\u0562\u0569\u056b","\u0565\u0580\u0565\u0584\u0577\u0561\u0562\u0569\u056b","\u0579\u0578\u0580\u0565\u0584\u0577\u0561\u0562\u0569\u056b","\u0570\u056b\u0576\u0563\u0577\u0561\u0562\u0569\u056b","\u0578\u0582\u0580\u0562\u0561\u0569","\u0577\u0561\u0562\u0561\u0569"],t.s)
 B.xS=s(["\u09b0","\u09b8\u09cb","\u09ae","\u09ac\u09c1","\u09ac\u09c3","\u09b6\u09c1","\u09b6"],t.s)
 B.xT=s(["\u0d89\u0dbb\u0dd2\u0daf\u0dcf","\u0dc3\u0db3\u0dd4\u0daf\u0dcf","\u0d85\u0d9f\u0dc4","\u0db6\u0daf\u0dcf\u0daf\u0dcf","\u0db6\u0dca\u200d\u0dbb\u0dc4\u0dc3\u0dca","\u0dc3\u0dd2\u0d9a\u0dd4","\u0dc3\u0dd9\u0db1"],t.s)
-B.a5y=s(["F1","F2","F3","F4"],t.s)
-B.a5A=s(["1. \u010detrtletje","2. \u010detrtletje","3. \u010detrtletje","4. \u010detrtletje"],t.s)
-B.a5C=s(["I ketvirtis","II ketvirtis","III ketvirtis","IV ketvirtis"],t.s)
-B.a5D=s(["1:a kvartalet","2:a kvartalet","3:e kvartalet","4:e kvartalet"],t.s)
+B.a5x=s(["F1","F2","F3","F4"],t.s)
+B.a5z=s(["1. \u010detrtletje","2. \u010detrtletje","3. \u010detrtletje","4. \u010detrtletje"],t.s)
+B.a5B=s(["I ketvirtis","II ketvirtis","III ketvirtis","IV ketvirtis"],t.s)
+B.a5C=s(["1:a kvartalet","2:a kvartalet","3:e kvartalet","4:e kvartalet"],t.s)
 B.xV=s(["\u044f\u043d\u0443\u0430\u0440\u0438","\u0444\u0435\u0432\u0440\u0443\u0430\u0440\u0438","\u043c\u0430\u0440\u0442","\u0430\u043f\u0440\u0438\u043b","\u043c\u0430\u0439","\u044e\u043d\u0438","\u044e\u043b\u0438","\u0430\u0432\u0433\u0443\u0441\u0442","\u0441\u0435\u043f\u0442\u0435\u043c\u0432\u0440\u0438","\u043e\u043a\u0442\u043e\u043c\u0432\u0440\u0438","\u043d\u043e\u0435\u043c\u0432\u0440\u0438","\u0434\u0435\u043a\u0435\u043c\u0432\u0440\u0438"],t.s)
 B.pL=s(["\u0698\u0627\u0646\u0648\u06cc\u0647","\u0641\u0648\u0631\u06cc\u0647","\u0645\u0627\u0631\u0633","\u0622\u0648\u0631\u06cc\u0644","\u0645\u0647","\u0698\u0648\u0626\u0646","\u0698\u0648\u0626\u06cc\u0647","\u0627\u0648\u062a","\u0633\u067e\u062a\u0627\u0645\u0628\u0631","\u0627\u06a9\u062a\u0628\u0631","\u0646\u0648\u0627\u0645\u0628\u0631","\u062f\u0633\u0627\u0645\u0628\u0631"],t.s)
 B.xW=s(["e diel","e h\xebn\xeb","e mart\xeb","e m\xebrkur\xeb","e enjte","e premte","e shtun\xeb"],t.s)
-B.a5F=s(["Para Microempresa (ME) con m\xe1s movimiento","Libro de caja","Cuentas por cobrar y por pagar","Pro-labore","Retiro de utilidades","Obligaciones del mes","Asistente de inteligencia artificial",u.f,u.C,"Hasta 30 notas fiscales por mes",'Hasta 4 empleados con contrato formal\n( Contratar / incluir el servicio de "Contador hace la n\xf3mina" junto con el plan.)',u.b,"Solicitudes por el Soporte"],t.s)
-B.a5G=s(["\u0441\u0456\u0447\u043d\u044f","\u043b\u044e\u0442\u043e\u0433\u043e","\u0431\u0435\u0440\u0435\u0437\u043d\u044f","\u043a\u0432\u0456\u0442\u043d\u044f","\u0442\u0440\u0430\u0432\u043d\u044f","\u0447\u0435\u0440\u0432\u043d\u044f","\u043b\u0438\u043f\u043d\u044f","\u0441\u0435\u0440\u043f\u043d\u044f","\u0432\u0435\u0440\u0435\u0441\u043d\u044f","\u0436\u043e\u0432\u0442\u043d\u044f","\u043b\u0438\u0441\u0442\u043e\u043f\u0430\u0434\u0430","\u0433\u0440\u0443\u0434\u043d\u044f"],t.s)
-B.a5H=s(["Sv\u0113td.","Pirmd.","Otrd.","Tre\u0161d.","Ceturtd.","Piektd.","Sestd."],t.s)
+B.a5E=s(["Para Microempresa (ME) con m\xe1s movimiento","Libro de caja","Cuentas por cobrar y por pagar","Pro-labore","Retiro de utilidades","Obligaciones del mes","Asistente de inteligencia artificial",u.f,u.C,"Hasta 30 notas fiscales por mes",'Hasta 4 empleados con contrato formal\n( Contratar / incluir el servicio de "Contador hace la n\xf3mina" junto con el plan.)',u.b,"Solicitudes por el Soporte"],t.s)
+B.a5F=s(["\u0441\u0456\u0447\u043d\u044f","\u043b\u044e\u0442\u043e\u0433\u043e","\u0431\u0435\u0440\u0435\u0437\u043d\u044f","\u043a\u0432\u0456\u0442\u043d\u044f","\u0442\u0440\u0430\u0432\u043d\u044f","\u0447\u0435\u0440\u0432\u043d\u044f","\u043b\u0438\u043f\u043d\u044f","\u0441\u0435\u0440\u043f\u043d\u044f","\u0432\u0435\u0440\u0435\u0441\u043d\u044f","\u0436\u043e\u0432\u0442\u043d\u044f","\u043b\u0438\u0441\u0442\u043e\u043f\u0430\u0434\u0430","\u0433\u0440\u0443\u0434\u043d\u044f"],t.s)
+B.a5G=s(["Sv\u0113td.","Pirmd.","Otrd.","Tre\u0161d.","Ceturtd.","Piektd.","Sestd."],t.s)
 B.xX=s(["urt.","ots.","mar.","api.","mai.","eka.","uzt.","abu.","ira.","urr.","aza.","abe."],t.s)
 B.xY=s(["1-\u0440 \u0441\u0430\u0440","2-\u0440 \u0441\u0430\u0440","3-\u0440 \u0441\u0430\u0440","4-\u0440 \u0441\u0430\u0440","5-\u0440 \u0441\u0430\u0440","6-\u0440 \u0441\u0430\u0440","7-\u0440 \u0441\u0430\u0440","8-\u0440 \u0441\u0430\u0440","9-\u0440 \u0441\u0430\u0440","10-\u0440 \u0441\u0430\u0440","11-\u0440 \u0441\u0430\u0440","12-\u0440 \u0441\u0430\u0440"],t.s)
 B.xZ=s(["Oca","\u015eub","Mar","Nis","May","Haz","Tem","A\u011fu","Eyl","Eki","Kas","Ara"],t.s)
@@ -128711,90 +128698,90 @@ B.y_=s(["\u0e21\u0e01\u0e23\u0e32\u0e04\u0e21","\u0e01\u0e38\u0e21\u0e20\u0e32\u
 B.cF=new A.mS(0,"label")
 B.cd=new A.mS(1,"avatar")
 B.dS=new A.mS(2,"deleteIcon")
-B.a5N=s([B.cF,B.cd,B.dS],A.ac("A<mS>"))
-B.a5O=s(["\u0908. \u0938. \u092a\u0942.","\u0907. \u0938."],t.s)
-B.a5Q=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
-B.a5R=s(["\u05dc\u05e4\u05e0\u05d9 \u05d4\u05e1\u05e4\u05d9\u05e8\u05d4","\u05dc\u05e1\u05e4\u05d9\u05e8\u05d4"],t.s)
-B.a5S=s(["I \u10d9\u10d5.","II \u10d9\u10d5.","III \u10d9\u10d5.","IV \u10d9\u10d5."],t.s)
+B.a5M=s([B.cF,B.cd,B.dS],A.ac("A<mS>"))
+B.a5N=s(["\u0908. \u0938. \u092a\u0942.","\u0907. \u0938."],t.s)
+B.a5P=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
+B.a5Q=s(["\u05dc\u05e4\u05e0\u05d9 \u05d4\u05e1\u05e4\u05d9\u05e8\u05d4","\u05dc\u05e1\u05e4\u05d9\u05e8\u05d4"],t.s)
+B.a5R=s(["I \u10d9\u10d5.","II \u10d9\u10d5.","III \u10d9\u10d5.","IV \u10d9\u10d5."],t.s)
 B.y0=s(["janv.","f\xe9vr.","mars","avr.","mai","juin","juil.","ao\xfbt","sept.","oct.","nov.","d\xe9c."],t.s)
-B.a5T=s(["1\u0ca8\u0cc7 \u0ca4\u0ccd\u0cb0\u0cc8\u0cae\u0cbe\u0cb8\u0cbf\u0c95","2\u0ca8\u0cc7 \u0ca4\u0ccd\u0cb0\u0cc8\u0cae\u0cbe\u0cb8\u0cbf\u0c95","3\u0ca8\u0cc7 \u0ca4\u0ccd\u0cb0\u0cc8\u0cae\u0cbe\u0cb8\u0cbf\u0c95","4\u0ca8\u0cc7 \u0ca4\u0ccd\u0cb0\u0cc8\u0cae\u0cbe\u0cb8\u0cbf\u0c95"],t.s)
-B.a5U=s(["Ion","Chw","Maw","Ebr","Mai","Meh","Gor","Awst","Medi","Hyd","Tach","Rhag"],t.s)
+B.a5S=s(["1\u0ca8\u0cc7 \u0ca4\u0ccd\u0cb0\u0cc8\u0cae\u0cbe\u0cb8\u0cbf\u0c95","2\u0ca8\u0cc7 \u0ca4\u0ccd\u0cb0\u0cc8\u0cae\u0cbe\u0cb8\u0cbf\u0c95","3\u0ca8\u0cc7 \u0ca4\u0ccd\u0cb0\u0cc8\u0cae\u0cbe\u0cb8\u0cbf\u0c95","4\u0ca8\u0cc7 \u0ca4\u0ccd\u0cb0\u0cc8\u0cae\u0cbe\u0cb8\u0cbf\u0c95"],t.s)
+B.a5T=s(["Ion","Chw","Maw","Ebr","Mai","Meh","Gor","Awst","Medi","Hyd","Tach","Rhag"],t.s)
 B.y1=s(["ika-1 quarter","ika-2 quarter","ika-3 quarter","ika-4 na quarter"],t.s)
-B.a5V=s(["Suku pertama","Suku Ke-2","Suku Ke-3","Suku Ke-4"],t.s)
-B.a5W=s(["1. \u010dtvrtlet\xed","2. \u010dtvrtlet\xed","3. \u010dtvrtlet\xed","4. \u010dtvrtlet\xed"],t.s)
+B.a5U=s(["Suku pertama","Suku Ke-2","Suku Ke-3","Suku Ke-4"],t.s)
+B.a5V=s(["1. \u010dtvrtlet\xed","2. \u010dtvrtlet\xed","3. \u010dtvrtlet\xed","4. \u010dtvrtlet\xed"],t.s)
 B.y2=s(["\u0a9c\u0abe\u0aa8\u0acd\u0aaf\u0ac1\u0a86\u0ab0\u0ac0","\u0aab\u0ac7\u0aac\u0acd\u0ab0\u0ac1\u0a86\u0ab0\u0ac0","\u0aae\u0abe\u0ab0\u0acd\u0a9a","\u0a8f\u0aaa\u0acd\u0ab0\u0abf\u0ab2","\u0aae\u0ac7","\u0a9c\u0ac2\u0aa8","\u0a9c\u0ac1\u0ab2\u0abe\u0a88","\u0a91\u0a97\u0ab8\u0acd\u0a9f","\u0ab8\u0aaa\u0acd\u0a9f\u0ac7\u0aae\u0acd\u0aac\u0ab0","\u0a91\u0a95\u0acd\u0a9f\u0acb\u0aac\u0ab0","\u0aa8\u0ab5\u0ac7\u0aae\u0acd\u0aac\u0ab0","\u0aa1\u0abf\u0ab8\u0ac7\u0aae\u0acd\u0aac\u0ab0"],t.s)
-B.a5Z=s(["EEEE, dd MMMM y","dd MMMM y","dd MMM y","y/MM/dd"],t.s)
+B.a5Y=s(["EEEE, dd MMMM y","dd MMMM y","dd MMM y","y/MM/dd"],t.s)
 B.y3=s(["\u1303\u1295","\u134c\u1265","\u121b\u122d\u127d","\u12a4\u1355\u122a","\u121c\u12ed","\u1301\u1295","\u1301\u120b\u12ed","\u12a6\u1308\u1235","\u1234\u1355\u1274","\u12a6\u12ad\u1276","\u1296\u126c\u121d","\u12f2\u1234\u121d"],t.s)
 B.y4=s(["jan.","feb.","mar.","apr.","maj","jun.","jul.","avg.","sep.","okt.","nov.","dec."],t.s)
 B.lw=s(["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"],t.s)
-B.a60=s([1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298],t.t)
+B.a6_=s([1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298],t.t)
 B.lx=s(["1.\xba trimestre","2.\xba trimestre","3.\xba trimestre","4.\xba trimestre"],t.s)
-B.a62=s(["H.mm.ss zzzz","H.mm.ss z","H.mm.ss","H.mm"],t.s)
-B.a63=s(["\u043d\u044d\u0433\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0445\u043e\u0451\u0440\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0433\u0443\u0440\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0434\u04e9\u0440\u04e9\u0432\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0442\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0437\u0443\u0440\u0433\u0430\u0430\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0434\u043e\u043b\u043e\u043e\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u043d\u0430\u0439\u043c\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0435\u0441\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0430\u0440\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0430\u0440\u0432\u0430\u043d \u043d\u044d\u0433\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0430\u0440\u0432\u0430\u043d \u0445\u043e\u0451\u0440\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440"],t.s)
-B.a65=s(["1-\u0440 \u0443\u043b\u0438\u0440\u0430\u043b","2-\u0440 \u0443\u043b\u0438\u0440\u0430\u043b","3-\u0440 \u0443\u043b\u0438\u0440\u0430\u043b","4-\u0440 \u0443\u043b\u0438\u0440\u0430\u043b"],t.s)
+B.a61=s(["H.mm.ss zzzz","H.mm.ss z","H.mm.ss","H.mm"],t.s)
+B.a62=s(["\u043d\u044d\u0433\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0445\u043e\u0451\u0440\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0433\u0443\u0440\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0434\u04e9\u0440\u04e9\u0432\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0442\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0437\u0443\u0440\u0433\u0430\u0430\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0434\u043e\u043b\u043e\u043e\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u043d\u0430\u0439\u043c\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0435\u0441\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0430\u0440\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0430\u0440\u0432\u0430\u043d \u043d\u044d\u0433\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0430\u0440\u0432\u0430\u043d \u0445\u043e\u0451\u0440\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440"],t.s)
+B.a64=s(["1-\u0440 \u0443\u043b\u0438\u0440\u0430\u043b","2-\u0440 \u0443\u043b\u0438\u0440\u0430\u043b","3-\u0440 \u0443\u043b\u0438\u0440\u0430\u043b","4-\u0440 \u0443\u043b\u0438\u0440\u0430\u043b"],t.s)
 B.pM=s(["\u7b2c1\u5b63","\u7b2c2\u5b63","\u7b2c3\u5b63","\u7b2c4\u5b63"],t.s)
 B.y5=s(["\u0b1c\u0b3e","\u0b2b\u0b47","\u0b2e\u0b3e","\u0b05","\u0b2e\u0b07","\u0b1c\u0b41","\u0b1c\u0b41","\u0b05","\u0b38\u0b47","\u0b05","\u0b28","\u0b21\u0b3f"],t.s)
-B.a67=s(["Janeiro","Fevereiro","Mar\xe7o","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"],t.s)
+B.a66=s(["Janeiro","Fevereiro","Mar\xe7o","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"],t.s)
 B.eD=s(["E","F","M","A","M","J","J","A","S","O","N","D"],t.s)
 B.y6=s(["Ean\xe1ir","Feabhra","M\xe1rta","Aibre\xe1n","Bealtaine","Meitheamh","I\xfail","L\xfanasa","Me\xe1n F\xf3mhair","Deireadh F\xf3mhair","Samhain","Nollaig"],t.s)
-B.a68=s(["1.er trimestre","2.\xba trimestre","3.er trimestre","4.\xba trimestre"],t.s)
-B.a69=s(["1-chorak","2-chorak","3-chorak","4-chorak"],t.s)
-B.a6a=s(["\u0e1b\u0e35\u0e01\u0e48\u0e2d\u0e19\u0e04\u0e23\u0e34\u0e2a\u0e15\u0e01\u0e32\u0e25","\u0e04\u0e23\u0e34\u0e2a\u0e15\u0e4c\u0e28\u0e31\u0e01\u0e23\u0e32\u0e0a"],t.s)
+B.a67=s(["1.er trimestre","2.\xba trimestre","3.er trimestre","4.\xba trimestre"],t.s)
+B.a68=s(["1-chorak","2-chorak","3-chorak","4-chorak"],t.s)
+B.a69=s(["\u0e1b\u0e35\u0e01\u0e48\u0e2d\u0e19\u0e04\u0e23\u0e34\u0e2a\u0e15\u0e01\u0e32\u0e25","\u0e04\u0e23\u0e34\u0e2a\u0e15\u0e4c\u0e28\u0e31\u0e01\u0e23\u0e32\u0e0a"],t.s)
 B.y7=s(["\u65e5\u66dc\u65e5","\u6708\u66dc\u65e5","\u706b\u66dc\u65e5","\u6c34\u66dc\u65e5","\u6728\u66dc\u65e5","\u91d1\u66dc\u65e5","\u571f\u66dc\u65e5"],t.s)
-B.a6b=s(["Emisi\xf3n de NFS-e y NF-e en la palma de la mano, en tiempo real","Control de las notas emitidas y recibidas por el CNPJ","Cuentas por cobrar y cuentas por pagar","Pro-labore y retiro de utilidades","N\xf3mina e impuesto de renta","Libro de caja y cierre del mes en el celular","Asistente IA para dudas del d\xeda a d\xeda","Contador habilitado que firma los libros en los planes con seguimiento","Rutinas del d\xeda a d\xeda en el aparato, con LGPD"],t.s)
+B.a6a=s(["Emisi\xf3n de NFS-e y NF-e en la palma de la mano, en tiempo real","Control de las notas emitidas y recibidas por el CNPJ","Cuentas por cobrar y cuentas por pagar","Pro-labore y retiro de utilidades","N\xf3mina e impuesto de renta","Libro de caja y cierre del mes en el celular","Asistente IA para dudas del d\xeda a d\xeda","Contador habilitado que firma los libros en los planes con seguimiento","Rutinas del d\xeda a d\xeda en el aparato, con LGPD"],t.s)
 B.y8=s(["\u044f\u043d\u0432\u0430\u0440\u044c","\u0444\u0435\u0432\u0440\u0430\u043b\u044c","\u043c\u0430\u0440\u0442","\u0430\u043f\u0440\u0435\u043b\u044c","\u043c\u0430\u0439","\u0438\u044e\u043d\u044c","\u0438\u044e\u043b\u044c","\u0430\u0432\u0433\u0443\u0441\u0442","\u0441\u0435\u043d\u0442\u044f\u0431\u0440\u044c","\u043e\u043a\u0442\u044f\u0431\u0440\u044c","\u043d\u043e\u044f\u0431\u0440\u044c","\u0434\u0435\u043a\u0430\u0431\u0440\u044c"],t.s)
 B.y9=s(["M","S","S","R","K","J","S"],t.s)
 B.ya=s(["\u043d\u0435\u0434.","\u043f\u043e\u043d.","\u0432\u0442\u043e.","\u0441\u0440\u0435.","\u0447\u0435\u0442.","\u043f\u0435\u0442.","\u0441\u0430\u0431."],t.s)
 B.ly=s(["dg.","dl.","dt.","dc.","dj.","dv.","ds."],t.s)
-B.a6d=s(["f.h.","e.h."],t.s)
+B.a6c=s(["f.h.","e.h."],t.s)
 B.yb=s(["\u0436\u0435\u043a\u0441\u0435\u043d\u0431\u0456","\u0434\u04af\u0439\u0441\u0435\u043d\u0431\u0456","\u0441\u0435\u0439\u0441\u0435\u043d\u0431\u0456","\u0441\u04d9\u0440\u0441\u0435\u043d\u0431\u0456","\u0431\u0435\u0439\u0441\u0435\u043d\u0431\u0456","\u0436\u04b1\u043c\u0430","\u0441\u0435\u043d\u0431\u0456"],t.s)
 B.yc=s(["\u0ead\u0eb2\u0e97\u0eb4\u0e94","\u0e88\u0eb1\u0e99","\u0ead\u0eb1\u0e87\u0e84\u0eb2\u0e99","\u0e9e\u0eb8\u0e94","\u0e9e\u0eb0\u0eab\u0eb1\u0e94","\u0eaa\u0eb8\u0e81","\u0ec0\u0eaa\u0ebb\u0eb2"],t.s)
-B.a6f=s(["\u17a2\u17b6\u1791\u17b7\u178f\u17d2\u1799","\u1785\u1793\u17d2\u1791","\u17a2\u1784\u17d2\u1782\u17b6\u179a","\u1796\u17bb\u1792","\u1796\u17d2\u179a\u17a0\u179f\u17d2\u1794\u178f\u17b7\u17cd","\u179f\u17bb\u1780\u17d2\u179a","\u179f\u17c5\u179a\u17cd"],t.s)
-B.a6i=s(["{1}\u060c \u0633\u0627\u0639\u062a {0}","{1}\u060c \u0633\u0627\u0639\u062a {0}","{1}\u060c\u200f {0}","{1}\u060c\u200f {0}"],t.s)
-B.a6j=s(["\u0ca4\u0ccd\u0cb0\u0cc8 1","\u0ca4\u0ccd\u0cb0\u0cc8 2","\u0ca4\u0ccd\u0cb0\u0cc8 3","\u0ca4\u0ccd\u0cb0\u0cc8 4"],t.s)
-B.a6k=s(["p\u0159ed na\u0161\xedm letopo\u010dtem","na\u0161eho letopo\u010dtu"],t.s)
-B.a6l=s(["X","F","M","A","M","X","X","A","S","O","N","D"],t.s)
-B.a6m=s(["p.d.","m.d."],t.s)
-B.a6n=s(["ikota yesi-1","ikota yesi-2","ikota yesi-3","ikota yesi-4"],t.s)
-B.a6o=s(["\u0434\u0430 \u043d\u0430\u0440\u0430\u0434\u0436\u044d\u043d\u043d\u044f \u0425\u0440\u044b\u0441\u0442\u043e\u0432\u0430","\u0430\u0434 \u043d\u0430\u0440\u0430\u0434\u0436\u044d\u043d\u043d\u044f \u0425\u0440\u044b\u0441\u0442\u043e\u0432\u0430"],t.s)
-B.a6p=s(["tammikuuta","helmikuuta","maaliskuuta","huhtikuuta","toukokuuta","kes\xe4kuuta","hein\xe4kuuta","elokuuta","syyskuuta","lokakuuta","marraskuuta","joulukuuta"],t.s)
+B.a6e=s(["\u17a2\u17b6\u1791\u17b7\u178f\u17d2\u1799","\u1785\u1793\u17d2\u1791","\u17a2\u1784\u17d2\u1782\u17b6\u179a","\u1796\u17bb\u1792","\u1796\u17d2\u179a\u17a0\u179f\u17d2\u1794\u178f\u17b7\u17cd","\u179f\u17bb\u1780\u17d2\u179a","\u179f\u17c5\u179a\u17cd"],t.s)
+B.a6h=s(["{1}\u060c \u0633\u0627\u0639\u062a {0}","{1}\u060c \u0633\u0627\u0639\u062a {0}","{1}\u060c\u200f {0}","{1}\u060c\u200f {0}"],t.s)
+B.a6i=s(["\u0ca4\u0ccd\u0cb0\u0cc8 1","\u0ca4\u0ccd\u0cb0\u0cc8 2","\u0ca4\u0ccd\u0cb0\u0cc8 3","\u0ca4\u0ccd\u0cb0\u0cc8 4"],t.s)
+B.a6j=s(["p\u0159ed na\u0161\xedm letopo\u010dtem","na\u0161eho letopo\u010dtu"],t.s)
+B.a6k=s(["X","F","M","A","M","X","X","A","S","O","N","D"],t.s)
+B.a6l=s(["p.d.","m.d."],t.s)
+B.a6m=s(["ikota yesi-1","ikota yesi-2","ikota yesi-3","ikota yesi-4"],t.s)
+B.a6n=s(["\u0434\u0430 \u043d\u0430\u0440\u0430\u0434\u0436\u044d\u043d\u043d\u044f \u0425\u0440\u044b\u0441\u0442\u043e\u0432\u0430","\u0430\u0434 \u043d\u0430\u0440\u0430\u0434\u0436\u044d\u043d\u043d\u044f \u0425\u0440\u044b\u0441\u0442\u043e\u0432\u0430"],t.s)
+B.a6o=s(["tammikuuta","helmikuuta","maaliskuuta","huhtikuuta","toukokuuta","kes\xe4kuuta","hein\xe4kuuta","elokuuta","syyskuuta","lokakuuta","marraskuuta","joulukuuta"],t.s)
 B.yd=s(["ig.","al.","ar.","az.","og.","or.","lr."],t.s)
 B.ye=s(["\u0930\u0935\u093f\u0935\u093e\u0930","\u0938\u094b\u092e\u0935\u093e\u0930","\u092e\u0902\u0917\u0932\u0935\u093e\u0930","\u092c\u0941\u0927\u0935\u093e\u0930","\u0917\u0941\u0930\u0941\u0935\u093e\u0930","\u0936\u0941\u0915\u094d\u0930\u0935\u093e\u0930","\u0936\u0928\u093f\u0935\u093e\u0930"],t.s)
-B.a6r=s(["\xd6\xd6","\xd6S"],t.s)
-B.a6s=s(["\u0c95\u0ccd\u0cb0\u0cbf.\u0caa\u0cc2","\u0c95\u0ccd\u0cb0\u0cbf.\u0cb6"],t.s)
-B.a6t=s(["EEEE\u0e17\u0e35\u0e48 d MMMM G y","d MMMM G y","d MMM y","d/M/yy"],t.s)
-B.a6u=s(["prie\u0161piet","popiet"],t.s)
-B.a6v=s(["K.a.","K.o."],t.s)
-B.a6w=s(["1\u0ab2\u0acb \u0aa4\u0acd\u0ab0\u0abf\u0aae\u0abe\u0ab8","2\u0a9c\u0acb \u0aa4\u0acd\u0ab0\u0abf\u0aae\u0abe\u0ab8","3\u0a9c\u0acb \u0aa4\u0acd\u0ab0\u0abf\u0aae\u0abe\u0ab8","4\u0aa5\u0acb \u0aa4\u0acd\u0ab0\u0abf\u0aae\u0abe\u0ab8"],t.s)
+B.a6q=s(["\xd6\xd6","\xd6S"],t.s)
+B.a6r=s(["\u0c95\u0ccd\u0cb0\u0cbf.\u0caa\u0cc2","\u0c95\u0ccd\u0cb0\u0cbf.\u0cb6"],t.s)
+B.a6s=s(["EEEE\u0e17\u0e35\u0e48 d MMMM G y","d MMMM G y","d MMM y","d/M/yy"],t.s)
+B.a6t=s(["prie\u0161piet","popiet"],t.s)
+B.a6u=s(["K.a.","K.o."],t.s)
+B.a6v=s(["1\u0ab2\u0acb \u0aa4\u0acd\u0ab0\u0abf\u0aae\u0abe\u0ab8","2\u0a9c\u0acb \u0aa4\u0acd\u0ab0\u0abf\u0aae\u0abe\u0ab8","3\u0a9c\u0acb \u0aa4\u0acd\u0ab0\u0abf\u0aae\u0abe\u0ab8","4\u0aa5\u0acb \u0aa4\u0acd\u0ab0\u0abf\u0aae\u0abe\u0ab8"],t.s)
 B.yf=s(["s\xf8n.","man.","tirs.","ons.","tors.","fre.","l\xf8r."],t.s)
 B.yg=s(["\u7d00\u5143\u524d","\u897f\u66a6"],t.s)
 B.yh=s(["\u0a9c\u0abe","\u0aab\u0ac7","\u0aae\u0abe","\u0a8f","\u0aae\u0ac7","\u0a9c\u0ac2","\u0a9c\u0ac1","\u0a91","\u0ab8","\u0a91","\u0aa8","\u0aa1\u0abf"],t.s)
-B.a6y=s(["1e kwartaal","2e kwartaal","3e kwartaal","4e kwartaal"],t.s)
-B.a6z=s(["de.","du."],t.s)
-B.a6A=s(["i. e.","i. sz."],t.s)
+B.a6x=s(["1e kwartaal","2e kwartaal","3e kwartaal","4e kwartaal"],t.s)
+B.a6y=s(["de.","du."],t.s)
+B.a6z=s(["i. e.","i. sz."],t.s)
 B.yi=s(["Ahad","Isnin","Selasa","Rabu","Khamis","Jumaat","Sabtu"],t.s)
 B.yj=s(["sunnudagur","m\xe1nudagur","\xferi\xf0judagur","mi\xf0vikudagur","fimmtudagur","f\xf6studagur","laugardagur"],t.s)
-B.a6D=s(["\u0b2a\u0b42","\u0b05"],t.s)
+B.a6C=s(["\u0b2a\u0b42","\u0b05"],t.s)
 B.yk=s(["\u1007\u1014\u103a\u1014\u101d\u102b\u101b\u102e","\u1016\u1031\u1016\u1031\u102c\u103a\u101d\u102b\u101b\u102e","\u1019\u1010\u103a","\u1027\u1015\u103c\u102e","\u1019\u1031","\u1007\u103d\u1014\u103a","\u1007\u1030\u101c\u102d\u102f\u1004\u103a","\u1029\u1002\u102f\u1010\u103a","\u1005\u1000\u103a\u1010\u1004\u103a\u1018\u102c","\u1021\u1031\u102c\u1000\u103a\u1010\u102d\u102f\u1018\u102c","\u1014\u102d\u102f\u101d\u1004\u103a\u1018\u102c","\u1012\u102e\u1007\u1004\u103a\u1018\u102c"],t.s)
 B.lz=s(["\u9031\u65e5","\u9031\u4e00","\u9031\u4e8c","\u9031\u4e09","\u9031\u56db","\u9031\u4e94","\u9031\u516d"],t.s)
 B.yl=s(["G","F","M","A","M","G","L","A","S","O","N","D"],t.s)
 B.fm=s(["K1","K2","K3","K4"],t.s)
-B.a6J=s(["KK","BK"],t.s)
+B.a6I=s(["KK","BK"],t.s)
 B.lA=s(["s\xf8n.","man.","tir.","ons.","tor.","fre.","l\xf8r."],t.s)
-B.a6K=s(["m.","p."],t.s)
-B.a6L=s(["KV1","KV2","KV3","KV4"],t.s)
+B.a6J=s(["m.","p."],t.s)
+B.a6K=s(["KV1","KV2","KV3","KV4"],t.s)
 B.lB=s(["n","p","u","s","\u010d","p","s"],t.s)
-B.a6M=s(["1Hh","2Hh","3Hh","4Hh"],t.s)
+B.a6L=s(["1Hh","2Hh","3Hh","4Hh"],t.s)
 B.ym=s(["\u17a2\u17b6\u1791\u17b7\u178f\u17d2\u1799","\u1785\u1793\u17d2\u1791","\u17a2\u1784\u17d2\u1782\u17b6\u179a","\u1796\u17bb\u1792","\u1796\u17d2\u179a\u17a0","\u179f\u17bb\u1780\u17d2\u179a","\u179f\u17c5\u179a\u17cd"],t.s)
 B.yn=s(["\u0b9c\u0ba9\u0bb5\u0bb0\u0bbf","\u0baa\u0bbf\u0baa\u0bcd\u0bb0\u0bb5\u0bb0\u0bbf","\u0bae\u0bbe\u0bb0\u0bcd\u0b9a\u0bcd","\u0b8f\u0baa\u0bcd\u0bb0\u0bb2\u0bcd","\u0bae\u0bc7","\u0b9c\u0bc2\u0ba9\u0bcd","\u0b9c\u0bc2\u0bb2\u0bc8","\u0b86\u0b95\u0bb8\u0bcd\u0b9f\u0bcd","\u0b9a\u0bc6\u0baa\u0bcd\u0b9f\u0bae\u0bcd\u0baa\u0bb0\u0bcd","\u0b85\u0b95\u0bcd\u0b9f\u0bcb\u0baa\u0bb0\u0bcd","\u0ba8\u0bb5\u0bae\u0bcd\u0baa\u0bb0\u0bcd","\u0b9f\u0bbf\u0b9a\u0bae\u0bcd\u0baa\u0bb0\u0bcd"],t.s)
-B.a6N=s(["\u0434\u0430 \u043d.\u044d.","\u043d.\u044d."],t.s)
-B.a6O=s(["\xeenainte de Hristos","dup\u0103 Hristos"],t.s)
+B.a6M=s(["\u0434\u0430 \u043d.\u044d.","\u043d.\u044d."],t.s)
+B.a6N=s(["\xeenainte de Hristos","dup\u0103 Hristos"],t.s)
 B.lC=s(["nedjelja","ponedjeljak","utorak","srijeda","\u010detvrtak","petak","subota"],t.s)
 B.lD=s(["\u0627\u062a\u0648\u0627\u0631","\u067e\u06cc\u0631","\u0645\u0646\u06af\u0644","\u0628\u062f\u06be","\u062c\u0645\u0639\u0631\u0627\u062a","\u062c\u0645\u0639\u06c1","\u06c1\u0641\u062a\u06c1"],t.s)
 B.yo=s(["\u0441\u0456\u0447.","\u043b\u044e\u0442.","\u0431\u0435\u0440.","\u043a\u0432\u0456\u0442.","\u0442\u0440\u0430\u0432.","\u0447\u0435\u0440\u0432.","\u043b\u0438\u043f.","\u0441\u0435\u0440\u043f.","\u0432\u0435\u0440.","\u0436\u043e\u0432\u0442.","\u043b\u0438\u0441\u0442.","\u0433\u0440\u0443\u0434."],t.s)
-B.a6P=s(["m.a.","milodiy"],t.s)
-B.a6Q=s(["\u042f\u043d\u0432","\u0424\u0435\u0432","\u041c\u0430\u0440","\u0410\u043f\u0440","\u041c\u0430\u0439","\u0418\u044e\u043d","\u0418\u044e\u043b","\u0410\u0432\u0433","\u0421\u0435\u043d","\u041e\u043a\u0442","\u041d\u043e\u044f","\u0414\u0435\u043a"],t.s)
-B.a6S=s(["1. \u0442\u0440\u0438\u043c.","2. \u0442\u0440\u0438\u043c.","3. \u0442\u0440\u0438\u043c.","4. \u0442\u0440\u0438\u043c."],t.s)
+B.a6O=s(["m.a.","milodiy"],t.s)
+B.a6P=s(["\u042f\u043d\u0432","\u0424\u0435\u0432","\u041c\u0430\u0440","\u0410\u043f\u0440","\u041c\u0430\u0439","\u0418\u044e\u043d","\u0418\u044e\u043b","\u0410\u0432\u0433","\u0421\u0435\u043d","\u041e\u043a\u0442","\u041d\u043e\u044f","\u0414\u0435\u043a"],t.s)
+B.a6R=s(["1. \u0442\u0440\u0438\u043c.","2. \u0442\u0440\u0438\u043c.","3. \u0442\u0440\u0438\u043c.","4. \u0442\u0440\u0438\u043c."],t.s)
 B.bW=new A.fW(0,"icon")
 B.ce=new A.fW(1,"input")
 B.bk=new A.fW(2,"label")
@@ -128806,31 +128793,31 @@ B.c3=new A.fW(7,"suffixIcon")
 B.ds=new A.fW(8,"helperError")
 B.dt=new A.fW(9,"counter")
 B.eW=new A.fW(10,"container")
-B.a6T=s([B.bW,B.ce,B.bk,B.cs,B.ct,B.cu,B.bc,B.c3,B.ds,B.dt,B.eW],A.ac("A<fW>"))
+B.a6S=s([B.bW,B.ce,B.bk,B.cs,B.ct,B.cu,B.bc,B.c3,B.ds,B.dt,B.eW],A.ac("A<fW>"))
 B.yp=s(["s\xf6n","m\xe5n","tis","ons","tors","fre","l\xf6r"],t.s)
 B.fn=s(["a.C.","d.C."],t.s)
-B.a6U=s(["\u0d1e","\u0d24\u0d3f","\u0d1a\u0d4a","\u0d2c\u0d41","\u0d35\u0d4d\u0d2f\u0d3e","\u0d35\u0d46","\u0d36"],t.s)
+B.a6T=s(["\u0d1e","\u0d24\u0d3f","\u0d1a\u0d4a","\u0d2c\u0d41","\u0d35\u0d4d\u0d2f\u0d3e","\u0d35\u0d46","\u0d36"],t.s)
 B.dk=s(["a.m.","p.m."],t.s)
-B.a6W=s(["\u1229\u12651","\u1229\u12652","\u1229\u12653","\u1229\u12654"],t.s)
+B.a6V=s(["\u1229\u12651","\u1229\u12652","\u1229\u12653","\u1229\u12654"],t.s)
 B.a0w=new A.a5("O que e o Or\xe7amentos e Gest\xe3o?","Aplicacao de gestao no telemovel, com dados locais (SQLite). Agenda (clientes e fornecedores), orcamentos, ordens de servico, caixa e PDF. Site: https://perfectgestdev.com. Sem anuncios in-app.")
 B.a_k=new A.a5("Funciona sem internet?","Sim, o uso diario e offline-first. Analytics, Remote Config e Firestore tecnico podem usar rede.")
 B.a_z=new A.a5("Ha assinatura?","As operacoes podem ser usadas sem assinatura obrigatoria. Existe Plano Pro opcional na Google Play (preco na loja).")
 B.a_D=new A.a5("Como exporto os meus dados?","Configuracoes \u2192 exportar ZIP JSON, ou backup local. Voce escolhe com quem partilhar.")
 B.a_g=new A.a5("Como apago os dados?","Configuracoes \u2192 eliminar dados neste aparelho, ou desinstalar. Telemetria: e-mail suporte@perfectgestdev.com.")
 B.a_F=new A.a5("Sugestoes?","Aba Empresa ou e-mail suporte@perfectgestdev.com.")
-B.a6X=s([B.wh,B.a0w,B.a_k,B.a_z,B.a_D,B.a_g,B.a_F],t.h)
-B.a6Y=s(["\u0e81\u0ec8\u0ead\u0e99\u0e97\u0ec8\u0ebd\u0e87","\u0eab\u0ebc\u0eb1\u0e87\u0e97\u0ec8\u0ebd\u0e87"],t.s)
+B.a6W=s([B.wh,B.a0w,B.a_k,B.a_z,B.a_D,B.a_g,B.a_F],t.h)
+B.a6X=s(["\u0e81\u0ec8\u0ead\u0e99\u0e97\u0ec8\u0ebd\u0e87","\u0eab\u0ebc\u0eb1\u0e87\u0e97\u0ec8\u0ebd\u0e87"],t.s)
 B.yq=s(["jan.","febr.","m\xe1rc.","\xe1pr.","m\xe1j.","j\xfan.","j\xfal.","aug.","szept.","okt.","nov.","dec."],t.s)
 B.yr=s(["yanvar","fevral","mart","aprel","may","iyun","iyul","avqust","sentyabr","oktyabr","noyabr","dekabr"],t.s)
 B.af_=new A.dg("en",null,"US")
 B.ys=s([B.af_],t.ss)
-B.a6Z=s(["\u049b\u0430\u04a3\u0442\u0430\u0440","\u0430\u049b\u043f\u0430\u043d","\u043d\u0430\u0443\u0440\u044b\u0437","\u0441\u04d9\u0443\u0456\u0440","\u043c\u0430\u043c\u044b\u0440","\u043c\u0430\u0443\u0441\u044b\u043c","\u0448\u0456\u043b\u0434\u0435","\u0442\u0430\u043c\u044b\u0437","\u049b\u044b\u0440\u043a\u04af\u0439\u0435\u043a","\u049b\u0430\u0437\u0430\u043d","\u049b\u0430\u0440\u0430\u0448\u0430","\u0436\u0435\u043b\u0442\u043e\u049b\u0441\u0430\u043d"],t.s)
+B.a6Y=s(["\u049b\u0430\u04a3\u0442\u0430\u0440","\u0430\u049b\u043f\u0430\u043d","\u043d\u0430\u0443\u0440\u044b\u0437","\u0441\u04d9\u0443\u0456\u0440","\u043c\u0430\u043c\u044b\u0440","\u043c\u0430\u0443\u0441\u044b\u043c","\u0448\u0456\u043b\u0434\u0435","\u0442\u0430\u043c\u044b\u0437","\u049b\u044b\u0440\u043a\u04af\u0439\u0435\u043a","\u049b\u0430\u0437\u0430\u043d","\u049b\u0430\u0440\u0430\u0448\u0430","\u0436\u0435\u043b\u0442\u043e\u049b\u0441\u0430\u043d"],t.s)
 B.yt=s(["\u05d9\u05e0\u05d5\u05f3","\u05e4\u05d1\u05e8\u05f3","\u05de\u05e8\u05e5","\u05d0\u05e4\u05e8\u05f3","\u05de\u05d0\u05d9","\u05d9\u05d5\u05e0\u05d9","\u05d9\u05d5\u05dc\u05d9","\u05d0\u05d5\u05d2\u05f3","\u05e1\u05e4\u05d8\u05f3","\u05d0\u05d5\u05e7\u05f3","\u05e0\u05d5\u05d1\u05f3","\u05d3\u05e6\u05de\u05f3"],t.s)
 B.yu=s(["Jan","Feb","Mar","Apr","May","June","July","Aug","Sept","Oct","Nov","Dec"],t.s)
-B.a70=s(["1\u0c35 \u0c24\u0c4d\u0c30\u0c48\u0c2e\u0c3e\u0c38\u0c3f\u0c15\u0c02","2\u0c35 \u0c24\u0c4d\u0c30\u0c48\u0c2e\u0c3e\u0c38\u0c3f\u0c15\u0c02","3\u0c35 \u0c24\u0c4d\u0c30\u0c48\u0c2e\u0c3e\u0c38\u0c3f\u0c15\u0c02","4\u0c35 \u0c24\u0c4d\u0c30\u0c48\u0c2e\u0c3e\u0c38\u0c3f\u0c15\u0c02"],t.s)
-B.a71=s(["1\u0b2e \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38","2\u0b5f \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38","3\u0b5f \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38","4\u0b30\u0b4d\u0b25 \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38"],t.s)
+B.a7_=s(["1\u0c35 \u0c24\u0c4d\u0c30\u0c48\u0c2e\u0c3e\u0c38\u0c3f\u0c15\u0c02","2\u0c35 \u0c24\u0c4d\u0c30\u0c48\u0c2e\u0c3e\u0c38\u0c3f\u0c15\u0c02","3\u0c35 \u0c24\u0c4d\u0c30\u0c48\u0c2e\u0c3e\u0c38\u0c3f\u0c15\u0c02","4\u0c35 \u0c24\u0c4d\u0c30\u0c48\u0c2e\u0c3e\u0c38\u0c3f\u0c15\u0c02"],t.s)
+B.a70=s(["1\u0b2e \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38","2\u0b5f \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38","3\u0b5f \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38","4\u0b30\u0b4d\u0b25 \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38"],t.s)
 B.yv=s([0,41,61,101,131,181,251,301,360],t.n)
-B.a73=s(["\u0642\u0628\u0644 \u0627\u0644\u0645\u064a\u0644\u0627\u062f","\u0645\u064a\u0644\u0627\u062f\u064a"],t.s)
+B.a72=s(["\u0642\u0628\u0644 \u0627\u0644\u0645\u064a\u0644\u0627\u062f","\u0645\u064a\u0644\u0627\u062f\u064a"],t.s)
 B.yw=s(["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"],t.s)
 B.aCg=new A.oO(0,0)
 B.aCl=new A.oO(1,0.05)
@@ -128839,11 +128826,11 @@ B.aCk=new A.oO(6,0.11)
 B.aCi=new A.oO(8,0.12)
 B.aCh=new A.oO(12,0.14)
 B.yx=s([B.aCg,B.aCl,B.aCj,B.aCk,B.aCi,B.aCh],A.ac("A<oO>"))
-B.a78=s(["HH:mm:ss, zzzz","HH:mm:ss z","HH:mm:ss","HH:mm"],t.s)
+B.a77=s(["HH:mm:ss, zzzz","HH:mm:ss z","HH:mm:ss","HH:mm"],t.s)
 B.lE=s(["\u041d\u044f","\u0414\u0430","\u041c\u044f","\u041b\u0445","\u041f\u04af","\u0411\u0430","\u0411\u044f"],t.s)
-B.a79=s(["EEEE, y. 'gada' d. MMMM","y. 'gada' d. MMMM","y. 'gada' d. MMM","dd.MM.yy"],t.s)
+B.a78=s(["EEEE, y. 'gada' d. MMMM","y. 'gada' d. MMMM","y. 'gada' d. MMM","dd.MM.yy"],t.s)
 B.yy=s(["\u0d1e\u0d3e\u0d2f\u0d7c","\u0d24\u0d3f\u0d19\u0d4d\u0d15\u0d7e","\u0d1a\u0d4a\u0d35\u0d4d\u0d35","\u0d2c\u0d41\u0d27\u0d7b","\u0d35\u0d4d\u0d2f\u0d3e\u0d34\u0d02","\u0d35\u0d46\u0d33\u0d4d\u0d33\u0d3f","\u0d36\u0d28\u0d3f"],t.s)
-B.a7d=s(["sv\u0113td.","pirmd.","otrd.","tre\u0161d.","ceturtd.","piektd.","sestd."],t.s)
+B.a7c=s(["sv\u0113td.","pirmd.","otrd.","tre\u0161d.","ceturtd.","piektd.","sestd."],t.s)
 B.Ai=s([],t.t)
 B.a3w=s([6,18],t.t)
 B.a3x=s([6,22],t.t)
@@ -128865,44 +128852,51 @@ B.a3J=s([6,30,56,82],t.t)
 B.a3K=s([6,30,58,86],t.t)
 B.a3O=s([6,34,62,90],t.t)
 B.a3g=s([6,28,50,72,94],t.t)
-B.a9k=s([6,26,50,74,98],t.t)
-B.acf=s([6,30,54,78,102],t.t)
-B.a77=s([6,28,54,80,106],t.t)
+B.a9l=s([6,26,50,74,98],t.t)
+B.ace=s([6,30,54,78,102],t.t)
+B.a76=s([6,28,54,80,106],t.t)
 B.aa0=s([6,32,58,84,110],t.t)
-B.a64=s([6,30,58,86,114],t.t)
-B.a5z=s([6,34,62,90,118],t.t)
+B.a63=s([6,30,58,86,114],t.t)
+B.a5y=s([6,34,62,90,118],t.t)
 B.aeX=s([6,26,50,74,98,122],t.t)
-B.aaT=s([6,30,54,78,102,126],t.t)
-B.adE=s([6,26,52,78,104,130],t.t)
-B.a9C=s([6,30,56,82,108,134],t.t)
-B.aen=s([6,34,60,86,112,138],t.t)
+B.aaS=s([6,30,54,78,102,126],t.t)
+B.adD=s([6,26,52,78,104,130],t.t)
+B.a9D=s([6,30,56,82,108,134],t.t)
+B.aem=s([6,34,60,86,112,138],t.t)
 B.a4k=s([6,30,58,86,114,142],t.t)
-B.adr=s([6,34,62,90,118,146],t.t)
-B.a9y=s([6,30,54,78,102,126,150],t.t)
-B.aai=s([6,24,50,76,102,128,154],t.t)
+B.adq=s([6,34,62,90,118,146],t.t)
+B.a9z=s([6,30,54,78,102,126,150],t.t)
+B.aah=s([6,24,50,76,102,128,154],t.t)
 B.a8c=s([6,28,54,80,106,132,158],t.t)
 B.a9V=s([6,32,58,84,110,136,162],t.t)
 B.a1f=s([6,26,54,82,110,138,166],t.t)
-B.a66=s([6,30,58,86,114,142,170],t.t)
-B.a7e=s([B.Ai,B.a3w,B.a3x,B.a3A,B.a3G,B.a3M,B.a3y,B.a3z,B.a3B,B.a3F,B.a3H,B.a3L,B.a3N,B.a3C,B.a3D,B.a3E,B.a3I,B.a3J,B.a3K,B.a3O,B.a3g,B.a9k,B.acf,B.a77,B.aa0,B.a64,B.a5z,B.aeX,B.aaT,B.adE,B.a9C,B.aen,B.a4k,B.adr,B.a9y,B.aai,B.a8c,B.a9V,B.a1f,B.a66],t.Zb)
-B.a7f=s(["\u0431.\u0437.\u0447.","\u0431.\u0437."],t.s)
-B.a7g=s(["thg 1","thg 2","thg 3","thg 4","thg 5","thg 6","thg 7","thg 8","thg 9","thg 10","thg 11","thg 12"],t.s)
-B.a7i=s(["pre nove ere","nove ere"],t.s)
+B.a65=s([6,30,58,86,114,142,170],t.t)
+B.a7d=s([B.Ai,B.a3w,B.a3x,B.a3A,B.a3G,B.a3M,B.a3y,B.a3z,B.a3B,B.a3F,B.a3H,B.a3L,B.a3N,B.a3C,B.a3D,B.a3E,B.a3I,B.a3J,B.a3K,B.a3O,B.a3g,B.a9l,B.ace,B.a76,B.aa0,B.a63,B.a5y,B.aeX,B.aaS,B.adD,B.a9D,B.aem,B.a4k,B.adq,B.a9z,B.aah,B.a8c,B.a9V,B.a1f,B.a65],t.Zb)
+B.a7e=s(["\u0431.\u0437.\u0447.","\u0431.\u0437."],t.s)
+B.a7f=s(["thg 1","thg 2","thg 3","thg 4","thg 5","thg 6","thg 7","thg 8","thg 9","thg 10","thg 11","thg 12"],t.s)
+B.a7h=s(["pre nove ere","nove ere"],t.s)
 B.yz=s(["\u0a10\u0a24","\u0a38\u0a4b\u0a2e","\u0a2e\u0a70\u0a17\u0a32","\u0a2c\u0a41\u0a71\u0a27","\u0a35\u0a40\u0a30","\u0a38\u0a3c\u0a41\u0a71\u0a15\u0a30","\u0a38\u0a3c\u0a28\u0a3f\u0a71\u0a1a\u0a30"],t.s)
 B.yA=s(["Januari","Februari","Machi","Aprili","Mei","Juni","Julai","Agosti","Septemba","Oktoba","Novemba","Desemba"],t.s)
 B.lF=s(["Linggo","Lunes","Martes","Miyerkules","Huwebes","Biyernes","Sabado"],t.s)
 B.yB=s(["Ionawr","Chwefror","Mawrth","Ebrill","Mai","Mehefin","Gorffennaf","Awst","Medi","Hydref","Tachwedd","Rhagfyr"],t.s)
-B.a7l=s(["1. \u010det.","2. \u010det.","3. \u010det.","4. \u010det."],t.s)
+B.a7k=s(["1. \u010det.","2. \u010det.","3. \u010det.","4. \u010det."],t.s)
 B.yC=s(["av. J.-C.","ap. J.-C."],t.s)
-B.a7m=s(["zzzz HH:mm:ss","z HH:mm:ss","HH:mm:ss","HH:mm"],t.s)
-B.a7n=s(["{1}\u060c {0}","{1}\u060c {0}","{1}\u060c {0}","{1}\u060c {0}"],t.s)
-B.a7o=s(["\u0421","\u041b","\u0411","\u041a","\u0422","\u0427","\u041b","\u0421","\u0412","\u0416","\u041b","\u0413"],t.s)
+B.a7l=s(["zzzz HH:mm:ss","z HH:mm:ss","HH:mm:ss","HH:mm"],t.s)
+B.a7m=s(["{1}\u060c {0}","{1}\u060c {0}","{1}\u060c {0}","{1}\u060c {0}"],t.s)
+B.a7n=s(["\u0421","\u041b","\u0411","\u041a","\u0422","\u0427","\u041b","\u0421","\u0412","\u0416","\u041b","\u0413"],t.s)
 B.yD=s(["1-\u0439 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","2-\u0439 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","3-\u0439 \u043a\u0432\u0430\u0440\u0442\u0430\u043b","4-\u0439 \u043a\u0432\u0430\u0440\u0442\u0430\u043b"],t.s)
 B.yE=s(["xan.","feb.","mar.","abr.","maio","xu\xf1o","xul.","ago.","set.","out.","nov.","dec."],t.s)
-B.a7q=s(["p.K.","mb.K."],t.s)
+B.a7p=s(["p.K.","mb.K."],t.s)
 B.yF=s(["Yak","Dush","Sesh","Chor","Pay","Jum","Shan"],t.s)
-B.a7x=s(["EEEE d MMMM y","d MMMM y","d MMM y","dd/MM/yy"],t.s)
-B.a7y=s(["\u0574.\u0569.\u0561.","\u0574.\u0569."],t.s)
+B.a7w=s(["EEEE d MMMM y","d MMMM y","d MMM y","dd/MM/yy"],t.s)
+B.a7x=s(["\u0574.\u0569.\u0561.","\u0574.\u0569."],t.s)
+B.WY=new A.eZ("Qu\xe9 es el Emissor de NF?","Honorario de R$ 673,00 por R$ 480,00, m\xe1s la app R$ 19,99. Total R$ 499,99/mes. En la app: 5 notas por d\xeda y 150 en el mes. La nota hecha fuera de la app no entra en esa cuenta. La nota 151 del mes cuesta R$ 4,99.")
+B.WS=new A.eZ("Qu\xe9 es el CNPJ T\xe9cnico?","Suscripci\xf3n de la app en Google Play: R$ 19,99/mes. Total mensual: R$ 19,99. Al contado en el a\xf1o: R$ 239,88. En el aparato: libro de caja, cuentas, pro-labore, lucros, IR, Carn\xea-Le\xe3o, informes y copia en Google Drive. Este card env\xeda el pedido al despacho.")
+B.WU=new A.eZ("C\xf3mo funciona el contrato de honorarios?","El pedido es el contrato de honorarios del despacho (boleto/CNPJ). Despu\xe9s del registro, usted descarga la aplicaci\xf3n en Google Play para seguir la contabilidad en tiempo real.")
+B.WP=new A.eZ("Qu\xe9 trae de exclusivo la app?","NFS-e y NF-e con control en tiempo real, cuentas por cobrar y por pagar, pro-labore, utilidades, n\xf3mina, IR, libro de caja, asistente IA y soporte. La app transmite los datos al despacho (CRC) cuando est\xe1 habilitada. En los planes con seguimiento, un contador habilitado firma los libros.")
+B.WN=new A.eZ("B\xe1sico o planes contables con contador activo?","B\xe1sico Microemprendedor Individual (MEI): 12 cuotas de R$ 40,00. B\xe1sico Fidelizado (MEI): cuota de R$ 38,33/mes, renovada cada 12 meses; al contado anual R$ 456,99 (de R$ 711,82, descuento de R$ 254,83). Autocontabilidad en la app. Planes con contador activo: sistema con IA y contador habilitado que firma los libros. Esencial es el m\xe1s elegido por ME. Cambio de plan: suporte@perfectgestdev.com.")
+B.WZ=new A.eZ("Hay un equipo de contadores?","No. Hay un contador habilitado y un sistema inteligente; usted acompa\xf1a en la aplicaci\xf3n en tiempo real (con la habilitaci\xf3n, los datos llegan al despacho).")
+B.a7y=s([B.WY,B.WS,B.WU,B.WP,B.WN,B.WZ],t.VL)
 B.a7z=s(["tremujori i par\xeb","tremujori i dyt\xeb","tremujori i tret\xeb","tremujori i kat\xebrt"],t.s)
 B.a7A=s(["\u0a2a\u0a39\u0a3f\u0a32\u0a40 \u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a40","\u0a26\u0a42\u0a1c\u0a40 \u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a40","\u0a24\u0a40\u0a1c\u0a40 \u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a40","\u0a1a\u0a4c\u0a25\u0a40 \u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a40"],t.s)
 B.yG=s(["\u0cad\u0cbe\u0ca8\u0cc1\u0cb5\u0cbe\u0cb0","\u0cb8\u0ccb\u0cae\u0cb5\u0cbe\u0cb0","\u0cae\u0c82\u0c97\u0cb3\u0cb5\u0cbe\u0cb0","\u0cac\u0cc1\u0ca7\u0cb5\u0cbe\u0cb0","\u0c97\u0cc1\u0cb0\u0cc1\u0cb5\u0cbe\u0cb0","\u0cb6\u0cc1\u0c95\u0ccd\u0cb0\u0cb5\u0cbe\u0cb0","\u0cb6\u0ca8\u0cbf\u0cb5\u0cbe\u0cb0"],t.s)
@@ -129149,46 +129143,46 @@ B.zC=s(["Minggu","Senin","Selasa","Rabu","Kamis","Jumat","Sabtu"],t.s)
 B.a9g=s(["\u091c\u0928","\u092b\u0947\u092c","\u092e\u093e\u0930\u094d\u091a","\u0905\u092a\u094d\u0930","\u092e\u0947","\u091c\u0941\u0928","\u091c\u0941\u0932","\u0905\u0917","\u0938\u0947\u092a","\u0905\u0915\u094d\u091f\u094b","\u0928\u094b\u092d\u0947","\u0921\u093f\u0938\u0947"],t.s)
 B.zD=s(["\u0a1c\u0a28","\u0a2b\u0a3c\u0a30","\u0a2e\u0a3e\u0a30\u0a1a","\u0a05\u0a2a\u0a4d\u0a30\u0a48","\u0a2e\u0a08","\u0a1c\u0a42\u0a28","\u0a1c\u0a41\u0a32\u0a3e","\u0a05\u0a17","\u0a38\u0a24\u0a70","\u0a05\u0a15\u0a24\u0a42","\u0a28\u0a35\u0a70","\u0a26\u0a38\u0a70"],t.s)
 B.a9h=s(["EEEE, d-MMMM, y","d-MMMM, y","d-MMM, y","dd/MM/yy"],t.s)
+B.a9i=s(["Honor\xe1rios promocionais R$ 480,00","Assinatura do App R$ 19,99","Total mensal R$ 499,99","Pelo aplicativo: 5 notas por dia e 150 no m\xeas","Nota emitida fora do app n\xe3o entra nessa conta","A partir da 151\xaa nota do m\xeas, R$ 4,99"],t.s)
 B.ht=s(["v. Chr.","n. Chr."],t.s)
 B.zE=s(["dom.","luns","mar.","m\xe9r.","xov.","ven.","s\xe1b."],t.s)
 B.zF=s(["zondag","maandag","dinsdag","woensdag","donderdag","vrijdag","zaterdag"],t.s)
-B.a9j=s(["For growing Microenterprise (ME)","Cash book","Accounts receivable and payable","Owner drawings","Profit withdrawals","Monthly duties","Artificial intelligence assistant",u.J,u.B,"Up to 20 invoices per month",'Up to 2 employees on the payroll\n( Hire / include the "Accountant does payroll" service with the plan.)',u.z,"Office support"],t.s)
-B.a9l=s(["Kuartal ke-1","Kuartal ke-2","Kuartal ke-3","Kuartal ke-4"],t.s)
-B.a9m=s([B.fa,B.ev,B.iG,B.fb],A.ac("A<lX>"))
+B.a9k=s(["For growing Microenterprise (ME)","Cash book","Accounts receivable and payable","Owner drawings","Profit withdrawals","Monthly duties","Artificial intelligence assistant",u.J,u.B,"Up to 20 invoices per month",'Up to 2 employees on the payroll\n( Hire / include the "Accountant does payroll" service with the plan.)',u.z,"Office support"],t.s)
+B.a9m=s(["Kuartal ke-1","Kuartal ke-2","Kuartal ke-3","Kuartal ke-4"],t.s)
+B.a9n=s([B.fa,B.ev,B.iG,B.fb],A.ac("A<lX>"))
 B.zG=s(["\u043d\u044f\u0434\u0437\u0435\u043b\u044f","\u043f\u0430\u043d\u044f\u0434\u0437\u0435\u043b\u0430\u043a","\u0430\u045e\u0442\u043e\u0440\u0430\u043a","\u0441\u0435\u0440\u0430\u0434\u0430","\u0447\u0430\u0446\u0432\u0435\u0440","\u043f\u044f\u0442\u043d\u0456\u0446\u0430","\u0441\u0443\u0431\u043e\u0442\u0430"],t.s)
-B.a9n=s(["Yan","Fev","Mar","Apr","May","Iyn","Iyl","Avg","Sen","Okt","Noy","Dek"],t.s)
+B.a9o=s(["Yan","Fev","Mar","Apr","May","Iyn","Iyl","Avg","Sen","Okt","Noy","Dek"],t.s)
 B.zH=s(["\u0432\u0441","\u043f\u043d","\u0432\u0442","\u0441\u0440","\u0447\u0442","\u043f\u0442","\u0441\u0431"],t.s)
-B.a9o=s(["Q1","Q2","3\u0b5f \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38","4\u0b30\u0b4d\u0b25 \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38"],t.s)
-B.a9p=s(["stycze\u0144","luty","marzec","kwiecie\u0144","maj","czerwiec","lipiec","sierpie\u0144","wrzesie\u0144","pa\u017adziernik","listopad","grudzie\u0144"],t.s)
+B.a9p=s(["Q1","Q2","3\u0b5f \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38","4\u0b30\u0b4d\u0b25 \u0b24\u0b4d\u0b30\u0b5f\u0b2e\u0b3e\u0b38"],t.s)
+B.a9q=s(["stycze\u0144","luty","marzec","kwiecie\u0144","maj","czerwiec","lipiec","sierpie\u0144","wrzesie\u0144","pa\u017adziernik","listopad","grudzie\u0144"],t.s)
 B.zI=s(["domenica","luned\xec","marted\xec","mercoled\xec","gioved\xec","venerd\xec","sabato"],t.s)
-B.a9t=s(["Bh:mm:ss [zzzz]","Bh:mm:ss [z]","Bh:mm:ss","Bh:mm"],t.s)
+B.a9u=s(["Bh:mm:ss [zzzz]","Bh:mm:ss [z]","Bh:mm:ss","Bh:mm"],t.s)
 B.zJ=s(["Januari","Februari","Mac","April","Mei","Jun","Julai","Ogos","September","Oktober","November","Disember"],t.s)
-B.a9u=s(["a h\uc2dc m\ubd84 s\ucd08 zzzz","a h\uc2dc m\ubd84 s\ucd08 z","a h:mm:ss","a h:mm"],t.s)
+B.a9v=s(["a h\uc2dc m\ubd84 s\ucd08 zzzz","a h\uc2dc m\ubd84 s\ucd08 z","a h:mm:ss","a h:mm"],t.s)
 B.zK=s(["\u0c9c\u0ca8\u0cb5\u0cb0\u0cbf","\u0cab\u0cc6\u0cac\u0ccd\u0cb0\u0cb5\u0cb0\u0cbf","\u0cae\u0cbe\u0cb0\u0ccd\u0c9a\u0ccd","\u0c8f\u0caa\u0ccd\u0cb0\u0cbf\u0cb2\u0ccd","\u0cae\u0cc7","\u0c9c\u0cc2\u0ca8\u0ccd","\u0c9c\u0cc1\u0cb2\u0cc8","\u0c86\u0c97\u0cb8\u0ccd\u0c9f\u0ccd","\u0cb8\u0cc6\u0caa\u0ccd\u0c9f\u0cc6\u0c82\u0cac\u0cb0\u0ccd","\u0c85\u0c95\u0ccd\u0c9f\u0ccb\u0cac\u0cb0\u0ccd","\u0ca8\u0cb5\u0cc6\u0c82\u0cac\u0cb0\u0ccd","\u0ca1\u0cbf\u0cb8\u0cc6\u0c82\u0cac\u0cb0\u0ccd"],t.s)
 B.zL=s(["\u067e\u06c1\u0644\u06cc \u0633\u06c1 \u0645\u0627\u06c1\u06cc","\u062f\u0648\u0633\u0631\u06cc \u0633\u06c1 \u0645\u0627\u06c1\u06cc","\u062a\u06cc\u0633\u0631\u06cc \u0633\u06c1 \u0645\u0627\u06c1\u06cc","\u0686\u0648\u062a\u0647\u06cc \u0633\u06c1 \u0645\u0627\u06c1\u06cc"],t.s)
-B.a9v=s(["\u0642.\u0645","\u0645"],t.s)
-B.a9w=s(["x.","f.","m.","a.","m.","x.","x.","a.","s.","o.","n.","d."],t.s)
-B.a9x=s(["tremujori I","tremujori II","tremujori III","tremujori IV"],t.s)
-B.a9z=s(["Su.","M.","Tu.","W.","Th.","F.","Sa."],t.s)
-B.a9A=s(["\u0441\u0442\u0443\u0434\u0437\u0435\u043d\u044c","\u043b\u044e\u0442\u044b","\u0441\u0430\u043a\u0430\u0432\u0456\u043a","\u043a\u0440\u0430\u0441\u0430\u0432\u0456\u043a","\u043c\u0430\u0439","\u0447\u044d\u0440\u0432\u0435\u043d\u044c","\u043b\u0456\u043f\u0435\u043d\u044c","\u0436\u043d\u0456\u0432\u0435\u043d\u044c","\u0432\u0435\u0440\u0430\u0441\u0435\u043d\u044c","\u043a\u0430\u0441\u0442\u0440\u044b\u0447\u043d\u0456\u043a","\u043b\u0456\u0441\u0442\u0430\u043f\u0430\u0434","\u0441\u043d\u0435\u0436\u0430\u043d\u044c"],t.s)
+B.a9w=s(["\u0642.\u0645","\u0645"],t.s)
+B.a9x=s(["x.","f.","m.","a.","m.","x.","x.","a.","s.","o.","n.","d."],t.s)
+B.a9y=s(["tremujori I","tremujori II","tremujori III","tremujori IV"],t.s)
+B.a9A=s(["Su.","M.","Tu.","W.","Th.","F.","Sa."],t.s)
+B.a9B=s(["\u0441\u0442\u0443\u0434\u0437\u0435\u043d\u044c","\u043b\u044e\u0442\u044b","\u0441\u0430\u043a\u0430\u0432\u0456\u043a","\u043a\u0440\u0430\u0441\u0430\u0432\u0456\u043a","\u043c\u0430\u0439","\u0447\u044d\u0440\u0432\u0435\u043d\u044c","\u043b\u0456\u043f\u0435\u043d\u044c","\u0436\u043d\u0456\u0432\u0435\u043d\u044c","\u0432\u0435\u0440\u0430\u0441\u0435\u043d\u044c","\u043a\u0430\u0441\u0442\u0440\u044b\u0447\u043d\u0456\u043a","\u043b\u0456\u0441\u0442\u0430\u043f\u0430\u0434","\u0441\u043d\u0435\u0436\u0430\u043d\u044c"],t.s)
 B.zM=s(["nedelja","ponedeljek","torek","sreda","\u010detrtek","petek","sobota"],t.s)
 B.zN=s(["\u092a\u0939\u093f\u0932\u094b \u0924\u094d\u0930\u0948\u092e\u093e\u0938\u093f\u0915","\u0926\u094b\u0938\u094d\u0930\u094b \u0924\u094d\u0930\u0948\u092e\u093e\u0938\u093f\u0915","\u0924\u0947\u0938\u094d\u0930\u094b \u0924\u094d\u0930\u0948\u092e\u093e\u0938\u093f\u0915","\u091a\u094c\u0925\u094b \u0924\u094d\u0930\u0948\u092e\u093e\u0938\u093f\u0915"],t.s)
 B.zO=s(["domingo","segunda","ter\xe7a","quarta","quinta","sexta","s\xe1bado"],t.s)
-B.a9E=s(["1er trimestre","2.\xba trimestre","3.\xba trimestre","4.\xba trimestre"],t.s)
-B.a9F=s(["pr. Kr.","po. Kr."],t.s)
-B.a9G=s(["Sul","Llun","Maw","Mer","Iau","Gwen","Sad"],t.s)
+B.a9F=s(["1er trimestre","2.\xba trimestre","3.\xba trimestre","4.\xba trimestre"],t.s)
+B.a9G=s(["pr. Kr.","po. Kr."],t.s)
+B.a9H=s(["Sul","Llun","Maw","Mer","Iau","Gwen","Sad"],t.s)
 B.hu=s(["1\uc6d4","2\uc6d4","3\uc6d4","4\uc6d4","5\uc6d4","6\uc6d4","7\uc6d4","8\uc6d4","9\uc6d4","10\uc6d4","11\uc6d4","12\uc6d4"],t.s)
-B.a9H=s(["\u0441","\u043b","\u0431","\u043a","\u0442","\u0447","\u043b","\u0441","\u0432","\u0436","\u043b","\u0433"],t.s)
+B.a9I=s(["\u0441","\u043b","\u0431","\u043a","\u0442","\u0447","\u043b","\u0441","\u0432","\u0436","\u043b","\u0433"],t.s)
 B.lL=s(["D","S","T","Q","Q","S","S"],t.s)
-B.a9I=s(["a. C.","d. C."],t.s)
+B.a9J=s(["a. C.","d. C."],t.s)
 B.bL=new A.hH(1,"fuchsia")
-B.a9J=s([B.ar,B.bL,B.W,B.bM,B.bi,B.bN],A.ac("A<hH>"))
-B.a9K=s(["1-ci kvartal","2-ci kvartal","3-c\xfc kvartal","4-c\xfc kvartal"],t.s)
-B.a9L=s(["\u0644\u0647 \u0645\u06cc\u0644\u0627\u062f \u0685\u062e\u0647 \u0648\u0693\u0627\u0646\u062f\u06d0","\u0644\u0647 \u0645\u06cc\u0644\u0627\u062f \u0685\u062e\u0647 \u0648\u0631\u0648\u0633\u062a\u0647"],t.s)
-B.a9M=s(["EEEE, d MMMM y","d MMMM y","d MMM y","d/MM/yy"],t.s)
-B.a9N=s(["Emiss\xe3o de NFS-e e NF-e na palma da m\xe3o, em tempo real","Controle das notas emitidas e tomadas pelo CNPJ","Contas a receber e contas a pagar","Pr\xf3-labore e retirada de lucros","Folha de pagamento e Imposto de renda","Livro Caixa e fecho do m\xeas no celular","Assistente IA para tirar d\xfavidas do dia a dia","Contador habilitado assinando os livros nos planos com acompanhamento","Rotinas do dia a dia no aparelho, com LGPD"],t.s)
-B.a9O=s(["EEEE, d. MMMM y","d. MMMM y","d. MMM y","d. M. yy"],t.s)
-B.a9Q=s(["Honor\xe1rios promocionais R$ 480,00","Assinatura do App R$ 19,99","Total mensal R$ 499,99","Pelo aplicativo: 5 notas por dia e 150 no m\xeas","Nota emitida fora do app n\xe3o entra nessa conta","A partir da 151\xaa nota do m\xeas, R$ 4,99","A 6\xaa nota do mesmo dia n\xe3o \xe9 excedente"],t.s)
+B.a9K=s([B.ar,B.bL,B.W,B.bM,B.bi,B.bN],A.ac("A<hH>"))
+B.a9L=s(["1-ci kvartal","2-ci kvartal","3-c\xfc kvartal","4-c\xfc kvartal"],t.s)
+B.a9M=s(["\u0644\u0647 \u0645\u06cc\u0644\u0627\u062f \u0685\u062e\u0647 \u0648\u0693\u0627\u0646\u062f\u06d0","\u0644\u0647 \u0645\u06cc\u0644\u0627\u062f \u0685\u062e\u0647 \u0648\u0631\u0648\u0633\u062a\u0647"],t.s)
+B.a9N=s(["EEEE, d MMMM y","d MMMM y","d MMM y","d/MM/yy"],t.s)
+B.a9O=s(["Emiss\xe3o de NFS-e e NF-e na palma da m\xe3o, em tempo real","Controle das notas emitidas e tomadas pelo CNPJ","Contas a receber e contas a pagar","Pr\xf3-labore e retirada de lucros","Folha de pagamento e Imposto de renda","Livro Caixa e fecho do m\xeas no celular","Assistente IA para tirar d\xfavidas do dia a dia","Contador habilitado assinando os livros nos planos com acompanhamento","Rotinas do dia a dia no aparelho, com LGPD"],t.s)
+B.a9P=s(["EEEE, d. MMMM y","d. MMMM y","d. MMM y","d. M. yy"],t.s)
 B.a9R=s(["\u0a88.\u0ab8.\u0aaa\u0ac2\u0ab0\u0acd\u0ab5\u0ac7","\u0a88.\u0ab8."],t.s)
 B.zP=s(["\u0698","\u0641","\u0645","\u0622","\u0645","\u0698","\u0698","\u0627","\u0633","\u0627","\u0646","\u062f"],t.s)
 B.Ok=new A.Ap(0,"topLeft")
@@ -129232,16 +129226,22 @@ B.hv=s(["ene","feb","mar","abr","may","jun","jul","ago","sept","oct","nov","dic"
 B.aaf=s(["\u0a08. \u0a2a\u0a42.","\u0a38\u0a70\u0a28"],t.s)
 B.A1=s(["\u0908\u0938\u093e \u092a\u0942\u0930\u094d\u0935","\u0938\u0928\u094d"],t.s)
 B.aag=s(["\u043f\u0440.\u0425\u0440.","\u0441\u043b.\u0425\u0440."],t.s)
-B.aah=s(["Promotional office fee R$ 480.00","App subscription R$ 19.99","Monthly total R$ 499.99","In the app: 5 notes per day and 150 per month","A note issued outside the app is not counted","From the 151st note of the month, R$ 4.99","The 6th note on the same day is not an extra charge"],t.s)
 B.A3=s(["januari","februari","mars","april","maj","juni","juli","augusti","september","oktober","november","december"],t.s)
 B.A2=s(["\u10d8","\u10d7","\u10db","\u10d0","\u10db","\u10d8","\u10d8","\u10d0","\u10e1","\u10dd","\u10dc","\u10d3"],t.s)
-B.aaj=s(["\u0434\u043f","\u043f\u043f"],t.s)
+B.aai=s(["\u0434\u043f","\u043f\u043f"],t.s)
 B.A4=s(["Pazar","Pazartesi","Sal\u0131","\xc7ar\u015famba","Per\u015fembe","Cuma","Cumartesi"],t.s)
-B.aal=s(["b","h"],t.s)
-B.aam=s(["HH:mm:ss (zzzz)","HH:mm:ss z","HH:mm:ss","HH:mm"],t.s)
-B.aan=s(["H\u6642mm\u5206ss\u79d2 zzzz","H:mm:ss z","H:mm:ss","H:mm"],t.s)
-B.aao=s(["\u0996\u09cd\u09f0\u09c0\u09b7\u09cd\u099f\u09aa\u09c2\u09f0\u09cd\u09ac","\u0996\u09cd\u09f0\u09c0\u09b7\u09cd\u099f\u09be\u09ac\u09cd\u09a6"],t.s)
+B.aak=s(["b","h"],t.s)
+B.aal=s(["HH:mm:ss (zzzz)","HH:mm:ss z","HH:mm:ss","HH:mm"],t.s)
+B.aam=s(["H\u6642mm\u5206ss\u79d2 zzzz","H:mm:ss z","H:mm:ss","H:mm"],t.s)
+B.aan=s(["\u0996\u09cd\u09f0\u09c0\u09b7\u09cd\u099f\u09aa\u09c2\u09f0\u09cd\u09ac","\u0996\u09cd\u09f0\u09c0\u09b7\u09cd\u099f\u09be\u09ac\u09cd\u09a6"],t.s)
 B.A5=s(["\u0412","\u041f","\u0412","\u0421","\u0427","\u041f","\u0421"],t.s)
+B.WM=new A.eZ("O que \xe9 o Emissor de NF?","Honor\xe1rio de R$ 673,00 por R$ 480,00, mais o app R$ 19,99. Total R$ 499,99/m\xeas. Pelo aplicativo: 5 notas por dia e 150 no m\xeas. Nota feita fora do app n\xe3o entra nessa conta. A 151\xaa nota do m\xeas custa R$ 4,99.")
+B.WO=new A.eZ("O que \xe9 o CNPJ T\xe9cnico?","Assinatura do App na Google Play: R$ 19,99/m\xeas. Total mensal: R$ 19,99. \xc0 vista no ano: R$ 239,88. No aparelho: livro caixa, contas, pr\xf3-labore, lucros, IR, Carn\xea-Le\xe3o, relat\xf3rios e backup no Google Drive. O pedido deste card chega ao escrit\xf3rio para solicitar os servi\xe7os.")
+B.WQ=new A.eZ("Como funciona o contrato de honor\xe1rios?","O pedido \xe9 o contrato de honor\xe1rios do escrit\xf3rio (boleto/CNPJ). Depois do cadastro, voc\xea baixa o aplicativo na Google Play para acompanhar a contabilidade em tempo real.")
+B.WT=new A.eZ("O que o app traz de exclusivo?","NFS-e e NF-e com controle em tempo real, contas a receber e a pagar, pr\xf3-labore, lucros, folha, IR, Livro Caixa, assistente IA e suporte. O app transmite os dados ao escrit\xf3rio (CRC) quando habilitado. Nos planos com acompanhamento, um contador habilitado assina os livros.")
+B.X2=new A.eZ("B\xe1sico ou planos cont\xe1beis com contador ativo?","B\xe1sico Microempreendedor Individual (MEI): 12 parcelas de R$ 40,00. B\xe1sico Fidelizado (MEI): parcela de R$ 38,33/m\xeas, renovada a cada 12 meses; \xe0 vista anual R$ 456,99 (de R$ 711,82, desconto de R$ 254,83). Autocontabilidade no app. Planos com contador ativo: sistema com IA e contador habilitado assinando os livros. Essencial \xe9 o mais escolhido por ME. Mudan\xe7a de plano: suporte@perfectgestdev.com.")
+B.X_=new A.eZ("Quem cuida da contabilidade?","H\xe1 um Programador/Contador certificado que trabalhao com um sistema fechado de IA ativa que auxilia na solu\xe7\xe3o dos problemas e cuida das obrigal\xe7\xf5es.\nVoc\xea acompanha no aplicativo em tempo real, os dados da sua contabilidade s\xe3o processados no seu tele-movel, \n No dia 01 voc\xea envia para confer\xeancia os livros, esses livros s\xe3o checados eletronicamente por meio de inteligencia artifivial em um circuito fechado, em seguida \xe9 devolvido os livros assinados para voc\xea arquivar.")
+B.aao=s([B.WM,B.WO,B.WQ,B.WT,B.X2,B.X_],t.VL)
 B.aaq=s(["\u0d15\u0d4d\u0d30\u0d3f\u0d38\u0d4d\u200c\u0d24\u0d41\u0d35\u0d3f\u0d28\u0d4d \u0d2e\u0d41\u0d2e\u0d4d\u0d2a\u0d4d","\u0d06\u0d28\u0d4d\u0d28\u0d4b \u0d21\u0d4a\u0d2e\u0d3f\u0d28\u0d3f"],t.s)
 B.A6=s(["\u0d1c","\u0d2b\u0d46","\u0d2e\u0d3e","\u0d0f","\u0d2e\u0d46","\u0d1c\u0d42\u0d7a","\u0d1c\u0d42","\u0d13","\u0d38\u0d46","\u0d12","\u0d28","\u0d21\u0d3f"],t.s)
 B.aar=s(["enne Kristust","p\xe4rast Kristust"],t.s)
@@ -129270,11 +129270,10 @@ B.aaJ=s(["\u0b16\u0b4d\u0b30\u0b40\u0b37\u0b4d\u0b1f\u0b2a\u0b42\u0b30\u0b4d\u0b
 B.Ac=s(["\u039a","\u0394","\u03a4","\u03a4","\u03a0","\u03a0","\u03a3"],t.s)
 B.Ae=s(["nede\u013ea","pondelok","utorok","streda","\u0161tvrtok","piatok","sobota"],t.s)
 B.Af=s(["Ahd","Isn","Sel","Rab","Kha","Jum","Sab"],t.s)
-B.aaL=s(["Honorarios promocionales R$ 480,00","Suscripci\xf3n de la app R$ 19,99","Total mensual R$ 499,99","En la app: 5 notas por d\xeda y 150 en el mes","La nota emitida fuera de la app no entra en esa cuenta","A partir de la nota 151 del mes, R$ 4,99","La 6\xaa nota del mismo d\xeda no es excedente"],t.s)
 B.Ag=s(["ned\u011ble","pond\u011bl\xed","\xfater\xfd","st\u0159eda","\u010dtvrtek","p\xe1tek","sobota"],t.s)
-B.aaM=s(["H:mm:ss (zzzz)","H:mm:ss (z)","HH:mm:ss","HH:mm"],t.s)
-B.aaN=s(["eKr","pKr"],t.s)
-B.aaO=s(["EEEE, d 'de' MMMM 'de' y","d 'de' MMMM 'de' y","d MMM y","d/M/y"],t.s)
+B.aaL=s(["H:mm:ss (zzzz)","H:mm:ss (z)","HH:mm:ss","HH:mm"],t.s)
+B.aaM=s(["eKr","pKr"],t.s)
+B.aaN=s(["EEEE, d 'de' MMMM 'de' y","d 'de' MMMM 'de' y","d MMM y","d/M/y"],t.s)
 B.a1C=s([1,26,19],t.t)
 B.a1B=s([1,26,16],t.t)
 B.a1A=s([1,26,13],t.t)
@@ -129293,68 +129292,68 @@ B.a1Y=s([2,50,24],t.t)
 B.a2Q=s([4,25,9],t.t)
 B.a1z=s([1,134,108],t.t)
 B.a2_=s([2,67,43],t.t)
-B.a6g=s([2,33,15,2,34,16],t.t)
-B.a5P=s([2,33,11,2,34,12],t.t)
+B.a6f=s([2,33,15,2,34,16],t.t)
+B.a5O=s([2,33,11,2,34,12],t.t)
 B.a20=s([2,86,68],t.t)
 B.a2U=s([4,43,27],t.t)
 B.a2T=s([4,43,19],t.t)
 B.a2S=s([4,43,15],t.t)
 B.a21=s([2,98,78],t.t)
 B.a2V=s([4,49,31],t.t)
-B.a9q=s([2,32,14,4,33,15],t.t)
+B.a9r=s([2,32,14,4,33,15],t.t)
 B.a8j=s([4,39,13,1,40,14],t.t)
 B.a1U=s([2,121,97],t.t)
 B.a9X=s([2,60,38,2,61,39],t.t)
-B.aco=s([4,40,18,2,41,19],t.t)
-B.adp=s([4,40,14,2,41,15],t.t)
+B.acn=s([4,40,18,2,41,19],t.t)
+B.ado=s([4,40,14,2,41,15],t.t)
 B.a1V=s([2,146,116],t.t)
 B.a1T=s([3,58,36,2,59,37],t.t)
 B.a8I=s([4,36,16,4,37,17],t.t)
-B.acK=s([4,36,12,4,37,13],t.t)
+B.acJ=s([4,36,12,4,37,13],t.t)
 B.aa7=s([2,86,68,2,87,69],t.t)
-B.a5I=s([4,69,43,1,70,44],t.t)
-B.aex=s([6,43,19,2,44,20],t.t)
+B.a5H=s([4,69,43,1,70,44],t.t)
+B.aew=s([6,43,19,2,44,20],t.t)
 B.aa5=s([6,43,15,2,44,16],t.t)
 B.a2O=s([4,101,81],t.t)
 B.aae=s([1,80,50,4,81,51],t.t)
-B.a6R=s([4,50,22,4,51,23],t.t)
+B.a6Q=s([4,50,22,4,51,23],t.t)
 B.aaH=s([3,36,12,8,37,13],t.t)
-B.acp=s([2,116,92,2,117,93],t.t)
-B.a57=s([6,58,36,2,59,37],t.t)
-B.a7p=s([4,46,20,6,47,21],t.t)
-B.a5h=s([7,42,14,4,43,15],t.t)
+B.aco=s([2,116,92,2,117,93],t.t)
+B.a56=s([6,58,36,2,59,37],t.t)
+B.a7o=s([4,46,20,6,47,21],t.t)
+B.a5g=s([7,42,14,4,43,15],t.t)
 B.a2P=s([4,133,107],t.t)
-B.adO=s([8,59,37,1,60,38],t.t)
-B.aeb=s([8,44,20,4,45,21],t.t)
+B.adN=s([8,59,37,1,60,38],t.t)
+B.aea=s([8,44,20,4,45,21],t.t)
 B.aeR=s([12,33,11,4,34,12],t.t)
 B.a8w=s([3,145,115,1,146,116],t.t)
 B.a3W=s([4,64,40,5,65,41],t.t)
-B.abo=s([11,36,16,5,37,17],t.t)
+B.abm=s([11,36,16,5,37,17],t.t)
 B.a8k=s([11,36,12,5,37,13],t.t)
 B.a96=s([5,109,87,1,110,88],t.t)
 B.a9Y=s([5,65,41,5,66,42],t.t)
-B.a6G=s([5,54,24,7,55,25],t.t)
+B.a6F=s([5,54,24,7,55,25],t.t)
 B.a1l=s([11,36,12],t.t)
-B.a5Y=s([5,122,98,1,123,99],t.t)
-B.abz=s([7,73,45,3,74,46],t.t)
+B.a5X=s([5,122,98,1,123,99],t.t)
+B.aby=s([7,73,45,3,74,46],t.t)
 B.a8o=s([15,43,19,2,44,20],t.t)
-B.a72=s([3,45,15,13,46,16],t.t)
+B.a71=s([3,45,15,13,46,16],t.t)
 B.a8W=s([1,135,107,5,136,108],t.t)
 B.a1g=s([10,74,46,1,75,47],t.t)
 B.aat=s([1,50,22,15,51,23],t.t)
-B.a5E=s([2,42,14,17,43,15],t.t)
-B.a9P=s([5,150,120,1,151,121],t.t)
-B.a7k=s([9,69,43,4,70,44],t.t)
+B.a5D=s([2,42,14,17,43,15],t.t)
+B.a9Q=s([5,150,120,1,151,121],t.t)
+B.a7j=s([9,69,43,4,70,44],t.t)
 B.a8K=s([17,50,22,1,51,23],t.t)
-B.abT=s([2,42,14,19,43,15],t.t)
-B.a6V=s([3,141,113,4,142,114],t.t)
-B.aeu=s([3,70,44,11,71,45],t.t)
+B.abS=s([2,42,14,19,43,15],t.t)
+B.a6U=s([3,141,113,4,142,114],t.t)
+B.aet=s([3,70,44,11,71,45],t.t)
 B.a4S=s([17,47,21,4,48,22],t.t)
 B.a29=s([9,39,13,16,40,14],t.t)
-B.a5B=s([3,135,107,5,136,108],t.t)
-B.a6_=s([3,67,41,13,68,42],t.t)
-B.ads=s([15,54,24,5,55,25],t.t)
-B.aeh=s([15,43,15,10,44,16],t.t)
+B.a5A=s([3,135,107,5,136,108],t.t)
+B.a5Z=s([3,67,41,13,68,42],t.t)
+B.adr=s([15,54,24,5,55,25],t.t)
+B.aeg=s([15,43,15,10,44,16],t.t)
 B.a1P=s([4,144,116,4,145,117],t.t)
 B.a1o=s([17,68,42],t.t)
 B.a4B=s([17,50,22,6,51,23],t.t)
@@ -129365,123 +129364,116 @@ B.a4C=s([7,54,24,16,55,25],t.t)
 B.a27=s([34,37,13],t.t)
 B.aa8=s([4,151,121,5,152,122],t.t)
 B.aaD=s([4,75,47,14,76,48],t.t)
-B.a7h=s([11,54,24,14,55,25],t.t)
+B.a7g=s([11,54,24,14,55,25],t.t)
 B.a1i=s([16,45,15,14,46,16],t.t)
-B.adV=s([6,147,117,4,148,118],t.t)
-B.a6E=s([6,73,45,14,74,46],t.t)
+B.adU=s([6,147,117,4,148,118],t.t)
+B.a6D=s([6,73,45,14,74,46],t.t)
 B.a1Q=s([11,54,24,16,55,25],t.t)
 B.a92=s([30,46,16,2,47,17],t.t)
-B.a5X=s([8,132,106,4,133,107],t.t)
+B.a5W=s([8,132,106,4,133,107],t.t)
 B.a2J=s([8,75,47,13,76,48],t.t)
-B.acV=s([7,54,24,22,55,25],t.t)
+B.acU=s([7,54,24,22,55,25],t.t)
 B.a4G=s([22,45,15,13,46,16],t.t)
-B.adX=s([10,142,114,2,143,115],t.t)
+B.adW=s([10,142,114,2,143,115],t.t)
 B.a8N=s([19,74,46,4,75,47],t.t)
-B.a5o=s([28,50,22,6,51,23],t.t)
-B.a9D=s([33,46,16,4,47,17],t.t)
-B.a5j=s([8,152,122,4,153,123],t.t)
+B.a5n=s([28,50,22,6,51,23],t.t)
+B.a9E=s([33,46,16,4,47,17],t.t)
+B.a5i=s([8,152,122,4,153,123],t.t)
 B.aa_=s([22,73,45,3,74,46],t.t)
-B.acI=s([8,53,23,26,54,24],t.t)
-B.a6q=s([12,45,15,28,46,16],t.t)
-B.a59=s([3,147,117,10,148,118],t.t)
-B.adj=s([3,73,45,23,74,46],t.t)
+B.acH=s([8,53,23,26,54,24],t.t)
+B.a6p=s([12,45,15,28,46,16],t.t)
+B.a58=s([3,147,117,10,148,118],t.t)
+B.adi=s([3,73,45,23,74,46],t.t)
 B.a8F=s([4,54,24,31,55,25],t.t)
-B.abS=s([11,45,15,31,46,16],t.t)
-B.a9B=s([7,146,116,7,147,117],t.t)
+B.abR=s([11,45,15,31,46,16],t.t)
+B.a9C=s([7,146,116,7,147,117],t.t)
 B.aeS=s([21,73,45,7,74,46],t.t)
 B.a8O=s([1,53,23,37,54,24],t.t)
 B.a8x=s([19,45,15,26,46,16],t.t)
 B.aeJ=s([5,145,115,10,146,116],t.t)
-B.a75=s([19,75,47,10,76,48],t.t)
-B.ad9=s([15,54,24,25,55,25],t.t)
-B.acJ=s([23,45,15,25,46,16],t.t)
+B.a74=s([19,75,47,10,76,48],t.t)
+B.ad8=s([15,54,24,25,55,25],t.t)
+B.acI=s([23,45,15,25,46,16],t.t)
 B.aeQ=s([13,145,115,3,146,116],t.t)
-B.abu=s([2,74,46,29,75,47],t.t)
+B.abt=s([2,74,46,29,75,47],t.t)
 B.a3T=s([42,54,24,1,55,25],t.t)
-B.a5K=s([23,45,15,28,46,16],t.t)
+B.a5J=s([23,45,15,28,46,16],t.t)
 B.a1n=s([17,145,115],t.t)
-B.abX=s([10,74,46,23,75,47],t.t)
+B.abW=s([10,74,46,23,75,47],t.t)
 B.a2L=s([10,54,24,35,55,25],t.t)
 B.aaw=s([19,45,15,35,46,16],t.t)
 B.a9f=s([17,145,115,1,146,116],t.t)
 B.aeZ=s([14,74,46,21,75,47],t.t)
-B.a61=s([29,54,24,19,55,25],t.t)
-B.abv=s([11,45,15,46,46,16],t.t)
-B.a5J=s([13,145,115,6,146,116],t.t)
-B.abF=s([14,74,46,23,75,47],t.t)
-B.aaP=s([44,54,24,7,55,25],t.t)
-B.abj=s([59,46,16,1,47,17],t.t)
+B.a60=s([29,54,24,19,55,25],t.t)
+B.abu=s([11,45,15,46,46,16],t.t)
+B.a5I=s([13,145,115,6,146,116],t.t)
+B.abE=s([14,74,46,23,75,47],t.t)
+B.aaO=s([44,54,24,7,55,25],t.t)
+B.abh=s([59,46,16,1,47,17],t.t)
 B.aaK=s([12,151,121,7,152,122],t.t)
-B.a6e=s([12,75,47,26,76,48],t.t)
+B.a6d=s([12,75,47,26,76,48],t.t)
 B.a4c=s([39,54,24,14,55,25],t.t)
-B.aaQ=s([22,45,15,41,46,16],t.t)
-B.a74=s([6,151,121,14,152,122],t.t)
+B.aaP=s([22,45,15,41,46,16],t.t)
+B.a73=s([6,151,121,14,152,122],t.t)
 B.a1v=s([6,75,47,34,76,48],t.t)
-B.abg=s([46,54,24,10,55,25],t.t)
-B.a6C=s([2,45,15,64,46,16],t.t)
-B.ae6=s([17,152,122,4,153,123],t.t)
+B.abe=s([46,54,24,10,55,25],t.t)
+B.a6B=s([2,45,15,64,46,16],t.t)
+B.ae5=s([17,152,122,4,153,123],t.t)
 B.a3Q=s([29,74,46,14,75,47],t.t)
 B.aas=s([49,54,24,10,55,25],t.t)
-B.adu=s([24,45,15,46,46,16],t.t)
-B.a9r=s([4,152,122,18,153,123],t.t)
+B.adt=s([24,45,15,46,46,16],t.t)
+B.a9s=s([4,152,122,18,153,123],t.t)
 B.a9Z=s([13,74,46,32,75,47],t.t)
-B.a6h=s([48,54,24,14,55,25],t.t)
+B.a6g=s([48,54,24,14,55,25],t.t)
 B.aeT=s([42,45,15,32,46,16],t.t)
-B.aek=s([20,147,117,4,148,118],t.t)
-B.adJ=s([40,75,47,7,76,48],t.t)
-B.adS=s([43,54,24,22,55,25],t.t)
+B.aej=s([20,147,117,4,148,118],t.t)
+B.adI=s([40,75,47,7,76,48],t.t)
+B.adR=s([43,54,24,22,55,25],t.t)
 B.aab=s([10,45,15,67,46,16],t.t)
-B.a5k=s([19,148,118,6,149,119],t.t)
+B.a5j=s([19,148,118,6,149,119],t.t)
 B.a7D=s([18,75,47,31,76,48],t.t)
-B.a5L=s([34,54,24,34,55,25],t.t)
-B.a76=s([20,45,15,61,46,16],t.t)
-B.lP=s([B.a1C,B.a1B,B.a1A,B.a1D,B.a1H,B.a1G,B.a1F,B.a1E,B.a1J,B.a1I,B.a1X,B.a1W,B.a1y,B.a1Z,B.a1Y,B.a2Q,B.a1z,B.a2_,B.a6g,B.a5P,B.a20,B.a2U,B.a2T,B.a2S,B.a21,B.a2V,B.a9q,B.a8j,B.a1U,B.a9X,B.aco,B.adp,B.a1V,B.a1T,B.a8I,B.acK,B.aa7,B.a5I,B.aex,B.aa5,B.a2O,B.aae,B.a6R,B.aaH,B.acp,B.a57,B.a7p,B.a5h,B.a2P,B.adO,B.aeb,B.aeR,B.a8w,B.a3W,B.abo,B.a8k,B.a96,B.a9Y,B.a6G,B.a1l,B.a5Y,B.abz,B.a8o,B.a72,B.a8W,B.a1g,B.aat,B.a5E,B.a9P,B.a7k,B.a8K,B.abT,B.a6V,B.aeu,B.a4S,B.a29,B.a5B,B.a6_,B.ads,B.aeh,B.a1P,B.a1o,B.a4B,B.a8A,B.a8b,B.a1p,B.a4C,B.a27,B.aa8,B.aaD,B.a7h,B.a1i,B.adV,B.a6E,B.a1Q,B.a92,B.a5X,B.a2J,B.acV,B.a4G,B.adX,B.a8N,B.a5o,B.a9D,B.a5j,B.aa_,B.acI,B.a6q,B.a59,B.adj,B.a8F,B.abS,B.a9B,B.aeS,B.a8O,B.a8x,B.aeJ,B.a75,B.ad9,B.acJ,B.aeQ,B.abu,B.a3T,B.a5K,B.a1n,B.abX,B.a2L,B.aaw,B.a9f,B.aeZ,B.a61,B.abv,B.a5J,B.abF,B.aaP,B.abj,B.aaK,B.a6e,B.a4c,B.aaQ,B.a74,B.a1v,B.abg,B.a6C,B.ae6,B.a3Q,B.aas,B.adu,B.a9r,B.a9Z,B.a6h,B.aeT,B.aek,B.adJ,B.adS,B.aab,B.a5k,B.a7D,B.a5L,B.a76],t.Zb)
-B.aaR=s(["sunnuntai","maanantai","tiistai","keskiviikko","torstai","perjantai","lauantai"],t.s)
+B.a5K=s([34,54,24,34,55,25],t.t)
+B.a75=s([20,45,15,61,46,16],t.t)
+B.lP=s([B.a1C,B.a1B,B.a1A,B.a1D,B.a1H,B.a1G,B.a1F,B.a1E,B.a1J,B.a1I,B.a1X,B.a1W,B.a1y,B.a1Z,B.a1Y,B.a2Q,B.a1z,B.a2_,B.a6f,B.a5O,B.a20,B.a2U,B.a2T,B.a2S,B.a21,B.a2V,B.a9r,B.a8j,B.a1U,B.a9X,B.acn,B.ado,B.a1V,B.a1T,B.a8I,B.acJ,B.aa7,B.a5H,B.aew,B.aa5,B.a2O,B.aae,B.a6Q,B.aaH,B.aco,B.a56,B.a7o,B.a5g,B.a2P,B.adN,B.aea,B.aeR,B.a8w,B.a3W,B.abm,B.a8k,B.a96,B.a9Y,B.a6F,B.a1l,B.a5X,B.aby,B.a8o,B.a71,B.a8W,B.a1g,B.aat,B.a5D,B.a9Q,B.a7j,B.a8K,B.abS,B.a6U,B.aet,B.a4S,B.a29,B.a5A,B.a5Z,B.adr,B.aeg,B.a1P,B.a1o,B.a4B,B.a8A,B.a8b,B.a1p,B.a4C,B.a27,B.aa8,B.aaD,B.a7g,B.a1i,B.adU,B.a6D,B.a1Q,B.a92,B.a5W,B.a2J,B.acU,B.a4G,B.adW,B.a8N,B.a5n,B.a9E,B.a5i,B.aa_,B.acH,B.a6p,B.a58,B.adi,B.a8F,B.abR,B.a9C,B.aeS,B.a8O,B.a8x,B.aeJ,B.a74,B.ad8,B.acI,B.aeQ,B.abt,B.a3T,B.a5J,B.a1n,B.abW,B.a2L,B.aaw,B.a9f,B.aeZ,B.a60,B.abu,B.a5I,B.abE,B.aaO,B.abh,B.aaK,B.a6d,B.a4c,B.aaP,B.a73,B.a1v,B.abe,B.a6B,B.ae5,B.a3Q,B.aas,B.adt,B.a9s,B.a9Z,B.a6g,B.aeT,B.aej,B.adI,B.adR,B.aab,B.a5j,B.a7D,B.a5K,B.a75],t.Zb)
+B.aaQ=s(["sunnuntai","maanantai","tiistai","keskiviikko","torstai","perjantai","lauantai"],t.s)
 B.lQ=s(["\u65e5","\u6708","\u706b","\u6c34","\u6728","\u91d1","\u571f"],t.s)
-B.aaS=s(["EEEE, d. MMMM y","d. MMMM y","d. MMM y","dd.MM.yy"],t.s)
+B.aaR=s(["EEEE, d. MMMM y","d. MMMM y","d. MMM y","dd.MM.yy"],t.s)
 B.Ah=s(["S","M","\xde","M","F","F","L"],t.s)
-B.ab8=s([],t.QP)
+B.ab7=s([],t.QP)
 B.An=s([],t.Py)
 B.Am=s([],t.iC)
 B.pS=s([],A.ac("A<j0>"))
 B.Al=s([],t.vV)
-B.ab5=s([],t.Ug)
+B.ab4=s([],t.Ug)
 B.Ao=s([],A.ac("A<buL>"))
-B.aaX=s([],t.E)
-B.ab_=s([],t.fJ)
-B.aaW=s([],t.ER)
+B.aaW=s([],t.E)
+B.aaZ=s([],t.fJ)
+B.aaV=s([],t.ER)
 B.aDO=s([],t.ss)
 B.Aj=s([],t.H7)
 B.Ak=s([],t.tc)
 B.lS=s([],t.jl)
-B.aaZ=s([],t.Iu)
-B.ab0=s([],t.tr)
-B.aba=s([],t.wi)
-B.ab7=s([],A.ac("A<mo<@>>"))
+B.aaY=s([],t.Iu)
+B.ab_=s([],t.tr)
+B.ab9=s([],t.wi)
+B.ab6=s([],A.ac("A<mo<@>>"))
 B.pT=s([],t.AO)
-B.ab2=s([],t.D1)
+B.ab1=s([],t.D1)
 B.j1=s([],t.QF)
-B.abb=s([],t.Lx)
-B.ab1=s([],t.AS)
-B.ab4=s([],t.wO)
-B.ab3=s([],t.p)
-B.aaV=s([],t.n)
+B.aba=s([],t.Lx)
+B.ab0=s([],t.AS)
+B.ab3=s([],t.wO)
+B.ab2=s([],t.p)
+B.aaU=s([],t.n)
 B.Ap=s([],t.ee)
-B.aaY=s([],t._m)
-B.abc=s(["H \u0e19\u0e32\u0e2c\u0e34\u0e01\u0e32 mm \u0e19\u0e32\u0e17\u0e35 ss \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 zzzz","H \u0e19\u0e32\u0e2c\u0e34\u0e01\u0e32 mm \u0e19\u0e32\u0e17\u0e35 ss \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 z","HH:mm:ss","HH:mm"],t.s)
-B.WY=new A.eZ("What is Emissor de NF?","Office fee of R$ 673.00 for R$ 480.00, plus the app R$ 19.99. Total R$ 499.99/month. In the app: 5 notes per day and 150 per month. A note issued outside the app is not counted. The 151st note of the month costs R$ 4.99. The 6th note on the same day is not an extra charge.")
-B.WX=new A.eZ("What is CNPJ T\xe9cnico?","App subscription on Google Play: R$ 19.99/month. Monthly total: R$ 19.99. Cash for the year: R$ 239.88. On the phone: cash book, accounts, pro-labore, profits, income tax, Carn\xea-Le\xe3o, reports and Google Drive backup. This card sends a request to the office.")
-B.WV=new A.eZ("How does the fee contract work?","The request is the office fee contract (boleto/CNPJ). After registration, you download the app on Google Play to follow your accounting in real time.")
-B.X0=new A.eZ("What exclusive features does the app bring?","NFS-e and NF-e with real-time control, accounts receivable and payable, owner drawings, profits, payroll, income tax, cash book, AI assistant and support. The app transmits data to the office (CRC) when enabled. On plans with follow-up, a licensed accountant signs the books.")
-B.WW=new A.eZ("Basic or accounting plans with an active accountant?","Basic Individual Microentrepreneur (MEI): 12 installments of R$ 40.00. Basic Loyalty (MEI): installment of R$ 38.33/month, renewed every 12 months; annual cash R$ 456.99 (from R$ 711.82, R$ 254.83 off). Self-accounting in the app. Plans with an active accountant: AI system and a licensed accountant signing the books. Essential is the most chosen plan for ME. Plan changes: suporte@perfectgestdev.com.")
-B.X1=new A.eZ("Is there a team of accountants?","No. There is one licensed accountant and an intelligent system; you follow everything in the app in real time (once enabled, the data reaches the office).")
-B.abd=s([B.WY,B.WX,B.WV,B.X0,B.WW,B.X1],t.VL)
+B.aaX=s([],t._m)
+B.abb=s(["H \u0e19\u0e32\u0e2c\u0e34\u0e01\u0e32 mm \u0e19\u0e32\u0e17\u0e35 ss \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 zzzz","H \u0e19\u0e32\u0e2c\u0e34\u0e01\u0e32 mm \u0e19\u0e32\u0e17\u0e35 ss \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 z","HH:mm:ss","HH:mm"],t.s)
 B.j2=s(["EEEE, d MMMM, y","d MMMM, y","d MMM, y","d/M/yy"],t.s)
 B.lT=s(["\u0b1c\u0b3e\u0b28\u0b41\u0b06\u0b30\u0b40","\u0b2b\u0b47\u0b2c\u0b43\u0b06\u0b30\u0b40","\u0b2e\u0b3e\u0b30\u0b4d\u0b1a\u0b4d\u0b1a","\u0b05\u0b2a\u0b4d\u0b30\u0b47\u0b32","\u0b2e\u0b07","\u0b1c\u0b41\u0b28","\u0b1c\u0b41\u0b32\u0b3e\u0b07","\u0b05\u0b17\u0b37\u0b4d\u0b1f","\u0b38\u0b47\u0b2a\u0b4d\u0b1f\u0b47\u0b2e\u0b4d\u0b2c\u0b30","\u0b05\u0b15\u0b4d\u0b1f\u0b4b\u0b2c\u0b30","\u0b28\u0b2d\u0b47\u0b2e\u0b4d\u0b2c\u0b30","\u0b21\u0b3f\u0b38\u0b47\u0b2e\u0b4d\u0b2c\u0b30"],t.s)
 B.Aq=s(["diumenge","dilluns","dimarts","dimecres","dijous","divendres","dissabte"],t.s)
 B.Ar=s(["die","h\xebn","mar","m\xebr","enj","pre","sht"],t.s)
-B.abe=s(["przed nasz\u0105 er\u0105","naszej ery"],t.s)
-B.abf=s(["\u0406 \u0442\u049b\u0441.","\u0406\u0406 \u0442\u049b\u0441.","\u0406\u0406\u0406 \u0442\u049b\u0441.","IV \u0442\u049b\u0441."],t.s)
+B.abc=s(["przed nasz\u0105 er\u0105","naszej ery"],t.s)
+B.abd=s(["\u0406 \u0442\u049b\u0441.","\u0406\u0406 \u0442\u049b\u0441.","\u0406\u0406\u0406 \u0442\u049b\u0441.","IV \u0442\u049b\u0441."],t.s)
 B.As=s(["\u0c9c\u0ca8","\u0cab\u0cc6\u0cac\u0ccd\u0cb0","\u0cae\u0cbe\u0cb0\u0ccd\u0c9a\u0ccd","\u0c8f\u0caa\u0ccd\u0cb0\u0cbf","\u0cae\u0cc7","\u0c9c\u0cc2\u0ca8\u0ccd","\u0c9c\u0cc1\u0cb2\u0cc8","\u0c86\u0c97","\u0cb8\u0cc6\u0caa\u0ccd\u0c9f\u0cc6\u0c82","\u0c85\u0c95\u0ccd\u0c9f\u0ccb","\u0ca8\u0cb5\u0cc6\u0c82","\u0ca1\u0cbf\u0cb8\u0cc6\u0c82"],t.s)
 B.At=s(["\u064a","\u0641","\u0645","\u0623","\u0648","\u0646","\u0644","\u063a","\u0633","\u0643","\u0628","\u062f"],t.s)
 B.Au=s(["jan.","feb.","mars","apr.","mai","juni","juli","aug.","sep.","okt.","nov.","des."],t.s)
@@ -129489,13 +129481,13 @@ B.Av=s(["\u0930\u0935\u093f","\u0938\u094b\u092e","\u092e\u0902\u0917\u0933","\u
 B.Aw=s(["avant J\xe9sus-Christ","apr\xe8s J\xe9sus-Christ"],t.s)
 B.Ax=s(["Januar","Februar","M\xe4rz","April","Mai","Juni","Juli","Auguscht","Sept\xe4mber","Oktoober","Nov\xe4mber","Dez\xe4mber"],t.s)
 B.pV=s(["HH.mm.ss zzzz","HH.mm.ss z","HH.mm.ss","HH.mm"],t.s)
-B.abh=s(["pirms m\u016bsu \u0113ras","m\u016bsu \u0113r\u0101"],t.s)
+B.abf=s(["pirms m\u016bsu \u0113ras","m\u016bsu \u0113r\u0101"],t.s)
 B.Ay=s(["H:mm:ss (zzzz)","H:mm:ss z","H:mm:ss","H:mm"],t.s)
-B.abi=s(["\u043f. \u043d. \u0435.","\u043d. \u0435."],t.s)
+B.abg=s(["\u043f. \u043d. \u0435.","\u043d. \u0435."],t.s)
 B.Az=s(["So","Mo","Di","Mi","Do","Fr","Sa"],t.s)
 B.AA=s(["\u1303\u1295\u12cb\u122a","\u134c\u1265\u1229\u12cb\u122a","\u121b\u122d\u127d","\u12a4\u1355\u122a\u120d","\u121c\u12ed","\u1301\u1295","\u1301\u120b\u12ed","\u12a6\u1308\u1235\u1275","\u1234\u1355\u1274\u121d\u1260\u122d","\u12a6\u12ad\u1276\u1260\u122d","\u1296\u126c\u121d\u1260\u122d","\u12f2\u1234\u121d\u1260\u122d"],t.s)
 B.AB=s(["sun.","m\xe1n.","\xferi.","mi\xf0.","fim.","f\xf6s.","lau."],t.s)
-B.abk=s(["{1} - {0}","{1} - {0}","{1}, {0}","{1}, {0}"],t.s)
+B.abi=s(["{1} - {0}","{1} - {0}","{1}, {0}","{1}, {0}"],t.s)
 B.a0G=new A.a5("Introdu\xe7\xe3o","Last updated: 11 November 2026")
 B.a0t=new A.a5("What is Or\xe7amentos e Gest\xe3o?","A phone app for day-to-day management with local SQLite data: agenda (clients and suppliers), quotes, work orders, cash and PDF. Website: https://perfectgestdev.com. No in-app ads.")
 B.a0P=new A.a5("Does it work offline?","Yes for daily use. Analytics, Remote Config and technical Firestore may use the network.")
@@ -129503,13 +129495,14 @@ B.a_M=new A.a5("Is there a subscription?","Operations can be used without a requ
 B.a_8=new A.a5("How do I export data?","Settings \u2192 JSON ZIP export, or local backup. You choose who to share with.")
 B.ZC=new A.a5("How do I delete data?","Settings \u2192 delete data on this device, or uninstall. Telemetry: suporte@perfectgestdev.com.")
 B.ZO=new A.a5("Suggestions?","Company tab or suporte@perfectgestdev.com.")
-B.abl=s([B.a0G,B.a0t,B.a0P,B.a_M,B.a_8,B.ZC,B.ZO],t.h)
+B.abj=s([B.a0G,B.a0t,B.a0P,B.a_M,B.a_8,B.ZC,B.ZO],t.h)
 B.AC=s(["EEEE d MMMM y","d MMMM y","d MMM y","y-MM-dd"],t.s)
 B.AD=s(["sekmadienis","pirmadienis","antradienis","tre\u010diadienis","ketvirtadienis","penktadienis","\u0161e\u0161tadienis"],t.s)
-B.abm=s(["fm","em"],t.s)
+B.abk=s(["fm","em"],t.s)
 B.AE=s(["\u0458\u0430\u043d\u0443\u0430\u0440","\u0444\u0435\u0431\u0440\u0443\u0430\u0440","\u043c\u0430\u0440\u0442","\u0430\u043f\u0440\u0438\u043b","\u043c\u0430\u0458","\u0458\u0443\u043d","\u0458\u0443\u043b","\u0430\u0432\u0433\u0443\u0441\u0442","\u0441\u0435\u043f\u0442\u0435\u043c\u0431\u0430\u0440","\u043e\u043a\u0442\u043e\u0431\u0430\u0440","\u043d\u043e\u0432\u0435\u043c\u0431\u0430\u0440","\u0434\u0435\u0446\u0435\u043c\u0431\u0430\u0440"],t.s)
-B.abn=s(["\u0642.\u0638.","\u0628.\u0638."],t.s)
-B.abp=s(["h:mm:ss\u202fa, zzzz","h:mm:ss\u202fa, z","h:mm:ss\u202fa","h:mm\u202fa"],t.s)
+B.abl=s(["\u0642.\u0638.","\u0628.\u0638."],t.s)
+B.abn=s(["h:mm:ss\u202fa, zzzz","h:mm:ss\u202fa, z","h:mm:ss\u202fa","h:mm\u202fa"],t.s)
+B.abo=s(["Honorarios promocionales R$ 480,00","Suscripci\xf3n de la app R$ 19,99","Total mensual R$ 499,99","En la app: 5 notas por d\xeda y 150 en el mes","La nota emitida fuera de la app no entra en esa cuenta","A partir de la nota 151 del mes, R$ 4,99"],t.s)
 B.lU=s(["dim.","lun.","mar.","mer.","jeu.","ven.","sam."],t.s)
 B.a_w=new A.a5("1. Scope","PerfectGest-Clinica III is a clinical management system for Windows. The app stores clinical data locally on the device (MSIX container). The clinic or health professional using the software is responsible for entering and managing data.")
 B.a0j=new A.a5("2. Data processed","The app processes data entered by the user (e.g. patients, medical records, schedule, team). By default, we do not send clinical content to the cloud.\n\n2.1 Local data (by default)\n\u2022 Patients and medical records (health) \u2014 local SQLite\n\u2022 Schedule and operation logs \u2014 local SQLite\n\u2022 Local session/account and roles (ADMIN/DOCTOR/OPERATOR) \u2014 local SQLite\n\n2.2 Data that may leave the device (optional / by configuration)\n\u2022 Subscription payments: Microsoft Store (Microsoft Corporation). Perfect Gest Dev does not store card data.\n\u2022 WhatsApp Cloud API: if configured by the clinic, messages are sent to Meta (WhatsApp).\n\u2022 Firebase (optional): remote licenses and technical settings (no medical records).\n\u2022 Technical crash report (with consent): anonymous report with no patient data.")
@@ -129519,51 +129512,51 @@ B.a_6=new A.a5("5. Security","\u2022 Access audit: metadata (no clinical content
 B.a09=new A.a5("6. Retention and deletion","\u2022 Data remains on the device while the app is installed\n\u2022 Uninstalling removes data from the MSIX container; exported backups remain the clinic's responsibility")
 B.a_m=new A.a5("7. Data subject rights","\u2022 Access/correction via patient record\n\u2022 LGPD report (ADMIN) in PDF/CSV\n\u2022 Portability via encrypted backup\n\u2022 Additional requests: contact the clinic (controller) or suporte@perfectgestdev.com (technical support)")
 B.ZP=new A.a5("8. Contact","suporte@perfectgestdev.com")
-B.abq=s([B.a_w,B.a0j,B.ZN,B.a_P,B.a_6,B.a09,B.a_m,B.ZP],t.h)
+B.abp=s([B.a_w,B.a0j,B.ZN,B.a_P,B.a_6,B.a09,B.a_m,B.ZP],t.h)
 B.lV=s(["\u516c\u5143\u524d","\u516c\u5143"],t.s)
-B.abr=s(["1T","2T","3T","4T"],t.s)
+B.abq=s(["1T","2T","3T","4T"],t.s)
 B.AF=s(["\u043d\u0435\u0434\u0435\u0459\u0430","\u043f\u043e\u043d\u0435\u0434\u0435\u0459\u0430\u043a","\u0443\u0442\u043e\u0440\u0430\u043a","\u0441\u0440\u0435\u0434\u0430","\u0447\u0435\u0442\u0432\u0440\u0442\u0430\u043a","\u043f\u0435\u0442\u0430\u043a","\u0441\u0443\u0431\u043e\u0442\u0430"],t.s)
 B.aZ=s(["S","M","T","W","T","F","S"],t.s)
-B.abs=s(["g","a"],t.s)
-B.abw=s(["Assinatura do App (Google Play): R$ 19,99/m\xeas","Total mensal: R$ 19,99","\xc0 vista no ano: R$ 239,88","In\xedcio, lan\xe7ar no livro caixa e fecho do m\xeas","Contas a receber e a pagar","Controle da faixa","Pr\xf3-labore: fechar o m\xeas e gravar no livro","Lucros e antecipa\xe7\xe3o","IR e Carn\xea-Le\xe3o, com os dados e o DARF no aparelho","Relat\xf3rios em PDF e CSV","Backup no Google Drive","Exportar e importar JSON no aparelho","Configura\xe7\xf5es, privacidade e dados no aparelho"],t.s)
-B.abx=s(["\u12d3/\u12d3","\u12d3/\u121d"],t.s)
-B.aby=s(["dop.","odp."],t.s)
-B.abA=s(["y-'\u0436'., d-MMMM, EEEE","y-'\u0436'., d-MMMM","y-'\u0436'., d-MMM","d/M/yy"],t.s)
+B.abr=s(["g","a"],t.s)
+B.abv=s(["Assinatura do App (Google Play): R$ 19,99/m\xeas","Total mensal: R$ 19,99","\xc0 vista no ano: R$ 239,88","In\xedcio, lan\xe7ar no livro caixa e fecho do m\xeas","Contas a receber e a pagar","Controle da faixa","Pr\xf3-labore: fechar o m\xeas e gravar no livro","Lucros e antecipa\xe7\xe3o","IR e Carn\xea-Le\xe3o, com os dados e o DARF no aparelho","Relat\xf3rios em PDF e CSV","Backup no Google Drive","Exportar e importar JSON no aparelho","Configura\xe7\xf5es, privacidade e dados no aparelho"],t.s)
+B.abw=s(["\u12d3/\u12d3","\u12d3/\u121d"],t.s)
+B.abx=s(["dop.","odp."],t.s)
+B.abz=s(["y-'\u0436'., d-MMMM, EEEE","y-'\u0436'., d-MMMM","y-'\u0436'., d-MMM","d/M/yy"],t.s)
 B.AG=s(["I","Ch","M","E","M","M","G","A","M","H","T","Rh"],t.s)
 B.AH=s(["\u044f","\u0444","\u043c","\u0430","\u043c","\u044e","\u044e","\u0430","\u0441","\u043e","\u043d","\u0434"],t.s)
-B.abB=s(["chwarter 1af","2il chwarter","3ydd chwarter","4ydd chwarter"],t.s)
+B.abA=s(["chwarter 1af","2il chwarter","3ydd chwarter","4ydd chwarter"],t.s)
 B.AI=s(["\u09b0\u09ac\u09bf\u09ac\u09be\u09b0","\u09b8\u09cb\u09ae\u09ac\u09be\u09b0","\u09ae\u0999\u09cd\u0997\u09b2\u09ac\u09be\u09b0","\u09ac\u09c1\u09a7\u09ac\u09be\u09b0","\u09ac\u09c3\u09b9\u09b8\u09cd\u09aa\u09a4\u09bf\u09ac\u09be\u09b0","\u09b6\u09c1\u0995\u09cd\u09b0\u09ac\u09be\u09b0","\u09b6\u09a8\u09bf\u09ac\u09be\u09b0"],t.s)
 B.AJ=s(["\u099c\u09be","\u09ab\u09c7","\u09ae\u09be","\u098f","\u09ae\u09c7","\u099c\u09c1\u09a8","\u099c\u09c1","\u0986","\u09b8\u09c7","\u0985","\u09a8","\u09a1\u09bf"],t.s)
-B.abD=s(["Tr\u01b0\u1edbc Ch\xfaa Gi\xe1ng Sinh","Sau C\xf4ng Nguy\xean"],t.s)
-B.abE=s(["1\u03bf \u03c4\u03c1\u03af\u03bc\u03b7\u03bd\u03bf","2\u03bf \u03c4\u03c1\u03af\u03bc\u03b7\u03bd\u03bf","3\u03bf \u03c4\u03c1\u03af\u03bc\u03b7\u03bd\u03bf","4\u03bf \u03c4\u03c1\u03af\u03bc\u03b7\u03bd\u03bf"],t.s)
+B.abC=s(["Tr\u01b0\u1edbc Ch\xfaa Gi\xe1ng Sinh","Sau C\xf4ng Nguy\xean"],t.s)
+B.abD=s(["1\u03bf \u03c4\u03c1\u03af\u03bc\u03b7\u03bd\u03bf","2\u03bf \u03c4\u03c1\u03af\u03bc\u03b7\u03bd\u03bf","3\u03bf \u03c4\u03c1\u03af\u03bc\u03b7\u03bd\u03bf","4\u03bf \u03c4\u03c1\u03af\u03bc\u03b7\u03bd\u03bf"],t.s)
 B.Q=s(["J","F","M","A","M","J","J","A","S","O","N","D"],t.s)
-B.abG=s(["I k.","II k.","III k.","IV k."],t.s)
-B.abH=s(["\u092a\u094d\u0930\u0925\u092e \u0924\u093f\u092e\u093e\u0939\u0940","\u0926\u094d\u0935\u093f\u0924\u0940\u092f \u0924\u093f\u092e\u093e\u0939\u0940","\u0924\u0943\u0924\u0940\u092f \u0924\u093f\u092e\u093e\u0939\u0940","\u091a\u0924\u0941\u0930\u094d\u0925 \u0924\u093f\u092e\u093e\u0939\u0940"],t.s)
+B.abF=s(["I k.","II k.","III k.","IV k."],t.s)
+B.abG=s(["\u092a\u094d\u0930\u0925\u092e \u0924\u093f\u092e\u093e\u0939\u0940","\u0926\u094d\u0935\u093f\u0924\u0940\u092f \u0924\u093f\u092e\u093e\u0939\u0940","\u0924\u0943\u0924\u0940\u092f \u0924\u093f\u092e\u093e\u0939\u0940","\u091a\u0924\u0941\u0930\u094d\u0925 \u0924\u093f\u092e\u093e\u0939\u0940"],t.s)
 B.AK=s(["7","1","2","3","4","5","6"],t.s)
-B.abI=s(["p.n.e.","n.e."],t.s)
-B.abJ=s(["\u0e81\u0ec8\u0ead\u0e99\u0e84\u0ea3\u0eb4\u0e94\u0eaa\u0eb1\u0e81\u0e81\u0eb0\u0ea5\u0eb2\u0e94","\u0e84\u0ea3\u0eb4\u0e94\u0eaa\u0eb1\u0e81\u0e81\u0eb0\u0ea5\u0eb2\u0e94"],t.s)
+B.abH=s(["p.n.e.","n.e."],t.s)
+B.abI=s(["\u0e81\u0ec8\u0ead\u0e99\u0e84\u0ea3\u0eb4\u0e94\u0eaa\u0eb1\u0e81\u0e81\u0eb0\u0ea5\u0eb2\u0e94","\u0e84\u0ea3\u0eb4\u0e94\u0eaa\u0eb1\u0e81\u0e81\u0eb0\u0ea5\u0eb2\u0e94"],t.s)
 B.AL=s(["\u0cad\u0cbe\u0ca8\u0cc1","\u0cb8\u0ccb\u0cae","\u0cae\u0c82\u0c97\u0cb3","\u0cac\u0cc1\u0ca7","\u0c97\u0cc1\u0cb0\u0cc1","\u0cb6\u0cc1\u0c95\u0ccd\u0cb0","\u0cb6\u0ca8\u0cbf"],t.s)
-B.abK=s(["\u10eb\u10d5. \u10ec.","\u10d0\u10ee. \u10ec."],t.s)
+B.abJ=s(["\u10eb\u10d5. \u10ec.","\u10d0\u10ee. \u10ec."],t.s)
 B.AM=s(["\u0ab0\u0ab5\u0abf","\u0ab8\u0acb\u0aae","\u0aae\u0a82\u0a97\u0ab3","\u0aac\u0ac1\u0aa7","\u0a97\u0ac1\u0ab0\u0ac1","\u0ab6\u0ac1\u0a95\u0acd\u0ab0","\u0ab6\u0aa8\u0abf"],t.s)
-B.abM=s(["y\u5e74M\u6708d\u65e5EEEE","y\u5e74M\u6708d\u65e5","y/MM/dd","y/MM/dd"],t.s)
+B.abL=s(["y\u5e74M\u6708d\u65e5EEEE","y\u5e74M\u6708d\u65e5","y/MM/dd","y/MM/dd"],t.s)
 B.AN=s(["\u1303","\u134c","\u121b","\u12a4","\u121c","\u1301","\u1301","\u12a6","\u1234","\u12a6","\u1296","\u12f2"],t.s)
-B.abN=s(["EEEE, d MMMM, y","d MMMM, y","dd-MM-y","d-M-y"],t.s)
-B.abO=s(["\u0570\u0578\u0582\u0576\u057e\u0561\u0580","\u0583\u0565\u057f\u0580\u057e\u0561\u0580","\u0574\u0561\u0580\u057f","\u0561\u057a\u0580\u056b\u056c","\u0574\u0561\u0575\u056b\u057d","\u0570\u0578\u0582\u0576\u056b\u057d","\u0570\u0578\u0582\u056c\u056b\u057d","\u0585\u0563\u0578\u057d\u057f\u0578\u057d","\u057d\u0565\u057a\u057f\u0565\u0574\u0562\u0565\u0580","\u0570\u0578\u056f\u057f\u0565\u0574\u0562\u0565\u0580","\u0576\u0578\u0575\u0565\u0574\u0562\u0565\u0580","\u0564\u0565\u056f\u057f\u0565\u0574\u0562\u0565\u0580"],t.s)
+B.abM=s(["EEEE, d MMMM, y","d MMMM, y","dd-MM-y","d-M-y"],t.s)
+B.abN=s(["\u0570\u0578\u0582\u0576\u057e\u0561\u0580","\u0583\u0565\u057f\u0580\u057e\u0561\u0580","\u0574\u0561\u0580\u057f","\u0561\u057a\u0580\u056b\u056c","\u0574\u0561\u0575\u056b\u057d","\u0570\u0578\u0582\u0576\u056b\u057d","\u0570\u0578\u0582\u056c\u056b\u057d","\u0585\u0563\u0578\u057d\u057f\u0578\u057d","\u057d\u0565\u057a\u057f\u0565\u0574\u0562\u0565\u0580","\u0570\u0578\u056f\u057f\u0565\u0574\u0562\u0565\u0580","\u0576\u0578\u0575\u0565\u0574\u0562\u0565\u0580","\u0564\u0565\u056f\u057f\u0565\u0574\u0562\u0565\u0580"],t.s)
 B.AO=s(["bazar","bazar ert\u0259si","\xe7\u0259r\u015f\u0259nb\u0259 ax\u015fam\u0131","\xe7\u0259r\u015f\u0259nb\u0259","c\xfcm\u0259 ax\u015fam\u0131","c\xfcm\u0259","\u015f\u0259nb\u0259"],t.s)
-B.abP=s(["yanvar","fevral","mart","aprel","may","iyun","iyul","avgust","sentabr","oktabr","noyabr","dekabr"],t.s)
+B.abO=s(["yanvar","fevral","mart","aprel","may","iyun","iyul","avgust","sentabr","oktabr","noyabr","dekabr"],t.s)
 B.AP=s(["\u0c1c\u0c28\u0c35\u0c30\u0c3f","\u0c2b\u0c3f\u0c2c\u0c4d\u0c30\u0c35\u0c30\u0c3f","\u0c2e\u0c3e\u0c30\u0c4d\u0c1a\u0c3f","\u0c0f\u0c2a\u0c4d\u0c30\u0c3f\u0c32\u0c4d","\u0c2e\u0c47","\u0c1c\u0c42\u0c28\u0c4d","\u0c1c\u0c41\u0c32\u0c48","\u0c06\u0c17\u0c38\u0c4d\u0c1f\u0c41","\u0c38\u0c46\u0c2a\u0c4d\u0c1f\u0c46\u0c02\u0c2c\u0c30\u0c4d","\u0c05\u0c15\u0c4d\u0c1f\u0c4b\u0c2c\u0c30\u0c4d","\u0c28\u0c35\u0c02\u0c2c\u0c30\u0c4d","\u0c21\u0c3f\u0c38\u0c46\u0c02\u0c2c\u0c30\u0c4d"],t.s)
-B.abQ=s(["y MMMM d EEEE","y MMMM d","y MMM d","d/M/yy"],t.s)
+B.abP=s(["y MMMM d EEEE","y MMMM d","y MMM d","d/M/yy"],t.s)
 B.AQ=s(["j","sh","m","p","m","q","k","g","sh","t","n","dh"],t.s)
-B.abR=s(["\u0633\u0647\u200c\u0645\u0627\u0647\u0647\u0654 \u0627\u0648\u0644","\u0633\u0647\u200c\u0645\u0627\u0647\u0647\u0654 \u062f\u0648\u0645","\u0633\u0647\u200c\u0645\u0627\u0647\u0647\u0654 \u0633\u0648\u0645","\u0633\u0647\u200c\u0645\u0627\u0647\u0647\u0654 \u0686\u0647\u0627\u0631\u0645"],t.s)
+B.abQ=s(["\u0633\u0647\u200c\u0645\u0627\u0647\u0647\u0654 \u0627\u0648\u0644","\u0633\u0647\u200c\u0645\u0627\u0647\u0647\u0654 \u062f\u0648\u0645","\u0633\u0647\u200c\u0645\u0627\u0647\u0647\u0654 \u0633\u0648\u0645","\u0633\u0647\u200c\u0645\u0627\u0647\u0647\u0654 \u0686\u0647\u0627\u0631\u0645"],t.s)
 B.AR=s(["\u12a5\u1211\u12f5","\u1230\u129e","\u121b\u12ad\u1230","\u1228\u1261\u12d5","\u1210\u1219\u1235","\u12d3\u122d\u1265","\u1245\u12f3\u121c"],t.s)
 B.AS=s(["\u043d\u0435\u0434\u0456\u043b\u044f","\u043f\u043e\u043d\u0435\u0434\u0456\u043b\u043e\u043a","\u0432\u0456\u0432\u0442\u043e\u0440\u043e\u043a","\u0441\u0435\u0440\u0435\u0434\u0430","\u0447\u0435\u0442\u0432\u0435\u0440","\u043f\u02bc\u044f\u0442\u043d\u0438\u0446\u044f","\u0441\u0443\u0431\u043e\u0442\u0430"],t.s)
 B.AT=s(["\u0a1c","\u0a2b\u0a3c","\u0a2e\u0a3e","\u0a05","\u0a2e","\u0a1c\u0a42","\u0a1c\u0a41","\u0a05","\u0a38","\u0a05","\u0a28","\u0a26"],t.s)
 B.AU=s(["Son","Mso","Bil","Tha","Sin","Hla","Mgq"],t.s)
 B.AV=s(["jan","feb","mar","apr","maj","jun","jul","aug","sep","okt","nov","dec"],t.s)
 B.AW=s(["\u091c\u093e\u0928\u0947","\u092b\u0947\u092c\u094d\u0930\u0941","\u092e\u093e\u0930\u094d\u091a","\u090f\u092a\u094d\u0930\u093f","\u092e\u0947","\u091c\u0942\u0928","\u091c\u0941\u0932\u0948","\u0911\u0917","\u0938\u092a\u094d\u091f\u0947\u0902","\u0911\u0915\u094d\u091f\u094b","\u0928\u094b\u0935\u094d\u0939\u0947\u0902","\u0921\u093f\u0938\u0947\u0902"],t.s)
-B.abV=s(["\u0996\u09cd\u09f0\u09c0\u0983 \u09aa\u09c2\u0983","\u0996\u09cd\u09f0\u09c0\u0983"],t.s)
+B.abU=s(["\u0996\u09cd\u09f0\u09c0\u0983 \u09aa\u09c2\u0983","\u0996\u09cd\u09f0\u09c0\u0983"],t.s)
 B.AX=s(["\u05d9\u05d5\u05dd \u05d0\u05f3","\u05d9\u05d5\u05dd \u05d1\u05f3","\u05d9\u05d5\u05dd \u05d2\u05f3","\u05d9\u05d5\u05dd \u05d3\u05f3","\u05d9\u05d5\u05dd \u05d4\u05f3","\u05d9\u05d5\u05dd \u05d5\u05f3","\u05e9\u05d1\u05ea"],t.s)
-B.abW=s(["EEEE, d MMMM y","d MMMM y","d MMM y","d.M.yy"],t.s)
+B.abV=s(["EEEE, d MMMM y","d MMMM y","d MMM y","d.M.yy"],t.s)
 B.AY=s(["Jan.","Feb.","M\xe4rz","Apr.","Mai","Juni","Juli","Aug.","Sept.","Okt.","Nov.","Dez."],t.s)
 B.ajL=new A.f(1.2,1.2)
 B.ajG=new A.f(2,2.5)
@@ -129571,101 +129564,101 @@ B.ajU=new A.f(-1,-1)
 B.ajB=new A.f(-1.5,-2)
 B.AZ=s([B.ajL,B.ajG,B.ajU,B.ajB],A.ac("A<f>"))
 B.B_=s(["Sunntig","M\xe4\xe4ntig","Ziischtig","Mittwuch","Dunschtig","Friitig","Samschtig"],t.s)
-B.abY=s(["pred Kristusom","po Kristusu"],t.s)
+B.abX=s(["pred Kristusom","po Kristusu"],t.s)
 B.B0=s(["ianuarie","februarie","martie","aprilie","mai","iunie","iulie","august","septembrie","octombrie","noiembrie","decembrie"],t.s)
 B.lW=s(["\u043d","\u043f","\u0432","\u0441","\u0447","\u043f","\u0441"],t.s)
-B.abZ=s(["\u17a2\u17b6\u1791\u17b7\u178f\u17d2\u1799","\u1785\u17d0\u1793\u17d2\u1791","\u17a2\u1784\u17d2\u1782\u17b6\u179a","\u1796\u17bb\u1792","\u1796\u17d2\u179a\u17a0\u179f\u17d2\u1794\u178f\u17b7\u17cd","\u179f\u17bb\u1780\u17d2\u179a","\u179f\u17c5\u179a\u17cd"],t.s)
+B.abY=s(["\u17a2\u17b6\u1791\u17b7\u178f\u17d2\u1799","\u1785\u17d0\u1793\u17d2\u1791","\u17a2\u1784\u17d2\u1782\u17b6\u179a","\u1796\u17bb\u1792","\u1796\u17d2\u179a\u17a0\u179f\u17d2\u1794\u178f\u17b7\u17cd","\u179f\u17bb\u1780\u17d2\u179a","\u179f\u17c5\u179a\u17cd"],t.s)
 B.B1=s(["yan","fev","mar","apr","may","iyn","iyl","avq","sen","okt","noy","dek"],t.s)
-B.ac_=s(["H \u0ec2\u0ea1\u0e87 m \u0e99\u0eb2\u0e97\u0eb5 ss \u0ea7\u0eb4\u0e99\u0eb2\u0e97\u0eb5 zzzz","H \u0ec2\u0ea1\u0e87 m \u0e99\u0eb2\u0e97\u0eb5 ss \u0ea7\u0eb4\u0e99\u0eb2\u0e97\u0eb5 z","H:mm:ss","H:mm"],t.s)
+B.abZ=s(["H \u0ec2\u0ea1\u0e87 m \u0e99\u0eb2\u0e97\u0eb5 ss \u0ea7\u0eb4\u0e99\u0eb2\u0e97\u0eb5 zzzz","H \u0ec2\u0ea1\u0e87 m \u0e99\u0eb2\u0e97\u0eb5 ss \u0ea7\u0eb4\u0e99\u0eb2\u0e97\u0eb5 z","H:mm:ss","H:mm"],t.s)
 B.B2=s(["\u0b9e\u0bbe\u0baf\u0bbf.","\u0ba4\u0bbf\u0b99\u0bcd.","\u0b9a\u0bc6\u0bb5\u0bcd.","\u0baa\u0bc1\u0ba4.","\u0bb5\u0bbf\u0baf\u0bbe.","\u0bb5\u0bc6\u0bb3\u0bcd.","\u0b9a\u0ba9\u0bbf"],t.s)
-B.ac0=s(["1r trimestre","2n trimestre","3r trimestre","4t trimestre"],t.s)
+B.ac_=s(["1r trimestre","2n trimestre","3r trimestre","4t trimestre"],t.s)
 B.B3=s(["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"],t.s)
-B.ac1=s(["prvi kvartal","drugi kvartal","tre\u0107i kvartal","\u010detvrti kvartal"],t.s)
+B.ac0=s(["prvi kvartal","drugi kvartal","tre\u0107i kvartal","\u010detvrti kvartal"],t.s)
 B.B4=s(["saus.","vas.","kov.","bal.","geg.","bir\u017e.","liep.","rugp.","rugs.","spal.","lapkr.","gruod."],t.s)
 B.B5=s(["{1}, {0}","{1}, {0}","{1} {0}","{1} {0}"],t.s)
-B.ac2=s(["I kwarta\u0142","II kwarta\u0142","III kwarta\u0142","IV kwarta\u0142"],t.s)
-B.ac4=s(["\u0431\u0438\u0437\u0434\u0438\u043d \u0437\u0430\u043c\u0430\u043d\u0433\u0430 \u0447\u0435\u0439\u0438\u043d","\u0431\u0438\u0437\u0434\u0438\u043d \u0437\u0430\u043c\u0430\u043d"],t.s)
-B.ac5=s(["\u043f\u0440\u0435\u0442\u043f\u043b.","\u043f\u043e\u043f\u043b."],t.s)
+B.ac1=s(["I kwarta\u0142","II kwarta\u0142","III kwarta\u0142","IV kwarta\u0142"],t.s)
+B.ac3=s(["\u0431\u0438\u0437\u0434\u0438\u043d \u0437\u0430\u043c\u0430\u043d\u0433\u0430 \u0447\u0435\u0439\u0438\u043d","\u0431\u0438\u0437\u0434\u0438\u043d \u0437\u0430\u043c\u0430\u043d"],t.s)
+B.ac4=s(["\u043f\u0440\u0435\u0442\u043f\u043b.","\u043f\u043e\u043f\u043b."],t.s)
 B.mr=new A.f(0,2)
 B.Q8=new A.bu(0.75,B.a_,B.uc,B.mr,1.5)
-B.ac6=s([B.Q8],t.V)
-B.ac7=s(["\u0924\u093f1","\u0924\u093f2","\u0924\u093f3","\u0924\u093f4"],t.s)
-B.ac8=s(["sije\u010danj","velja\u010da","o\u017eujak","travanj","svibanj","lipanj","srpanj","kolovoz","rujan","listopad","studeni","prosinac"],t.s)
-B.ac9=s(["Sv\u0113tdiena","Pirmdiena","Otrdiena","Tre\u0161diena","Ceturtdiena","Piektdiena","Sestdiena"],t.s)
-B.aca=s(["s","l","m","k","m","c","l","s","w","p","l","g"],t.s)
+B.ac5=s([B.Q8],t.V)
+B.ac6=s(["\u0924\u093f1","\u0924\u093f2","\u0924\u093f3","\u0924\u093f4"],t.s)
+B.ac7=s(["sije\u010danj","velja\u010da","o\u017eujak","travanj","svibanj","lipanj","srpanj","kolovoz","rujan","listopad","studeni","prosinac"],t.s)
+B.ac8=s(["Sv\u0113tdiena","Pirmdiena","Otrdiena","Tre\u0161diena","Ceturtdiena","Piektdiena","Sestdiena"],t.s)
+B.ac9=s(["s","l","m","k","m","c","l","s","w","p","l","g"],t.s)
 B.B6=s(["jan\xfaar","febr\xfaar","mars","apr\xedl","ma\xed","j\xfan\xed","j\xfal\xed","\xe1g\xfast","september","okt\xf3ber","n\xf3vember","desember"],t.s)
-B.acb=s(["\uae30\uc6d0\uc804","\uc11c\uae30"],t.s)
-B.acc=s(["y \u0569. MMMM d, EEEE","dd MMMM, y \u0569.","dd MMM, y \u0569.","dd.MM.yy"],t.s)
+B.aca=s(["\uae30\uc6d0\uc804","\uc11c\uae30"],t.s)
+B.acb=s(["y \u0569. MMMM d, EEEE","dd MMMM, y \u0569.","dd MMM, y \u0569.","dd.MM.yy"],t.s)
 B.B7=s(["\u0d12\u0d28\u0d4d\u0d28\u0d3e\u0d02 \u0d2a\u0d3e\u0d26\u0d02","\u0d30\u0d23\u0d4d\u0d1f\u0d3e\u0d02 \u0d2a\u0d3e\u0d26\u0d02","\u0d2e\u0d42\u0d28\u0d4d\u0d28\u0d3e\u0d02 \u0d2a\u0d3e\u0d26\u0d02","\u0d28\u0d3e\u0d32\u0d3e\u0d02 \u0d2a\u0d3e\u0d26\u0d02"],t.s)
-B.ace=s(["1-\u0447\u0435\u0439\u0440\u0435\u043a","2-\u0447\u0435\u0439\u0440\u0435\u043a","3-\u0447\u0435\u0439\u0440\u0435\u043a","4-\u0447\u0435\u0439\u0440\u0435\u043a"],t.s)
+B.acd=s(["1-\u0447\u0435\u0439\u0440\u0435\u043a","2-\u0447\u0435\u0439\u0440\u0435\u043a","3-\u0447\u0435\u0439\u0440\u0435\u043a","4-\u0447\u0435\u0439\u0440\u0435\u043a"],t.s)
 B.B8=s(["S","Ll","M","M","I","G","S"],t.s)
-B.ach=s(["Cyn Crist","Oed Crist"],t.s)
-B.aci=s(["gener","febrer","mar\xe7","abril","maig","juny","juliol","agost","setembre","octubre","novembre","desembre"],t.s)
-B.acj=s(["\u092a\u0939\u0932\u0940 \u0924\u093f\u092e\u093e\u0939\u0940","\u0926\u0942\u0938\u0930\u0940 \u0924\u093f\u092e\u093e\u0939\u0940","\u0924\u0940\u0938\u0930\u0940 \u0924\u093f\u092e\u093e\u0939\u0940","\u091a\u094c\u0925\u0940 \u0924\u093f\u092e\u093e\u0939\u0940"],t.s)
+B.acg=s(["Cyn Crist","Oed Crist"],t.s)
+B.ach=s(["gener","febrer","mar\xe7","abril","maig","juny","juliol","agost","setembre","octubre","novembre","desembre"],t.s)
+B.aci=s(["\u092a\u0939\u0932\u0940 \u0924\u093f\u092e\u093e\u0939\u0940","\u0926\u0942\u0938\u0930\u0940 \u0924\u093f\u092e\u093e\u0939\u0940","\u0924\u0940\u0938\u0930\u0940 \u0924\u093f\u092e\u093e\u0939\u0940","\u091a\u094c\u0925\u0940 \u0924\u093f\u092e\u093e\u0939\u0940"],t.s)
 B.B9=s(["D","L","M","X","J","V","S"],t.s)
-B.ack=s(["EEEE, d \u05d1MMMM y","d \u05d1MMMM y","d \u05d1MMM y","d.M.y"],t.s)
+B.acj=s(["EEEE, d \u05d1MMMM y","d \u05d1MMMM y","d \u05d1MMM y","d.M.y"],t.s)
 B.Ba=s(["\u041d","\u041f","\u0412","\u0421","\u0427","\u041f","\u0421"],t.s)
-B.acl=s(["EEEE, d. MMMM y","d. MMMM y","d. MMM y","d.M.y"],t.s)
+B.ack=s(["EEEE, d. MMMM y","d. MMMM y","d. MMM y","d.M.y"],t.s)
 B.hw=s(["{1} {0}","{1} {0}","{1}, {0}","{1}, {0}"],t.s)
 B.hx=s(["\u65e5","\u4e00","\u4e8c","\u4e09","\u56db","\u4e94","\u516d"],t.s)
 B.Bb=s(["\u10d9\u10d5\u10d8","\u10dd\u10e0\u10e8","\u10e1\u10d0\u10db","\u10dd\u10d7\u10ee","\u10ee\u10e3\u10d7","\u10de\u10d0\u10e0","\u10e8\u10d0\u10d1"],t.s)
 B.Bc=s(["\u0a9c\u0abe\u0aa8\u0acd\u0aaf\u0ac1","\u0aab\u0ac7\u0aac\u0acd\u0ab0\u0ac1","\u0aae\u0abe\u0ab0\u0acd\u0a9a","\u0a8f\u0aaa\u0acd\u0ab0\u0abf\u0ab2","\u0aae\u0ac7","\u0a9c\u0ac2\u0aa8","\u0a9c\u0ac1\u0ab2\u0abe\u0a88","\u0a91\u0a97\u0ab8\u0acd\u0a9f","\u0ab8\u0aaa\u0acd\u0a9f\u0ac7","\u0a91\u0a95\u0acd\u0a9f\u0acb","\u0aa8\u0ab5\u0ac7","\u0aa1\u0abf\u0ab8\u0ac7"],t.s)
 B.Bd=s(["ned.","pon.","tor.","sre.","\u010det.","pet.","sob."],t.s)
-B.acq=s(["\u0da2\u0db1","\u0db4\u0dd9\u0db6","\u0db8\u0dcf\u0dbb\u0dca","\u0d85\u0db4\u0dca\u200d\u0dbb\u0dda\u0dbd\u0dca","\u0db8\u0dd0\u0dba\u0dd2","\u0da2\u0dd6\u0db1\u0dd2","\u0da2\u0dd6\u0dbd\u0dd2","\u0d85\u0d9c\u0ddd","\u0dc3\u0dd0\u0db4\u0dca","\u0d94\u0d9a\u0dca","\u0db1\u0ddc\u0dc0\u0dd0","\u0daf\u0dd9\u0dc3\u0dd0"],t.s)
+B.acp=s(["\u0da2\u0db1","\u0db4\u0dd9\u0db6","\u0db8\u0dcf\u0dbb\u0dca","\u0d85\u0db4\u0dca\u200d\u0dbb\u0dda\u0dbd\u0dca","\u0db8\u0dd0\u0dba\u0dd2","\u0da2\u0dd6\u0db1\u0dd2","\u0da2\u0dd6\u0dbd\u0dd2","\u0d85\u0d9c\u0ddd","\u0dc3\u0dd0\u0db4\u0dca","\u0d94\u0d9a\u0dca","\u0db1\u0ddc\u0dc0\u0dd0","\u0daf\u0dd9\u0dc3\u0dd0"],t.s)
 B.Be=s(["jan.","feb.","mars","apr.","maj","juni","juli","aug.","sep.","okt.","nov.","dec."],t.s)
-B.acs=s(["p\u0159. n. l.","n. l."],t.s)
+B.acr=s(["p\u0159. n. l.","n. l."],t.s)
 B.Bf=s(["niedz.","pon.","wt.","\u015br.","czw.","pt.","sob."],t.s)
-B.acu=s(["d MMMM y, EEEE","d MMMM y","d MMM y","dd.MM.yy"],t.s)
-B.acv=s(["abans de Crist","despr\xe9s de Crist"],t.s)
+B.act=s(["d MMMM y, EEEE","d MMMM y","d MMM y","dd.MM.yy"],t.s)
+B.acu=s(["abans de Crist","despr\xe9s de Crist"],t.s)
 B.Bg=s(["janv.","febr.","marts","apr.","maijs","j\u016bn.","j\u016bl.","aug.","sept.","okt.","nov.","dec."],t.s)
 B.d3=s(["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sept","Oct","Nov","Dec"],t.s)
 B.Bh=s(["D\xe9 Domhnaigh","D\xe9 Luain","D\xe9 M\xe1irt","D\xe9 C\xe9adaoin","D\xe9ardaoin","D\xe9 hAoine","D\xe9 Sathairn"],t.s)
-B.acw=s(["1-\u0448\u044b \u043a\u0432.","2-\u0433\u0456 \u043a\u0432.","3-\u0446\u0456 \u043a\u0432.","4-\u0442\u044b \u043a\u0432."],t.s)
-B.acx=s(["trimestrul I","trimestrul al II-lea","trimestrul al III-lea","trimestrul al IV-lea"],t.s)
+B.acv=s(["1-\u0448\u044b \u043a\u0432.","2-\u0433\u0456 \u043a\u0432.","3-\u0446\u0456 \u043a\u0432.","4-\u0442\u044b \u043a\u0432."],t.s)
+B.acw=s(["trimestrul I","trimestrul al II-lea","trimestrul al III-lea","trimestrul al IV-lea"],t.s)
 B.Bi=s(["D","L","M","M","G","V","S"],t.s)
-B.acy=s(["\u0406 \u0442\u043e\u049b\u0441\u0430\u043d","\u0406\u0406 \u0442\u043e\u049b\u0441\u0430\u043d","\u0406\u0406\u0406 \u0442\u043e\u049b\u0441\u0430\u043d","IV \u0442\u043e\u049b\u0441\u0430\u043d"],t.s)
+B.acx=s(["\u0406 \u0442\u043e\u049b\u0441\u0430\u043d","\u0406\u0406 \u0442\u043e\u049b\u0441\u0430\u043d","\u0406\u0406\u0406 \u0442\u043e\u049b\u0441\u0430\u043d","IV \u0442\u043e\u049b\u0441\u0430\u043d"],t.s)
 B.lX=s(["\u1010\u1014\u1004\u103a\u1039\u1002\u1014\u103d\u1031","\u1010\u1014\u1004\u103a\u1039\u101c\u102c","\u1021\u1004\u103a\u1039\u1002\u102b","\u1017\u102f\u1012\u1039\u1013\u101f\u1030\u1038","\u1000\u103c\u102c\u101e\u1015\u1010\u1031\u1038","\u101e\u1031\u102c\u1000\u103c\u102c","\u1005\u1014\u1031"],t.s)
-B.acz=s(["1. \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0438\u0435","2. \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0438\u0435","3. \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0438\u0435","4. \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0438\u0435"],t.s)
+B.acy=s(["1. \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0438\u0435","2. \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0438\u0435","3. \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0438\u0435","4. \u0442\u0440\u0438\u043c\u0435\u0441\u0435\u0447\u0438\u0435"],t.s)
 B.Bj=s(["N","P","\xda","S","\u010c","P","S"],t.s)
-B.acA=s(["Para Microempresa (ME) em crescimento","Livro Caixa","Contas a receber e a pagar","Pr\xf3-labore","Retirada de lucros","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,u.h,"At\xe9 20 notas fiscais por m\xeas",'At\xe9 2 empregados com carteira assinada\n( Contratar / Incluir o servi\xe7o de "Contador Faz a Folha" junto com o plano.)',u.k,"Suporte do escrit\xf3rio"],t.s)
-B.acB=s(["y, MMMM d, EEEE","y, MMMM d","y, MMM d","d/M/yy"],t.s)
-B.acC=s(["1 \u0dc0\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dad\u0dd4\u0dc0","2 \u0dc0\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dad\u0dd4\u0dc0","3 \u0dc0\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dad\u0dd4\u0dc0","4 \u0dc0\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dad\u0dd4\u0dc0"],t.s)
-B.acD=s(["EEEE, d MMMM y\u202f'\u0433'.","d MMMM y\u202f'\u0433'.","d MMM y\u202f'\u0433'.","d.MM.yy"],t.s)
+B.acz=s(["Para Microempresa (ME) em crescimento","Livro Caixa","Contas a receber e a pagar","Pr\xf3-labore","Retirada de lucros","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,u.h,"At\xe9 20 notas fiscais por m\xeas",'At\xe9 2 empregados com carteira assinada\n( Contratar / Incluir o servi\xe7o de "Contador Faz a Folha" junto com o plano.)',u.k,"Suporte do escrit\xf3rio"],t.s)
+B.acA=s(["y, MMMM d, EEEE","y, MMMM d","y, MMM d","d/M/yy"],t.s)
+B.acB=s(["1 \u0dc0\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dad\u0dd4\u0dc0","2 \u0dc0\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dad\u0dd4\u0dc0","3 \u0dc0\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dad\u0dd4\u0dc0","4 \u0dc0\u0db1 \u0d9a\u0dcf\u0dbb\u0dca\u0dad\u0dd4\u0dc0"],t.s)
+B.acC=s(["EEEE, d MMMM y\u202f'\u0433'.","d MMMM y\u202f'\u0433'.","d MMM y\u202f'\u0433'.","d.MM.yy"],t.s)
 B.lY=s(["\u0e21.\u0e04.","\u0e01.\u0e1e.","\u0e21\u0e35.\u0e04.","\u0e40\u0e21.\u0e22.","\u0e1e.\u0e04.","\u0e21\u0e34.\u0e22.","\u0e01.\u0e04.","\u0e2a.\u0e04.","\u0e01.\u0e22.","\u0e15.\u0e04.","\u0e1e.\u0e22.","\u0e18.\u0e04."],t.s)
-B.acE=s(["\u041d\u044d\u0433\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0425\u043e\u0451\u0440\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0413\u0443\u0440\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0414\u04e9\u0440\u04e9\u0432\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0422\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0417\u0443\u0440\u0433\u0430\u0430\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0414\u043e\u043b\u043e\u043e\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u041d\u0430\u0439\u043c\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0415\u0441\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0410\u0440\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0410\u0440\u0432\u0430\u043d \u043d\u044d\u0433\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0410\u0440\u0432\u0430\u043d \u0445\u043e\u0451\u0440\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440"],t.s)
+B.acD=s(["\u041d\u044d\u0433\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0425\u043e\u0451\u0440\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0413\u0443\u0440\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0414\u04e9\u0440\u04e9\u0432\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0422\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0417\u0443\u0440\u0433\u0430\u0430\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0414\u043e\u043b\u043e\u043e\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u041d\u0430\u0439\u043c\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0415\u0441\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0410\u0440\u0430\u0432\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440","\u0410\u0440\u0432\u0430\u043d \u043d\u044d\u0433\u0434\u04af\u0433\u044d\u044d\u0440 \u0441\u0430\u0440","\u0410\u0440\u0432\u0430\u043d \u0445\u043e\u0451\u0440\u0434\u0443\u0433\u0430\u0430\u0440 \u0441\u0430\u0440"],t.s)
 B.Bk=s(["dom.","seg.","ter.","qua.","qui.","sex.","s\xe1b."],t.s)
 B.Bl=s(["n","p","t","s","\u010d","p","s"],t.s)
-B.acF=s(["\u0434\u043e \u043d\u0430\u0448\u043e\u0457 \u0435\u0440\u0438","\u043d\u0430\u0448\u043e\u0457 \u0435\u0440\u0438"],t.s)
-B.acG=s(["\u1018\u102e\u1005\u102e","\u1021\u1012\u1031\u102e"],t.s)
+B.acE=s(["\u0434\u043e \u043d\u0430\u0448\u043e\u0457 \u0435\u0440\u0438","\u043d\u0430\u0448\u043e\u0457 \u0435\u0440\u0438"],t.s)
+B.acF=s(["\u1018\u102e\u1005\u102e","\u1021\u1012\u1031\u102e"],t.s)
 B.Bm=s(["S","M","T","K","T","P","L"],t.s)
 B.Bn=s(["So.","Ma.","Di.","Wo.","Do.","Vr.","Sa."],t.s)
-B.acH=s(["\u10eb\u10d5\u10d4\u10da\u10d8 \u10ec\u10d4\u10da\u10d7\u10d0\u10e6\u10e0\u10d8\u10ea\u10ee\u10d5\u10d8\u10d7","\u10d0\u10ee\u10d0\u10da\u10d8 \u10ec\u10d4\u10da\u10d7\u10d0\u10e6\u10e0\u10d8\u10ea\u10ee\u10d5\u10d8\u10d7"],t.s)
+B.acG=s(["\u10eb\u10d5\u10d4\u10da\u10d8 \u10ec\u10d4\u10da\u10d7\u10d0\u10e6\u10e0\u10d8\u10ea\u10ee\u10d5\u10d8\u10d7","\u10d0\u10ee\u10d0\u10da\u10d8 \u10ec\u10d4\u10da\u10d7\u10d0\u10e6\u10e0\u10d8\u10ea\u10ee\u10d5\u10d8\u10d7"],t.s)
 B.Bo=s(["\u0432\u043e\u0441\u043a\u0440\u0435\u0441\u0435\u043d\u044c\u0435","\u043f\u043e\u043d\u0435\u0434\u0435\u043b\u044c\u043d\u0438\u043a","\u0432\u0442\u043e\u0440\u043d\u0438\u043a","\u0441\u0440\u0435\u0434\u0430","\u0447\u0435\u0442\u0432\u0435\u0440\u0433","\u043f\u044f\u0442\u043d\u0438\u0446\u0430","\u0441\u0443\u0431\u0431\u043e\u0442\u0430"],t.s)
 B.j3=s([B.f_,B.dw,B.kc,B.kd,B.nJ],t.QP)
-B.acL=s(["sije\u010dnja","velja\u010de","o\u017eujka","travnja","svibnja","lipnja","srpnja","kolovoza","rujna","listopada","studenoga","prosinca"],t.s)
+B.acK=s(["sije\u010dnja","velja\u010de","o\u017eujka","travnja","svibnja","lipnja","srpnja","kolovoza","rujna","listopada","studenoga","prosinca"],t.s)
 B.Bp=s(["\u0ab0","\u0ab8\u0acb","\u0aae\u0a82","\u0aac\u0ac1","\u0a97\u0ac1","\u0ab6\u0ac1","\u0ab6"],t.s)
 B.Bq=s(["\u049a","\u0410","\u041d","\u0421","\u041c","\u041c","\u0428","\u0422","\u049a","\u049a","\u049a","\u0416"],t.s)
 B.Br=s(["\u099c\u09be\u09a8\u09c1\u09af\u09bc\u09be\u09b0\u09c0","\u09ab\u09c7\u09ac\u09cd\u09b0\u09c1\u09af\u09bc\u09be\u09b0\u09c0","\u09ae\u09be\u09b0\u09cd\u099a","\u098f\u09aa\u09cd\u09b0\u09bf\u09b2","\u09ae\u09c7","\u099c\u09c1\u09a8","\u099c\u09c1\u09b2\u09be\u0987","\u0986\u0997\u09b8\u09cd\u099f","\u09b8\u09c7\u09aa\u09cd\u099f\u09c7\u09ae\u09cd\u09ac\u09b0","\u0985\u0995\u09cd\u099f\u09cb\u09ac\u09b0","\u09a8\u09ad\u09c7\u09ae\u09cd\u09ac\u09b0","\u09a1\u09bf\u09b8\u09c7\u09ae\u09cd\u09ac\u09b0"],t.s)
-B.acM=s(["p.m.\u0113.","m.\u0113."],t.s)
-B.acN=s(["EEEE, MMMM d, y","MMMM d, y","MMM d, y","d/M/yy"],t.s)
+B.acL=s(["p.m.\u0113.","m.\u0113."],t.s)
+B.acM=s(["EEEE, MMMM d, y","MMMM d, y","MMM d, y","d/M/yy"],t.s)
 B.a06=new A.a5("1. Nature of data","PerfectGest-Clinica III may process sensitive personal data (health data) entered by the clinic or professional using the software (e.g. medical records and visit history).")
 B.a_1=new A.a5("2. LGPD roles","\u2022 Controller: clinic or health professional using the software (defines purposes and means of processing).\n\u2022 Software operator: Perfect Gest Dev (PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA).\n\u2022 Sub-processors (when applicable):\n  \u2014 Microsoft (subscription payments via Microsoft Store)\n  \u2014 Meta/WhatsApp (messages, if configured by the clinic)\n  \u2014 Firebase/Google (technical components, if enabled)")
 B.ZA=new A.a5("3. Minimization and storage","\u2022 Clinical data remains on the device (local SQLite).\n\u2022 Audit logs store metadata (who / when / what), without clinical content.")
 B.a0i=new A.a5("4. Data subject rights (LGPD Art. 18)","The app provides operational support for:\n\u2022 access and correction via patient record;\n\u2022 LGPD report export (ADMIN) in PDF/CSV (when available);\n\u2022 portability via encrypted backup.\n\nTo exercise rights regarding health data, contact the clinic first (controller).")
 B.a0E=new A.a5("5. Recommended security (best practices)","\u2022 Enable BitLocker on Windows (recommended);\n\u2022 Use strong passwords and appropriate roles (ADMIN / DOCTOR / OPERATOR);\n\u2022 Enable database encryption in the app (optional);\n\u2022 Use encrypted ZIP backup and store the password securely.")
 B.Zy=new A.a5("6. Contact","Technical questions about the product: suporte@perfectgestdev.com\nLGPD requests regarding clinical data: contact the clinic (controller).")
-B.acO=s([B.a06,B.a_1,B.ZA,B.a0i,B.a0E,B.Zy],t.h)
-B.acP=s(["voor Christus","na Christus"],t.s)
-B.acQ=s(["\u04af.\u04e9.","\u04af.\u0445."],t.s)
+B.acN=s([B.a06,B.a_1,B.ZA,B.a0i,B.a0E,B.Zy],t.h)
+B.acO=s(["voor Christus","na Christus"],t.s)
+B.acP=s(["\u04af.\u04e9.","\u04af.\u0445."],t.s)
 B.aiv=new A.yp(0,"silver")
 B.aiw=new A.yp(1,"gold")
 B.aix=new A.yp(2,"copper")
-B.acR=s([B.aiv,B.aiw,B.aix],A.ac("A<yp>"))
+B.acQ=s([B.aiv,B.aiw,B.aix],A.ac("A<yp>"))
 B.Bs=s(["H:mm:ss (zzzz)","H:mm:ss (z)","H:mm:ss","H:mm"],t.s)
 B.Bt=s(["\u0b30\u0b2c\u0b3f\u0b2c\u0b3e\u0b30","\u0b38\u0b4b\u0b2e\u0b2c\u0b3e\u0b30","\u0b2e\u0b19\u0b4d\u0b17\u0b33\u0b2c\u0b3e\u0b30","\u0b2c\u0b41\u0b27\u0b2c\u0b3e\u0b30","\u0b17\u0b41\u0b30\u0b41\u0b2c\u0b3e\u0b30","\u0b36\u0b41\u0b15\u0b4d\u0b30\u0b2c\u0b3e\u0b30","\u0b36\u0b28\u0b3f\u0b2c\u0b3e\u0b30"],t.s)
 B.Bu=s(["1er trimestre","2e trimestre","3e trimestre","4e trimestre"],t.s)
 B.lZ=s(["jan.","fev.","mar.","abr.","mai.","jun.","jul.","ago.","set.","out.","nov.","dez."],t.s)
-B.acS=s(["\u0c09","\u0c38\u0c3e"],t.s)
+B.acR=s(["\u0c09","\u0c38\u0c3e"],t.s)
 B.Bv=s(["ne","po","ut","st","\u0161t","pi","so"],t.s)
 B.pW=s(["1. Quartal","2. Quartal","3. Quartal","4. Quartal"],t.s)
 B.Bw=s(["\u0458\u0430\u043d","\u0444\u0435\u0431","\u043c\u0430\u0440","\u0430\u043f\u0440","\u043c\u0430\u0458","\u0458\u0443\u043d","\u0458\u0443\u043b","\u0430\u0432\u0433","\u0441\u0435\u043f","\u043e\u043a\u0442","\u043d\u043e\u0432","\u0434\u0435\u0446"],t.s)
@@ -129677,57 +129670,57 @@ B.a08=new A.a5("5. Seguran\xe7a","\u2022 Auditoria de acesso: metadados (sem con
 B.ZD=new A.a5("6. Reten\xe7\xe3o e elimina\xe7\xe3o","\u2022 Dados no dispositivo enquanto o app estiver instalado\n\u2022 Desinstala\xe7\xe3o remove dados do contentor MSIX; backups exportados ficam sob responsabilidade da cl\xednica")
 B.a_J=new A.a5("7. Direitos do titular","\u2022 Acesso/corre\xe7\xe3o via ficha do paciente\n\u2022 Relat\xf3rio LGPD (ADMIN) em PDF/CSV\n\u2022 Portabilidade via backup encriptado\n\u2022 Pedidos adicionais: contactar a cl\xednica (controlador) ou suporte@perfectgestdev.com (suporte t\xe9cnico)")
 B.a0K=new A.a5("8. Contato","suporte@perfectgestdev.com")
-B.acT=s([B.ZW,B.a0z,B.a0T,B.a0d,B.a08,B.ZD,B.a_J,B.a0K],t.h)
+B.acS=s([B.ZW,B.a0z,B.a0T,B.a0d,B.a08,B.ZD,B.a_J,B.a0K],t.h)
 B.eH=s(["domingo","lunes","martes","mi\xe9rcoles","jueves","viernes","s\xe1bado"],t.s)
-B.acW=s(["\u0399\u03b1\u03bd\u03bf\u03c5\u03ac\u03c1\u03b9\u03bf\u03c2","\u03a6\u03b5\u03b2\u03c1\u03bf\u03c5\u03ac\u03c1\u03b9\u03bf\u03c2","\u039c\u03ac\u03c1\u03c4\u03b9\u03bf\u03c2","\u0391\u03c0\u03c1\u03af\u03bb\u03b9\u03bf\u03c2","\u039c\u03ac\u03b9\u03bf\u03c2","\u0399\u03bf\u03cd\u03bd\u03b9\u03bf\u03c2","\u0399\u03bf\u03cd\u03bb\u03b9\u03bf\u03c2","\u0391\u03cd\u03b3\u03bf\u03c5\u03c3\u03c4\u03bf\u03c2","\u03a3\u03b5\u03c0\u03c4\u03ad\u03bc\u03b2\u03c1\u03b9\u03bf\u03c2","\u039f\u03ba\u03c4\u03ce\u03b2\u03c1\u03b9\u03bf\u03c2","\u039d\u03bf\u03ad\u03bc\u03b2\u03c1\u03b9\u03bf\u03c2","\u0394\u03b5\u03ba\u03ad\u03bc\u03b2\u03c1\u03b9\u03bf\u03c2"],t.s)
-B.acX=s(["\u0a2a\u0a42.\u0a26\u0a41.","\u0a2c\u0a3e.\u0a26\u0a41."],t.s)
-B.acY=s(["\u042f\u043d\u0432\u0430\u0440\u044c","\u0424\u0435\u0432\u0440\u0430\u043b\u044c","\u041c\u0430\u0440\u0442","\u0410\u043f\u0440\u0435\u043b\u044c","\u041c\u0430\u0439","\u0418\u044e\u043d\u044c","\u0418\u044e\u043b\u044c","\u0410\u0432\u0433\u0443\u0441\u0442","\u0421\u0435\u043d\u0442\u044f\u0431\u0440\u044c","\u041e\u043a\u0442\u044f\u0431\u0440\u044c","\u041d\u043e\u044f\u0431\u0440\u044c","\u0414\u0435\u043a\u0430\u0431\u0440\u044c"],t.s)
-B.ad_=s(["Krisztus el\u0151tt","id\u0151sz\xe1m\xedt\xe1sunk szerint"],t.s)
+B.acV=s(["\u0399\u03b1\u03bd\u03bf\u03c5\u03ac\u03c1\u03b9\u03bf\u03c2","\u03a6\u03b5\u03b2\u03c1\u03bf\u03c5\u03ac\u03c1\u03b9\u03bf\u03c2","\u039c\u03ac\u03c1\u03c4\u03b9\u03bf\u03c2","\u0391\u03c0\u03c1\u03af\u03bb\u03b9\u03bf\u03c2","\u039c\u03ac\u03b9\u03bf\u03c2","\u0399\u03bf\u03cd\u03bd\u03b9\u03bf\u03c2","\u0399\u03bf\u03cd\u03bb\u03b9\u03bf\u03c2","\u0391\u03cd\u03b3\u03bf\u03c5\u03c3\u03c4\u03bf\u03c2","\u03a3\u03b5\u03c0\u03c4\u03ad\u03bc\u03b2\u03c1\u03b9\u03bf\u03c2","\u039f\u03ba\u03c4\u03ce\u03b2\u03c1\u03b9\u03bf\u03c2","\u039d\u03bf\u03ad\u03bc\u03b2\u03c1\u03b9\u03bf\u03c2","\u0394\u03b5\u03ba\u03ad\u03bc\u03b2\u03c1\u03b9\u03bf\u03c2"],t.s)
+B.acW=s(["\u0a2a\u0a42.\u0a26\u0a41.","\u0a2c\u0a3e.\u0a26\u0a41."],t.s)
+B.acX=s(["\u042f\u043d\u0432\u0430\u0440\u044c","\u0424\u0435\u0432\u0440\u0430\u043b\u044c","\u041c\u0430\u0440\u0442","\u0410\u043f\u0440\u0435\u043b\u044c","\u041c\u0430\u0439","\u0418\u044e\u043d\u044c","\u0418\u044e\u043b\u044c","\u0410\u0432\u0433\u0443\u0441\u0442","\u0421\u0435\u043d\u0442\u044f\u0431\u0440\u044c","\u041e\u043a\u0442\u044f\u0431\u0440\u044c","\u041d\u043e\u044f\u0431\u0440\u044c","\u0414\u0435\u043a\u0430\u0431\u0440\u044c"],t.s)
+B.acZ=s(["Krisztus el\u0151tt","id\u0151sz\xe1m\xedt\xe1sunk szerint"],t.s)
 B.m_=s(["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"],t.s)
-B.ad0=s([B.f0,B.id,B.t9,B.ke,B.ta],A.ac("A<kP>"))
-B.ad1=s(["Roimh Chr\xedost","Anno Domini"],t.s)
+B.ad_=s([B.f0,B.id,B.t9,B.ke,B.ta],A.ac("A<kP>"))
+B.ad0=s(["Roimh Chr\xedost","Anno Domini"],t.s)
 B.Bx=s(["\u4e00\u6708","\u4e8c\u6708","\u4e09\u6708","\u56db\u6708","\u4e94\u6708","\u516d\u6708","\u4e03\u6708","\u516b\u6708","\u4e5d\u6708","\u5341\u6708","\u5341\u4e00\u6708","\u5341\u4e8c\u6708"],t.s)
-B.ad2=s(["EEEE, dd MMMM y","d MMMM y","d MMM y","dd/MM/yy"],t.s)
+B.ad1=s(["EEEE, dd MMMM y","d MMMM y","d MMM y","dd/MM/yy"],t.s)
 B.By=s(["\u0c06","\u0c38\u0c4b","\u0c2e","\u0c2c\u0c41","\u0c17\u0c41","\u0c36\u0c41","\u0c36"],t.s)
 B.Bz=s(["\u043d","\u043f","\u0443","\u0441","\u0447","\u043f","\u0441"],t.s)
 B.a_4=new A.a5("Introdu\xe7\xe3o","Ultima atualizacao: 11 de novembro de 2026\nO Or\xe7amentos e Gest\xe3o e local-first. Dados de agenda, orcamentos e caixa nao sao enviados automaticamente para servidores da desenvolvedora. Site: https://perfectgestdev.com.")
 B.a0D=new A.a5("Como eliminar","- Na app: Configuracoes \u2192 eliminar dados neste aparelho\n- Android: Definicoes \u2192 Apps \u2192 Or\xe7amentos e Gest\xe3o \u2192 Armazenamento \u2192 Limpar dados\n- Desinstalar o aplicativo\n\nSem copia externa nao ha recuperacao. Backups e PDFs que voce partilhou devem ser apagados no destino (WhatsApp, e-mail, Drive).")
 B.a0s=new A.a5("Telemetria","Eventos genericos Firebase e registo tecnico minimo (Firestore). Pedido por e-mail: suporte@perfectgestdev.com (assunto: Solicitacao de Exclusao de Dados Tecnicos). Prazo: ate 15 dias uteis. A eliminacao local nao apaga sozinha o registo na Google.")
-B.ad3=s([B.a_4,B.a0D,B.a0s],t.h)
-B.ad4=s(["\u0d9a\u0dca\u200d\u0dbb\u0dd2.\u0db4\u0dd6.","\u0d9a\u0dca\u200d\u0dbb\u0dd2.\u0dc0."],t.s)
-B.ad5=s(["EEEE d MMMM y","d MMMM y","d MMM y","y/M/d"],t.s)
+B.ad2=s([B.a_4,B.a0D,B.a0s],t.h)
+B.ad3=s(["\u0d9a\u0dca\u200d\u0dbb\u0dd2.\u0db4\u0dd6.","\u0d9a\u0dca\u200d\u0dbb\u0dd2.\u0dc0."],t.s)
+B.ad4=s(["EEEE d MMMM y","d MMMM y","d MMM y","y/M/d"],t.s)
 B.BA=s(["sij","velj","o\u017eu","tra","svi","lip","srp","kol","ruj","lis","stu","pro"],t.s)
-B.ad6=s(["\u0908\u0938\u093e-\u092a\u0942\u0930\u094d\u0935","\u0908\u0938\u0935\u0940 \u0938\u0928"],t.s)
-B.ad7=s(["y\u5e74M\u6708d\u65e5 EEEE","y\u5e74M\u6708d\u65e5","y\u5e74M\u6708d\u65e5","y/M/d"],t.s)
-B.ada=s(["\u063a.\u0645.","\u063a.\u0648."],t.s)
-B.adb=s(["Suscripci\xf3n de la app (Google Play): R$ 19,99/mes","Total mensual: R$ 19,99","Al contado en el a\xf1o: R$ 239,88","Inicio, lanzar en el libro de caja y cierre del mes","Cuentas por cobrar y por pagar","Control de la franja","Pro-labore: cerrar el mes y registrarlo en el libro","Lucros y anticipaci\xf3n","IR y Carn\xea-Le\xe3o, con los datos y el DARF en el aparato","Informes en PDF y CSV","Copia en Google Drive","Exportar e importar JSON en el aparato","Configuraci\xf3n, privacidad y datos en el aparato"],t.s)
-B.adc=s(["janu\xe1ra","febru\xe1ra","marca","apr\xedla","m\xe1ja","j\xfana","j\xfala","augusta","septembra","okt\xf3bra","novembra","decembra"],t.s)
-B.add=s(["f\xf6re Kristus","efter Kristus"],t.s)
-B.ade=s(["\u043d\u044f\u043c","\u0434\u0430\u0432\u0430\u0430","\u043c\u044f\u0433\u043c\u0430\u0440","\u043b\u0445\u0430\u0433\u0432\u0430","\u043f\u04af\u0440\u044d\u0432","\u0431\u0430\u0430\u0441\u0430\u043d","\u0431\u044f\u043c\u0431\u0430"],t.s)
-B.adf=s(["\u03c0\u03c1\u03bf \u03a7\u03c1\u03b9\u03c3\u03c4\u03bf\u03cd","\u03bc\u03b5\u03c4\u03ac \u03a7\u03c1\u03b9\u03c3\u03c4\u03cc\u03bd"],t.s)
-B.adg=s(["\u0d2c\u0d3f.\u0d38\u0d3f.","\u0d0e\u0d21\u0d3f"],t.s)
-B.adh=s(["For busier Microenterprise (ME)","Cash book","Accounts receivable and payable","Owner drawings","Profit withdrawals","Monthly duties","Artificial intelligence assistant",u.J,u.B,"Up to 30 invoices per month",'Up to 4 employees on the payroll\n( Hire / include the "Accountant does payroll" service with the plan.)',u.z,"Support requests"],t.s)
+B.ad5=s(["\u0908\u0938\u093e-\u092a\u0942\u0930\u094d\u0935","\u0908\u0938\u0935\u0940 \u0938\u0928"],t.s)
+B.ad6=s(["y\u5e74M\u6708d\u65e5 EEEE","y\u5e74M\u6708d\u65e5","y\u5e74M\u6708d\u65e5","y/M/d"],t.s)
+B.ad9=s(["\u063a.\u0645.","\u063a.\u0648."],t.s)
+B.ada=s(["Suscripci\xf3n de la app (Google Play): R$ 19,99/mes","Total mensual: R$ 19,99","Al contado en el a\xf1o: R$ 239,88","Inicio, lanzar en el libro de caja y cierre del mes","Cuentas por cobrar y por pagar","Control de la franja","Pro-labore: cerrar el mes y registrarlo en el libro","Lucros y anticipaci\xf3n","IR y Carn\xea-Le\xe3o, con los datos y el DARF en el aparato","Informes en PDF y CSV","Copia en Google Drive","Exportar e importar JSON en el aparato","Configuraci\xf3n, privacidad y datos en el aparato"],t.s)
+B.adb=s(["janu\xe1ra","febru\xe1ra","marca","apr\xedla","m\xe1ja","j\xfana","j\xfala","augusta","septembra","okt\xf3bra","novembra","decembra"],t.s)
+B.adc=s(["f\xf6re Kristus","efter Kristus"],t.s)
+B.add=s(["\u043d\u044f\u043c","\u0434\u0430\u0432\u0430\u0430","\u043c\u044f\u0433\u043c\u0430\u0440","\u043b\u0445\u0430\u0433\u0432\u0430","\u043f\u04af\u0440\u044d\u0432","\u0431\u0430\u0430\u0441\u0430\u043d","\u0431\u044f\u043c\u0431\u0430"],t.s)
+B.ade=s(["\u03c0\u03c1\u03bf \u03a7\u03c1\u03b9\u03c3\u03c4\u03bf\u03cd","\u03bc\u03b5\u03c4\u03ac \u03a7\u03c1\u03b9\u03c3\u03c4\u03cc\u03bd"],t.s)
+B.adf=s(["\u0d2c\u0d3f.\u0d38\u0d3f.","\u0d0e\u0d21\u0d3f"],t.s)
+B.adg=s(["For busier Microenterprise (ME)","Cash book","Accounts receivable and payable","Owner drawings","Profit withdrawals","Monthly duties","Artificial intelligence assistant",u.J,u.B,"Up to 30 invoices per month",'Up to 4 employees on the payroll\n( Hire / include the "Accountant does payroll" service with the plan.)',u.z,"Support requests"],t.s)
 B.BB=s(["domingo","luns","martes","m\xe9rcores","xoves","venres","s\xe1bado"],t.s)
-B.adi=s(["Para Microemprendedor Individual (MEI)","Honorarios en 12 cuotas de R$ 40,00","Autocontabilidad en la aplicaci\xf3n","Libro de caja","Cuentas por cobrar y por pagar","Obligaciones del mes","Asistente de inteligencia artificial",u.f,"Hasta 5 notas fiscales (NFs) por mes",u.y,u.b,u.I],t.s)
+B.adh=s(["Para Microemprendedor Individual (MEI)","Honorarios en 12 cuotas de R$ 40,00","Autocontabilidad en la aplicaci\xf3n","Libro de caja","Cuentas por cobrar y por pagar","Obligaciones del mes","Asistente de inteligencia artificial",u.f,"Hasta 5 notas fiscales (NFs) por mes",u.y,u.b,u.I],t.s)
 B.BC=s(["\u0d1c\u0d28\u0d41\u0d35\u0d30\u0d3f","\u0d2b\u0d46\u0d2c\u0d4d\u0d30\u0d41\u0d35\u0d30\u0d3f","\u0d2e\u0d3e\u0d7c\u0d1a\u0d4d\u0d1a\u0d4d","\u0d0f\u0d2a\u0d4d\u0d30\u0d3f\u0d7d","\u0d2e\u0d47\u0d2f\u0d4d","\u0d1c\u0d42\u0d7a","\u0d1c\u0d42\u0d32\u0d48","\u0d13\u0d17\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d4d","\u0d38\u0d46\u0d2a\u0d4d\u0d31\u0d4d\u0d31\u0d02\u0d2c\u0d7c","\u0d12\u0d15\u0d4d\u200c\u0d1f\u0d4b\u0d2c\u0d7c","\u0d28\u0d35\u0d02\u0d2c\u0d7c","\u0d21\u0d3f\u0d38\u0d02\u0d2c\u0d7c"],t.s)
-B.adk=s(["sausio","vasario","kovo","baland\u017eio","gegu\u017e\u0117s","bir\u017eelio","liepos","rugpj\u016b\u010dio","rugs\u0117jo","spalio","lapkri\u010dio","gruod\u017eio"],t.s)
-B.adl=s(["miloddan avvalgi","milodiy"],t.s)
-B.adn=s(["ledna","\xfanora","b\u0159ezna","dubna","kv\u011btna","\u010dervna","\u010dervence","srpna","z\xe1\u0159\xed","\u0159\xedjna","listopadu","prosince"],t.s)
+B.adj=s(["sausio","vasario","kovo","baland\u017eio","gegu\u017e\u0117s","bir\u017eelio","liepos","rugpj\u016b\u010dio","rugs\u0117jo","spalio","lapkri\u010dio","gruod\u017eio"],t.s)
+B.adk=s(["miloddan avvalgi","milodiy"],t.s)
+B.adm=s(["ledna","\xfanora","b\u0159ezna","dubna","kv\u011btna","\u010dervna","\u010dervence","srpna","z\xe1\u0159\xed","\u0159\xedjna","listopadu","prosince"],t.s)
 B.m0=s(["\u043d\u0434","\u043f\u043d","\u0432\u0442","\u0441\u0440","\u0447\u0442","\u043f\u0442","\u0441\u0431"],t.s)
 B.BD=s(["S","V","K","B","G","B","L","R","R","S","L","G"],t.s)
 B.BE=s(["Januarie","Februarie","Maart","April","Mei","Junie","Julie","Augustus","September","Oktober","November","Desember"],t.s)
 B.a41=s([0.001200833568784504,0.002389694492170889,0.0002795742885861124],t.n)
 B.aaF=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
 B.a4U=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
-B.adt=s([B.a41,B.aaF,B.a4U],t.zg)
-B.adv=s(["\u099c\u09be\u09a8\u09c1","\u09ab\u09c7\u09ac","\u09ae\u09be\u09b0\u09cd\u099a","\u098f\u09aa\u09cd\u09b0\u09bf","\u09ae\u09c7","\u099c\u09c1\u09a8","\u099c\u09c1\u09b2","\u0986\u0997","\u09b8\u09c7\u09aa","\u0985\u0995\u09cd\u099f\u09cb","\u09a8\u09ad\u09c7","\u09a1\u09bf\u09b8\u09c7"],t.s)
-B.adw=s([45,95,45,20,45,90,45,45,45],t.n)
-B.adx=s(["y MMMM d, EEEE","y MMMM d","y MMM d","y-MM-dd"],t.s)
+B.ads=s([B.a41,B.aaF,B.a4U],t.zg)
+B.adu=s(["\u099c\u09be\u09a8\u09c1","\u09ab\u09c7\u09ac","\u09ae\u09be\u09b0\u09cd\u099a","\u098f\u09aa\u09cd\u09b0\u09bf","\u09ae\u09c7","\u099c\u09c1\u09a8","\u099c\u09c1\u09b2","\u0986\u0997","\u09b8\u09c7\u09aa","\u0985\u0995\u09cd\u099f\u09cb","\u09a8\u09ad\u09c7","\u09a1\u09bf\u09b8\u09c7"],t.s)
+B.adv=s([45,95,45,20,45,90,45,45,45],t.n)
+B.adw=s(["y MMMM d, EEEE","y MMMM d","y MMM d","y-MM-dd"],t.s)
 B.BF=s(["led","\xfano","b\u0159e","dub","kv\u011b","\u010dvn","\u010dvc","srp","z\xe1\u0159","\u0159\xedj","lis","pro"],t.s)
-B.ady=s([120,120,20,45,20,15,20,120,120],t.n)
+B.adx=s([120,120,20,45,20,15,20,120,120],t.n)
 B.BG=s(["antes de Cristo","depois de Cristo"],t.s)
-B.adz=s(["trim. I","trim. II","trim. III","trim. IV"],t.s)
-B.adB=s(["Yanvar","Fevral","Mart","Aprel","May","Iyun","Iyul","Avgust","Sentabr","Oktabr","Noyabr","Dekabr"],t.s)
+B.ady=s(["trim. I","trim. II","trim. III","trim. IV"],t.s)
+B.adA=s(["Yanvar","Fevral","Mart","Aprel","May","Iyun","Iyul","Avgust","Sentabr","Oktabr","Noyabr","Dekabr"],t.s)
 B.ZX=new A.a5("Introdu\xe7\xe3o",u.F)
 B.ZZ=new A.a5("Que es Or\xe7amentos e Gest\xe3o?","Aplicacion de gestion en el telefono, con datos locales (SQLite): agenda (clientes y proveedores), presupuestos, ordenes de servicio, caja y PDF. Sitio: https://perfectgestdev.com. Sin anuncios in-app.")
 B.a02=new A.a5("Funciona sin internet?","Si, el uso diario es offline-first. Analytics, Remote Config y Firestore tecnico pueden usar red.")
@@ -129735,7 +129728,7 @@ B.a_u=new A.a5("Hay suscripcion?","Las operaciones se pueden usar sin suscripcio
 B.a0x=new A.a5("Como exporto datos?","Ajustes \u2192 ZIP JSON, o copia local. Usted elige con quien compartir.")
 B.a0e=new A.a5("Como borro datos?","Ajustes \u2192 eliminar datos en este aparato, o desinstalar. Telemetria: suporte@perfectgestdev.com.")
 B.a0C=new A.a5("Sugerencias?","Pestana Empresa o suporte@perfectgestdev.com.")
-B.adC=s([B.ZX,B.ZZ,B.a02,B.a_u,B.a0x,B.a0e,B.a0C],t.h)
+B.adB=s([B.ZX,B.ZZ,B.a02,B.a_u,B.a0x,B.a0e,B.a0C],t.h)
 B.BH=s(["Ocak","\u015eubat","Mart","Nisan","May\u0131s","Haziran","Temmuz","A\u011fustos","Eyl\xfcl","Ekim","Kas\u0131m","Aral\u0131k"],t.s)
 B.b0=new A.iF(0,"touch")
 B.c1=new A.iF(1,"mouse")
@@ -129743,14 +129736,14 @@ B.bT=new A.iF(2,"stylus")
 B.d5=new A.iF(3,"invertedStylus")
 B.c2=new A.iF(4,"trackpad")
 B.cC=new A.iF(5,"unknown")
-B.adD=s([B.b0,B.c1,B.bT,B.d5,B.c2,B.cC],A.ac("A<iF>"))
+B.adC=s([B.b0,B.c1,B.bT,B.d5,B.c2,B.cC],A.ac("A<iF>"))
 B.BI=s(["\u0c1c\u0c28","\u0c2b\u0c3f\u0c2c\u0c4d\u0c30","\u0c2e\u0c3e\u0c30\u0c4d\u0c1a\u0c3f","\u0c0f\u0c2a\u0c4d\u0c30\u0c3f","\u0c2e\u0c47","\u0c1c\u0c42\u0c28\u0c4d","\u0c1c\u0c41\u0c32\u0c48","\u0c06\u0c17","\u0c38\u0c46\u0c2a\u0c4d\u0c1f\u0c46\u0c02","\u0c05\u0c15\u0c4d\u0c1f\u0c4b","\u0c28\u0c35\u0c02","\u0c21\u0c3f\u0c38\u0c46\u0c02"],t.s)
-B.adG=s(["For Individual Microentrepreneurs (MEI)","Self-accounting in the app","Cash book","Accounts receivable and payable","Monthly duties","Artificial intelligence assistant",u.J,"Up to 5 invoices (NFs) per month",u.bI,u.z,u.bR],t.s)
-B.adH=s(["\u043f\u0440\u0435\u0434\u0438 \u0425\u0440\u0438\u0441\u0442\u0430","\u0441\u043b\u0435\u0434 \u0425\u0440\u0438\u0441\u0442\u0430"],t.s)
+B.adF=s(["For Individual Microentrepreneurs (MEI)","Self-accounting in the app","Cash book","Accounts receivable and payable","Monthly duties","Artificial intelligence assistant",u.J,"Up to 5 invoices (NFs) per month",u.bI,u.z,u.bR],t.s)
+B.adG=s(["\u043f\u0440\u0435\u0434\u0438 \u0425\u0440\u0438\u0441\u0442\u0430","\u0441\u043b\u0435\u0434 \u0425\u0440\u0438\u0441\u0442\u0430"],t.s)
 B.SL=new A.q(0.4,0,0,0,B.i)
 B.ji=new A.f(0,4)
 B.Qd=new A.bu(0,B.a_,B.SL,B.ji,10)
-B.adI=s([B.Qd],t.V)
+B.adH=s([B.Qd],t.V)
 B.BJ=s(["\u0441","\u043b","\u0441","\u043a","\u043c","\u0447","\u043b","\u0436","\u0432","\u043a","\u043b","\u0441"],t.s)
 B.hz=new A.jh(0,"controlModifier")
 B.hA=new A.jh(1,"shiftModifier")
@@ -129763,19 +129756,19 @@ B.qi=new A.jh(7,"functionModifier")
 B.Hw=new A.jh(8,"symbolModifier")
 B.BK=s([B.hz,B.hA,B.hB,B.hC,B.qf,B.qg,B.qh,B.qi,B.Hw],A.ac("A<jh>"))
 B.BL=s(["E","P","M","A","M","Hun","Hul","Ago","Set","Okt","Nob","Dis"],t.s)
-B.adK=s(["Kabla ya Kristo","Baada ya Kristo"],t.s)
-B.adL=s(["\u0db4\u0dd9.\u0dc0.","\u0db4.\u0dc0."],t.s)
+B.adJ=s(["Kabla ya Kristo","Baada ya Kristo"],t.s)
+B.adK=s(["\u0db4\u0dd9.\u0dc0.","\u0db4.\u0dc0."],t.s)
 B.BM=s(["\u0d89","\u0dc3","\u0d85","\u0db6","\u0db6\u0dca\u200d\u0dbb","\u0dc3\u0dd2","\u0dc3\u0dd9"],t.s)
-B.adM=s(["eram\u0131zdan \u0259vv\u0259l","yeni era"],t.s)
+B.adL=s(["eram\u0131zdan \u0259vv\u0259l","yeni era"],t.s)
 B.dl=s(["1st quarter","2nd quarter","3rd quarter","4th quarter"],t.s)
-B.adN=s(["\u0e01\u0e48\u0e2d\u0e19 \u0e04.\u0e28.","\u0e04.\u0e28."],t.s)
-B.adP=s(["y\ub144 MMMM d\uc77c EEEE","y\ub144 MMMM d\uc77c","y. M. d.","yy. M. d."],t.s)
+B.adM=s(["\u0e01\u0e48\u0e2d\u0e19 \u0e04.\u0e28.","\u0e04.\u0e28."],t.s)
+B.adO=s(["y\ub144 MMMM d\uc77c EEEE","y\ub144 MMMM d\uc77c","y. M. d.","yy. M. d."],t.s)
 B.BN=s(["jan","shk","mar","pri","maj","qer","korr","gush","sht","tet","n\xebn","dhj"],t.s)
 B.BO=s(["januari","februari","maart","april","mei","juni","juli","augustus","september","oktober","november","december"],t.s)
-B.adQ=s(["cccc d. MMMM y","d. MMMM y","d.M.y","d.M.y"],t.s)
-B.adR=s(["\u09e7\u09ae\u0983 \u09a4\u09bf\u0983","\u09e8\u09af\u09bc\u0983 \u09a4\u09bf\u0983","\u09e9\u09af\u09bc\u0983 \u09a4\u09bf\u0983","\u09ea\u09f0\u09cd\u09a5\u0983 \u09a4\u09bf\u0983"],t.s)
+B.adP=s(["cccc d. MMMM y","d. MMMM y","d.M.y","d.M.y"],t.s)
+B.adQ=s(["\u09e7\u09ae\u0983 \u09a4\u09bf\u0983","\u09e8\u09af\u09bc\u0983 \u09a4\u09bf\u0983","\u09e9\u09af\u09bc\u0983 \u09a4\u09bf\u0983","\u09ea\u09f0\u09cd\u09a5\u0983 \u09a4\u09bf\u0983"],t.s)
 B.BP=s(["S","M","B","T","S","H","M"],t.s)
-B.adT=s(["\u0c95\u0ccd\u0cb0\u0cbf\u0cb8\u0ccd\u0ca4 \u0caa\u0cc2\u0cb0\u0ccd\u0cb5","\u0c95\u0ccd\u0cb0\u0cbf\u0cb8\u0ccd\u0ca4 \u0cb6\u0c95"],t.s)
+B.adS=s(["\u0c95\u0ccd\u0cb0\u0cbf\u0cb8\u0ccd\u0ca4 \u0caa\u0cc2\u0cb0\u0ccd\u0cb5","\u0c95\u0ccd\u0cb0\u0cbf\u0cb8\u0ccd\u0ca4 \u0cb6\u0c95"],t.s)
 B.m1=s(["antes de Cristo","despu\xe9s de Cristo"],t.s)
 B.pX=s([!0,!1],t.HZ)
 B.m2=s(["\uc77c","\uc6d4","\ud654","\uc218","\ubaa9","\uae08","\ud1a0"],t.s)
@@ -129790,26 +129783,26 @@ B.a_Q=new A.a5("Notificacoes","Podem existir notificacoes locais no aparelho. Na
 B.a0u=new A.a5("Direitos","Pode eliminar dados na app (Configuracoes) ou desinstalar o aplicativo. Backups e PDFs que voce exportou ficam onde os guardou. Telemetria Firebase: pedido por e-mail (prazo ate 15 dias uteis).")
 B.a_B=new A.a5("Alteracoes","Alteracoes a esta politica serao publicadas nesta pagina. Versao de referencia na app: kPublicLegalDocumentsVersion.")
 B.a_G=new A.a5("Identificacao legal (LGPD / Google Play)","Controlador: PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA, CNPJ 66.889.409/0001-19. Site: https://perfectgestdev.com. Contato: suporte@perfectgestdev.com.")
-B.adU=s([B.a_H,B.a_O,B.a_v,B.a_I,B.ZT,B.a_Q,B.a0u,B.a_B,B.a_G],t.h)
+B.adT=s([B.a_H,B.a_O,B.a_v,B.a_I,B.ZT,B.a_Q,B.a0u,B.a_B,B.a_G],t.h)
 B.cy=s(["1\u6708","2\u6708","3\u6708","4\u6708","5\u6708","6\u6708","7\u6708","8\u6708","9\u6708","10\u6708","11\u6708","12\u6708"],t.s)
-B.adZ=s(["Kristo aurretik","Kristo ondoren"],t.s)
+B.adY=s(["Kristo aurretik","Kristo ondoren"],t.s)
 B.BR=s(["\u043d\u0435\u0434","\u043f\u043e\u043d","\u0443\u0442\u043e","\u0441\u0440\u0435","\u0447\u0435\u0442","\u043f\u0435\u0442","\u0441\u0443\u0431"],t.s)
-B.ae_=s(["d.","l.","m.","m.","x.","v.","s."],t.s)
-B.ae0=s(["1. \u0161tvr\u0165rok","2. \u0161tvr\u0165rok","3. \u0161tvr\u0165rok","4. \u0161tvr\u0165rok"],t.s)
-B.ae1=s(["1kv","2kv","3kv","4kv"],t.s)
+B.adZ=s(["d.","l.","m.","m.","x.","v.","s."],t.s)
+B.ae_=s(["1. \u0161tvr\u0165rok","2. \u0161tvr\u0165rok","3. \u0161tvr\u0165rok","4. \u0161tvr\u0165rok"],t.s)
+B.ae0=s(["1kv","2kv","3kv","4kv"],t.s)
 B.BS=s(["\u091c\u0928\u0970","\u092b\u093c\u0930\u0970","\u092e\u093e\u0930\u094d\u091a","\u0905\u092a\u094d\u0930\u0948\u0932","\u092e\u0908","\u091c\u0942\u0928","\u091c\u0941\u0932\u0970","\u0905\u0917\u0970","\u0938\u093f\u0924\u0970","\u0905\u0915\u094d\u0924\u0942\u0970","\u0928\u0935\u0970","\u0926\u093f\u0938\u0970"],t.s)
-B.ae2=s(["\u044f\u043d\u0432.","\u0444\u0435\u0432\u0440.","\u043c\u0430\u0440.","\u0430\u043f\u0440.","\u043c\u0430\u044f","\u0438\u044e\u043d.","\u0438\u044e\u043b.","\u0430\u0432\u0433.","\u0441\u0435\u043d\u0442.","\u043e\u043a\u0442.","\u043d\u043e\u044f\u0431.","\u0434\u0435\u043a."],t.s)
-B.ae3=s(["\u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a401","\u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a402","\u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a403","\u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a404"],t.s)
+B.ae1=s(["\u044f\u043d\u0432.","\u0444\u0435\u0432\u0440.","\u043c\u0430\u0440.","\u0430\u043f\u0440.","\u043c\u0430\u044f","\u0438\u044e\u043d.","\u0438\u044e\u043b.","\u0430\u0432\u0433.","\u0441\u0435\u043d\u0442.","\u043e\u043a\u0442.","\u043d\u043e\u044f\u0431.","\u0434\u0435\u043a."],t.s)
+B.ae2=s(["\u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a401","\u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a402","\u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a403","\u0a24\u0a3f\u0a2e\u0a3e\u0a39\u0a404"],t.s)
 B.BT=s(["janar","shkurt","mars","prill","maj","qershor","korrik","gusht","shtator","tetor","n\xebntor","dhjetor"],t.s)
 B.BU=s(["Min","Sen","Sel","Rab","Kam","Jum","Sab"],t.s)
-B.ae4=s(["Para Microempreendedor Individual (MEI)","Honor\xe1rios em 12 parcelas de R$ 40,00","Autocontabilidade no aplicativo","Livro Caixa","Contas a receber e a pagar","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,"At\xe9 5 notas fiscais (NFs) por m\xeas",u.x,u.k,u.aM],t.s)
+B.ae3=s(["Para Microempreendedor Individual (MEI)","Honor\xe1rios em 12 parcelas de R$ 40,00","Autocontabilidade no aplicativo","Livro Caixa","Contas a receber e a pagar","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,"At\xe9 5 notas fiscais (NFs) por m\xeas",u.x,u.k,u.aM],t.s)
 B.BV=s(["\u091c\u093e\u0928\u0947\u0935\u093e\u0930\u0940","\u092b\u0947\u092c\u094d\u0930\u0941\u0935\u093e\u0930\u0940","\u092e\u093e\u0930\u094d\u091a","\u090f\u092a\u094d\u0930\u093f\u0932","\u092e\u0947","\u091c\u0942\u0928","\u091c\u0941\u0932\u0948","\u0911\u0917\u0938\u094d\u091f","\u0938\u092a\u094d\u091f\u0947\u0902\u092c\u0930","\u0911\u0915\u094d\u091f\u094b\u092c\u0930","\u0928\u094b\u0935\u094d\u0939\u0947\u0902\u092c\u0930","\u0921\u093f\u0938\u0947\u0902\u092c\u0930"],t.s)
 B.pY=s(["\u4e0a\u5348","\u4e0b\u5348"],t.s)
 B.BW=s(["\u09a4\u09cd\u09b0\u09c8\u09ae\u09be\u09b8\u09bf\u0995","\u09a6\u09cd\u09ac\u09bf\u09a4\u09c0\u09af\u09bc \u09a4\u09cd\u09b0\u09c8\u09ae\u09be\u09b8\u09bf\u0995","\u09a4\u09c3\u09a4\u09c0\u09af\u09bc \u09a4\u09cd\u09b0\u09c8\u09ae\u09be\u09b8\u09bf\u0995","\u099a\u09a4\u09c1\u09b0\u09cd\u09a5 \u09a4\u09cd\u09b0\u09c8\u09ae\u09be\u09b8\u09bf\u0995"],t.s)
-B.ae7=s(["\u0908\u0938\u0935\u0940\u0938\u0928\u092a\u0942\u0930\u094d\u0935","\u0908\u0938\u0935\u0940\u0938\u0928"],t.s)
-B.ae8=s(["\u03a41","\u03a42","\u03a43","\u03a44"],t.s)
-B.ae9=s(["Para Microempreendedor Individual (MEI)","Autocontabilidade no aplicativo","Livro Caixa","Contas a receber e a pagar","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,"At\xe9 5 notas fiscais (NFs) por m\xeas",u.x,u.k,u.aM],t.s)
-B.aea=s(["EEEE, d MMMM y\u202f'\u0440'.","d MMMM y\u202f'\u0440'.","d MMM y\u202f'\u0440'.","dd.MM.yy"],t.s)
+B.ae6=s(["\u0908\u0938\u0935\u0940\u0938\u0928\u092a\u0942\u0930\u094d\u0935","\u0908\u0938\u0935\u0940\u0938\u0928"],t.s)
+B.ae7=s(["\u03a41","\u03a42","\u03a43","\u03a44"],t.s)
+B.ae8=s(["Para Microempreendedor Individual (MEI)","Autocontabilidade no aplicativo","Livro Caixa","Contas a receber e a pagar","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,"At\xe9 5 notas fiscais (NFs) por m\xeas",u.x,u.k,u.aM],t.s)
+B.ae9=s(["EEEE, d MMMM y\u202f'\u0440'.","d MMMM y\u202f'\u0440'.","d MMM y\u202f'\u0440'.","dd.MM.yy"],t.s)
 B.amV=new A.mZ(!1,"emissor_nf",480)
 B.amW=new A.mZ(!1,"cnpj_tecnico",0)
 B.amZ=new A.mZ(!1,"mei",40)
@@ -129820,57 +129813,64 @@ B.an_=new A.mZ(!1,"avancado",380)
 B.dK=s([B.amV,B.amW,B.amZ,B.amY,B.amX,B.amU,B.an_],A.ac("A<+highlight,id,monthly(F,m,L)>"))
 B.BX=s(["yakshanba","dushanba","seshanba","chorshanba","payshanba","juma","shanba"],t.s)
 B.pZ=s(["H:mm:ss zzzz","H:mm:ss z","H:mm:ss","H:mm"],t.s)
-B.aec=s(["n","p","w","\u015b","c","p","s"],t.s)
+B.aeb=s(["n","p","w","\u015b","c","p","s"],t.s)
 B.BY=s(["1\xba trimestre","2\xba trimestre","3\xba trimestre","4\xba trimestre"],t.s)
 B.BZ=s(["A","I","S","R","K","J","S"],t.s)
 B.C_=s(["vas\xe1rnap","h\xe9tf\u0151","kedd","szerda","cs\xfct\xf6rt\xf6k","p\xe9ntek","szombat"],t.s)
 B.C0=s(["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"],t.s)
 B.fo=s(["EEEE, MMMM d, y","MMMM d, y","MMM d, y","M/d/yy"],t.s)
-B.aed=s(["\u0633\u200c\u0645\u06f1","\u0633\u200c\u0645\u06f2","\u0633\u200c\u0645\u06f3","\u0633\u200c\u0645\u06f4"],t.s)
+B.aec=s(["\u0633\u200c\u0645\u06f1","\u0633\u200c\u0645\u06f2","\u0633\u200c\u0645\u06f3","\u0633\u200c\u0645\u06f4"],t.s)
 B.m4=s(["\u064a\u0646\u0627\u064a\u0631","\u0641\u0628\u0631\u0627\u064a\u0631","\u0645\u0627\u0631\u0633","\u0623\u0628\u0631\u064a\u0644","\u0645\u0627\u064a\u0648","\u064a\u0648\u0646\u064a\u0648","\u064a\u0648\u0644\u064a\u0648","\u0623\u063a\u0633\u0637\u0633","\u0633\u0628\u062a\u0645\u0628\u0631","\u0623\u0643\u062a\u0648\u0628\u0631","\u0646\u0648\u0641\u0645\u0628\u0631","\u062f\u064a\u0633\u0645\u0628\u0631"],t.s)
-B.aee=s(["1\ubd84\uae30","2\ubd84\uae30","3\ubd84\uae30","4\ubd84\uae30"],t.s)
+B.aed=s(["1\ubd84\uae30","2\ubd84\uae30","3\ubd84\uae30","4\ubd84\uae30"],t.s)
 B.eI=s(["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"],t.s)
-B.aeg=s(["\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 1","\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 2","\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 3","\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 4"],t.s)
-B.aei=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
+B.aef=s(["\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 1","\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 2","\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 3","\u0ec4\u0e95\u0ea3\u0ea1\u0eb2\u0e94 4"],t.s)
+B.aeh=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
 B.C1=s(["\u0436\u0435\u043a.","\u0434\u04af\u0439.","\u0448\u0435\u0439\u0448.","\u0448\u0430\u0440\u0448.","\u0431\u0435\u0439\u0448.","\u0436\u0443\u043c\u0430","\u0438\u0448\u043c."],t.s)
-B.aej=s(["1.\xa0cet.","2.\xa0cet.","3.\xa0cet.","4.\xa0cet."],t.s)
+B.aei=s(["1.\xa0cet.","2.\xa0cet.","3.\xa0cet.","4.\xa0cet."],t.s)
 B.C2=s(["S.M.","TM"],t.s)
-B.aem=s(["\u0434\u043e \u0420\u043e\u0436\u0434\u0435\u0441\u0442\u0432\u0430 \u0425\u0440\u0438\u0441\u0442\u043e\u0432\u0430","\u043e\u0442 \u0420\u043e\u0436\u0434\u0435\u0441\u0442\u0432\u0430 \u0425\u0440\u0438\u0441\u0442\u043e\u0432\u0430"],t.s)
+B.ael=s(["\u0434\u043e \u0420\u043e\u0436\u0434\u0435\u0441\u0442\u0432\u0430 \u0425\u0440\u0438\u0441\u0442\u043e\u0432\u0430","\u043e\u0442 \u0420\u043e\u0436\u0434\u0435\u0441\u0442\u0432\u0430 \u0425\u0440\u0438\u0441\u0442\u043e\u0432\u0430"],t.s)
 B.C3=s(["\u0906","\u0938\u094b","\u092e","\u092c\u0941","\u092c\u093f","\u0936\u0941","\u0936"],t.s)
-B.aeo=s(["Sebelum Masehi","Masehi"],t.s)
+B.aen=s(["Sebelum Masehi","Masehi"],t.s)
 B.m5=s(["\u091c\u0928\u0935\u0930\u0940","\u092b\u0947\u092c\u094d\u0930\u0941\u0905\u0930\u0940","\u092e\u093e\u0930\u094d\u091a","\u0905\u092a\u094d\u0930\u093f\u0932","\u092e\u0947","\u091c\u0941\u0928","\u091c\u0941\u0932\u093e\u0908","\u0905\u0917\u0938\u094d\u091f","\u0938\u0947\u092a\u094d\u091f\u0947\u092e\u094d\u092c\u0930","\u0905\u0915\u094d\u091f\u094b\u092c\u0930","\u0928\u094b\u092d\u0947\u092e\u094d\u092c\u0930","\u0921\u093f\u0938\u0947\u092e\u094d\u092c\u0930"],t.s)
-B.aep=s(["\u0441\u0442\u0443\u0434\u0437\u0435\u043d\u044f","\u043b\u044e\u0442\u0430\u0433\u0430","\u0441\u0430\u043a\u0430\u0432\u0456\u043a\u0430","\u043a\u0440\u0430\u0441\u0430\u0432\u0456\u043a\u0430","\u043c\u0430\u044f","\u0447\u044d\u0440\u0432\u0435\u043d\u044f","\u043b\u0456\u043f\u0435\u043d\u044f","\u0436\u043d\u0456\u045e\u043d\u044f","\u0432\u0435\u0440\u0430\u0441\u043d\u044f","\u043a\u0430\u0441\u0442\u0440\u044b\u0447\u043d\u0456\u043a\u0430","\u043b\u0456\u0441\u0442\u0430\u043f\u0430\u0434\u0430","\u0441\u043d\u0435\u0436\u043d\u044f"],t.s)
-B.aeq=s(["e.\u0259.","y.e."],t.s)
+B.aeo=s(["\u0441\u0442\u0443\u0434\u0437\u0435\u043d\u044f","\u043b\u044e\u0442\u0430\u0433\u0430","\u0441\u0430\u043a\u0430\u0432\u0456\u043a\u0430","\u043a\u0440\u0430\u0441\u0430\u0432\u0456\u043a\u0430","\u043c\u0430\u044f","\u0447\u044d\u0440\u0432\u0435\u043d\u044f","\u043b\u0456\u043f\u0435\u043d\u044f","\u0436\u043d\u0456\u045e\u043d\u044f","\u0432\u0435\u0440\u0430\u0441\u043d\u044f","\u043a\u0430\u0441\u0442\u0440\u044b\u0447\u043d\u0456\u043a\u0430","\u043b\u0456\u0441\u0442\u0430\u043f\u0430\u0434\u0430","\u0441\u043d\u0435\u0436\u043d\u044f"],t.s)
+B.aep=s(["e.\u0259.","y.e."],t.s)
 B.m6=s(["P","E","T","K","N","R","L"],t.s)
-B.aer=s(["yan","fev","mar","apr","may","iyn","iyl","avg","sen","okt","noy","dek"],t.s)
-B.aes=s(["EEEE, d 'de' MMMM 'de' y","d 'de' MMMM 'de' y","dd/MM/y","dd/MM/yy"],t.s)
+B.aeq=s(["yan","fev","mar","apr","may","iyn","iyl","avg","sen","okt","noy","dek"],t.s)
+B.aer=s(["EEEE, d 'de' MMMM 'de' y","d 'de' MMMM 'de' y","dd/MM/y","dd/MM/yy"],t.s)
 B.C4=s(["D","L","M","C","D","A","S"],t.s)
 B.C5=s(["januar","februar","mart","april","maj","juni","juli","august","septembar","oktobar","novembar","decembar"],t.s)
-B.aet=s(["1-ch","2-ch","3-ch","4-ch"],t.s)
-B.aev=s(["\u044f\u043d\u0432.","\u0444\u0435\u0432\u0440.","\u043c\u0430\u0440\u0442","\u0430\u043f\u0440.","\u043c\u0430\u0439","\u0438\u044e\u043d\u044c","\u0438\u044e\u043b\u044c","\u0430\u0432\u0433.","\u0441\u0435\u043d\u0442.","\u043e\u043a\u0442.","\u043d\u043e\u044f\u0431.","\u0434\u0435\u043a."],t.s)
+B.aes=s(["1-ch","2-ch","3-ch","4-ch"],t.s)
+B.aeu=s(["\u044f\u043d\u0432.","\u0444\u0435\u0432\u0440.","\u043c\u0430\u0440\u0442","\u0430\u043f\u0440.","\u043c\u0430\u0439","\u0438\u044e\u043d\u044c","\u0438\u044e\u043b\u044c","\u0430\u0432\u0433.","\u0441\u0435\u043d\u0442.","\u043e\u043a\u0442.","\u043d\u043e\u044f\u0431.","\u0434\u0435\u043a."],t.s)
 B.C6=s(["\u0da2\u0db1\u0dc0\u0dcf\u0dbb\u0dd2","\u0db4\u0dd9\u0db6\u0dbb\u0dc0\u0dcf\u0dbb\u0dd2","\u0db8\u0dcf\u0dbb\u0dca\u0dad\u0dd4","\u0d85\u0db4\u0dca\u200d\u0dbb\u0dda\u0dbd\u0dca","\u0db8\u0dd0\u0dba\u0dd2","\u0da2\u0dd6\u0db1\u0dd2","\u0da2\u0dd6\u0dbd\u0dd2","\u0d85\u0d9c\u0ddd\u0dc3\u0dca\u0dad\u0dd4","\u0dc3\u0dd0\u0db4\u0dca\u0dad\u0dd0\u0db8\u0dca\u0db6\u0dbb\u0dca","\u0d94\u0d9a\u0dca\u0dad\u0ddd\u0db6\u0dbb\u0dca","\u0db1\u0ddc\u0dc0\u0dd0\u0db8\u0dca\u0db6\u0dbb\u0dca","\u0daf\u0dd9\u0dc3\u0dd0\u0db8\u0dca\u0db6\u0dbb\u0dca"],t.s)
 B.m7=s(["Enero","Pebrero","Marso","Abril","Mayo","Hunyo","Hulyo","Agosto","Setyembre","Oktubre","Nobyembre","Disyembre"],t.s)
 B.cO=s(["Before Christ","Anno Domini"],t.s)
-B.aew=s(["B.","B.E.","\xc7.A.","\xc7.","C.A.","C.","\u015e."],t.s)
+B.aev=s(["B.","B.E.","\xc7.A.","\xc7.","C.A.","C.","\u015e."],t.s)
 B.C7=s(["\u10d9\u10d5\u10d8\u10e0\u10d0","\u10dd\u10e0\u10e8\u10d0\u10d1\u10d0\u10d7\u10d8","\u10e1\u10d0\u10db\u10e8\u10d0\u10d1\u10d0\u10d7\u10d8","\u10dd\u10d7\u10ee\u10e8\u10d0\u10d1\u10d0\u10d7\u10d8","\u10ee\u10e3\u10d7\u10e8\u10d0\u10d1\u10d0\u10d7\u10d8","\u10de\u10d0\u10e0\u10d0\u10e1\u10d9\u10d4\u10d5\u10d8","\u10e8\u10d0\u10d1\u10d0\u10d7\u10d8"],t.s)
 B.C8=s(["I","A","A","A","O","O","L"],t.s)
-B.aey=s(["ennen Kristuksen syntym\xe4\xe4","j\xe4lkeen Kristuksen syntym\xe4n"],t.s)
-B.aez=s([B.iT,B.pv,B.pw,B.C,B.aY,B.Z,B.G,B.a8,B.fj],A.ac("A<h9>"))
-B.aeA=s(["1. fj\xf3r\xf0ungur","2. fj\xf3r\xf0ungur","3. fj\xf3r\xf0ungur","4. fj\xf3r\xf0ungur"],t.s)
-B.aeB=s(["\u044f\u043d\u0432\u0430\u0440\u044f","\u0444\u0435\u0432\u0440\u0430\u043b\u044f","\u043c\u0430\u0440\u0442\u0430","\u0430\u043f\u0440\u0435\u043b\u044f","\u043c\u0430\u044f","\u0438\u044e\u043d\u044f","\u0438\u044e\u043b\u044f","\u0430\u0432\u0433\u0443\u0441\u0442\u0430","\u0441\u0435\u043d\u0442\u044f\u0431\u0440\u044f","\u043e\u043a\u0442\u044f\u0431\u0440\u044f","\u043d\u043e\u044f\u0431\u0440\u044f","\u0434\u0435\u043a\u0430\u0431\u0440\u044f"],t.s)
+B.aex=s(["ennen Kristuksen syntym\xe4\xe4","j\xe4lkeen Kristuksen syntym\xe4n"],t.s)
+B.aey=s([B.iT,B.pv,B.pw,B.C,B.aY,B.Z,B.G,B.a8,B.fj],A.ac("A<h9>"))
+B.aez=s(["1. fj\xf3r\xf0ungur","2. fj\xf3r\xf0ungur","3. fj\xf3r\xf0ungur","4. fj\xf3r\xf0ungur"],t.s)
+B.aeA=s(["\u044f\u043d\u0432\u0430\u0440\u044f","\u0444\u0435\u0432\u0440\u0430\u043b\u044f","\u043c\u0430\u0440\u0442\u0430","\u0430\u043f\u0440\u0435\u043b\u044f","\u043c\u0430\u044f","\u0438\u044e\u043d\u044f","\u0438\u044e\u043b\u044f","\u0430\u0432\u0433\u0443\u0441\u0442\u0430","\u0441\u0435\u043d\u0442\u044f\u0431\u0440\u044f","\u043e\u043a\u0442\u044f\u0431\u0440\u044f","\u043d\u043e\u044f\u0431\u0440\u044f","\u0434\u0435\u043a\u0430\u0431\u0440\u044f"],t.s)
 B.C9=s(["jan","feb","mar","apr","m\xe1j","j\xfan","j\xfal","aug","sep","okt","nov","dec"],t.s)
 B.Ca=s(["s\xf6ndag","m\xe5ndag","tisdag","onsdag","torsdag","fredag","l\xf6rdag"],t.s)
-B.aeC=s(["ah:mm:ss [zzzz]","ah:mm:ss [z]","ah:mm:ss","ah:mm"],t.s)
-B.aeE=s(["Qu\xfd 1","Qu\xfd 2","Qu\xfd 3","Qu\xfd 4"],t.s)
-B.aeF=s(["Prvi kvartal","Drugi kvartal","Tre\u0107i kvartal","\u010cetvrti kvartal"],t.s)
-B.aeG=s(["\u041d\u044f\u043c","\u0414\u0430\u0432\u0430\u0430","\u041c\u044f\u0433\u043c\u0430\u0440","\u041b\u0445\u0430\u0433\u0432\u0430","\u041f\u04af\u0440\u044d\u0432","\u0411\u0430\u0430\u0441\u0430\u043d","\u0411\u044f\u043c\u0431\u0430"],t.s)
+B.aeB=s(["ah:mm:ss [zzzz]","ah:mm:ss [z]","ah:mm:ss","ah:mm"],t.s)
+B.aeD=s(["Qu\xfd 1","Qu\xfd 2","Qu\xfd 3","Qu\xfd 4"],t.s)
+B.aeE=s(["Prvi kvartal","Drugi kvartal","Tre\u0107i kvartal","\u010cetvrti kvartal"],t.s)
+B.aeF=s(["\u041d\u044f\u043c","\u0414\u0430\u0432\u0430\u0430","\u041c\u044f\u0433\u043c\u0430\u0440","\u041b\u0445\u0430\u0433\u0432\u0430","\u041f\u04af\u0440\u044d\u0432","\u0411\u0430\u0430\u0441\u0430\u043d","\u0411\u044f\u043c\u0431\u0430"],t.s)
 B.Cb=s([31,-1,31,30,31,30,31,31,30,31,30,31],t.t)
 B.Cc=s(["\u0399","\u03a6","\u039c","\u0391","\u039c","\u0399","\u0399","\u0391","\u03a3","\u039f","\u039d","\u0394"],t.s)
 B.m8=s(["EEEE, d MMMM y","d MMMM y","d MMM y","d/M/yy"],t.s)
 B.Cd=s(["Th\xe1ng 1","Th\xe1ng 2","Th\xe1ng 3","Th\xe1ng 4","Th\xe1ng 5","Th\xe1ng 6","Th\xe1ng 7","Th\xe1ng 8","Th\xe1ng 9","Th\xe1ng 10","Th\xe1ng 11","Th\xe1ng 12"],t.s)
 B.Ce=s(["E","F","M","A","B","M","I","L","M","D","S","N"],t.s)
-B.aeH=s(["Para Microempresa (ME)","Livro Caixa","Contas a receber e a pagar","Pr\xf3-labore","Retirada de lucros","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,u.h,"At\xe9 10 notas fiscais por m\xeas",'0 empregados com carteira assinada neste plano\n( Contratar / Incluir o servi\xe7o de "Contador Faz a Folha" junto com o plano.)',u.k,"Suporte do escrit\xf3rio"],t.s)
-B.aeI=s(["\u0da2\u0db1","\u0db4\u0dd9\u0db6","\u0db8\u0dcf\u0dbb\u0dca\u0dad\u0dd4","\u0d85\u0db4\u0dca\u200d\u0dbb\u0dda\u0dbd\u0dca","\u0db8\u0dd0\u0dba\u0dd2","\u0da2\u0dd6\u0db1\u0dd2","\u0da2\u0dd6\u0dbd\u0dd2","\u0d85\u0d9c\u0ddd","\u0dc3\u0dd0\u0db4\u0dca","\u0d94\u0d9a\u0dca","\u0db1\u0ddc\u0dc0\u0dd0","\u0daf\u0dd9\u0dc3\u0dd0"],t.s)
+B.aeG=s(["Para Microempresa (ME)","Livro Caixa","Contas a receber e a pagar","Pr\xf3-labore","Retirada de lucros","Obriga\xe7\xf5es do m\xeas","Assistente de intelig\xeancia artificial",u.W,u.h,"At\xe9 10 notas fiscais por m\xeas",'0 empregados com carteira assinada neste plano\n( Contratar / Incluir o servi\xe7o de "Contador Faz a Folha" junto com o plano.)',u.k,"Suporte do escrit\xf3rio"],t.s)
+B.aeH=s(["\u0da2\u0db1","\u0db4\u0dd9\u0db6","\u0db8\u0dcf\u0dbb\u0dca\u0dad\u0dd4","\u0d85\u0db4\u0dca\u200d\u0dbb\u0dda\u0dbd\u0dca","\u0db8\u0dd0\u0dba\u0dd2","\u0da2\u0dd6\u0db1\u0dd2","\u0da2\u0dd6\u0dbd\u0dd2","\u0d85\u0d9c\u0ddd","\u0dc3\u0dd0\u0db4\u0dca","\u0d94\u0d9a\u0dca","\u0db1\u0ddc\u0dc0\u0dd0","\u0daf\u0dd9\u0dc3\u0dd0"],t.s)
+B.WR=new A.eZ("What is Emissor de NF?","Office fee of R$ 673.00 for R$ 480.00, plus the app R$ 19.99. Total R$ 499.99/month. In the app: 5 notes per day and 150 per month. A note issued outside the app is not counted. The 151st note of the month costs R$ 4.99.")
+B.WX=new A.eZ("What is CNPJ T\xe9cnico?","App subscription on Google Play: R$ 19.99/month. Monthly total: R$ 19.99. Cash for the year: R$ 239.88. On the phone: cash book, accounts, pro-labore, profits, income tax, Carn\xea-Le\xe3o, reports and Google Drive backup. This card sends a request to the office.")
+B.WV=new A.eZ("How does the fee contract work?","The request is the office fee contract (boleto/CNPJ). After registration, you download the app on Google Play to follow your accounting in real time.")
+B.X0=new A.eZ("What exclusive features does the app bring?","NFS-e and NF-e with real-time control, accounts receivable and payable, owner drawings, profits, payroll, income tax, cash book, AI assistant and support. The app transmits data to the office (CRC) when enabled. On plans with follow-up, a licensed accountant signs the books.")
+B.WW=new A.eZ("Basic or accounting plans with an active accountant?","Basic Individual Microentrepreneur (MEI): 12 installments of R$ 40.00. Basic Loyalty (MEI): installment of R$ 38.33/month, renewed every 12 months; annual cash R$ 456.99 (from R$ 711.82, R$ 254.83 off). Self-accounting in the app. Plans with an active accountant: AI system and a licensed accountant signing the books. Essential is the most chosen plan for ME. Plan changes: suporte@perfectgestdev.com.")
+B.X1=new A.eZ("Is there a team of accountants?","No. There is one licensed accountant and an intelligent system; you follow everything in the app in real time (once enabled, the data reaches the office).")
+B.aeI=s([B.WR,B.WX,B.WV,B.X0,B.WW,B.X1],t.VL)
 B.aeK=s(["\u0bae\u0bc1\u0ba4\u0bb2\u0bcd \u0b95\u0bbe\u0bb2\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1","\u0b87\u0bb0\u0ba3\u0bcd\u0b9f\u0bbe\u0bae\u0bcd \u0b95\u0bbe\u0bb2\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1","\u0bae\u0bc2\u0ba9\u0bcd\u0bb1\u0bbe\u0bae\u0bcd \u0b95\u0bbe\u0bb2\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1","\u0ba8\u0bbe\u0ba9\u0bcd\u0b95\u0bbe\u0bae\u0bcd \u0b95\u0bbe\u0bb2\u0bbe\u0ba3\u0bcd\u0b9f\u0bc1"],t.s)
 B.aeL=s(["\u0d1e\u0d3e\u0d2f\u0d31\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d24\u0d3f\u0d19\u0d4d\u0d15\u0d33\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d1a\u0d4a\u0d35\u0d4d\u0d35\u0d3e\u0d34\u0d4d\u0d1a","\u0d2c\u0d41\u0d27\u0d28\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d35\u0d4d\u0d2f\u0d3e\u0d34\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d35\u0d46\u0d33\u0d4d\u0d33\u0d3f\u0d2f\u0d3e\u0d34\u0d4d\u200c\u0d1a","\u0d36\u0d28\u0d3f\u0d2f\u0d3e\u0d34\u0d4d\u200c\u0d1a"],t.s)
 B.Cf=s(["\u1798","\u1780","\u1798","\u1798","\u17a7","\u1798","\u1780","\u179f","\u1780","\u178f","\u179c","\u1792"],t.s)
@@ -129931,14 +129931,14 @@ B.n=new A.Vj(1,"max")
 B.agv=new A.nR(B.kj,B.kj,A.ac("nR<m,m>"))
 B.aiZ={in:0,iw:1,ji:2,jw:3,mo:4,aam:5,adp:6,aue:7,ayx:8,bgm:9,bjd:10,ccq:11,cjr:12,cka:13,cmk:14,coy:15,cqu:16,drh:17,drw:18,gav:19,gfx:20,ggn:21,gti:22,guv:23,hrr:24,ibi:25,ilw:26,jeg:27,kgc:28,kgh:29,koj:30,krm:31,ktr:32,kvs:33,kwq:34,kxe:35,kzj:36,kzt:37,lii:38,lmm:39,meg:40,mst:41,mwj:42,myt:43,nad:44,ncp:45,nnx:46,nts:47,oun:48,pcr:49,pmc:50,pmu:51,ppa:52,ppr:53,pry:54,puz:55,sca:56,skk:57,tdu:58,thc:59,thx:60,tie:61,tkk:62,tlw:63,tmp:64,tne:65,tnf:66,tsf:67,uok:68,xba:69,xia:70,xkh:71,xsj:72,ybd:73,yma:74,ymt:75,yos:76,yuu:77}
 B.cP=new A.aa(B.aiZ,["id","he","yi","jv","ro","aas","dz","ktz","nun","bcg","drl","rki","mom","cmr","xch","pij","quh","khk","prs","dev","vaj","gvr","nyc","duz","jal","opa","gal","oyb","tdf","kml","kwv","bmf","dtp","gdj","yam","tvd","dtp","dtp","raq","rmx","cir","mry","vaj","mry","xny","kdz","ngv","pij","vaj","adx","huw","phr","bfy","lcq","prt","pub","hle","oyb","dtp","tpo","oyb","ras","twm","weo","tyj","kak","prs","taj","ema","cax","acn","waw","suj","rki","lrr","mtm","zom","yug"],t.w)
-B.ab9=s([],t.V)
+B.ab8=s([],t.V)
 B.dy=new A.q(0.2,0,0,0,B.i)
 B.Q7=new A.bu(-1,B.a_,B.dy,B.mr,1)
 B.dz=new A.q(0.1411764705882353,0,0,0,B.i)
 B.dN=new A.f(0,1)
 B.PZ=new A.bu(0,B.a_,B.dz,B.dN,1)
 B.Q6=new A.bu(0,B.a_,B.df,B.dN,3)
-B.acZ=s([B.Q7,B.PZ,B.Q6],t.V)
+B.acY=s([B.Q7,B.PZ,B.Q6],t.V)
 B.hF=new A.f(0,3)
 B.Q5=new A.bu(-2,B.a_,B.dy,B.hF,1)
 B.Qi=new A.bu(0,B.a_,B.dz,B.mr,2)
@@ -129947,7 +129947,7 @@ B.a4x=s([B.Q5,B.Qi,B.Q0],t.V)
 B.Q_=new A.bu(-2,B.a_,B.dy,B.hF,3)
 B.Q2=new A.bu(0,B.a_,B.dz,B.hF,4)
 B.Qr=new A.bu(0,B.a_,B.df,B.dN,8)
-B.acg=s([B.Q_,B.Q2,B.Qr],t.V)
+B.acf=s([B.Q_,B.Q2,B.Qr],t.V)
 B.Q4=new A.bu(-1,B.a_,B.dy,B.mr,4)
 B.Qe=new A.bu(0,B.a_,B.dz,B.ji,5)
 B.Q9=new A.bu(0,B.a_,B.df,B.dN,10)
@@ -129956,7 +129956,7 @@ B.PX=new A.bu(-1,B.a_,B.dy,B.hF,5)
 B.ms=new A.f(0,6)
 B.Qj=new A.bu(0,B.a_,B.dz,B.ms,10)
 B.Qq=new A.bu(0,B.a_,B.df,B.dN,18)
-B.a5t=s([B.PX,B.Qj,B.Qq],t.V)
+B.a5s=s([B.PX,B.Qj,B.Qq],t.V)
 B.ql=new A.f(0,5)
 B.Q1=new A.bu(-3,B.a_,B.dy,B.ql,5)
 B.jj=new A.f(0,8)
@@ -129973,19 +129973,19 @@ B.Qf=new A.bu(-4,B.a_,B.dy,B.ajq,8)
 B.ajl=new A.f(0,12)
 B.Qb=new A.bu(2,B.a_,B.dz,B.ajl,17)
 B.Qo=new A.bu(4,B.a_,B.df,B.ql,22)
-B.a6B=s([B.Qf,B.Qb,B.Qo],t.V)
+B.a6A=s([B.Qf,B.Qb,B.Qo],t.V)
 B.Qn=new A.bu(-5,B.a_,B.dy,B.jj,10)
 B.HE=new A.f(0,16)
 B.Qh=new A.bu(2,B.a_,B.dz,B.HE,24)
 B.Qt=new A.bu(5,B.a_,B.df,B.ms,30)
-B.a6x=s([B.Qn,B.Qh,B.Qt],t.V)
+B.a6w=s([B.Qn,B.Qh,B.Qt],t.V)
 B.ajk=new A.f(0,11)
 B.Q3=new A.bu(-7,B.a_,B.dy,B.ajk,15)
 B.ajo=new A.f(0,24)
 B.Qm=new A.bu(3,B.a_,B.dz,B.ajo,38)
 B.Qg=new A.bu(8,B.a_,B.df,B.HF,46)
 B.a8d=s([B.Q3,B.Qm,B.Qg],t.V)
-B.agw=new A.de([0,B.ab9,1,B.acZ,2,B.a4x,3,B.acg,4,B.a28,6,B.a5t,8,B.a2M,9,B.a3p,12,B.a6B,16,B.a6x,24,B.a8d],A.ac("de<r,V<bu>>"))
+B.agw=new A.de([0,B.ab8,1,B.acY,2,B.a4x,3,B.acf,4,B.a28,6,B.a5s,8,B.a2M,9,B.a3p,12,B.a6A,16,B.a6w,24,B.a8d],A.ac("de<r,V<bu>>"))
 B.dL=new A.j(4294968065)
 B.qW=new A.aw(B.dL,!1,!1,!0,!1,B.B)
 B.dm=new A.j(4294968066)
@@ -130657,50 +130657,50 @@ B.a2v=s([4294968072,null,null,8589935161],t.Z)
 B.a8V=s([8589934850,8589934850,8589934851,null],t.Z)
 B.Hp=new A.de(["*",B.a2y,"+",B.a2z,"-",B.a2A,".",B.a2B,"/",B.a2C,"0",B.a2D,"1",B.a2E,"2",B.a2Y,"3",B.a3_,"4",B.a31,"5",B.a32,"6",B.a33,"7",B.a34,"8",B.a35,"9",B.a37,"Alt",B.a8S,"AltGraph",B.a2n,"ArrowDown",B.a2o,"ArrowLeft",B.a2p,"ArrowRight",B.a2q,"ArrowUp",B.a2r,"Clear",B.a2w,"Control",B.a8T,"Delete",B.a2m,"End",B.a2s,"Enter",B.a2l,"Home",B.a2t,"Insert",B.a2x,"Meta",B.a8U,"PageDown",B.a2u,"PageUp",B.a2v,"Shift",B.a8V],A.ac("de<m,V<r?>>"))
 B.a36=s([B.Cs,null,null,B.H8],t.L)
-B.abt=s([B.GV,null,null,B.H9],t.L)
-B.a6c=s([B.GW,null,null,B.Ha],t.L)
+B.abs=s([B.GV,null,null,B.H9],t.L)
+B.a6b=s([B.GW,null,null,B.Ha],t.L)
 B.a95=s([B.GX,null,null,B.fs],t.L)
 B.a17=s([B.GY,null,null,B.Hb],t.L)
-B.ado=s([B.GZ,null,null,B.q8],t.L)
-B.act=s([B.H_,null,null,B.jc],t.L)
+B.adn=s([B.GZ,null,null,B.q8],t.L)
+B.acs=s([B.H_,null,null,B.jc],t.L)
 B.a3u=s([B.H0,null,null,B.ft],t.L)
-B.adW=s([B.H1,null,null,B.jd],t.L)
-B.acr=s([B.H2,null,null,B.fu],t.L)
+B.adV=s([B.H1,null,null,B.jd],t.L)
+B.acq=s([B.H2,null,null,B.fu],t.L)
 B.a3o=s([B.H3,null,null,B.q9],t.L)
 B.a1R=s([B.H4,null,null,B.fv],t.L)
 B.a4D=s([B.H5,null,null,B.je],t.L)
-B.abC=s([B.H6,null,null,B.fw],t.L)
-B.abU=s([B.H7,null,null,B.jf],t.L)
+B.abB=s([B.H6,null,null,B.fw],t.L)
+B.abT=s([B.H7,null,null,B.jf],t.L)
 B.a42=s([B.ja,B.ja,B.mf,null],t.L)
-B.adq=s([B.mb,null,B.mb,null],t.L)
-B.a7r=s([B.dL,null,null,B.ft],t.L)
-B.a7s=s([B.dm,null,null,B.fu],t.L)
-B.a7t=s([B.dn,null,null,B.fv],t.L)
-B.adF=s([B.dM,null,null,B.fw],t.L)
-B.acm=s([B.q2,null,null,B.q9],t.L)
+B.adp=s([B.mb,null,B.mb,null],t.L)
+B.a7q=s([B.dL,null,null,B.ft],t.L)
+B.a7r=s([B.dm,null,null,B.fu],t.L)
+B.a7s=s([B.dn,null,null,B.fv],t.L)
+B.adE=s([B.dM,null,null,B.fw],t.L)
+B.acl=s([B.q2,null,null,B.q9],t.L)
 B.a43=s([B.j9,B.j9,B.me,null],t.L)
-B.aak=s([B.c9,null,null,B.fs],t.L)
-B.a7u=s([B.fq,null,null,B.jc],t.L)
+B.aaj=s([B.c9,null,null,B.fs],t.L)
+B.a7t=s([B.fq,null,null,B.jc],t.L)
 B.a3h=s([B.ma,null,null,B.q7],t.L)
-B.a7v=s([B.fr,null,null,B.je],t.L)
-B.acn=s([B.j8,null,null,B.q8],t.L)
+B.a7u=s([B.fr,null,null,B.je],t.L)
+B.acm=s([B.j8,null,null,B.q8],t.L)
 B.a44=s([B.jb,B.jb,B.mg,null],t.L)
-B.a7w=s([B.j6,null,null,B.jd],t.L)
-B.aaU=s([B.j7,null,null,B.jf],t.L)
+B.a7v=s([B.j6,null,null,B.jd],t.L)
+B.aaT=s([B.j7,null,null,B.jf],t.L)
 B.a45=s([B.e8,B.e8,B.eJ,null],t.L)
-B.aid=new A.de(["*",B.a36,"+",B.abt,"-",B.a6c,".",B.a95,"/",B.a17,"0",B.ado,"1",B.act,"2",B.a3u,"3",B.adW,"4",B.acr,"5",B.a3o,"6",B.a1R,"7",B.a4D,"8",B.abC,"9",B.abU,"Alt",B.a42,"AltGraph",B.adq,"ArrowDown",B.a7r,"ArrowLeft",B.a7s,"ArrowRight",B.a7t,"ArrowUp",B.adF,"Clear",B.acm,"Control",B.a43,"Delete",B.aak,"End",B.a7u,"Enter",B.a3h,"Home",B.a7v,"Insert",B.acn,"Meta",B.a44,"PageDown",B.a7w,"PageUp",B.aaU,"Shift",B.a45],A.ac("de<m,V<j?>>"))
+B.aid=new A.de(["*",B.a36,"+",B.abs,"-",B.a6b,".",B.a95,"/",B.a17,"0",B.adn,"1",B.acs,"2",B.a3u,"3",B.adV,"4",B.acq,"5",B.a3o,"6",B.a1R,"7",B.a4D,"8",B.abB,"9",B.abT,"Alt",B.a42,"AltGraph",B.adp,"ArrowDown",B.a7q,"ArrowLeft",B.a7r,"ArrowRight",B.a7s,"ArrowUp",B.adE,"Clear",B.acl,"Control",B.a43,"Delete",B.aaj,"End",B.a7t,"Enter",B.a3h,"Home",B.a7u,"Insert",B.acm,"Meta",B.a44,"PageDown",B.a7v,"PageUp",B.aaT,"Shift",B.a45],A.ac("de<m,V<j?>>"))
 B.aj3={KeyA:0,KeyB:1,KeyC:2,KeyD:3,KeyE:4,KeyF:5,KeyG:6,KeyH:7,KeyI:8,KeyJ:9,KeyK:10,KeyL:11,KeyM:12,KeyN:13,KeyO:14,KeyP:15,KeyQ:16,KeyR:17,KeyS:18,KeyT:19,KeyU:20,KeyV:21,KeyW:22,KeyX:23,KeyY:24,KeyZ:25,Digit1:26,Digit2:27,Digit3:28,Digit4:29,Digit5:30,Digit6:31,Digit7:32,Digit8:33,Digit9:34,Digit0:35,Minus:36,Equal:37,BracketLeft:38,BracketRight:39,Backslash:40,Semicolon:41,Quote:42,Backquote:43,Comma:44,Period:45,Slash:46}
 B.Hq=new A.aa(B.aj3,["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z","1","2","3","4","5","6","7","8","9","0","-","=","[","]","\\",";","'","`",",",".","/"],t.w)
 B.aj5={v4_incolor:0,v4_fume:1,v6_incolor:2,v6_fume:3,v35_miniboreal:4,v4_jateado:5,v6_jateado:6,vt4_incolor:7,vt4_fume:8,vt6_incolor:9,vt6_fume:10,vt8_incolor:11,vt8_fume:12,vt10_incolor:13,vt10_fume:14}
 B.qe=new A.aa(B.aj5,[90,90,40,90,60,30,60,50,100,40,125,100,140,150,200],t.dW)
 B.aj1={"zh-Hant":0,"zh-TW":1,"zh-MO":2,"zh-HK":3,ja:4,ko:5,zh:6,"zh-Hans":7,"zh-CN":8}
 B.pN=s(["Noto Sans TC"],t.s)
-B.a9i=s(["Noto Sans HK","Noto Sans TC"],t.s)
+B.a9j=s(["Noto Sans HK","Noto Sans TC"],t.s)
 B.a3d=s(["Noto Sans JP"],t.s)
 B.a25=s(["Noto Sans KR"],t.s)
 B.yZ=s(["Noto Sans SC"],t.s)
-B.ael=s(["Noto Sans SC","Noto Sans TC"],t.s)
-B.mm=new A.aa(B.aj1,[B.pN,B.pN,B.pN,B.a9i,B.a3d,B.a25,B.yZ,B.yZ,B.ael],t.VJ)
+B.aek=s(["Noto Sans SC","Noto Sans TC"],t.s)
+B.mm=new A.aa(B.aj1,[B.pN,B.pN,B.pN,B.a9j,B.a3d,B.a25,B.yZ,B.yZ,B.aek],t.VJ)
 B.aif=new A.de([B.jY,-7,B.i0,1,B.n6,7,B.fO,-1],A.ac("de<oC,r>"))
 B.aiW={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Escape:49,Esc:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
 B.KA=new A.D(458907)
@@ -133191,9 +133191,9 @@ s($,"by1","bdq",()=>A.aoa(A.cU([B.q3],t.bd)))
 s($,"bz0","bdZ",()=>A.aoa(A.cU([B.q4],t.bd)))
 s($,"bxS","bdh",()=>A.aoa(A.cU([B.q5],t.bd)))
 s($,"byQ","bdU",()=>A.aoa(A.cU([B.q6],t.bd)))
-s($,"bzL","b2i",()=>A.aZO(B.a5l,t.N))
+s($,"bzL","b2i",()=>A.aZO(B.a5k,t.N))
 s($,"bzC","bei",()=>{var q=null
-return A.O(["af",A.aM(B.a7C,B.aaB,B.ao,B.a47,B.a83,6,5,B.BE,"af",B.Q,B.yH,B.a80,B.x4,B.fm,B.Bn,B.BE,B.Q,B.yH,B.x4,B.Bn,B.zq,B.ah,B.zq,B.x,q),"am",A.aM(B.a87,B.lM,B.ao,B.a1L,B.abx,6,5,B.AA,"am",B.AN,B.wL,B.a4e,B.y3,B.a6W,B.AR,B.AA,B.AN,B.wL,B.y3,B.AR,B.wH,B.d2,B.wH,B.x,q),"ar",A.aM(B.a7Q,B.aay,B.a7n,B.a73,B.a9v,5,4,B.m4,"ar",B.At,B.xc,B.ww,B.m4,B.ww,B.lG,B.m4,B.At,B.xc,B.m4,B.lG,B.lG,B.d2,B.lG,B.wT,"\u0660"),"as",A.aM(B.cN,B.abN,B.ao,B.aao,B.abV,6,5,B.xu,"as",B.wt,B.zA,B.aeW,B.A7,B.adR,B.z7,B.xu,B.wt,B.zA,B.A7,B.z7,B.zU,B.a2I,B.zU,B.dj,"\u09e6"),"az",A.aM(B.dJ,B.acu,B.ao,B.adM,B.aeq,0,6,B.yr,"az",B.bJ,B.AK,B.a9K,B.B1,B.a7F,B.a4O,B.yr,B.bJ,B.AK,B.B1,B.aew,B.AO,B.ah,B.AO,B.x,q),"be",A.aM(B.cN,B.acD,B.ad,B.a6o,B.a6N,0,6,B.aep,"be",B.BJ,B.x3,B.a7N,B.a91,B.acw,B.xC,B.a9A,B.BJ,B.x3,B.a3U,B.xC,B.zG,B.a78,B.zG,B.x,q),"bg",A.aM(B.cN,B.a3S,B.ad,B.adH,B.aag,0,3,B.xV,"bg",B.AH,B.lW,B.acz,B.zY,B.a6S,B.m0,B.xV,B.AH,B.lW,B.zY,B.m0,B.zT,B.a9T,B.zT,B.x,q),"bn",A.aM(B.by,B.j2,B.ao,B.a1b,B.a2d,6,5,B.Br,"bn",B.AJ,B.xS,B.BW,B.adv,B.BW,B.xK,B.Br,B.AJ,B.xS,B.aau,B.xK,B.AI,B.d2,B.AI,B.x,"\u09e6"),"bs",A.aM(B.ls,B.aaz,B.B5,B.a4n,B.xr,0,6,B.C5,"bs",B.eA,B.wr,B.aeF,B.AV,B.a6L,B.ln,B.C5,B.eA,B.lB,B.AV,B.ln,B.lC,B.ah,B.lC,B.x,q),"ca",A.aM(B.ls,B.a52,B.lu,B.acv,B.aa4,0,3,B.a3R,"ca",B.zQ,B.ly,B.ac0,B.a16,B.abr,B.ly,B.aci,B.zQ,B.ly,B.a5c,B.ly,B.Aq,B.Ay,B.Aq,B.x,q),"cs",A.aM(B.aby,B.a7Y,B.ao,B.a6k,B.acs,0,3,B.adn,"cs",B.bJ,B.Bj,B.a5W,B.BF,B.b9,B.wA,B.a4q,B.bJ,B.Bj,B.BF,B.wA,B.Ag,B.a3q,B.Ag,B.x,q),"cy",A.aM(B.aal,B.zn,B.B5,B.ach,B.a54,0,3,B.yB,"cy",B.AG,B.B8,B.abB,B.a3c,B.a5b,B.a9G,B.yB,B.AG,B.B8,B.a5U,B.aaI,B.wV,B.ah,B.wV,B.x,q),"da",A.aM(B.dJ,B.a5g,B.ao,B.a4u,B.j_,0,3,B.x2,"da",B.Q,B.eB,B.j0,B.zo,B.a9U,B.yf,B.x2,B.Q,B.eB,B.zo,B.yf,B.ho,B.pV,B.ho,B.x,q),"de",A.aM(B.by,B.pR,B.ad,B.ht,B.ht,0,3,B.lq,"de",B.Q,B.hs,B.pW,B.AY,B.b9,B.wE,B.lq,B.Q,B.hs,B.lt,B.Az,B.m_,B.ah,B.m_,B.x,q),"de_CH",A.aM(B.by,B.pR,B.ad,B.ht,B.ht,0,3,B.lq,"de_CH",B.Q,B.hs,B.pW,B.AY,B.b9,B.wE,B.lq,B.Q,B.hs,B.lt,B.Az,B.m_,B.ah,B.m_,B.x,q),"el",A.aM(B.aa3,B.yL,B.abk,B.adf,B.a8X,0,3,B.a9W,"el",B.Cc,B.Ac,B.abE,B.a24,B.ae8,B.xg,B.acW,B.Cc,B.Ac,B.a9b,B.xg,B.wO,B.cj,B.wO,B.x,q),"en",A.aM(B.by,B.fo,B.ad,B.cO,B.bZ,6,5,B.bf,"en",B.Q,B.aZ,B.dl,B.e7,B.b9,B.br,B.bf,B.Q,B.aZ,B.e7,B.br,B.bq,B.cj,B.bq,B.x,q),"en_AU",A.aM(B.cN,B.m8,B.ad,B.cO,B.bZ,0,6,B.bf,"en_AU",B.Q,B.a9z,B.dl,B.yu,B.b9,B.br,B.bf,B.Q,B.aZ,B.yu,B.br,B.bq,B.cj,B.bq,B.x,q),"en_CA",A.aM(B.dk,B.a82,B.ad,B.cO,B.bZ,6,5,B.bf,"en_CA",B.Q,B.aZ,B.dl,B.e7,B.b9,B.br,B.bf,B.Q,B.aZ,B.e7,B.br,B.bq,B.cj,B.bq,B.x,q),"en_GB",A.aM(B.cN,B.pO,B.ad,B.cO,B.bZ,0,3,B.bf,"en_GB",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.ah,B.bq,B.x,q),"en_IE",A.aM(B.dk,B.lM,B.ad,B.cO,B.bZ,0,3,B.bf,"en_IE",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.ah,B.bq,B.x,q),"en_IN",A.aM(B.cN,B.zn,B.ad,B.cO,B.bZ,6,5,B.bf,"en_IN",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.cj,B.bq,B.dj,q),"en_NZ",A.aM(B.cN,B.pO,B.ad,B.cO,B.bZ,0,6,B.bf,"en_NZ",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.cj,B.bq,B.x,q),"en_SG",A.aM(B.cN,B.m8,B.ad,B.cO,B.bZ,6,5,B.bf,"en_SG",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.cj,B.bq,B.x,q),"en_US",A.aM(B.by,B.fo,B.ad,B.cO,B.bZ,6,5,B.bf,"en_US",B.Q,B.aZ,B.dl,B.e7,B.b9,B.br,B.bf,B.Q,B.aZ,B.e7,B.br,B.bq,B.cj,B.bq,B.x,q),"en_ZA",A.aM(B.cN,B.a5Z,B.ad,B.cO,B.bZ,6,5,B.bf,"en_ZA",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.ah,B.bq,B.x,q),"es",A.aM(B.ls,B.zy,B.ad,B.m1,B.a9I,0,3,B.eI,"es",B.eD,B.B9,B.a68,B.hv,B.dI,B.eG,B.eI,B.eD,B.B9,B.hv,B.eG,B.eH,B.Ay,B.eH,B.x,q),"es_419",A.aM(B.dk,B.zy,B.ad,B.m1,B.fn,0,3,B.eI,"es_419",B.eD,B.d1,B.lx,B.hv,B.dI,B.eG,B.eI,B.eD,B.d1,B.hv,B.eG,B.eH,B.cj,B.eH,B.x,q),"es_MX",A.aM(B.ls,B.a5w,B.ad,B.m1,B.fn,6,5,B.eI,"es_MX",B.eD,B.d1,B.lx,B.yw,B.dI,B.eG,B.eI,B.eD,B.d1,B.yw,B.eG,B.eH,B.cj,B.eH,B.x,q),"es_US",A.aM(B.dk,B.aaO,B.ad,B.m1,B.fn,6,5,B.eI,"es_US",B.eD,B.d1,B.a9E,B.hv,B.dI,B.eG,B.eI,B.eD,B.d1,B.hv,B.eG,B.eH,B.cj,B.eH,B.x,q),"et",A.aM(B.by,B.aaS,B.ao,B.aar,B.aaN,0,3,B.xF,"et",B.za,B.m6,B.j0,B.Cg,B.fm,B.m6,B.xF,B.za,B.m6,B.Cg,B.m6,B.wv,B.ah,B.wv,B.x,q),"eu",A.aM(B.abs,B.a1s,B.a49,B.adZ,B.a6v,0,3,B.xB,"eu",B.z_,B.C8,B.a5n,B.xX,B.a6M,B.yd,B.xB,B.z_,B.C8,B.xX,B.yd,B.zt,B.zi,B.zt,B.x,q),"fa",A.aM(B.abn,B.ad5,B.a6i,B.a4g,B.a8Y,5,4,B.a7P,"fa",B.zP,B.wq,B.abR,B.pL,B.aed,B.lO,B.pL,B.zP,B.wq,B.pL,B.lO,B.lO,B.Bs,B.lO,B.a2R,"\u06f0"),"fi",A.aM(B.a5i,B.adQ,B.ao,B.aey,B.aav,0,3,B.a6p,"fi",B.wG,B.Bm,B.a81,B.wQ,B.a90,B.wN,B.a4Z,B.wG,B.Bm,B.wQ,B.wN,B.aaR,B.a62,B.a2h,B.x,q),"fil",A.aM(B.cN,B.fo,B.ad,B.cO,B.bZ,6,5,B.m7,"fil",B.hp,B.eF,B.y1,B.hp,B.b9,B.eF,B.m7,B.BL,B.eF,B.hp,B.eF,B.lF,B.cj,B.lF,B.x,q),"fr",A.aM(B.by,B.lM,B.lu,B.Aw,B.yC,0,3,B.lr,"fr",B.Q,B.d1,B.Bu,B.y0,B.dI,B.lU,B.lr,B.Q,B.d1,B.y0,B.lU,B.lw,B.ah,B.lw,B.x,q),"fr_CA",A.aM(B.dk,B.AC,B.lu,B.Aw,B.yC,6,5,B.lr,"fr_CA",B.Q,B.d1,B.Bu,B.xE,B.dI,B.lU,B.lr,B.Q,B.d1,B.xE,B.lU,B.lw,B.a2N,B.lw,B.x,q),"ga",A.aM(B.a7O,B.lM,B.ao,B.ad1,B.a8l,0,3,B.y6,"ga",B.Ce,B.C4,B.a2H,B.xo,B.a8g,B.Ch,B.y6,B.Ce,B.C4,B.xo,B.Ch,B.Bh,B.ah,B.Bh,B.x,q),"gl",A.aM(B.dk,B.a3P,B.ad,B.a7I,B.fn,0,3,B.wR,"gl",B.a9w,B.ae_,B.lx,B.yE,B.dI,B.zE,B.wR,B.a6l,B.a7U,B.yE,B.zE,B.BB,B.ah,B.BB,B.x,q),"gsw",A.aM(B.a40,B.pR,B.ao,B.ht,B.ht,0,3,B.Ax,"gsw",B.Q,B.hs,B.pW,B.lt,B.b9,B.x5,B.Ax,B.Q,B.hs,B.lt,B.x5,B.B_,B.ah,B.B_,B.x,q),"gu",A.aM(B.by,B.j2,B.ao,B.a8B,B.a9R,6,5,B.y2,"gu",B.yh,B.Bp,B.a6w,B.Bc,B.b9,B.AM,B.y2,B.yh,B.Bp,B.Bc,B.AM,B.xA,B.zV,B.xA,B.dj,q),"he",A.aM(B.by,B.ack,B.ad,B.a5R,B.a7Z,6,5,B.Aa,"he",B.bJ,B.xx,B.a3v,B.yt,B.b9,B.AX,B.Aa,B.bJ,B.xx,B.yt,B.AX,B.A0,B.pZ,B.A0,B.wT,q),"hi",A.aM(B.cN,B.m8,B.ad,B.ad6,B.a3k,6,5,B.xe,"hi",B.z4,B.lN,B.acj,B.BS,B.ac7,B.xI,B.xe,B.z4,B.lN,B.BS,B.xI,B.ye,B.d2,B.ye,B.dj,q),"hr",A.aM(B.by,B.a4Q,B.ao,B.a2X,B.a9F,0,6,B.acL,"hr",B.x8,B.wr,B.j0,B.BA,B.ae1,B.ln,B.ac8,B.x8,B.lB,B.BA,B.ln,B.lC,B.aam,B.lC,B.x,q),"hu",A.aM(B.a6z,B.a8q,B.ao,B.ad_,B.a6A,0,3,B.wC,"hu",B.zS,B.wF,B.a2k,B.yq,B.a38,B.zc,B.wC,B.zS,B.wF,B.yq,B.zc,B.C_,B.pZ,B.C_,B.x,q),"hy",A.aM(B.a4j,B.acc,B.ad,B.a7L,B.a7y,0,6,B.a58,"hy",B.yU,B.xO,B.a3X,B.zm,B.a7W,B.zz,B.abO,B.yU,B.xO,B.zm,B.zz,B.xR,B.ah,B.xR,B.x,q),"id",A.aM(B.by,B.ad2,B.ao,B.aeo,B.a8v,6,5,B.B3,"id",B.Q,B.y9,B.a9l,B.xf,B.fm,B.BU,B.B3,B.Q,B.y9,B.xf,B.BU,B.zC,B.pV,B.zC,B.x,q),"is",A.aM(B.a6d,B.acl,B.ad,B.a85,B.j_,0,3,B.B6,"is",B.zh,B.Ah,B.aeA,B.Cl,B.a5y,B.AB,B.B6,B.zh,B.Ah,B.Cl,B.AB,B.yj,B.ah,B.yj,B.x,q),"it",A.aM(B.a6K,B.a7x,B.hw,B.a5e,B.fn,0,3,B.C0,"it",B.yl,B.Bi,B.BY,B.xs,B.dI,B.x7,B.C0,B.yl,B.Bi,B.xs,B.x7,B.zI,B.ah,B.zI,B.x,q),"ja",A.aM(B.a1m,B.abM,B.ao,B.yg,B.yg,6,5,B.cy,"ja",B.bJ,B.lQ,B.a9c,B.cy,B.b9,B.lQ,B.cy,B.bJ,B.lQ,B.cy,B.lQ,B.y7,B.aan,B.y7,B.x,q),"ka",A.aM(B.dJ,B.a8n,B.ad,B.acH,B.abK,0,6,B.xp,"ka",B.A2,B.wP,B.a4m,B.z2,B.a5S,B.Bb,B.xp,B.A2,B.wP,B.z2,B.Bb,B.C7,B.ah,B.C7,B.x,q),"kk",A.aM(B.by,B.a2a,B.ad,B.a4K,B.a2j,0,6,B.a6Z,"kk",B.Bq,B.wp,B.acy,B.wD,B.abf,B.xQ,B.a1K,B.Bq,B.wp,B.wD,B.xQ,B.yb,B.ah,B.yb,B.x,q),"km",A.aM(B.dJ,B.yL,B.ad,B.a4z,B.a94,6,5,B.lv,"km",B.Cf,B.xM,B.wJ,B.lv,B.wJ,B.ym,B.lv,B.Cf,B.xM,B.lv,B.ym,B.a6f,B.d2,B.abZ,B.x,q),"kn",A.aM(B.dJ,B.acN,B.ao,B.adT,B.a6s,6,5,B.zK,"kn",B.xb,B.xm,B.a5T,B.As,B.a6j,B.AL,B.zK,B.xb,B.xm,B.As,B.AL,B.yG,B.zV,B.yG,B.dj,q),"ko",A.aM(B.a4o,B.adP,B.ao,B.acb,B.bZ,6,5,B.hu,"ko",B.hu,B.m2,B.a3l,B.hu,B.aee,B.m2,B.hu,B.hu,B.m2,B.hu,B.m2,B.yS,B.a9u,B.yS,B.x,q),"ky",A.aM(B.a89,B.abA,B.ao,B.ac4,B.a7f,0,6,B.y8,"ky",B.lJ,B.xd,B.ace,B.a5v,B.a8P,B.C1,B.acY,B.lJ,B.xd,B.a6Q,B.C1,B.zf,B.ah,B.zf,B.x,q),"lo",A.aM(B.a6Y,B.aa2,B.ad,B.abJ,B.a5s,6,5,B.wW,"lo",B.bJ,B.xy,B.aeg,B.wu,B.a8p,B.yc,B.wW,B.bJ,B.xy,B.wu,B.yc,B.wZ,B.ac_,B.wZ,B.x,q),"lt",A.aM(B.a6u,B.a22,B.ao,B.a4T,B.xk,0,3,B.adk,"lt",B.BD,B.x_,B.a5C,B.B4,B.abG,B.Cj,B.a7T,B.BD,B.x_,B.B4,B.Cj,B.AD,B.ah,B.AD,B.x,q),"lv",A.aM(B.a8m,B.a79,B.ao,B.abh,B.acM,0,6,B.wS,"lv",B.Q,B.z8,B.a50,B.Bg,B.aej,B.a7d,B.wS,B.Q,B.z8,B.Bg,B.a5H,B.ac9,B.ah,B.a4M,B.x,q),"mk",A.aM(B.ac5,B.a1u,B.ad,B.a4H,B.aeO,0,6,B.zv,"mk",B.lK,B.lW,B.a2i,B.wo,B.a1M,B.ya,B.zv,B.lK,B.lW,B.wo,B.ya,B.zg,B.ah,B.zg,B.x,q),"ml",A.aM(B.by,B.acB,B.ao,B.aaq,B.adg,6,5,B.BC,"ml",B.A6,B.a6U,B.B7,B.yX,B.B7,B.yy,B.BC,B.A6,B.a5p,B.yX,B.yy,B.aaa,B.d2,B.aeL,B.dj,q),"mn",A.aM(B.acQ,B.a8C,B.ao,B.aa6,B.a3Y,0,6,B.a63,"mn",B.xj,B.lE,B.a65,B.xY,B.a4R,B.lE,B.acE,B.xj,B.lE,B.xY,B.lE,B.aeG,B.zi,B.ade,B.x,q),"mr",A.aM(B.dJ,B.j2,B.ad,B.ae7,B.a5O,6,5,B.BV,"mr",B.zd,B.lN,B.abH,B.AW,B.a1S,B.Av,B.BV,B.zd,B.lN,B.AW,B.Av,B.zp,B.d2,B.zp,B.dj,"\u0966"),"ms",A.aM(B.a7S,B.a9M,B.hw,B.C2,B.C2,0,6,B.zJ,"ms",B.xv,B.BZ,B.a5V,B.xL,B.a8t,B.Af,B.zJ,B.xv,B.BZ,B.xL,B.Af,B.yi,B.cj,B.yi,B.x,q),"my",A.aM(B.a8J,B.abQ,B.ao,B.a4_,B.acG,6,5,B.yk,"my",B.zx,B.z3,B.a8f,B.xh,B.b9,B.lX,B.yk,B.zx,B.z3,B.xh,B.lX,B.lX,B.a30,B.lX,B.x,"\u1040"),"nb",A.aM(B.dk,B.wz,B.ad,B.yT,B.j_,0,3,B.lH,"nb",B.Q,B.eB,B.j0,B.Au,B.fm,B.lA,B.lH,B.Q,B.eB,B.wY,B.lA,B.ho,B.ah,B.ho,B.x,q),"ne",A.aM(B.aeY,B.a2K,B.hw,B.A1,B.A1,6,5,B.m5,"ne",B.a9g,B.C3,B.zN,B.m5,B.zN,B.ws,B.m5,B.a3n,B.C3,B.m5,B.ws,B.wM,B.ah,B.wM,B.x,"\u0966"),"nl",A.aM(B.dk,B.a8_,B.ad,B.acP,B.a4w,0,3,B.BO,"nl",B.Q,B.zR,B.a6y,B.zl,B.fm,B.xP,B.BO,B.Q,B.zR,B.zl,B.xP,B.zF,B.ah,B.zF,B.x,q),"no",A.aM(B.dk,B.wz,B.ad,B.yT,B.j_,0,3,B.lH,"no",B.Q,B.eB,B.j0,B.Au,B.fm,B.lA,B.lH,B.Q,B.eB,B.wY,B.lA,B.ho,B.ah,B.ho,B.x,q),"or",A.aM(B.a6D,B.fo,B.ad,B.aaJ,B.bZ,6,5,B.lT,"or",B.y5,B.x9,B.a71,B.lT,B.a9o,B.A8,B.lT,B.y5,B.x9,B.lT,B.A8,B.Bt,B.d2,B.Bt,B.dj,q),"pa",A.aM(B.acX,B.m8,B.hw,B.a4d,B.aaf,6,5,B.zB,"pa",B.AT,B.yJ,B.a7A,B.zD,B.ae3,B.yz,B.zB,B.AT,B.yJ,B.zD,B.yz,B.wB,B.d2,B.wB,B.dj,q),"pl",A.aM(B.dJ,B.aaA,B.hw,B.abe,B.abI,0,3,B.a4r,"pl",B.aca,B.aec,B.ac2,B.z6,B.a9a,B.Bf,B.a9p,B.a55,B.a7V,B.z6,B.Bf,B.xD,B.ah,B.xD,B.x,q),"ps",A.aM(B.ada,B.a7M,B.ao,B.a9L,B.a99,5,4,B.x0,"ps",B.a4p,B.aZ,B.A_,B.x0,B.A_,B.lm,B.a8r,B.bJ,B.aZ,B.a4h,B.lm,B.lm,B.Bs,B.lm,B.a2c,"\u06f0"),"pt",A.aM(B.by,B.a3b,B.ao,B.BG,B.fn,6,5,B.lI,"pt",B.Q,B.lL,B.BY,B.lZ,B.dI,B.Bk,B.lI,B.Q,B.lL,B.lZ,B.Bk,B.m3,B.ah,B.m3,B.x,q),"pt_PT",A.aM(B.dk,B.aes,B.ad,B.BG,B.fn,6,2,B.lI,"pt_PT",B.Q,B.lL,B.lx,B.lZ,B.dI,B.zO,B.lI,B.Q,B.lL,B.lZ,B.zO,B.m3,B.ah,B.m3,B.x,q),"ro",A.aM(B.dk,B.a8M,B.ad,B.a6O,B.a4E,0,6,B.B0,"ro",B.yO,B.d1,B.acx,B.xn,B.adz,B.z1,B.B0,B.yO,B.d1,B.xn,B.z1,B.zW,B.ah,B.zW,B.x,q),"ru",A.aM(B.by,B.a8E,B.ad,B.aem,B.a1d,0,3,B.aeB,"ru",B.lJ,B.A5,B.yD,B.ae2,B.BQ,B.zH,B.y8,B.lJ,B.A5,B.aev,B.zH,B.Bo,B.ah,B.Bo,B.x,q),"si",A.aM(B.adL,B.adx,B.ao,B.a1h,B.ad4,0,6,B.C6,"si",B.yI,B.BM,B.acC,B.aeI,B.a8R,B.xT,B.C6,B.yI,B.BM,B.acq,B.xT,B.zs,B.pV,B.zs,B.x,q),"sk",A.aM(B.by,B.aa1,B.lu,B.a5q,B.a4W,0,3,B.adc,"sk",B.eA,B.xq,B.ae0,B.C9,B.b9,B.Bv,B.a4N,B.eA,B.xq,B.C9,B.Bv,B.Ae,B.pZ,B.Ae,B.x,q),"sl",A.aM(B.a9_,B.a9O,B.hw,B.abY,B.xk,0,6,B.Ck,"sl",B.eA,B.Bl,B.a5A,B.y4,B.a7l,B.Bd,B.Ck,B.eA,B.Bl,B.y4,B.Bd,B.zM,B.ah,B.zM,B.x,q),"sq",A.aM(B.a6m,B.abW,B.ad,B.a7R,B.a7q,0,6,B.BT,"sq",B.AQ,B.wI,B.a7z,B.BN,B.a9x,B.Ar,B.BT,B.AQ,B.wI,B.BN,B.Ar,B.xW,B.abp,B.xW,B.x,q),"sr",A.aM(B.by,B.yN,B.ao,B.aeN,B.abi,0,6,B.AE,"sr",B.lK,B.Bz,B.a5m,B.Bw,B.a4b,B.BR,B.AE,B.lK,B.Bz,B.Bw,B.BR,B.AF,B.ah,B.AF,B.x,q),"sr_Latn",A.aM(B.by,B.yN,B.ao,B.a7i,B.xr,0,6,B.xN,"sr_Latn",B.eA,B.lB,B.ac1,B.xl,B.a8L,B.x6,B.xN,B.eA,B.lB,B.xl,B.x6,B.zu,B.ah,B.zu,B.x,q),"sv",A.aM(B.abm,B.AC,B.ao,B.add,B.j_,0,3,B.A3,"sv",B.Q,B.eB,B.a5D,B.Be,B.fm,B.yp,B.A3,B.Q,B.eB,B.Be,B.yp,B.Ca,B.ah,B.Ca,B.x,q),"sw",A.aM(B.cN,B.pO,B.ao,B.adK,B.a6J,0,6,B.yA,"sw",B.Q,B.aZ,B.yQ,B.yM,B.yQ,B.lo,B.yA,B.Q,B.aZ,B.yM,B.lo,B.lo,B.ah,B.lo,B.x,q),"ta",A.aM(B.by,B.j2,B.ad,B.a1w,B.a4y,6,5,B.yn,"ta",B.zr,B.xa,B.aeK,B.xJ,B.a2e,B.B2,B.yn,B.zr,B.xa,B.xJ,B.B2,B.yP,B.d2,B.yP,B.dj,q),"te",A.aM(B.acS,B.a1r,B.ao,B.a4F,B.a1t,6,5,B.AP,"te",B.zj,B.By,B.a70,B.BI,B.a7E,B.yV,B.AP,B.zj,B.By,B.BI,B.yV,B.zb,B.d2,B.zb,B.dj,q),"th",A.aM(B.dJ,B.a6t,B.ao,B.a6a,B.adN,6,5,B.y_,"th",B.lY,B.yY,B.xz,B.lY,B.xz,B.yW,B.y_,B.lY,B.yY,B.lY,B.yW,B.xH,B.abc,B.xH,B.x,q),"tl",A.aM(B.cN,B.fo,B.ad,B.cO,B.bZ,6,5,B.m7,"tl",B.hp,B.eF,B.y1,B.hp,B.b9,B.eF,B.m7,B.BL,B.eF,B.hp,B.eF,B.lF,B.cj,B.lF,B.x,q),"tr",A.aM(B.a6r,B.a7X,B.ao,B.a23,B.a97,0,6,B.BH,"tr",B.zX,B.z5,B.a3j,B.xZ,B.a5a,B.wX,B.BH,B.zX,B.z5,B.xZ,B.wX,B.A4,B.ah,B.A4,B.x,q),"uk",A.aM(B.aaj,B.aea,B.ad,B.acF,B.a51,0,6,B.a5G,"uk",B.a9H,B.Ba,B.yD,B.yo,B.BQ,B.m0,B.a3i,B.a7o,B.Ba,B.yo,B.m0,B.AS,B.ah,B.AS,B.x,q),"ur",A.aM(B.dJ,B.a4v,B.ao,B.z9,B.z9,6,5,B.lp,"ur",B.Q,B.aZ,B.zL,B.lp,B.zL,B.lD,B.lp,B.Q,B.aZ,B.lp,B.lD,B.lD,B.d2,B.lD,B.x,q),"uz",A.aM(B.a8D,B.a9h,B.ad,B.adl,B.a6P,0,6,B.abP,"uz",B.yR,B.A9,B.a69,B.aer,B.aet,B.yF,B.adB,B.yR,B.A9,B.a9n,B.yF,B.BX,B.aaM,B.BX,B.x,q),"vi",A.aM(B.a8u,B.j2,B.a1a,B.abD,B.a8z,0,6,B.a7J,"vi",B.bJ,B.z0,B.aeE,B.a7g,B.b9,B.xw,B.Cd,B.bJ,B.z0,B.Cd,B.xw,B.xi,B.ah,B.xi,B.x,q),"zh",A.aM(B.pY,B.a1k,B.ao,B.lV,B.lV,0,6,B.Bx,"zh",B.bJ,B.hx,B.aaG,B.cy,B.a26,B.zk,B.Bx,B.bJ,B.hx,B.cy,B.zk,B.hr,B.a7m,B.hr,B.x,q),"zh_HK",A.aM(B.pY,B.a7G,B.ao,B.lV,B.lV,6,5,B.cy,"zh_HK",B.bJ,B.hx,B.pM,B.cy,B.b9,B.lz,B.cy,B.bJ,B.hx,B.cy,B.lz,B.hr,B.aeC,B.hr,B.x,q),"zh_TW",A.aM(B.pY,B.ad7,B.ao,B.ze,B.ze,6,5,B.cy,"zh_TW",B.bJ,B.hx,B.pM,B.cy,B.pM,B.lz,B.cy,B.bJ,B.hx,B.cy,B.lz,B.hr,B.a9t,B.hr,B.x,q),"zu",A.aM(B.dJ,B.fo,B.ao,B.bZ,B.bZ,6,5,B.wU,"zu",B.a7K,B.BP,B.a6n,B.wK,B.b9,B.AU,B.wU,B.Q,B.BP,B.wK,B.AU,B.zw,B.ah,B.zw,B.x,q)],t.N,t.fs)})
+return A.O(["af",A.aM(B.a7C,B.aaB,B.ao,B.a47,B.a83,6,5,B.BE,"af",B.Q,B.yH,B.a80,B.x4,B.fm,B.Bn,B.BE,B.Q,B.yH,B.x4,B.Bn,B.zq,B.ah,B.zq,B.x,q),"am",A.aM(B.a87,B.lM,B.ao,B.a1L,B.abw,6,5,B.AA,"am",B.AN,B.wL,B.a4e,B.y3,B.a6V,B.AR,B.AA,B.AN,B.wL,B.y3,B.AR,B.wH,B.d2,B.wH,B.x,q),"ar",A.aM(B.a7Q,B.aay,B.a7m,B.a72,B.a9w,5,4,B.m4,"ar",B.At,B.xc,B.ww,B.m4,B.ww,B.lG,B.m4,B.At,B.xc,B.m4,B.lG,B.lG,B.d2,B.lG,B.wT,"\u0660"),"as",A.aM(B.cN,B.abM,B.ao,B.aan,B.abU,6,5,B.xu,"as",B.wt,B.zA,B.aeW,B.A7,B.adQ,B.z7,B.xu,B.wt,B.zA,B.A7,B.z7,B.zU,B.a2I,B.zU,B.dj,"\u09e6"),"az",A.aM(B.dJ,B.act,B.ao,B.adL,B.aep,0,6,B.yr,"az",B.bJ,B.AK,B.a9L,B.B1,B.a7F,B.a4O,B.yr,B.bJ,B.AK,B.B1,B.aev,B.AO,B.ah,B.AO,B.x,q),"be",A.aM(B.cN,B.acC,B.ad,B.a6n,B.a6M,0,6,B.aeo,"be",B.BJ,B.x3,B.a7N,B.a91,B.acv,B.xC,B.a9B,B.BJ,B.x3,B.a3U,B.xC,B.zG,B.a77,B.zG,B.x,q),"bg",A.aM(B.cN,B.a3S,B.ad,B.adG,B.aag,0,3,B.xV,"bg",B.AH,B.lW,B.acy,B.zY,B.a6R,B.m0,B.xV,B.AH,B.lW,B.zY,B.m0,B.zT,B.a9T,B.zT,B.x,q),"bn",A.aM(B.by,B.j2,B.ao,B.a1b,B.a2d,6,5,B.Br,"bn",B.AJ,B.xS,B.BW,B.adu,B.BW,B.xK,B.Br,B.AJ,B.xS,B.aau,B.xK,B.AI,B.d2,B.AI,B.x,"\u09e6"),"bs",A.aM(B.ls,B.aaz,B.B5,B.a4n,B.xr,0,6,B.C5,"bs",B.eA,B.wr,B.aeE,B.AV,B.a6K,B.ln,B.C5,B.eA,B.lB,B.AV,B.ln,B.lC,B.ah,B.lC,B.x,q),"ca",A.aM(B.ls,B.a52,B.lu,B.acu,B.aa4,0,3,B.a3R,"ca",B.zQ,B.ly,B.ac_,B.a16,B.abq,B.ly,B.ach,B.zQ,B.ly,B.a5b,B.ly,B.Aq,B.Ay,B.Aq,B.x,q),"cs",A.aM(B.abx,B.a7Y,B.ao,B.a6j,B.acr,0,3,B.adm,"cs",B.bJ,B.Bj,B.a5V,B.BF,B.b9,B.wA,B.a4q,B.bJ,B.Bj,B.BF,B.wA,B.Ag,B.a3q,B.Ag,B.x,q),"cy",A.aM(B.aak,B.zn,B.B5,B.acg,B.a54,0,3,B.yB,"cy",B.AG,B.B8,B.abA,B.a3c,B.a5a,B.a9H,B.yB,B.AG,B.B8,B.a5T,B.aaI,B.wV,B.ah,B.wV,B.x,q),"da",A.aM(B.dJ,B.a5f,B.ao,B.a4u,B.j_,0,3,B.x2,"da",B.Q,B.eB,B.j0,B.zo,B.a9U,B.yf,B.x2,B.Q,B.eB,B.zo,B.yf,B.ho,B.pV,B.ho,B.x,q),"de",A.aM(B.by,B.pR,B.ad,B.ht,B.ht,0,3,B.lq,"de",B.Q,B.hs,B.pW,B.AY,B.b9,B.wE,B.lq,B.Q,B.hs,B.lt,B.Az,B.m_,B.ah,B.m_,B.x,q),"de_CH",A.aM(B.by,B.pR,B.ad,B.ht,B.ht,0,3,B.lq,"de_CH",B.Q,B.hs,B.pW,B.AY,B.b9,B.wE,B.lq,B.Q,B.hs,B.lt,B.Az,B.m_,B.ah,B.m_,B.x,q),"el",A.aM(B.aa3,B.yL,B.abi,B.ade,B.a8X,0,3,B.a9W,"el",B.Cc,B.Ac,B.abD,B.a24,B.ae7,B.xg,B.acV,B.Cc,B.Ac,B.a9b,B.xg,B.wO,B.cj,B.wO,B.x,q),"en",A.aM(B.by,B.fo,B.ad,B.cO,B.bZ,6,5,B.bf,"en",B.Q,B.aZ,B.dl,B.e7,B.b9,B.br,B.bf,B.Q,B.aZ,B.e7,B.br,B.bq,B.cj,B.bq,B.x,q),"en_AU",A.aM(B.cN,B.m8,B.ad,B.cO,B.bZ,0,6,B.bf,"en_AU",B.Q,B.a9A,B.dl,B.yu,B.b9,B.br,B.bf,B.Q,B.aZ,B.yu,B.br,B.bq,B.cj,B.bq,B.x,q),"en_CA",A.aM(B.dk,B.a82,B.ad,B.cO,B.bZ,6,5,B.bf,"en_CA",B.Q,B.aZ,B.dl,B.e7,B.b9,B.br,B.bf,B.Q,B.aZ,B.e7,B.br,B.bq,B.cj,B.bq,B.x,q),"en_GB",A.aM(B.cN,B.pO,B.ad,B.cO,B.bZ,0,3,B.bf,"en_GB",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.ah,B.bq,B.x,q),"en_IE",A.aM(B.dk,B.lM,B.ad,B.cO,B.bZ,0,3,B.bf,"en_IE",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.ah,B.bq,B.x,q),"en_IN",A.aM(B.cN,B.zn,B.ad,B.cO,B.bZ,6,5,B.bf,"en_IN",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.cj,B.bq,B.dj,q),"en_NZ",A.aM(B.cN,B.pO,B.ad,B.cO,B.bZ,0,6,B.bf,"en_NZ",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.cj,B.bq,B.x,q),"en_SG",A.aM(B.cN,B.m8,B.ad,B.cO,B.bZ,6,5,B.bf,"en_SG",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.cj,B.bq,B.x,q),"en_US",A.aM(B.by,B.fo,B.ad,B.cO,B.bZ,6,5,B.bf,"en_US",B.Q,B.aZ,B.dl,B.e7,B.b9,B.br,B.bf,B.Q,B.aZ,B.e7,B.br,B.bq,B.cj,B.bq,B.x,q),"en_ZA",A.aM(B.cN,B.a5Y,B.ad,B.cO,B.bZ,6,5,B.bf,"en_ZA",B.Q,B.aZ,B.dl,B.d3,B.b9,B.br,B.bf,B.Q,B.aZ,B.d3,B.br,B.bq,B.ah,B.bq,B.x,q),"es",A.aM(B.ls,B.zy,B.ad,B.m1,B.a9J,0,3,B.eI,"es",B.eD,B.B9,B.a67,B.hv,B.dI,B.eG,B.eI,B.eD,B.B9,B.hv,B.eG,B.eH,B.Ay,B.eH,B.x,q),"es_419",A.aM(B.dk,B.zy,B.ad,B.m1,B.fn,0,3,B.eI,"es_419",B.eD,B.d1,B.lx,B.hv,B.dI,B.eG,B.eI,B.eD,B.d1,B.hv,B.eG,B.eH,B.cj,B.eH,B.x,q),"es_MX",A.aM(B.ls,B.a5v,B.ad,B.m1,B.fn,6,5,B.eI,"es_MX",B.eD,B.d1,B.lx,B.yw,B.dI,B.eG,B.eI,B.eD,B.d1,B.yw,B.eG,B.eH,B.cj,B.eH,B.x,q),"es_US",A.aM(B.dk,B.aaN,B.ad,B.m1,B.fn,6,5,B.eI,"es_US",B.eD,B.d1,B.a9F,B.hv,B.dI,B.eG,B.eI,B.eD,B.d1,B.hv,B.eG,B.eH,B.cj,B.eH,B.x,q),"et",A.aM(B.by,B.aaR,B.ao,B.aar,B.aaM,0,3,B.xF,"et",B.za,B.m6,B.j0,B.Cg,B.fm,B.m6,B.xF,B.za,B.m6,B.Cg,B.m6,B.wv,B.ah,B.wv,B.x,q),"eu",A.aM(B.abr,B.a1s,B.a49,B.adY,B.a6u,0,3,B.xB,"eu",B.z_,B.C8,B.a5m,B.xX,B.a6L,B.yd,B.xB,B.z_,B.C8,B.xX,B.yd,B.zt,B.zi,B.zt,B.x,q),"fa",A.aM(B.abl,B.ad4,B.a6h,B.a4g,B.a8Y,5,4,B.a7P,"fa",B.zP,B.wq,B.abQ,B.pL,B.aec,B.lO,B.pL,B.zP,B.wq,B.pL,B.lO,B.lO,B.Bs,B.lO,B.a2R,"\u06f0"),"fi",A.aM(B.a5h,B.adP,B.ao,B.aex,B.aav,0,3,B.a6o,"fi",B.wG,B.Bm,B.a81,B.wQ,B.a90,B.wN,B.a4Y,B.wG,B.Bm,B.wQ,B.wN,B.aaQ,B.a61,B.a2h,B.x,q),"fil",A.aM(B.cN,B.fo,B.ad,B.cO,B.bZ,6,5,B.m7,"fil",B.hp,B.eF,B.y1,B.hp,B.b9,B.eF,B.m7,B.BL,B.eF,B.hp,B.eF,B.lF,B.cj,B.lF,B.x,q),"fr",A.aM(B.by,B.lM,B.lu,B.Aw,B.yC,0,3,B.lr,"fr",B.Q,B.d1,B.Bu,B.y0,B.dI,B.lU,B.lr,B.Q,B.d1,B.y0,B.lU,B.lw,B.ah,B.lw,B.x,q),"fr_CA",A.aM(B.dk,B.AC,B.lu,B.Aw,B.yC,6,5,B.lr,"fr_CA",B.Q,B.d1,B.Bu,B.xE,B.dI,B.lU,B.lr,B.Q,B.d1,B.xE,B.lU,B.lw,B.a2N,B.lw,B.x,q),"ga",A.aM(B.a7O,B.lM,B.ao,B.ad0,B.a8l,0,3,B.y6,"ga",B.Ce,B.C4,B.a2H,B.xo,B.a8g,B.Ch,B.y6,B.Ce,B.C4,B.xo,B.Ch,B.Bh,B.ah,B.Bh,B.x,q),"gl",A.aM(B.dk,B.a3P,B.ad,B.a7I,B.fn,0,3,B.wR,"gl",B.a9x,B.adZ,B.lx,B.yE,B.dI,B.zE,B.wR,B.a6k,B.a7U,B.yE,B.zE,B.BB,B.ah,B.BB,B.x,q),"gsw",A.aM(B.a40,B.pR,B.ao,B.ht,B.ht,0,3,B.Ax,"gsw",B.Q,B.hs,B.pW,B.lt,B.b9,B.x5,B.Ax,B.Q,B.hs,B.lt,B.x5,B.B_,B.ah,B.B_,B.x,q),"gu",A.aM(B.by,B.j2,B.ao,B.a8B,B.a9R,6,5,B.y2,"gu",B.yh,B.Bp,B.a6v,B.Bc,B.b9,B.AM,B.y2,B.yh,B.Bp,B.Bc,B.AM,B.xA,B.zV,B.xA,B.dj,q),"he",A.aM(B.by,B.acj,B.ad,B.a5Q,B.a7Z,6,5,B.Aa,"he",B.bJ,B.xx,B.a3v,B.yt,B.b9,B.AX,B.Aa,B.bJ,B.xx,B.yt,B.AX,B.A0,B.pZ,B.A0,B.wT,q),"hi",A.aM(B.cN,B.m8,B.ad,B.ad5,B.a3k,6,5,B.xe,"hi",B.z4,B.lN,B.aci,B.BS,B.ac6,B.xI,B.xe,B.z4,B.lN,B.BS,B.xI,B.ye,B.d2,B.ye,B.dj,q),"hr",A.aM(B.by,B.a4Q,B.ao,B.a2X,B.a9G,0,6,B.acK,"hr",B.x8,B.wr,B.j0,B.BA,B.ae0,B.ln,B.ac7,B.x8,B.lB,B.BA,B.ln,B.lC,B.aal,B.lC,B.x,q),"hu",A.aM(B.a6y,B.a8q,B.ao,B.acZ,B.a6z,0,3,B.wC,"hu",B.zS,B.wF,B.a2k,B.yq,B.a38,B.zc,B.wC,B.zS,B.wF,B.yq,B.zc,B.C_,B.pZ,B.C_,B.x,q),"hy",A.aM(B.a4j,B.acb,B.ad,B.a7L,B.a7x,0,6,B.a57,"hy",B.yU,B.xO,B.a3X,B.zm,B.a7W,B.zz,B.abN,B.yU,B.xO,B.zm,B.zz,B.xR,B.ah,B.xR,B.x,q),"id",A.aM(B.by,B.ad1,B.ao,B.aen,B.a8v,6,5,B.B3,"id",B.Q,B.y9,B.a9m,B.xf,B.fm,B.BU,B.B3,B.Q,B.y9,B.xf,B.BU,B.zC,B.pV,B.zC,B.x,q),"is",A.aM(B.a6c,B.ack,B.ad,B.a85,B.j_,0,3,B.B6,"is",B.zh,B.Ah,B.aez,B.Cl,B.a5x,B.AB,B.B6,B.zh,B.Ah,B.Cl,B.AB,B.yj,B.ah,B.yj,B.x,q),"it",A.aM(B.a6J,B.a7w,B.hw,B.a5d,B.fn,0,3,B.C0,"it",B.yl,B.Bi,B.BY,B.xs,B.dI,B.x7,B.C0,B.yl,B.Bi,B.xs,B.x7,B.zI,B.ah,B.zI,B.x,q),"ja",A.aM(B.a1m,B.abL,B.ao,B.yg,B.yg,6,5,B.cy,"ja",B.bJ,B.lQ,B.a9c,B.cy,B.b9,B.lQ,B.cy,B.bJ,B.lQ,B.cy,B.lQ,B.y7,B.aam,B.y7,B.x,q),"ka",A.aM(B.dJ,B.a8n,B.ad,B.acG,B.abJ,0,6,B.xp,"ka",B.A2,B.wP,B.a4m,B.z2,B.a5R,B.Bb,B.xp,B.A2,B.wP,B.z2,B.Bb,B.C7,B.ah,B.C7,B.x,q),"kk",A.aM(B.by,B.a2a,B.ad,B.a4K,B.a2j,0,6,B.a6Y,"kk",B.Bq,B.wp,B.acx,B.wD,B.abd,B.xQ,B.a1K,B.Bq,B.wp,B.wD,B.xQ,B.yb,B.ah,B.yb,B.x,q),"km",A.aM(B.dJ,B.yL,B.ad,B.a4z,B.a94,6,5,B.lv,"km",B.Cf,B.xM,B.wJ,B.lv,B.wJ,B.ym,B.lv,B.Cf,B.xM,B.lv,B.ym,B.a6e,B.d2,B.abY,B.x,q),"kn",A.aM(B.dJ,B.acM,B.ao,B.adS,B.a6r,6,5,B.zK,"kn",B.xb,B.xm,B.a5S,B.As,B.a6i,B.AL,B.zK,B.xb,B.xm,B.As,B.AL,B.yG,B.zV,B.yG,B.dj,q),"ko",A.aM(B.a4o,B.adO,B.ao,B.aca,B.bZ,6,5,B.hu,"ko",B.hu,B.m2,B.a3l,B.hu,B.aed,B.m2,B.hu,B.hu,B.m2,B.hu,B.m2,B.yS,B.a9v,B.yS,B.x,q),"ky",A.aM(B.a89,B.abz,B.ao,B.ac3,B.a7e,0,6,B.y8,"ky",B.lJ,B.xd,B.acd,B.a5u,B.a8P,B.C1,B.acX,B.lJ,B.xd,B.a6P,B.C1,B.zf,B.ah,B.zf,B.x,q),"lo",A.aM(B.a6X,B.aa2,B.ad,B.abI,B.a5r,6,5,B.wW,"lo",B.bJ,B.xy,B.aef,B.wu,B.a8p,B.yc,B.wW,B.bJ,B.xy,B.wu,B.yc,B.wZ,B.abZ,B.wZ,B.x,q),"lt",A.aM(B.a6t,B.a22,B.ao,B.a4T,B.xk,0,3,B.adj,"lt",B.BD,B.x_,B.a5B,B.B4,B.abF,B.Cj,B.a7T,B.BD,B.x_,B.B4,B.Cj,B.AD,B.ah,B.AD,B.x,q),"lv",A.aM(B.a8m,B.a78,B.ao,B.abf,B.acL,0,6,B.wS,"lv",B.Q,B.z8,B.a5_,B.Bg,B.aei,B.a7c,B.wS,B.Q,B.z8,B.Bg,B.a5G,B.ac8,B.ah,B.a4M,B.x,q),"mk",A.aM(B.ac4,B.a1u,B.ad,B.a4H,B.aeO,0,6,B.zv,"mk",B.lK,B.lW,B.a2i,B.wo,B.a1M,B.ya,B.zv,B.lK,B.lW,B.wo,B.ya,B.zg,B.ah,B.zg,B.x,q),"ml",A.aM(B.by,B.acA,B.ao,B.aaq,B.adf,6,5,B.BC,"ml",B.A6,B.a6T,B.B7,B.yX,B.B7,B.yy,B.BC,B.A6,B.a5o,B.yX,B.yy,B.aaa,B.d2,B.aeL,B.dj,q),"mn",A.aM(B.acP,B.a8C,B.ao,B.aa6,B.a3Y,0,6,B.a62,"mn",B.xj,B.lE,B.a64,B.xY,B.a4R,B.lE,B.acD,B.xj,B.lE,B.xY,B.lE,B.aeF,B.zi,B.add,B.x,q),"mr",A.aM(B.dJ,B.j2,B.ad,B.ae6,B.a5N,6,5,B.BV,"mr",B.zd,B.lN,B.abG,B.AW,B.a1S,B.Av,B.BV,B.zd,B.lN,B.AW,B.Av,B.zp,B.d2,B.zp,B.dj,"\u0966"),"ms",A.aM(B.a7S,B.a9N,B.hw,B.C2,B.C2,0,6,B.zJ,"ms",B.xv,B.BZ,B.a5U,B.xL,B.a8t,B.Af,B.zJ,B.xv,B.BZ,B.xL,B.Af,B.yi,B.cj,B.yi,B.x,q),"my",A.aM(B.a8J,B.abP,B.ao,B.a4_,B.acF,6,5,B.yk,"my",B.zx,B.z3,B.a8f,B.xh,B.b9,B.lX,B.yk,B.zx,B.z3,B.xh,B.lX,B.lX,B.a30,B.lX,B.x,"\u1040"),"nb",A.aM(B.dk,B.wz,B.ad,B.yT,B.j_,0,3,B.lH,"nb",B.Q,B.eB,B.j0,B.Au,B.fm,B.lA,B.lH,B.Q,B.eB,B.wY,B.lA,B.ho,B.ah,B.ho,B.x,q),"ne",A.aM(B.aeY,B.a2K,B.hw,B.A1,B.A1,6,5,B.m5,"ne",B.a9g,B.C3,B.zN,B.m5,B.zN,B.ws,B.m5,B.a3n,B.C3,B.m5,B.ws,B.wM,B.ah,B.wM,B.x,"\u0966"),"nl",A.aM(B.dk,B.a8_,B.ad,B.acO,B.a4w,0,3,B.BO,"nl",B.Q,B.zR,B.a6x,B.zl,B.fm,B.xP,B.BO,B.Q,B.zR,B.zl,B.xP,B.zF,B.ah,B.zF,B.x,q),"no",A.aM(B.dk,B.wz,B.ad,B.yT,B.j_,0,3,B.lH,"no",B.Q,B.eB,B.j0,B.Au,B.fm,B.lA,B.lH,B.Q,B.eB,B.wY,B.lA,B.ho,B.ah,B.ho,B.x,q),"or",A.aM(B.a6C,B.fo,B.ad,B.aaJ,B.bZ,6,5,B.lT,"or",B.y5,B.x9,B.a70,B.lT,B.a9p,B.A8,B.lT,B.y5,B.x9,B.lT,B.A8,B.Bt,B.d2,B.Bt,B.dj,q),"pa",A.aM(B.acW,B.m8,B.hw,B.a4d,B.aaf,6,5,B.zB,"pa",B.AT,B.yJ,B.a7A,B.zD,B.ae2,B.yz,B.zB,B.AT,B.yJ,B.zD,B.yz,B.wB,B.d2,B.wB,B.dj,q),"pl",A.aM(B.dJ,B.aaA,B.hw,B.abc,B.abH,0,3,B.a4r,"pl",B.ac9,B.aeb,B.ac1,B.z6,B.a9a,B.Bf,B.a9q,B.a55,B.a7V,B.z6,B.Bf,B.xD,B.ah,B.xD,B.x,q),"ps",A.aM(B.ad9,B.a7M,B.ao,B.a9M,B.a99,5,4,B.x0,"ps",B.a4p,B.aZ,B.A_,B.x0,B.A_,B.lm,B.a8r,B.bJ,B.aZ,B.a4h,B.lm,B.lm,B.Bs,B.lm,B.a2c,"\u06f0"),"pt",A.aM(B.by,B.a3b,B.ao,B.BG,B.fn,6,5,B.lI,"pt",B.Q,B.lL,B.BY,B.lZ,B.dI,B.Bk,B.lI,B.Q,B.lL,B.lZ,B.Bk,B.m3,B.ah,B.m3,B.x,q),"pt_PT",A.aM(B.dk,B.aer,B.ad,B.BG,B.fn,6,2,B.lI,"pt_PT",B.Q,B.lL,B.lx,B.lZ,B.dI,B.zO,B.lI,B.Q,B.lL,B.lZ,B.zO,B.m3,B.ah,B.m3,B.x,q),"ro",A.aM(B.dk,B.a8M,B.ad,B.a6N,B.a4E,0,6,B.B0,"ro",B.yO,B.d1,B.acw,B.xn,B.ady,B.z1,B.B0,B.yO,B.d1,B.xn,B.z1,B.zW,B.ah,B.zW,B.x,q),"ru",A.aM(B.by,B.a8E,B.ad,B.ael,B.a1d,0,3,B.aeA,"ru",B.lJ,B.A5,B.yD,B.ae1,B.BQ,B.zH,B.y8,B.lJ,B.A5,B.aeu,B.zH,B.Bo,B.ah,B.Bo,B.x,q),"si",A.aM(B.adK,B.adw,B.ao,B.a1h,B.ad3,0,6,B.C6,"si",B.yI,B.BM,B.acB,B.aeH,B.a8R,B.xT,B.C6,B.yI,B.BM,B.acp,B.xT,B.zs,B.pV,B.zs,B.x,q),"sk",A.aM(B.by,B.aa1,B.lu,B.a5p,B.a4W,0,3,B.adb,"sk",B.eA,B.xq,B.ae_,B.C9,B.b9,B.Bv,B.a4N,B.eA,B.xq,B.C9,B.Bv,B.Ae,B.pZ,B.Ae,B.x,q),"sl",A.aM(B.a9_,B.a9P,B.hw,B.abX,B.xk,0,6,B.Ck,"sl",B.eA,B.Bl,B.a5z,B.y4,B.a7k,B.Bd,B.Ck,B.eA,B.Bl,B.y4,B.Bd,B.zM,B.ah,B.zM,B.x,q),"sq",A.aM(B.a6l,B.abV,B.ad,B.a7R,B.a7p,0,6,B.BT,"sq",B.AQ,B.wI,B.a7z,B.BN,B.a9y,B.Ar,B.BT,B.AQ,B.wI,B.BN,B.Ar,B.xW,B.abn,B.xW,B.x,q),"sr",A.aM(B.by,B.yN,B.ao,B.aeN,B.abg,0,6,B.AE,"sr",B.lK,B.Bz,B.a5l,B.Bw,B.a4b,B.BR,B.AE,B.lK,B.Bz,B.Bw,B.BR,B.AF,B.ah,B.AF,B.x,q),"sr_Latn",A.aM(B.by,B.yN,B.ao,B.a7h,B.xr,0,6,B.xN,"sr_Latn",B.eA,B.lB,B.ac0,B.xl,B.a8L,B.x6,B.xN,B.eA,B.lB,B.xl,B.x6,B.zu,B.ah,B.zu,B.x,q),"sv",A.aM(B.abk,B.AC,B.ao,B.adc,B.j_,0,3,B.A3,"sv",B.Q,B.eB,B.a5C,B.Be,B.fm,B.yp,B.A3,B.Q,B.eB,B.Be,B.yp,B.Ca,B.ah,B.Ca,B.x,q),"sw",A.aM(B.cN,B.pO,B.ao,B.adJ,B.a6I,0,6,B.yA,"sw",B.Q,B.aZ,B.yQ,B.yM,B.yQ,B.lo,B.yA,B.Q,B.aZ,B.yM,B.lo,B.lo,B.ah,B.lo,B.x,q),"ta",A.aM(B.by,B.j2,B.ad,B.a1w,B.a4y,6,5,B.yn,"ta",B.zr,B.xa,B.aeK,B.xJ,B.a2e,B.B2,B.yn,B.zr,B.xa,B.xJ,B.B2,B.yP,B.d2,B.yP,B.dj,q),"te",A.aM(B.acR,B.a1r,B.ao,B.a4F,B.a1t,6,5,B.AP,"te",B.zj,B.By,B.a7_,B.BI,B.a7E,B.yV,B.AP,B.zj,B.By,B.BI,B.yV,B.zb,B.d2,B.zb,B.dj,q),"th",A.aM(B.dJ,B.a6s,B.ao,B.a69,B.adM,6,5,B.y_,"th",B.lY,B.yY,B.xz,B.lY,B.xz,B.yW,B.y_,B.lY,B.yY,B.lY,B.yW,B.xH,B.abb,B.xH,B.x,q),"tl",A.aM(B.cN,B.fo,B.ad,B.cO,B.bZ,6,5,B.m7,"tl",B.hp,B.eF,B.y1,B.hp,B.b9,B.eF,B.m7,B.BL,B.eF,B.hp,B.eF,B.lF,B.cj,B.lF,B.x,q),"tr",A.aM(B.a6q,B.a7X,B.ao,B.a23,B.a97,0,6,B.BH,"tr",B.zX,B.z5,B.a3j,B.xZ,B.a59,B.wX,B.BH,B.zX,B.z5,B.xZ,B.wX,B.A4,B.ah,B.A4,B.x,q),"uk",A.aM(B.aai,B.ae9,B.ad,B.acE,B.a50,0,6,B.a5F,"uk",B.a9I,B.Ba,B.yD,B.yo,B.BQ,B.m0,B.a3i,B.a7n,B.Ba,B.yo,B.m0,B.AS,B.ah,B.AS,B.x,q),"ur",A.aM(B.dJ,B.a4v,B.ao,B.z9,B.z9,6,5,B.lp,"ur",B.Q,B.aZ,B.zL,B.lp,B.zL,B.lD,B.lp,B.Q,B.aZ,B.lp,B.lD,B.lD,B.d2,B.lD,B.x,q),"uz",A.aM(B.a8D,B.a9h,B.ad,B.adk,B.a6O,0,6,B.abO,"uz",B.yR,B.A9,B.a68,B.aeq,B.aes,B.yF,B.adA,B.yR,B.A9,B.a9o,B.yF,B.BX,B.aaL,B.BX,B.x,q),"vi",A.aM(B.a8u,B.j2,B.a1a,B.abC,B.a8z,0,6,B.a7J,"vi",B.bJ,B.z0,B.aeD,B.a7f,B.b9,B.xw,B.Cd,B.bJ,B.z0,B.Cd,B.xw,B.xi,B.ah,B.xi,B.x,q),"zh",A.aM(B.pY,B.a1k,B.ao,B.lV,B.lV,0,6,B.Bx,"zh",B.bJ,B.hx,B.aaG,B.cy,B.a26,B.zk,B.Bx,B.bJ,B.hx,B.cy,B.zk,B.hr,B.a7l,B.hr,B.x,q),"zh_HK",A.aM(B.pY,B.a7G,B.ao,B.lV,B.lV,6,5,B.cy,"zh_HK",B.bJ,B.hx,B.pM,B.cy,B.b9,B.lz,B.cy,B.bJ,B.hx,B.cy,B.lz,B.hr,B.aeB,B.hr,B.x,q),"zh_TW",A.aM(B.pY,B.ad6,B.ao,B.ze,B.ze,6,5,B.cy,"zh_TW",B.bJ,B.hx,B.pM,B.cy,B.pM,B.lz,B.cy,B.bJ,B.hx,B.cy,B.lz,B.hr,B.a9u,B.hr,B.x,q),"zu",A.aM(B.dJ,B.fo,B.ao,B.bZ,B.bZ,6,5,B.wU,"zu",B.a7K,B.BP,B.a6m,B.wK,B.b9,B.AU,B.wU,B.Q,B.BP,B.wK,B.AU,B.zw,B.ah,B.zw,B.x,q)],t.N,t.fs)})
 s($,"bzO","b2l",()=>A.aZO(B.Ab,t.N))
 s($,"bzR","b2o",()=>A.aZO(B.Ab,t.N))
 s($,"bA9","bet",()=>new A.at1(A.p(t.N,A.ac("aC<dP?>?(dP?)"))))
