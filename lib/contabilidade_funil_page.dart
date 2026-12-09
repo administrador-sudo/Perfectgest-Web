@@ -2010,7 +2010,6 @@ class _PlansTable extends StatelessWidget {
           const SizedBox(height: 8),
           Text(st.plansMeasure),
           const SizedBox(height: 12),
-          for (final t in kFunilTiers.where((t) => _tierIsEmissorNf(t.id))) _planCard(context, t),
           for (final t in kFunilTiers.where((t) => _tierIsCnpjTecnico(t.id))) _planCard(context, t),
           const SizedBox(height: 8),
           Text(st.plansGroupMei, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
@@ -2020,6 +2019,7 @@ class _PlansTable extends StatelessWidget {
           Text(st.plansGroupMe, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
           const SizedBox(height: 8),
           for (final t in kFunilTiers.where((t) => !_tierIsMei(t.id) && !_tierIsCnpjTecnico(t.id) && !_tierIsEmissorNf(t.id))) _planCard(context, t),
+          for (final t in kFunilTiers.where((t) => _tierIsEmissorNf(t.id))) _planCard(context, t),
           A1QualityCertCard(
             prefillOf: a1PrefillOf,
             onPixA1Pago: onPixA1Pago,
