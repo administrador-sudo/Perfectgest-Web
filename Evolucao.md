@@ -1,6 +1,14 @@
 # Evolucao — Web_perfectgest
 
+## [2026-12-09] Composição dos planos na home
+
+- Em Nossos planos de atendimento, cada plano mostra o honorário promocional, a assinatura do app na Play (R$ 19,99) e o total mensal.
+
 ## [2026-12-08] Formulário da home e WhatsApp da contabilidade
+
+- O campo escondido do formulário deixou de usar autocomplete de senha. Fica somente leitura até a pessoa digitar, para o navegador não descartar o contato na API.
+
+- Se o envio da home grava, a página mostra Enviado para o escritório. Se não grava, abre o WhatsApp na mesma aba com o contato, sem texto de erro.
 
 - A home deixa de dizer que o WhatsApp abriu quando o envio falha. O contato gravado avisa o escritório; se o servidor não gravar, a mensagem diz isso e oferece o link real para o 54 99973-0205.
 - O campo escondido do formulário deixou de se chamar website, para o navegador não disparar o honeypot.
