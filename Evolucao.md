@@ -3,6 +3,7 @@
 ## [2026-12-09] Composição dos planos na home
 
 - Em Nossos planos de atendimento, cada plano mostra o honorário promocional, a assinatura do app na Play (R$ 19,99) e o total mensal.
+- Fidelizado passa de R$ 59,99 por R$ 38,33, desconto de 36,1%.
 
 ## [2026-12-08] Formulário da home e WhatsApp da contabilidade
 

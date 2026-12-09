@@ -1987,7 +1987,7 @@ class _PlansTable extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.end,
                     children: [
                       Text(
-                        brl(_tierIsFidelizado(t.id) ? 54.99 : _precoRiscadoFaixa(t)),
+                        brl(_tierIsFidelizado(t.id) ? 59.99 : _precoRiscadoFaixa(t)),
                         style: const TextStyle(
                           fontSize: 13,
                           color: BrandPalette.silverDark,

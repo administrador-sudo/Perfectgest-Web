@@ -119057,7 +119057,7 @@ r=this.c
 q=a0.b
 p=A.ch(A.k(r.oz(q),g,g,g,g,B.rp,g,g,g),1)
 o=q==="fidelizado"
-n=o?54.99:A.b9e(a0)
+n=o?59.99:A.b9e(a0)
 m=this.d
 n=A.k(m.$1(n),g,g,g,g,B.asY,g,g,g)
 l=A.b0P(a0,r,m)
@@ -119534,9 +119534,9 @@ gUF(){return"Microempreendedor Individual (MEI) \u2014 sem acompanhamento do con
 gUE(){return"Microempresa (ME) \u2014 com acompanhamento do contador"},
 gHx(){return"Extras (boleto CNPJ)"},
 gqj(){return"m\xeas"},
-gKK(){return"30,3% OFF anual"},
+gKK(){return"36,1% OFF anual"},
 gUD(){return"Renova\xe7\xe3o a cada 12 meses"},
-gUC(){return'(de R$ 54,99 por R$ 38,33 pela contrata\xe7\xe3o do plano anual "Fidelidade")'},
+gUC(){return'(de R$ 59,99 por R$ 38,33 pela contrata\xe7\xe3o do plano anual "Fidelidade")'},
 gT0(){return"Voc\xea pode manter esse valor nos anos seguintes se cumprir as regras do programa de indica\xe7\xf5es"},
 Js(a){return"Honor\xe1rios \xe0 vista anual: "+a+"."},
 Ju(a){return"Uma vez ao ano ser\xe1 emitida uma nota fiscal e um boleto de honor\xe1rios no valor de "+a+"."},
@@ -119836,9 +119836,9 @@ gUF(){return"Individual Microentrepreneur (MEI) \u2014 no accountant follow-up"}
 gUE(){return"Microenterprise (ME) \u2014 with accountant follow-up"},
 gHx(){return"Extras (CNPJ boleto)"},
 gqj(){return"month"},
-gKK(){return"30.3% OFF annual cash"},
+gKK(){return"36.1% OFF annual cash"},
 gUD(){return"Renewal every 12 months"},
-gUC(){return'(from R$ 54.99 to R$ 38.33 by taking the annual "Loyalty" plan)'},
+gUC(){return'(from R$ 59.99 to R$ 38.33 by taking the annual "Loyalty" plan)'},
 gT0(){return"You can keep this price in the following years if you meet the referral program rules"},
 Js(a){return"Annual cash fees: "+a+"."},
 Ju(a){return"Once a year a tax invoice and a fee boleto will be issued in the amount of "+a+"."},
@@ -120138,9 +120138,9 @@ gUF(){return"Microemprendedor Individual (MEI) \u2014 sin seguimiento del contad
 gUE(){return"Microempresa (ME) \u2014 con seguimiento del contador"},
 gHx(){return"Extras (boleto CNPJ)"},
 gqj(){return"mes"},
-gKK(){return"30,3% OFF al contado anual"},
+gKK(){return"36,1% OFF al contado anual"},
 gUD(){return"Renovaci\xf3n cada 12 meses"},
-gUC(){return'(de R$ 54,99 por R$ 38,33 por la contrataci\xf3n del plan anual "Fidelidad")'},
+gUC(){return'(de R$ 59,99 por R$ 38,33 por la contrataci\xf3n del plan anual "Fidelidad")'},
 gT0(){return"Puede mantener este valor en los a\xf1os siguientes si cumple las reglas del programa de indicaciones"},
 Js(a){return"Honorarios al contado anual: "+a+"."},
 Ju(a){return"Una vez al a\xf1o se emitir\xe1 una nota fiscal y un boleto de honorarios por el valor de "+a+"."},
