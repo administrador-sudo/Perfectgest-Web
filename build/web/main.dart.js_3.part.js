@@ -15,7 +15,7 @@ A.QJ.prototype={
 F(d){var x,w=null,v=B.N(d),u=A.b6x(d)
 v=v.ax.k3
 x=B.cY().$3$color$fontSize$height(v.aY(0.72),11.5,1.4)
-return B.ay(B.b([B.k("PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA",w,w,w,w,B.cY().$4$color$fontSize$fontWeight$height(v.aY(0.85),12,D.G,1.3),w,w,w),D.bC,B.k(u.gSS()+" 66.889.409/0001-19",w,w,w,w,x,w,w,w),D.r8,B.k(u.gST()+" +55 51 989045442",w,w,w,w,x,w,w,w),D.r8,B.k("Caxias do Sul \u2014 RS \u2014 Brasil",w,w,w,w,x,w,w,w)],y.a),D.R,D.k,D.n)}}
+return B.ay(B.b([B.k("PERFECT GEST DESENVOLVIMENTO DE SOFTWARE LTDA",w,w,w,w,B.cY().$4$color$fontSize$fontWeight$height(v.aY(0.85),12,D.G,1.3),w,w,w),D.bC,B.k(u.gST()+" 66.889.409/0001-19",w,w,w,w,x,w,w,w),D.r8,B.k(u.gSU()+" +55 51 989045442",w,w,w,w,x,w,w,w),D.r8,B.k("Caxias do Sul \u2014 RS \u2014 Brasil",w,w,w,w,x,w,w,w)],y.a),D.R,D.k,D.n)}}
 A.ayg.prototype={}
 A.aSV.prototype={
 ghi(){return"Etica e compliance Perfect Gest Dev"},
@@ -31,8 +31,8 @@ gqK(){return"3. Produtos digitais, assinaturas e cancelamento"},
 gqJ(){return"Para produtos digitais e assinaturas, reembolso e cancelamento dependem do canal de aquisi\xe7\xe3o; cada canal tem fluxos e prazos pr\xf3prios. Independentemente do canal, pode contactar-nos: analisamos pedidos de forma imparcial e orientamos a melhor resolu\xe7\xe3o, incluindo falhas t\xe9cnicas comprovadas."},
 gqM(){return"4. Como solicitar (passo a passo)"},
 gqL(){return"1) Informe onde adquiriu o produto, data e comprovante.\n2) Descreva o motivo (arrependimento, cobran\xe7a indevida, defeito t\xe9cnico, etc.).\n3) Envie para o nosso e-mail de suporte.\nResponderemos com orienta\xe7\xf5es claras e, quando aplic\xe1vel, com o procedimento adequado ao seu caso."},
-gSS(){return"CNPJ:"},
-gST(){return"Contato com Empresa:"}}
+gST(){return"CNPJ:"},
+gSU(){return"Contato com Empresa:"}}
 A.aST.prototype={
 ghi(){return"Ethics and compliance Perfect Gest Dev"},
 gj3(){return"Ethics & Compliance"},
@@ -47,8 +47,8 @@ gqK(){return"3. Digital products, subscriptions, and cancellation"},
 gqJ(){return"For digital products and subscriptions, refunds and cancellation depend on the purchase channel; each channel has its own flows and timelines. Regardless of channel, you may contact us: we review requests impartially and guide the best resolution, including confirmed technical issues."},
 gqM(){return"4. How to request (step by step)"},
 gqL(){return"1) State where you purchased the product, date, and proof.\n2) Describe the reason (withdrawal, incorrect charge, technical defect, etc.).\n3) Send it to our support email.\nWe will reply with clear guidance and, when applicable, the right procedure for your case."},
-gSS(){return"CNPJ:"},
-gST(){return"Company contact:"}}
+gST(){return"CNPJ:"},
+gSU(){return"Company contact:"}}
 A.aSU.prototype={
 ghi(){return"Etica y cumplimiento Perfect Gest Dev"},
 gj3(){return"\xc9tica y cumplimiento"},
@@ -63,8 +63,8 @@ gqK(){return"3. Productos digitales, suscripciones y cancelaci\xf3n"},
 gqJ(){return"Para productos digitales y suscripciones, reembolso y cancelaci\xf3n dependen del canal de adquisici\xf3n; cada canal tiene flujos y plazos propios. Independientemente del canal, puede contactarnos: revisamos solicitudes de forma imparcial y orientamos la mejor resoluci\xf3n, incluidas fallas t\xe9cnicas comprobadas."},
 gqM(){return"4. C\xf3mo solicitar (paso a paso)"},
 gqL(){return"1) Indique d\xf3nde adquiri\xf3 el producto, fecha y comprobante.\n2) Describa el motivo (desistimiento, cobro indebido, defecto t\xe9cnico, etc.).\n3) Env\xedelo a nuestro correo de soporte.\nResponderemos con orientaciones claras y, cuando aplique, con el procedimiento adecuado a su caso."},
-gSS(){return"CNPJ:"},
-gST(){return"Contacto con la empresa:"}}
+gST(){return"CNPJ:"},
+gSU(){return"Contacto con la empresa:"}}
 var z=a.updateTypes([]);(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(A.QJ,B.a_)
 x(A.ayg,B.P)
@@ -75,4 +75,4 @@ C.S9=new A.aSU()
 C.Sa=new A.aSV()
 C.uD=new A.QJ(null)
 C.MY=new B.ce(null,60,null,null)})()};
-(a=>{a["MvlR4TYylkxB+NY+aPBrj09SckQ="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["2G2ruHxx3QlMZe2zWWI6hwzClbw="]=a.current})($__dart_deferred_initializers__);

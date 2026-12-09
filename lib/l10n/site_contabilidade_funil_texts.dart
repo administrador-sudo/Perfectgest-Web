@@ -811,7 +811,7 @@ class _SiteContabilidadeFunilTextsPt extends SiteContabilidadeFunilTexts {
         FunilFaqItem(
           question: 'O que é o Emissor de NF?',
           body:
-              'Honorário de R\$ 673,00 por R\$ 480,00, mais o app R\$ 19,99. Total R\$ 499,99/mês. Pelo aplicativo: 5 notas por dia e 150 no mês. Nota feita fora do app não entra nessa conta. A 151ª nota do mês custa R\$ 4,99.',
+              'Honorário de R\$ 673,00 por R\$ 480,00, mais o app R\$ 19,99. Total R\$ 499,99/mês. Contabilidade + 150 emissões de Notas Fiscais dentro do plano por mês pelo aplicativo.',
         ),
         FunilFaqItem(
           question: 'O que é o CNPJ Técnico?',
@@ -951,12 +951,19 @@ class _SiteContabilidadeFunilTextsPt extends SiteContabilidadeFunilTexts {
   @override
   List<String> planItems(String id) => switch (id) {
         'emissor_nf' => const <String>[
-            'Honorários promocionais R\$ 480,00',
-            'Assinatura do App R\$ 19,99',
-            'Total mensal R\$ 499,99',
-            'Pelo aplicativo: 5 notas por dia e 150 no mês',
-            'Nota emitida fora do app não entra nessa conta',
-            'A partir da 151ª nota do mês, R\$ 4,99',
+            'Para Microempresa (ME) com mais movimento',
+            'Livro Caixa',
+            'Contas a receber e a pagar',
+            'Pró-labore',
+            'Retirada de lucros',
+            'Obrigações do mês',
+            'Assistente de inteligência artificial',
+            _itemNf,
+            'Contador habilitado confere o mês e assina os livros',
+            '150 emissões de Notas Fiscais por mês',
+            'Até 4 empregados com carteira assinada\n$_noteFolha',
+            _itemIr,
+            'Solicitações pelo Suporte',
           ],
         'cnpj_tecnico' => const <String>[
             'Assinatura do App (Google Play): R\$ 19,99/mês',
@@ -1698,7 +1705,7 @@ class _SiteContabilidadeFunilTextsEn extends SiteContabilidadeFunilTexts {
         FunilFaqItem(
           question: 'What is Emissor de NF?',
           body:
-              'Office fee of R\$ 673.00 for R\$ 480.00, plus the app R\$ 19.99. Total R\$ 499.99/month. In the app: 5 notes per day and 150 per month. A note issued outside the app is not counted. The 151st note of the month costs R\$ 4.99.',
+              'Office fee of R\$ 673.00 for R\$ 480.00, plus the app R\$ 19.99. Total R\$ 499.99/month. Accounting + 150 invoice issues included in the plan per month through the app.',
         ),
         FunilFaqItem(
           question: 'What is CNPJ Técnico?',
@@ -1836,12 +1843,19 @@ class _SiteContabilidadeFunilTextsEn extends SiteContabilidadeFunilTexts {
   @override
   List<String> planItems(String id) => switch (id) {
         'emissor_nf' => const <String>[
-            'Promotional office fee R\$ 480.00',
-            'App subscription R\$ 19.99',
-            'Monthly total R\$ 499.99',
-            'In the app: 5 notes per day and 150 per month',
-            'A note issued outside the app is not counted',
-            'From the 151st note of the month, R\$ 4.99',
+            'For busier Microenterprise (ME)',
+            'Cash book',
+            'Accounts receivable and payable',
+            'Owner drawings',
+            'Profit withdrawals',
+            'Monthly duties',
+            'Artificial intelligence assistant',
+            _itemNf,
+            'Licensed accountant reviews the month and signs the books',
+            '150 invoice issues per month',
+            'Up to 4 employees on the payroll\n$_noteFolha',
+            _itemIr,
+            'Support requests',
           ],
         'cnpj_tecnico' => const <String>[
             'App subscription (Google Play): R\$ 19.99/month',
@@ -2583,7 +2597,7 @@ class _SiteContabilidadeFunilTextsEs extends SiteContabilidadeFunilTexts {
         FunilFaqItem(
           question: 'Qué es el Emissor de NF?',
           body:
-              'Honorario de R\$ 673,00 por R\$ 480,00, más la app R\$ 19,99. Total R\$ 499,99/mes. En la app: 5 notas por día y 150 en el mes. La nota hecha fuera de la app no entra en esa cuenta. La nota 151 del mes cuesta R\$ 4,99.',
+              'Honorario de R\$ 673,00 por R\$ 480,00, más la app R\$ 19,99. Total R\$ 499,99/mes. Contabilidad + 150 emisiones de Notas Fiscales dentro del plan por mes por la aplicación.',
         ),
         FunilFaqItem(
           question: 'Qué es el CNPJ Técnico?',
@@ -2721,12 +2735,19 @@ class _SiteContabilidadeFunilTextsEs extends SiteContabilidadeFunilTexts {
   @override
   List<String> planItems(String id) => switch (id) {
         'emissor_nf' => const <String>[
-            'Honorarios promocionales R\$ 480,00',
-            'Suscripción de la app R\$ 19,99',
-            'Total mensual R\$ 499,99',
-            'En la app: 5 notas por día y 150 en el mes',
-            'La nota emitida fuera de la app no entra en esa cuenta',
-            'A partir de la nota 151 del mes, R\$ 4,99',
+            'Para Microempresa (ME) con más movimiento',
+            'Libro de caja',
+            'Cuentas por cobrar y por pagar',
+            'Pro-labore',
+            'Retiro de utilidades',
+            'Obligaciones del mes',
+            'Asistente de inteligencia artificial',
+            _itemNf,
+            'Contador habilitado revisa el mes y firma los libros',
+            '150 emisiones de Notas Fiscales por mes',
+            'Hasta 4 empleados con contrato formal\n$_noteFolha',
+            _itemIr,
+            'Solicitudes por el Soporte',
           ],
         'cnpj_tecnico' => const <String>[
             'Suscripción de la app (Google Play): R\$ 19,99/mes',

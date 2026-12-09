@@ -9,7 +9,7 @@ aYd(d,e,f,g){var x,w,v,u,t,s,r,q=null,p=A.N(d).ax,o=y.p,n=A.cl(d,C.eo,o)
 n.toString
 x=A.rQ(d).aY(0.96)
 w=A.ea(C.lb,p.b,q,q)
-v=n.gUg()
+v=n.gUh()
 w=A.hx(q,q,q,w,q,q,e==null?new B.aYe(d):e,q,q,q,v)
 v=y.e
 u=A.bQ(A.b([D.apn,C.fF,A.ch(A.k(g,q,C.b1,q,q,A.cY().$2$color$fontWeight(p.k3,C.G),q,q,q),1)],v),C.A,q,C.k,C.n,0)
@@ -18,7 +18,7 @@ n=A.cl(d,C.eo,o)
 n.toString
 s=A.N(d).ax.a===C.aC
 v=A.b([],v)
-if(f!=null){o=s?n.gVq():n.gVp()
+if(f!=null){o=s?n.gVr():n.gVq()
 r=s?D.XT:D.XS
 v.push(A.hx(q,q,q,A.ea(r,t.ax.b,q,q),q,q,f,q,q,q,o))}v.push(D.aqh)
 return A.b2N(v,x,q,w,C.v,u)},
@@ -38,7 +38,7 @@ B=a.updateHolder(c[10],B)
 D=c[19]
 E=c[11]
 B.a_2.prototype={
-F(d){var x=null,w=A.N(d),v=A.cl(d,C.eo,y.p),u=v.gL1()
+F(d){var x=null,w=A.N(d),v=A.cl(d,C.eo,y.p),u=v.gL2()
 return A.aX(x,x,x,A.bT(A.P5(C.bO,"imagens/brasao_emblema.png",new B.ay6(this,"imagens/brasao_perfectgestdev.png","brasao-perfectgestdev.png",w.ax),C.bR,C.cU,32,"brasao-emblema.png",32),32,32),!1,x,x,!1,x,!1,x,x,x,x,x,x,!0,x,u,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,C.t,x)}}
 B.a_4.prototype={
 F(d){var x=A.N(d),w=A.cl(d,C.eo,y.p)
@@ -78,4 +78,4 @@ D.XX=new A.bz(983632,"MaterialIcons",!1)
 D.am7=new A.yP(16,null)
 D.apn=new B.a_2(null)
 D.aqh=new B.a_4(null)})()};
-(a=>{a["po4aagJjaG2UQc0Hd0WcZijfInA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["C3y3izhaj38r6Lv+8oLYnhaVLr4="]=a.current})($__dart_deferred_initializers__);

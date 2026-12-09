@@ -51,17 +51,17 @@ gqK(){return"3. Cookies e tecnologias similares"},
 gqJ(){return"Utilizamos cookies e armazenamento local estritamente necess\xe1rios ao funcionamento do site e, quando ativado com o seu consentimento, cookies de medi\xe7\xe3o de audi\xeancia para compreender de forma agregada como o site \xe9 utilizado. Pode gerir ou apagar cookies nas defini\xe7\xf5es do seu navegador. Se recusar cookies de medi\xe7\xe3o, limitamos o envio de sinais de analytics conforme a configura\xe7\xe3o do seu browser e as nossas defini\xe7\xf5es de consentimento."},
 gqM(){return"4. Medi\xe7\xe3o de audi\xeancia"},
 gqL(){return"Quando activa a medi\xe7\xe3o de audi\xeancia, utilizamos um prestador externo de estat\xedsticas agregadas. O tratamento limita-se a dados t\xe9cnicos e agregados, sem venda de dados pessoais. Pode alterar a sua escolha a qualquer momento na sec\xe7\xe3o \xabGerenciar cookies\xbb do rodap\xe9 ou nesta p\xe1gina."},
-gKH(){return"5. Base legal e reten\xe7\xe3o"},
-gKG(){return"O tratamento de dados t\xe9cnicos e de medi\xe7\xe3o pode basear-se no interesse leg\xedtimo em melhorar o site e na execu\xe7\xe3o de medidas pr\xe9-contratuais ou contratuais quando nos contacta. O pr\xe9-cadastro baseia-se no seu consentimento, que pode revogar a qualquer momento (ver sec\xe7\xe3o 6). Conservamos mensagens de contacto e registos de pr\xe9-cadastro apenas pelo tempo necess\xe1rio \xe0 finalidade indicada ou at\xe9 pedido de elimina\xe7\xe3o, respeitando obriga\xe7\xf5es legais aplic\xe1veis."},
-gKJ(){return"6. Os seus direitos"},
-KI(d){return"No Brasil, aplica-se a Lei Geral de Prote\xe7\xe3o de Dados (LGPD, Lei 13.709/2018). Na Uni\xe3o Europeia, aplica-se o RGPD. Dependendo da lei aplic\xe1vel, poder\xe1 solicitar acesso, retifica\xe7\xe3o, apagamento, limita\xe7\xe3o, portabilidade ou oposi\xe7\xe3o ao tratamento dos seus dados pessoais, incluindo dados de pr\xe9-cadastro. Para exercer direitos ou quest\xf5es de privacidade, escreva para "+d+"."},
-gKL(){return"7. Termos de uso do site"},
-gKK(){return"O conte\xfado deste site (textos, identidade visual e materiais) destina-se a informa\xe7\xe3o sobre Perfect Gest Dev e os seus produtos. A reprodu\xe7\xe3o n\xe3o autorizada para fins comerciais pode ser proibida. Os links externos s\xe3o fornecidos por conveni\xeancia; n\xe3o controlamos sites de terceiros. O uso do site \xe9 por sua conta e risco, na medida permitida pela lei."},
-gRF(){return"Gerenciar cookies de medi\xe7\xe3o"},
-gRE(){return"Se aceitar, gravamos a sua escolha no navegador e, na pr\xf3xima carga da p\xe1gina, a medi\xe7\xe3o poder\xe1 operar apenas conforme o consentimento dado. Pode recusar ou revogar apagando os dados do site nas defini\xe7\xf5es do browser ou usando o bot\xe3o \xabRecusar\xbb abaixo."},
-gL3(){return"Prefer\xeancia gravada. Recarregue a p\xe1gina uma vez para aplicar a medi\xe7\xe3o."},
-gQH(){return"Aceitar medi\xe7\xe3o"},
-gQG(){return"Aceitar cookies de medi\xe7\xe3o"}}
+gKI(){return"5. Base legal e reten\xe7\xe3o"},
+gKH(){return"O tratamento de dados t\xe9cnicos e de medi\xe7\xe3o pode basear-se no interesse leg\xedtimo em melhorar o site e na execu\xe7\xe3o de medidas pr\xe9-contratuais ou contratuais quando nos contacta. O pr\xe9-cadastro baseia-se no seu consentimento, que pode revogar a qualquer momento (ver sec\xe7\xe3o 6). Conservamos mensagens de contacto e registos de pr\xe9-cadastro apenas pelo tempo necess\xe1rio \xe0 finalidade indicada ou at\xe9 pedido de elimina\xe7\xe3o, respeitando obriga\xe7\xf5es legais aplic\xe1veis."},
+gKK(){return"6. Os seus direitos"},
+KJ(d){return"No Brasil, aplica-se a Lei Geral de Prote\xe7\xe3o de Dados (LGPD, Lei 13.709/2018). Na Uni\xe3o Europeia, aplica-se o RGPD. Dependendo da lei aplic\xe1vel, poder\xe1 solicitar acesso, retifica\xe7\xe3o, apagamento, limita\xe7\xe3o, portabilidade ou oposi\xe7\xe3o ao tratamento dos seus dados pessoais, incluindo dados de pr\xe9-cadastro. Para exercer direitos ou quest\xf5es de privacidade, escreva para "+d+"."},
+gKM(){return"7. Termos de uso do site"},
+gKL(){return"O conte\xfado deste site (textos, identidade visual e materiais) destina-se a informa\xe7\xe3o sobre Perfect Gest Dev e os seus produtos. A reprodu\xe7\xe3o n\xe3o autorizada para fins comerciais pode ser proibida. Os links externos s\xe3o fornecidos por conveni\xeancia; n\xe3o controlamos sites de terceiros. O uso do site \xe9 por sua conta e risco, na medida permitida pela lei."},
+gRH(){return"Gerenciar cookies de medi\xe7\xe3o"},
+gRF(){return"Se aceitar, gravamos a sua escolha no navegador e, na pr\xf3xima carga da p\xe1gina, a medi\xe7\xe3o poder\xe1 operar apenas conforme o consentimento dado. Pode recusar ou revogar apagando os dados do site nas defini\xe7\xf5es do browser ou usando o bot\xe3o \xabRecusar\xbb abaixo."},
+gL4(){return"Prefer\xeancia gravada. Recarregue a p\xe1gina uma vez para aplicar a medi\xe7\xe3o."},
+gQI(){return"Aceitar medi\xe7\xe3o"},
+gQH(){return"Aceitar cookies de medi\xe7\xe3o"}}
 B.aSN.prototype={
 ghi(){return"Perfect Gest Dev privacy policy, data, cookies and terms"},
 gj3(){return"Privacy and terms"},
@@ -76,17 +76,17 @@ gqK(){return"3. Cookies and similar technologies"},
 gqJ(){return"We use cookies and local storage strictly necessary for the site to work and, when enabled with your consent, audience measurement cookies to understand in aggregate how the site is used. You can manage or delete cookies in your browser settings. If you decline measurement cookies, we limit analytics signals according to your browser configuration and our consent settings."},
 gqM(){return"4. Audience measurement"},
 gqL(){return"When you enable audience measurement, we use an external aggregated statistics provider. Processing is limited to technical and aggregated data; we do not sell personal data. You can change your choice at any time via \xabManage cookies\xbb in the footer or on this page."},
-gKH(){return"5. Legal basis and retention"},
-gKG(){return"Processing of technical and measurement data may rely on legitimate interest in improving the site and on pre-contractual or contractual measures when you contact us. Pre-registration relies on your consent, which you may withdraw at any time (see section 6). We keep contact messages and pre-registration records only as long as needed for the stated purpose or until a deletion request, subject to applicable legal obligations."},
-gKJ(){return"6. Your rights"},
-KI(d){return"In Brazil, the General Data Protection Law (LGPD, Law 13,709/2018) applies. In the European Union, the GDPR applies. Depending on applicable law, you may request access, rectification, erasure, restriction, portability or objection to processing of your personal data, including pre-registration data. To exercise rights or ask privacy questions, write to "+d+"."},
-gKL(){return"7. Website terms of use"},
-gKK(){return"The content of this site (text, visual identity and materials) is for information about Perfect Gest Dev and its products. Unauthorized reproduction for commercial purposes may be prohibited. External links are provided for convenience; we do not control third-party sites. You use the site at your own risk, to the extent permitted by law."},
-gRF(){return"Manage measurement cookies"},
-gRE(){return"If you accept, we store your choice in the browser and, on the next page load, measurement may run only according to your consent. You can decline or revoke by clearing site data in your browser settings or using \xabDecline\xbb below."},
-gL3(){return"Preference saved. Reload the page once to apply measurement."},
-gQH(){return"Accept measurement"},
-gQG(){return"Accept measurement cookies"}}
+gKI(){return"5. Legal basis and retention"},
+gKH(){return"Processing of technical and measurement data may rely on legitimate interest in improving the site and on pre-contractual or contractual measures when you contact us. Pre-registration relies on your consent, which you may withdraw at any time (see section 6). We keep contact messages and pre-registration records only as long as needed for the stated purpose or until a deletion request, subject to applicable legal obligations."},
+gKK(){return"6. Your rights"},
+KJ(d){return"In Brazil, the General Data Protection Law (LGPD, Law 13,709/2018) applies. In the European Union, the GDPR applies. Depending on applicable law, you may request access, rectification, erasure, restriction, portability or objection to processing of your personal data, including pre-registration data. To exercise rights or ask privacy questions, write to "+d+"."},
+gKM(){return"7. Website terms of use"},
+gKL(){return"The content of this site (text, visual identity and materials) is for information about Perfect Gest Dev and its products. Unauthorized reproduction for commercial purposes may be prohibited. External links are provided for convenience; we do not control third-party sites. You use the site at your own risk, to the extent permitted by law."},
+gRH(){return"Manage measurement cookies"},
+gRF(){return"If you accept, we store your choice in the browser and, on the next page load, measurement may run only according to your consent. You can decline or revoke by clearing site data in your browser settings or using \xabDecline\xbb below."},
+gL4(){return"Preference saved. Reload the page once to apply measurement."},
+gQI(){return"Accept measurement"},
+gQH(){return"Accept measurement cookies"}}
 B.aSO.prototype={
 ghi(){return"Politica de privacidad, datos, cookies y terminos Perfect Gest Dev"},
 gj3(){return"Privacidad y terminos"},
@@ -101,17 +101,17 @@ gqK(){return"3. Cookies y tecnologias similares"},
 gqJ(){return"Utilizamos cookies y almacenamiento local estrictamente necesarios para el funcionamiento del sitio y, cuando esta activado con su consentimiento, cookies de medicion de audiencia para entender de forma agregada como se usa el sitio. Puede gestionar o borrar cookies en la configuracion del navegador. Si rechaza cookies de medicion, limitamos el envio de senales de analytics segun la configuracion del navegador y nuestras opciones de consentimiento."},
 gqM(){return"4. Medicion de audiencia"},
 gqL(){return"Cuando activa la medicion de audiencia, utilizamos un proveedor externo de estadisticas agregadas. El tratamiento se limita a datos tecnicos y agregados; no vendemos datos personales. Puede cambiar su eleccion en cualquier momento en \xabGestionar cookies\xbb del pie de pagina o en esta pagina."},
-gKH(){return"5. Base legal y conservacion"},
-gKG(){return"El tratamiento de datos tecnicos y de medicion puede basarse en el interes legitimo de mejorar el sitio y en medidas precontractuales o contractuales cuando nos contacta. El pre-registro se basa en su consentimiento, que puede revocar en cualquier momento (ver seccion 6). Conservamos los mensajes de contacto y registros de pre-registro solo el tiempo necesario para la finalidad indicada o hasta una solicitud de eliminacion, respetando obligaciones legales aplicables."},
-gKJ(){return"6. Sus derechos"},
-KI(d){return"En Brasil, se aplica la Ley General de Proteccion de Datos (LGPD, Ley 13.709/2018). En la Union Europea, se aplica el RGPD. Segun la ley aplicable, puede solicitar acceso, rectificacion, supresion, limitacion, portabilidad u oposicion al tratamiento de sus datos personales, incluidos datos de pre-registro. Para ejercer derechos o consultas de privacidad, escriba a "+d+"."},
-gKL(){return"7. Terminos de uso del sitio"},
-gKK(){return"El contenido de este sitio (textos, identidad visual y materiales) tiene fines informativos sobre Perfect Gest Dev y sus productos. La reproduccion no autorizada con fines comerciales puede estar prohibida. Los enlaces externos se ofrecen por conveniencia; no controlamos sitios de terceros. El uso del sitio es bajo su propio riesgo, en la medida permitida por la ley."},
-gRF(){return"Gestionar cookies de medicion"},
-gRE(){return"Si acepta, guardamos su eleccion en el navegador y, en la proxima carga de la pagina, la medicion puede operar solo segun el consentimiento dado. Puede rechazar o revocar borrando los datos del sitio en la configuracion del navegador o usando \xabRechazar\xbb abajo."},
-gL3(){return"Preferencia guardada. Recargue la pagina una vez para aplicar la medicion."},
-gQH(){return"Aceptar medicion"},
-gQG(){return"Aceptar cookies de medicion"}}
+gKI(){return"5. Base legal y conservacion"},
+gKH(){return"El tratamiento de datos tecnicos y de medicion puede basarse en el interes legitimo de mejorar el sitio y en medidas precontractuales o contractuales cuando nos contacta. El pre-registro se basa en su consentimiento, que puede revocar en cualquier momento (ver seccion 6). Conservamos los mensajes de contacto y registros de pre-registro solo el tiempo necesario para la finalidad indicada o hasta una solicitud de eliminacion, respetando obligaciones legales aplicables."},
+gKK(){return"6. Sus derechos"},
+KJ(d){return"En Brasil, se aplica la Ley General de Proteccion de Datos (LGPD, Ley 13.709/2018). En la Union Europea, se aplica el RGPD. Segun la ley aplicable, puede solicitar acceso, rectificacion, supresion, limitacion, portabilidad u oposicion al tratamiento de sus datos personales, incluidos datos de pre-registro. Para ejercer derechos o consultas de privacidad, escriba a "+d+"."},
+gKM(){return"7. Terminos de uso del sitio"},
+gKL(){return"El contenido de este sitio (textos, identidad visual y materiales) tiene fines informativos sobre Perfect Gest Dev y sus productos. La reproduccion no autorizada con fines comerciales puede estar prohibida. Los enlaces externos se ofrecen por conveniencia; no controlamos sitios de terceros. El uso del sitio es bajo su propio riesgo, en la medida permitida por la ley."},
+gRH(){return"Gestionar cookies de medicion"},
+gRF(){return"Si acepta, guardamos su eleccion en el navegador y, en la proxima carga de la pagina, la medicion puede operar solo segun el consentimiento dado. Puede rechazar o revocar borrando los datos del sitio en la configuracion del navegador o usando \xabRechazar\xbb abajo."},
+gL4(){return"Preferencia guardada. Recargue la pagina una vez para aplicar la medicion."},
+gQI(){return"Aceptar medicion"},
+gQH(){return"Aceptar cookies de medicion"}}
 B.qr.prototype={
 ab(){return new B.a8h()}}
 B.a8h.prototype={
@@ -166,12 +166,12 @@ i=v.gqK()
 h=v.gqJ()
 g=v.gqM()
 f=v.gqL()
-e=v.gKH()
-d=v.gKG()
-a0=v.gKJ()
-a1=v.KI(b1)
-a2=v.gKL()
-a3=v.gKK()
+e=v.gKI()
+d=v.gKH()
+a0=v.gKK()
+a1=v.KJ(b1)
+a2=v.gKM()
+a3=v.gKL()
 a4=u.d
 t=(a4==null?t:a4).aY(0.35)
 a4=A.bH(14)
@@ -180,25 +180,25 @@ if(a5==null){u=u.n
 if(u==null)u=n}else u=a5
 u=A.ej(u.aY(0.45),1)
 p=p?14:16
-a5=A.k(v.gRF(),b0,b0,b0,b0,A.cY().$3$color$fontSize$fontWeight(n,14,C.G),b0,b0,b0)
-a6=A.k(v.gRE(),b0,b0,b0,b0,A.cY().$3$color$fontSize$height(n.aY(0.8),12.5,1.45),b0,b0,b0)
+a5=A.k(v.gRH(),b0,b0,b0,b0,A.cY().$3$color$fontSize$fontWeight(n,14,C.G),b0,b0,b0)
+a6=A.k(v.gRF(),b0,b0,b0,b0,A.cY().$3$color$fontSize$height(n.aY(0.8),12.5,1.45),b0,b0,b0)
 a7=a9.e
 a8=y.e
-return A.fG(A.cF(new A.ci(new A.a1(0,x,0,1/0),A.ay(A.b([s,C.ax,o,C.aB,r,G.mT,new B.mX(m,l,b0),new B.mX(k,j,b0),new B.mX(i,h,b0),new B.mX(g,f,b0),new B.mX(e,d,b0),new B.mX(a0,a1,b0),new B.mX(a2,a3,b0),C.cb,A.cS(new A.a9(new A.X(p,p,p,p),A.ay(A.b([a5,C.r,a6,C.N,A.fo(C.bo,A.b([A.aZB(D.Ya,A.k(q<360?v.gQH():v.gQG(),b0,b0,b0,b0,b0,C.a9,b0,b0),new B.aQ8(b3,v),b0),A.yC(A.k(a7.gGZ(),b0,b0,b0,b0,b0,b0,b0,b0),new B.aQ9(b3,a7),b0)],a8),C.bU,8,8)],a8),C.a1,C.k,C.n),b0),new A.bt(t,b0,u,a4,b0,b0,C.K),C.am),C.mU,A.k(a7.zQ(A.aO(new A.bc(Date.now(),0,!1))),b0,b0,b0,b0,A.cY().$2$color$fontSize(n.aY(0.65),12),C.a9,b0,b0)],a8),C.R,C.k,C.n),b0),b0,b0),new A.X(w,16,w,28))},
+return A.fG(A.cF(new A.ci(new A.a1(0,x,0,1/0),A.ay(A.b([s,C.ax,o,C.aB,r,G.mT,new B.mX(m,l,b0),new B.mX(k,j,b0),new B.mX(i,h,b0),new B.mX(g,f,b0),new B.mX(e,d,b0),new B.mX(a0,a1,b0),new B.mX(a2,a3,b0),C.cb,A.cS(new A.a9(new A.X(p,p,p,p),A.ay(A.b([a5,C.r,a6,C.N,A.fo(C.bo,A.b([A.aZB(D.Ya,A.k(q<360?v.gQI():v.gQH(),b0,b0,b0,b0,b0,C.a9,b0,b0),new B.aQ8(b3,v),b0),A.yC(A.k(a7.gH_(),b0,b0,b0,b0,b0,b0,b0,b0),new B.aQ9(b3,a7),b0)],a8),C.bU,8,8)],a8),C.a1,C.k,C.n),b0),new A.bt(t,b0,u,a4,b0,b0,C.K),C.am),C.mU,A.k(a7.zQ(A.aO(new A.bc(Date.now(),0,!1))),b0,b0,b0,b0,A.cY().$2$color$fontSize(n.aY(0.65),12),C.a9,b0,b0)],a8),C.R,C.k,C.n),b0),b0,b0),new A.X(w,16,w,28))},
 $S:158}
 B.aQ8.prototype={
 $0(){var x,w=null
 B.bsv()
 x=this.a
 if(x.e==null)return
-x.af(y.f).f.im(A.qV(w,w,w,w,C.mV,C.q,w,A.k(this.b.gL3(),w,w,w,w,w,w,w,w),w,C.ch,w,w,w,w,w,w,w,w,w,w))},
+x.af(y.f).f.im(A.qV(w,w,w,w,C.mV,C.q,w,A.k(this.b.gL4(),w,w,w,w,w,w,w,w),w,C.ch,w,w,w,w,w,w,w,w,w,w))},
 $S:0}
 B.aQ9.prototype={
 $0(){var x,w=null
 b.G.window.localStorage.setItem("pp_cookie_consent","denied")
 x=this.a
 if(x.e==null)return
-x.af(y.f).f.im(A.qV(w,w,w,w,C.mV,C.q,w,A.k(this.b.gGZ(),w,w,w,w,w,w,w,w),w,C.ch,w,w,w,w,w,w,w,w,w,w))},
+x.af(y.f).f.im(A.qV(w,w,w,w,C.mV,C.q,w,A.k(this.b.gH_(),w,w,w,w,w,w,w,w),w,C.ch,w,w,w,w,w,w,w,w,w,w))},
 $S:0};(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(B.aye,A.P)
 w(B.aye,[B.aSP,B.aSN,B.aSO])
@@ -212,4 +212,4 @@ var y={p:A.ac("hQ"),e:A.ac("A<e>"),h:A.ac("hA"),f:A.ac("Bq")};(function constant
 D.S3=new B.aSO()
 D.S4=new B.aSP()
 D.Ya=new A.cJ(C.px,20,null,null,null)})()};
-(a=>{a["s456d+bfye02dt+3qp06iXUCFdw="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["/zXBtDRky68+8kOfQhUV7SL4UOc="]=a.current})($__dart_deferred_initializers__);

@@ -464,13 +464,6 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
           'razão social ${_razaoCtrl.text.trim()}';
       return line.length <= 4000 ? line : line.substring(0, 4000);
     }
-    if (_tierIsEmissorNf(_faixaId ?? '')) {
-      final line =
-          '[CONTABILIDADE] Emissor de NF; honorário de R\$ 673,00 por R\$ 480,00; app R\$ 19,99; total R\$ 499,99; 5 por dia e 150 no mês; '
-          'WhatsApp ${_digits(_whatsAppCtrl.text)}; CNPJ ${_digits(_cnpjCtrl.text)}; '
-          'razão social ${_razaoCtrl.text.trim()}';
-      return line.length <= 4000 ? line : line.substring(0, 4000);
-    }
     if (_tierIsCnpjTecnico(_faixaId ?? '')) {
       final line =
           '[CONTABILIDADE] CNPJ Técnico; Assinatura do App ${_brl(19.99)}/mês; à vista ${_brl(239.88)}; '
@@ -1350,7 +1343,7 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                 ),
               ),
             ),
-            if (!_servicoAvulso && _tipo == 'ME') ...[
+            if (!_servicoAvulso && (_tipo == 'ME' || _pedidoEmissorNf)) ...[
               const SizedBox(height: 8),
               Text(st.crcLabel, style: const TextStyle(fontWeight: FontWeight.w700)),
               Padding(
@@ -1382,7 +1375,7 @@ class _ContabilidadeFunilPageState extends State<ContabilidadeFunilPage> {
                   style: const TextStyle(fontSize: 13, height: 1.35),
                 ),
               ],
-              if (_tipo != 'ME') _addonA1(st),
+              if (_tipo != 'ME' && !_pedidoEmissorNf) _addonA1(st),
             ],
             Opacity(
               opacity: 0,

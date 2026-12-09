@@ -77,19 +77,19 @@ ghi(){return"Perguntas e respostas PerfectGest ContabilGest"},
 gj3(){return"Perguntas e respostas"},
 gj4(){return"PerfectGest ContabilGest"},
 gm_(){return"Perguntas e respostas sobre o Aplicativo"},
-gTT(){return A.aeU}}
+gTU(){return A.aeU}}
 B.aSH.prototype={
 ghi(){return"Questions and answers PerfectGest ContabilGest"},
 gj3(){return"Questions and answers"},
 gj4(){return"PerfectGest ContabilGest"},
 gm_(){return"Questions and answers about the App"},
-gTT(){return A.adz}}
+gTU(){return A.adA}}
 B.aSI.prototype={
 ghi(){return"Preguntas y respuestas PerfectGest ContabilGest"},
 gj3(){return"Preguntas y respuestas"},
 gj4(){return"PerfectGest ContabilGest"},
 gm_(){return"Preguntas y respuestas sobre la Aplicaci\xf3n"},
-gTT(){return A.a7B}}
+gTU(){return A.a7B}}
 var z=a.updateTypes([])
 B.aGZ.prototype={
 $2(d,e){var x,w,v,u,t,s,r,q,p,o=this,n=null,m=e.b
@@ -103,7 +103,7 @@ s=v.gm_()
 r=o.d<400?18:22
 u=u.k3
 r=C.b([t,D.ax,C.k(s,n,n,n,n,C.cY().$4$color$fontSize$fontWeight$height(u,r,D.a8,1.2),n,n,n),G.mT],y.e)
-for(v=v.gTT(),q=0;q<16;++q)r.push(new B.a5q(v[q],n))
+for(v=v.gTU(),q=0;q<16;++q)r.push(new B.a5q(v[q],n))
 r.push(D.cm)
 r.push(E.uD)
 r.push(D.d6)
@@ -170,7 +170,7 @@ A.apK=new B.c5("How do I restore a purchase?",'More \u2192 Google Play Subscript
 A.aq_=new B.c5("How do I change my plan (band, downgrade, or add-ons such as payroll and income tax)?","Every plan change is requested by email to suporte@perfectgestdev.com. The office manages bands and add-ons (upgrade applies; downgrade at the end of the cycle). Google Play does not switch Essential, Standard, or Advanced.",A.ac)
 A.aq8=new B.c5("Does the app warn before renewal?","When Play provides the app subscription cycle date, the app may warn up to 30 days ahead. Without a Play date, there is no invented deadline \u2014 check Play \u2192 Subscriptions. Accounting fees and plan: with the office.",A.ac)
 A.aq4=new B.c5("Does a Play subscription already unlock everything?","No. Play unlocks access to the app. For sync, sending data to the office, and online functions, contact the office after you subscribe. Without enablement you can open the app, but with no data sent to the CRC and no office contact.",A.ac)
-A.adz=x([A.apS,A.apU,A.aq6,A.app,A.apR,A.apN,A.apL,A.aps,A.apw,A.aq0,A.apz,A.apQ,A.apK,A.aq_,A.aq8,A.aq4],y.a)
+A.adA=x([A.apS,A.apU,A.aq6,A.app,A.apR,A.apN,A.apL,A.aps,A.apw,A.aq0,A.apz,A.apQ,A.apK,A.aq_,A.aq8,A.aq4],y.a)
 A.apH=new B.c5("O que \xe9 o app?","O PerfectGest ContabilGest \xe9 a ferramenta de conex\xe3o com o usu\xe1rio: voc\xea acompanha em tempo real a contabilidade da empresa (Livro Caixa, NFS-e, NF-e e obriga\xe7\xf5es) e, quando o escrit\xf3rio habilita as fun\xe7\xf5es, os dados chegam ao CRC. O uso di\xe1rio no aparelho \xe9 offline por padr\xe3o. Na Google Play: R$ 19,99/m\xeas. O envio ao escrit\xf3rio e as fun\xe7\xf5es online existem depois da habilita\xe7\xe3o.",A.ac)
 A.apP=new B.c5("O ContabilGest \xe9 um app oficial do governo?","N\xe3o. \xc9 um produto privado da Perfect Gest Dev (CNPJ 66.889.409/0001-19). N\xe3o somos afiliados nem endossados pela Receita Federal, eSocial, FGTS Digital ou prefeituras. A fonte oficial de obriga\xe7\xf5es e guias \xe9 sempre o portal do governo.",A.ac)
 A.apt=new B.c5("Quais s\xe3o as fontes oficiais?","Use sempre os portais do governo.",A.pU)
@@ -188,4 +188,4 @@ A.aq3=new B.c5("Como altero meu plano (faixa, downgrade ou extras como folha e I
 A.apB=new B.c5("O app avisa antes da renova\xe7\xe3o?","Quando a Play informar a data do ciclo da assinatura do aplicativo, o app pode avisar at\xe9 30 dias antes. Sem data da Play, n\xe3o h\xe1 prazo inventado \u2014 consulte Play \u2192 Assinaturas. Honor\xe1rios e plano cont\xe1bil: com o escrit\xf3rio.",A.ac)
 A.apr=new B.c5("A assinatura da Play j\xe1 libera tudo?","N\xe3o. A Play libera o acesso ao aplicativo. Para sincroniza\xe7\xe3o, envio de dados ao escrit\xf3rio e fun\xe7\xf5es online, contacte o escrit\xf3rio depois de assinar. Sem habilita\xe7\xe3o, voc\xea entra no app, mas sem envio ao CRC e sem contato com o escrit\xf3rio.",A.ac)
 A.aeU=x([A.apH,A.apP,A.apt,A.apW,A.apq,A.apv,A.apI,A.apM,A.apX,A.aq1,A.apG,A.apC,A.apF,A.aq3,A.apB,A.apr],y.a)})()};
-(a=>{a["MwrduspLEui47EXJS0CfKajafFg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["gzF3dFe9ORQ/OOrd5sjAWS9M3bE="]=a.current})($__dart_deferred_initializers__);

@@ -44,15 +44,15 @@ B.ayf.prototype={}
 B.aSS.prototype={
 ghi(){return"Pre-cadastro Perfect Gest Dev"},
 gj3(){return"Pre-cadastro"},
-gTt(){return"Deixe seu contato"},
-gTF(){return"Informe nome e e-mail para receber novidades sobre Or\xe7amentos e Gest\xe3o e solu\xe7\xf5es Perfect Gest Dev."},
-gUW(){return"Parte deste pr\xe9-cadastro destina-se a convites para o nosso programa de pr\xe9-lan\xe7amento: acesso integral \xe0s vers\xf5es em desenvolvimento dos aplicativos, com oportunidade de testar funcionalidades em antecipa\xe7\xe3o e contribuir com feedback que orienta a evolu\xe7\xe3o do produto antes do lan\xe7amento p\xfablico."},
-gSP(){return"Nome"},
-gSO(){return"Seu nome completo"},
-gSN(){return"E-mail"},
-gSM(){return"seu@email.com"},
-gSL(){return"Coment\xe1rio"},
-gSK(){return"Opcional \u2014 como podemos ajudar?"},
+gTu(){return"Deixe seu contato"},
+gTG(){return"Informe nome e e-mail para receber novidades sobre Or\xe7amentos e Gest\xe3o e solu\xe7\xf5es Perfect Gest Dev."},
+gUX(){return"Parte deste pr\xe9-cadastro destina-se a convites para o nosso programa de pr\xe9-lan\xe7amento: acesso integral \xe0s vers\xf5es em desenvolvimento dos aplicativos, com oportunidade de testar funcionalidades em antecipa\xe7\xe3o e contribuir com feedback que orienta a evolu\xe7\xe3o do produto antes do lan\xe7amento p\xfablico."},
+gSQ(){return"Nome"},
+gSP(){return"Seu nome completo"},
+gSO(){return"E-mail"},
+gSN(){return"seu@email.com"},
+gSM(){return"Coment\xe1rio"},
+gSL(){return"Opcional \u2014 como podemos ajudar?"},
 gpN(){return"Li e aceito a "},
 gpM(){return"pol\xedtica de privacidade"},
 gpO(){return" e autorizo o contacto sobre novidades, convites de pr\xe9-lan\xe7amento e servi\xe7os indicados."},
@@ -79,19 +79,19 @@ case"api_unconfigured":x="API de registos n\xe3o configurada. Contacte suporte@p
 break
 default:x="N\xe3o foi poss\xedvel enviar agora. Tente novamente ou escreva para suporte@perfectgestdev.com."
 break}return x},
-gR2(){return"Voltar ao in\xedcio"}}
+gR3(){return"Voltar ao in\xedcio"}}
 B.aSQ.prototype={
 ghi(){return"Pre-registration Perfect Gest Dev"},
 gj3(){return"Pre-registration"},
-gTt(){return"Leave your contact details"},
-gTF(){return"Enter your name and email to receive updates about Or\xe7amentos e Gest\xe3o and Perfect Gest Dev solutions."},
-gUW(){return"Pre-registration also enables us to invite selected participants to our pre-launch program: full access to in-development app builds, early feature testing, and feedback that helps shape the product before public release."},
-gSP(){return"Name"},
-gSO(){return"Your full name"},
-gSN(){return"Email"},
-gSM(){return"you@email.com"},
-gSL(){return"Comment"},
-gSK(){return"Optional \u2014 how can we help?"},
+gTu(){return"Leave your contact details"},
+gTG(){return"Enter your name and email to receive updates about Or\xe7amentos e Gest\xe3o and Perfect Gest Dev solutions."},
+gUX(){return"Pre-registration also enables us to invite selected participants to our pre-launch program: full access to in-development app builds, early feature testing, and feedback that helps shape the product before public release."},
+gSQ(){return"Name"},
+gSP(){return"Your full name"},
+gSO(){return"Email"},
+gSN(){return"you@email.com"},
+gSM(){return"Comment"},
+gSL(){return"Optional \u2014 how can we help?"},
 gpN(){return"I have read and accept the "},
 gpM(){return"privacy policy"},
 gpO(){return" and authorize contact about updates, pre-launch invitations, and the services mentioned."},
@@ -118,19 +118,19 @@ case"api_unconfigured":x="Lead API is not configured in this environment."
 break
 default:x="Could not submit right now. Try again or email suporte@perfectgestdev.com."
 break}return x},
-gR2(){return"Back to home"}}
+gR3(){return"Back to home"}}
 B.aSR.prototype={
 ghi(){return"Pre-registro Perfect Gest Dev"},
 gj3(){return"Pre-registro"},
-gTt(){return"Deje su contacto"},
-gTF(){return"Indique nombre y correo para recibir novedades sobre Or\xe7amentos e Gest\xe3o y soluciones Perfect Gest Dev."},
-gUW(){return"Parte de este pre-registro sirve para invitar a participantes seleccionados al programa de prelanzamiento: acceso completo a las versiones en desarrollo de las aplicaciones, prueba anticipada de funcionalidades y retroalimentaci\xf3n que orienta la evoluci\xf3n del producto antes del lanzamiento p\xfablico."},
-gSP(){return"Nombre"},
-gSO(){return"Su nombre completo"},
-gSN(){return"Correo electr\xf3nico"},
-gSM(){return"su@email.com"},
-gSL(){return"Comentario"},
-gSK(){return"Opcional \u2014 \xbfc\xf3mo podemos ayudar?"},
+gTu(){return"Deje su contacto"},
+gTG(){return"Indique nombre y correo para recibir novedades sobre Or\xe7amentos e Gest\xe3o y soluciones Perfect Gest Dev."},
+gUX(){return"Parte de este pre-registro sirve para invitar a participantes seleccionados al programa de prelanzamiento: acceso completo a las versiones en desarrollo de las aplicaciones, prueba anticipada de funcionalidades y retroalimentaci\xf3n que orienta la evoluci\xf3n del producto antes del lanzamiento p\xfablico."},
+gSQ(){return"Nombre"},
+gSP(){return"Su nombre completo"},
+gSO(){return"Correo electr\xf3nico"},
+gSN(){return"su@email.com"},
+gSM(){return"Comentario"},
+gSL(){return"Opcional \u2014 \xbfc\xf3mo podemos ayudar?"},
 gpN(){return"He le\xeddo y acepto la "},
 gpM(){return"pol\xedtica de privacidad"},
 gpO(){return" y autorizo el contacto sobre novedades, invitaciones de prelanzamiento y los servicios indicados."},
@@ -157,7 +157,7 @@ case"api_unconfigured":x="La API de leads a\xfan no est\xe1 configurada."
 break
 default:x="No se pudo enviar ahora. Intente de nuevo o escriba a suporte@perfectgestdev.com."
 break}return x},
-gR2(){return"Volver al inicio"}}
+gR3(){return"Volver al inicio"}}
 B.a_6.prototype={
 F(d){var x=null
 return A.ds(x,this.c,C.w,x,x,A.bb8(d,x,1,1,18),x,x,x,C.vc,x,x,1/0)}}
@@ -188,9 +188,9 @@ w.n$=v
 w.K$=0
 A.OO()
 x.aB()},
-Fb(d){return this.aD0(d)},
+Fc(d){return this.aD0(d)},
 aD0(d){var x=0,w=A.y(y.f),v,u=this,t,s,r,q
-var $async$Fb=A.u(function(e,f){if(e===1)return A.v(f,w)
+var $async$Fc=A.u(function(e,f){if(e===1)return A.v(f,w)
 for(;;)switch(x){case 0:if(u.y){x=1
 break}u.C(new B.aQq(u))
 if(!u.x){u.C(new B.aQr(u))
@@ -205,27 +205,27 @@ s=A.kc(t).kh("-")
 t=u.e.a.a
 r=u.f.a.a
 x=3
-return A.o(A.V1(u.r.a.a,u.x,!1,r,s,t,u.w.a.a),$async$Fb)
+return A.o(A.V1(u.r.a.a,u.x,!1,r,s,t,u.w.a.a),$async$Fc)
 case 3:q=f
 if(u.c==null){x=1
 break}u.C(new B.aQt(u,q))
 case 1:return A.w(v,w)}})
-return A.x($async$Fb,w)},
+return A.x($async$Fc,w)},
 F(d){var x=this,w=null,v=A.N(d).ax,u=A.aS(d,C.az,y.h).w.a.a<400?16:24,t=B.bll(d),s=t.ghi(),r=A.rQ(d),q=t.gj3()
 q=E.aYd(d,w,x.a.c,q)
 return A.aX(w,w,w,A.hZ(q,r,new A.oo(A.fG(A.cF(new A.ci(D.PF,x.z?x.azL(d,t,v):x.azK(d,t,v),w),w,w),new A.X(u,16,u,28)),w),w,w,w),!1,w,w,!1,w,!1,w,w,w,w,w,w,w,w,s,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,C.t,w)},
 azL(d,e,f){var x=null
-return B.b6y(A.ay(A.b([A.ea(C.vZ,f.b,x,48),C.aE,A.aYg(d,e.gr1(),x,20),C.N,A.k(e.gr0(),x,x,x,x,A.lH(d,15,1.5),x,x,x),C.mU,A.d1(A.k(e.gR2(),x,x,x,x,x,x,x,x),new B.aQp(d),x)],y.e),C.a1,C.k,C.n))},
-azK(d,e,f){var x,w,v,u,t,s,r,q,p=this,o=null,n=e.gTt()
+return B.b6y(A.ay(A.b([A.ea(C.vZ,f.b,x,48),C.aE,A.aYg(d,e.gr1(),x,20),C.N,A.k(e.gr0(),x,x,x,x,A.lH(d,15,1.5),x,x,x),C.mU,A.d1(A.k(e.gR3(),x,x,x,x,x,x,x,x),new B.aQp(d),x)],y.e),C.a1,C.k,C.n))},
+azK(d,e,f){var x,w,v,u,t,s,r,q,p=this,o=null,n=e.gTu()
 n=A.aYg(d,n,o,A.aS(d,C.az,y.h).w.a.a<400?18:22)
-x=A.k(e.gTF(),o,o,o,o,A.lH(d,15,1.5),o,o,o)
-w=A.k(e.gUW(),o,o,o,o,A.lH(d,13.5,1.5).aHD(f.k3.aY(0.82),1.5),o,o,o)
-v=e.gSP()
-v=p.a3k(p.e,e.gSO(),C.rl,v,new B.aQk(e))
-u=e.gSN()
-u=p.a3k(p.f,e.gSM(),C.fI,u,new B.aQl(e))
-t=e.gSL()
-t=p.azM(p.r,e.gSK(),C.jP,t,4,!1)
+x=A.k(e.gTG(),o,o,o,o,A.lH(d,15,1.5),o,o,o)
+w=A.k(e.gUX(),o,o,o,o,A.lH(d,13.5,1.5).aHD(f.k3.aY(0.82),1.5),o,o,o)
+v=e.gSQ()
+v=p.a3k(p.e,e.gSP(),C.rl,v,new B.aQk(e))
+u=e.gSO()
+u=p.a3k(p.f,e.gSN(),C.fI,u,new B.aQl(e))
+t=e.gSM()
+t=p.azM(p.r,e.gSL(),C.jP,t,4,!1)
 s=A.uB(A.bT(A.dp(o,C.ai,!1,o,!0,C.q,o,A.dz(),p.w,o,o,o,o,o,2,D.YQ,C.L,!0,o,!0,o,!1,o,C.as,o,o,o,o,o,o,o,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.aA,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.a5,o,C.aD,o,o,o,o),0,o),0)
 r=p.x
 q=y.e
@@ -269,14 +269,14 @@ B.aQp.prototype={
 $0(){var x,w=this.a
 if(A.bD(w,!1).Aa())A.bD(w,!1).e4()
 else{x=y.a
-A.bD(w,!1).UY("/",x,x)}},
+A.bD(w,!1).UZ("/",x,x)}},
 $S:0}
 B.aQk.prototype={
-$1(d){if(C.b.P(d==null?"":d).length<2)return this.a.hJ("name_invalid")
+$1(d){if(C.b.R(d==null?"":d).length<2)return this.a.hJ("name_invalid")
 return null},
 $S:25}
 B.aQl.prototype={
-$1(d){var x=C.b.P(d==null?"":d)
+$1(d){var x=C.b.R(d==null?"":d)
 if(!C.b.p(x,"@")||!C.b.p(x,"."))return this.a.hJ("email_invalid")
 return null},
 $S:25}
@@ -291,7 +291,7 @@ B.aQn.prototype={
 $0(){return A.bD(this.a,!1).oD("/politica-privacidade-site",y.a)},
 $S:0}
 B.aQo.prototype={
-$0(){return this.a.Fb(this.b)},
+$0(){return this.a.Fc(this.b)},
 $S:0};(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(B.ayf,A.P)
 w(B.ayf,[B.aSS,B.aSQ,B.aSR])
@@ -308,4 +308,4 @@ D.S7=new B.aSS()
 D.XV=new A.bz(983367,"MaterialIcons",!0)
 D.Yd=new A.cJ(D.XV,18,null,null,null)
 D.YQ=new A.l4(null,null,null,"Website",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)})()};
-(a=>{a["7g6sD2so1rNZ2nNVtgdD6Q7RYpU="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["HLH6YU3f4a0C8dVYwYDbBgyaJr0="]=a.current})($__dart_deferred_initializers__);
