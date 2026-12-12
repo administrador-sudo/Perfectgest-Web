@@ -9,7 +9,13 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
+const dns = require('node:dns');
 const express = require('express');
+try {
+  dns.setDefaultResultOrder('ipv4first');
+} catch (_) {
+  /* Node antigo */
+}
 const cors = require('cors');
 const rateLimit = require('express-rate-limit');
 
@@ -23,10 +29,17 @@ function replacePgHost(databaseUrl, newHost) {
   return String(databaseUrl).replace(/@([^:/]+)(:\d+)?\//, `@${newHost}$2/`);
 }
 
+function pgHostOf(connectionString) {
+  const match = String(connectionString).match(/@([^:/?]+)/);
+  return match ? match[1] : '';
+}
+
 function makePgPool(Pool, connectionString) {
+  const host = pgHostOf(connectionString);
+  const external = host.includes('.');
   return new Pool({
     connectionString,
-    ssl: connectionString.includes('localhost') ? false : { rejectUnauthorized: false },
+    ssl: external && !host.includes('localhost') ? { rejectUnauthorized: false } : false,
     connectionTimeoutMillis: 8000,
   });
 }
@@ -103,30 +116,45 @@ async function switchToRenderFqdn(shortHost) {
   return true;
 }
 
+function pgRetryable(err) {
+  const code = String((err && err.code) || '');
+  const msg = String((err && err.message) || '');
+  return (
+    code === 'ECONNRESET' ||
+    code === 'ECONNREFUSED' ||
+    code === 'ETIMEDOUT' ||
+    /terminated unexpectedly|Connection terminated|timeout expired/i.test(msg)
+  );
+}
+
+async function pgQuery(sql, params) {
+  let last;
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    try {
+      return await pgPool.query(sql, params);
+    } catch (err) {
+      last = err;
+      const host = String((err && err.hostname) || '');
+      if (err && err.code === 'ENOTFOUND' && /^dpg-[a-z0-9]+-a$/i.test(host)) {
+        const switched = await switchToRenderFqdn(host);
+        if (switched) continue;
+        console.error(PG_HOST_UNREACHABLE);
+      }
+      if (!pgRetryable(err) || attempt === 2) throw err;
+      await new Promise((resolve) => setTimeout(resolve, 400 * (attempt + 1)));
+    }
+  }
+  throw last;
+}
+
 async function ensurePgSchema() {
   if (!pgPool || schemaReady) return;
-  try {
-    await runPgSchema();
-    schemaReady = true;
-  } catch (err) {
-    const host = String((err && err.hostname) || '');
-    if (err && err.code === 'ENOTFOUND' && /^dpg-[a-z0-9]+-a$/i.test(host)) {
-      const switched = await switchToRenderFqdn(host);
-      if (switched) {
-        await runPgSchema();
-        schemaReady = true;
-        return;
-      }
-    }
-    if (err && err.code === 'ENOTFOUND') {
-      console.error(PG_HOST_UNREACHABLE);
-    }
-    throw err;
-  }
+  await runPgSchema();
+  schemaReady = true;
 }
 
 async function runPgSchema() {
-  await pgPool.query(`
+  await pgQuery(`
     CREATE TABLE IF NOT EXISTS site_leads (
       id BIGSERIAL PRIMARY KEY,
       nome TEXT NOT NULL,
@@ -175,7 +203,7 @@ function appendLeadFile(record) {
 async function persistLead({ nome, email, comentario, locale }) {
   if (pgPool) {
     await ensurePgSchema();
-    await pgPool.query(
+    await pgQuery(
       `INSERT INTO site_leads (nome, email, comentario, locale) VALUES ($1, $2, $3, $4)`,
       [nome, email, comentario, locale],
     );
@@ -280,7 +308,7 @@ function writePrecosFile(precosM2, precosVidro, fatiaMaterial, fatiaMaoObra, his
 async function readOrcamentoPrecos() {
   if (pgPool) {
     await ensurePgSchema();
-    const result = await pgPool.query(
+    const result = await pgQuery(
       'SELECT precos_m2, precos_vidro, fatia_material, fatia_mao_obra FROM orcamento_precos WHERE id = 1',
     );
     const row = result.rows[0];
@@ -303,7 +331,7 @@ async function snapshotPrecosSeMudou(novo) {
   const atual = await readOrcamentoPrecos();
   if (!hasPrices(atual) || precosIguais(atual, novo)) return;
   if (pgPool) {
-    await pgPool.query(
+    await pgQuery(
       `INSERT INTO orcamento_precos_bkp (precos_m2, precos_vidro, fatia_material, fatia_mao_obra)
        VALUES ($1::jsonb, $2::jsonb, $3, $4)`,
       [
@@ -336,7 +364,7 @@ async function snapshotPrecosSeMudou(novo) {
 async function listPrecosHistorico() {
   if (pgPool) {
     await ensurePgSchema();
-    const result = await pgPool.query(
+    const result = await pgQuery(
       'SELECT id, created_at FROM orcamento_precos_bkp ORDER BY created_at DESC LIMIT 80',
     );
     return result.rows.map((r) => ({
@@ -353,7 +381,7 @@ async function listPrecosHistorico() {
 async function restorePrecosHistorico(id) {
   if (pgPool) {
     await ensurePgSchema();
-    const result = await pgPool.query(
+    const result = await pgQuery(
       'SELECT precos_m2, precos_vidro, fatia_material, fatia_mao_obra FROM orcamento_precos_bkp WHERE id = $1',
       [id],
     );
@@ -381,7 +409,7 @@ async function restorePrecosHistorico(id) {
 async function deletePrecosHistorico(id) {
   if (pgPool) {
     await ensurePgSchema();
-    const result = await pgPool.query('DELETE FROM orcamento_precos_bkp WHERE id = $1', [id]);
+    const result = await pgQuery('DELETE FROM orcamento_precos_bkp WHERE id = $1', [id]);
     return result.rowCount > 0;
   }
   const bundle = readPrecosFileBundle();
@@ -485,7 +513,7 @@ function writeRegistrosFile(list) {
 async function insertRegistro(payload) {
   if (pgPool) {
     await ensurePgSchema();
-    const result = await pgPool.query(
+    const result = await pgQuery(
       `INSERT INTO orcamento_registros (payload, cliente, total, comissao)
        VALUES ($1::jsonb, $2, $3, $4) RETURNING id, created_at`,
       [JSON.stringify(payload), payload.cliente, payload.total, payload.comissao],
@@ -528,7 +556,7 @@ async function getRegistro(id) {
   if (nid == null) return null;
   if (pgPool) {
     await ensurePgSchema();
-    const result = await pgPool.query(
+    const result = await pgQuery(
       'SELECT id, payload, cliente, total, comissao, created_at FROM orcamento_registros WHERE id = $1',
       [nid],
     );
@@ -560,7 +588,7 @@ async function updateRegistro(id, payload) {
   if (nid == null) return null;
   if (pgPool) {
     await ensurePgSchema();
-    const result = await pgPool.query(
+    const result = await pgQuery(
       `UPDATE orcamento_registros
        SET payload = $2::jsonb, cliente = $3, total = $4, comissao = $5
        WHERE id = $1 RETURNING id, created_at`,
@@ -586,7 +614,7 @@ async function updateRegistro(id, payload) {
 async function listRegistros() {
   if (pgPool) {
     await ensurePgSchema();
-    const result = await pgPool.query(
+    const result = await pgQuery(
       'SELECT id, cliente, total, comissao, created_at FROM orcamento_registros ORDER BY created_at DESC LIMIT 400',
     );
     return result.rows.map((r) => ({
@@ -611,7 +639,7 @@ async function deleteRegistro(id) {
   if (nid == null) return false;
   if (pgPool) {
     await ensurePgSchema();
-    const result = await pgPool.query('DELETE FROM orcamento_registros WHERE id = $1', [nid]);
+    const result = await pgQuery('DELETE FROM orcamento_registros WHERE id = $1', [nid]);
     return result.rowCount > 0;
   }
   const list = readRegistrosFile();
@@ -687,7 +715,7 @@ async function writeOrcamentoPrecos(precosM2, precosVidro, fatiaMaterial, fatiaM
   });
   if (pgPool) {
     await ensurePgSchema();
-    await pgPool.query(
+    await pgQuery(
       `INSERT INTO orcamento_precos (id, precos_m2, precos_vidro, fatia_material, fatia_mao_obra, updated_at)
        VALUES (1, $1::jsonb, $2::jsonb, $3, $4, NOW())
        ON CONFLICT (id) DO UPDATE SET
@@ -973,7 +1001,7 @@ app.get('/api/mail-check', leadsLimiter, async (_req, res) => {
 app.get('/health', async (_req, res) => {
   if (pgPool) {
     try {
-      await pgPool.query('SELECT 1');
+      await pgQuery('SELECT 1');
       res.json({ ok: true, storage: 'postgres' });
       return;
     } catch (err) {
