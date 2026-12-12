@@ -650,17 +650,9 @@
         if (cidade.length < 2) { msgEl.textContent = 'Informe a cidade.'; return; }
         if (pergunta.length < 2) { msgEl.textContent = 'Informe a pergunta ou a solicitação.'; return; }
         if (!consent) { msgEl.textContent = 'É preciso autorizar o contato.'; return; }
-        var buttons = form.querySelectorAll('button');
-        for (var i = 0; i < buttons.length; i++) buttons[i].disabled = true;
-        msgEl.textContent = 'Enviando ao escritório…';
+        msgEl.textContent = 'Abrindo o WhatsApp…';
         var comentario = 'WhatsApp: ' + whats + '\nCidade: ' + cidade + '\nPedido: ' + pedido + '\nPergunta: ' + pergunta + '\nOrigem: home do site';
         var textoWa = 'Olá! Sou ' + nome + ', de ' + cidade + '. E-mail ' + email + '. WhatsApp ' + whats + '. Pedido: ' + pedido + '. Pergunta: ' + pergunta + '. Vim pela home da PerfectGest.';
-        function abrirWhats() {
-          msgEl.textContent = '';
-          window.location.href = 'https://wa.me/5554999730205?text=' + encodeURIComponent(textoWa);
-        }
-        var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
-        var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 4000);
         fetch('https://perfectgest-leads-api-6v1e.onrender.com/api/leads', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
@@ -673,26 +665,9 @@
             website: website,
             copiaUsuario: false
           }),
-          signal: ctrl ? ctrl.signal : undefined
-        }).then(function (res) {
-          clearTimeout(timer);
-          return res.json().catch(function () { return {}; }).then(function (data) {
-            return { status: res.status, data: data };
-          });
-        }).then(function (result) {
-          var data = result.data || {};
-          var ok = result.status >= 200 && result.status < 300 && data.ok === true && data.officeSent === true && !data.skipped;
-          if (ok) {
-            msgEl.textContent = 'Enviado para o escritório.';
-            return;
-          }
-          abrirWhats();
-        }).catch(function () {
-          clearTimeout(timer);
-          abrirWhats();
-        }).then(function () {
-          for (var i = 0; i < buttons.length; i++) buttons[i].disabled = false;
-        });
+          keepalive: true
+        }).catch(function () {});
+        window.location.href = 'https://wa.me/5554999730205?text=' + encodeURIComponent(textoWa);
       });
     })();
   </script>
