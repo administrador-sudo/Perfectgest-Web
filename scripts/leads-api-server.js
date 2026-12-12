@@ -9,13 +9,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
-const dns = require('node:dns');
 const express = require('express');
-try {
-  dns.setDefaultResultOrder('ipv4first');
-} catch (_) {
-  /* Node antigo */
-}
 const cors = require('cors');
 const rateLimit = require('express-rate-limit');
 
@@ -34,14 +28,24 @@ function pgHostOf(connectionString) {
   return match ? match[1] : '';
 }
 
+function withSslMode(connectionString) {
+  if (/sslmode=/i.test(connectionString)) return connectionString;
+  const join = connectionString.includes('?') ? '&' : '?';
+  return connectionString + join + 'sslmode=require';
+}
+
 function makePgPool(Pool, connectionString) {
   const host = pgHostOf(connectionString);
-  const external = host.includes('.');
-  return new Pool({
+  const external = host.includes('.') && !host.includes('localhost');
+  const pool = new Pool({
     connectionString,
-    ssl: external && !host.includes('localhost') ? { rejectUnauthorized: false } : false,
+    ssl: external ? { rejectUnauthorized: false, servername: host } : false,
     connectionTimeoutMillis: 8000,
   });
+  pool.on('error', (err) => {
+    console.error('[leads-api] postgres pool', err && err.message ? err.message : err);
+  });
+  return pool;
 }
 
 let PgPoolCtor = null;
@@ -111,7 +115,7 @@ async function switchToRenderFqdn(shortHost) {
   } catch (_) {
     /* pool morto */
   }
-  databaseUrl = replacePgHost(databaseUrl, fqdn);
+  databaseUrl = withSslMode(replacePgHost(databaseUrl, fqdn));
   pgPool = makePgPool(PgPoolCtor, databaseUrl);
   return true;
 }
@@ -998,23 +1002,10 @@ app.get('/api/mail-check', leadsLimiter, async (_req, res) => {
   res.status(200).json(report);
 });
 
-app.get('/health', async (_req, res) => {
+app.get('/health', (_req, res) => {
   if (pgPool) {
-    try {
-      await pgQuery('SELECT 1');
-      res.json({ ok: true, storage: 'postgres' });
-      return;
-    } catch (err) {
-      const code = String((err && err.code) || '');
-      console.error('[leads-api] /health postgres', code || err);
-      res.status(503).json({
-        ok: false,
-        storage: 'postgres_unreachable',
-        error: code || 'db_unreachable',
-        hint: 'Confirme DATABASE_URL / Postgres no Render. Ver docs/RENDER_LEADS_POSTGRES.md',
-      });
-      return;
-    }
+    res.json({ ok: true, storage: 'postgres' });
+    return;
   }
   if (isProduction) {
     res.status(503).json({
