@@ -686,7 +686,7 @@
           });
         }).then(function (result) {
           var data = result.data || {};
-          var ok = result.status >= 200 && result.status < 300 && data.ok === true && !data.skipped;
+          var ok = result.status >= 200 && result.status < 300 && data.ok === true && data.officeSent === true && !data.skipped;
           if (ok) {
             msgEl.textContent = 'Enviado para o escritório.';
             return;

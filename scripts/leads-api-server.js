@@ -1058,13 +1058,15 @@ app.post('/api/leads', leadsLimiter, async (req, res) => {
       console.error('[leads-api] e-mail escritorio', mailErr);
     }
 
-    if (storage === 'none' && !officeSent) {
+    if (!officeSent) {
       res.status(503).json({
         ok: false,
-        error: 'persist_and_mail_failed',
+        error: storage === 'none' ? 'persist_and_mail_failed' : 'mail_failed',
+        storage,
+        officeSent: false,
         persistError,
         mailError,
-        hint: 'WhatsApp na home continua a funcionar; corrija Postgres/SMTP no Render.',
+        hint: 'WhatsApp na home continua a funcionar; o e-mail do escritório não saiu.',
       });
       return;
     }
