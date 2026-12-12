@@ -144,7 +144,8 @@
     #pp-static-landing .app-head img { width: 48px; height: 48px; border-radius: 12px; object-fit: cover; background: #fff; }
     #pp-static-landing .form { position: relative; max-width: 520px; margin: 18px auto 0; background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px; }
     #pp-static-landing label { display: block; font-size: 12.3px; margin-top: 10px; }
-    #pp-static-landing input { width: 100%; margin-top: 4px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--field); color: var(--ink); font: inherit; }
+    #pp-static-landing input, #pp-static-landing textarea { width: 100%; margin-top: 4px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--field); color: var(--ink); font: inherit; }
+    #pp-static-landing textarea { min-height: 88px; resize: vertical; }
     #pp-static-landing .form .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
     #pp-static-landing .consent { display: flex; gap: 8px; align-items: flex-start; }
     #pp-static-landing .consent input { width: auto; margin-top: 2px; }
@@ -545,11 +546,12 @@
           <label>E-mail<input name="email" type="email" required autocomplete="email" placeholder="voce@email.com"></label>
           <label>WhatsApp<input name="whatsapp" required inputmode="tel" autocomplete="tel" placeholder="54 99973-0205"></label>
           <label>Cidade<input name="cidade" required autocomplete="address-level2" placeholder="Caxias do Sul ou Serra Gaúcha"></label>
+          <label>Pergunta/Solicitação<textarea name="pergunta" required rows="3" placeholder="O que você precisa?"></textarea></label>
           <label class="consent"><input name="consent" type="checkbox" required> Autorizo o escritório a entrar em contato com estes dados.</label>
           <input class="hp" name="hp_empresa" tabindex="-1" autocomplete="off" readonly aria-hidden="true">
           <p class="form-msg" id="contato-msg" role="status"></p>
           <div class="actions">
-            <button class="btn btn-green" type="submit" name="intencao" value="proposta">Quero uma proposta</button>
+            <button class="btn btn-green" type="submit" name="intencao" value="contato">Solicitar um contato</button>
             <button class="btn btn-line" type="submit" name="intencao" value="visita">Agendar visita</button>
           </div>
         </form>
@@ -632,7 +634,7 @@
         form.hp_empresa.readOnly = true;
         form.hp_empresa.value = '';
         var soltarHp = function () { form.hp_empresa.readOnly = false; };
-        ['nome', 'email', 'whatsapp', 'cidade'].forEach(function (campo) {
+        ['nome', 'email', 'whatsapp', 'cidade', 'pergunta'].forEach(function (campo) {
           if (!form[campo]) return;
           form[campo].addEventListener('input', soltarHp);
         });
@@ -645,16 +647,25 @@
         var cidade = String(form.cidade.value || '').trim();
         var consent = form.consent.checked;
         var website = String((form.hp_empresa && form.hp_empresa.value) || '');
-        var pedido = (ev.submitter && ev.submitter.value === 'visita') ? 'Agendar visita' : 'Quero uma proposta';
+        var pergunta = String((form.pergunta && form.pergunta.value) || '').trim();
+        var pedido = (ev.submitter && ev.submitter.value === 'visita') ? 'Agendar visita' : 'Solicitar um contato';
         if (nome.length < 2) { msgEl.textContent = 'Informe o nome.'; return; }
         if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { msgEl.textContent = 'Informe um e-mail válido.'; return; }
         if (whats.replace(/\D/g, '').length < 8) { msgEl.textContent = 'Informe o WhatsApp.'; return; }
         if (cidade.length < 2) { msgEl.textContent = 'Informe a cidade.'; return; }
+        if (pergunta.length < 2) { msgEl.textContent = 'Informe a pergunta ou a solicitação.'; return; }
         if (!consent) { msgEl.textContent = 'É preciso autorizar o contato.'; return; }
         var buttons = form.querySelectorAll('button');
         for (var i = 0; i < buttons.length; i++) buttons[i].disabled = true;
         msgEl.textContent = 'Enviando ao escritório…';
-        var comentario = 'WhatsApp: ' + whats + '\nCidade: ' + cidade + '\nPedido: ' + pedido + '\nOrigem: home do site';
+        var comentario = 'WhatsApp: ' + whats + '\nCidade: ' + cidade + '\nPedido: ' + pedido + '\nPergunta: ' + pergunta + '\nOrigem: home do site';
+        var textoWa = 'Olá! Sou ' + nome + ', de ' + cidade + '. E-mail ' + email + '. WhatsApp ' + whats + '. Pedido: ' + pedido + '. Pergunta: ' + pergunta + '. Vim pela home da PerfectGest.';
+        function abrirWhats() {
+          msgEl.textContent = '';
+          window.location.href = 'https://wa.me/5554999730205?text=' + encodeURIComponent(textoWa);
+        }
+        var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+        var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 4000);
         fetch('https://perfectgest-leads-api-6v1e.onrender.com/api/leads', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
@@ -666,8 +677,10 @@
             locale: 'pt',
             website: website,
             copiaUsuario: false
-          })
+          }),
+          signal: ctrl ? ctrl.signal : undefined
         }).then(function (res) {
+          clearTimeout(timer);
           return res.json().catch(function () { return {}; }).then(function (data) {
             return { status: res.status, data: data };
           });
@@ -678,13 +691,10 @@
             msgEl.textContent = 'Enviado para o escritório.';
             return;
           }
-          msgEl.textContent = '';
-          var texto = 'Olá! Sou ' + nome + ', de ' + cidade + '. E-mail ' + email + '. WhatsApp ' + whats + '. Pedido: ' + pedido + '. Vim pela home da PerfectGest.';
-          window.location.href = 'https://wa.me/5554999730205?text=' + encodeURIComponent(texto);
+          abrirWhats();
         }).catch(function () {
-          msgEl.textContent = '';
-          var texto = 'Olá! Sou ' + nome + ', de ' + cidade + '. E-mail ' + email + '. WhatsApp ' + whats + '. Pedido: ' + pedido + '. Vim pela home da PerfectGest.';
-          window.location.href = 'https://wa.me/5554999730205?text=' + encodeURIComponent(texto);
+          clearTimeout(timer);
+          abrirWhats();
         }).then(function () {
           for (var i = 0; i < buttons.length; i++) buttons[i].disabled = false;
         });
